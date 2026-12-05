@@ -120,7 +120,7 @@ Si aucun fait ne remplit tous ces critères stricts, retourne {{"items": []}}.""
                 })
         return clean_items
     except Exception as e:
-    print("GEMINI_ERR:", e) 
+        print("GEMINI_ERR:", e) 
         return []
 
 
