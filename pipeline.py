@@ -119,7 +119,7 @@ Si aucun fait ne remplit tous ces critères stricts, retourne {{"items": []}}.""
                     "sources": sources[:6],
                 })
         return clean_items
-    except Exception as e
+    except Exception as e:
     print("GEMINI_ERR:", e) 
         return []
 
