@@ -85,7 +85,7 @@ Réponds EXCLUSIVEMENT avec un objet JSON valide de la forme :
 }}
 Si aucun fait ne remplit tous ces critères stricts, retourne {{"items": []}}."""
 
-    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key={api_key}"
+    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent?key={api_key}"
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0.1},
