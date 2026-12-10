@@ -1,9 +1,7 @@
 import datetime
 import json
-import os
 import re
 import feedparser
-import requests
 
 FEEDS = [
     ("Belgique", "https://feeds.feedburner.com/rtbf/info"),
@@ -23,110 +21,127 @@ FEEDS = [
     ("États-Unis", "https://www.cbsnews.com/latest/rss/main"),
 ]
 
-ALLOWED_ZONES = ["Belgique", "Espagne", "France", "Union européenne", "États-Unis"]
-ALLOWED_CATEGORIES = ["Faits divers", "Économie", "Politique", "Sports"]
+CATEGORY_KEYWORDS = {
+    "Sports": [
+        "sport", "football", "foot", "ligue", "coupe", "match", "joueur", "équipe",
+        "entraîneur", "tennis", "cyclisme", "rugby", "basket", "nba", "nfl", "jo ",
+        "olymp", "championnat", "gp", "grand prix", "but ", "victoire", "défaite"
+    ],
+    "Économie": [
+        "économ", "bourse", "marché", "inflation", "emploi", "chômage", "entreprise",
+        "budget", "taxe", "impôt", "euro", "dollar", "banque", "industrie", "énergie",
+        "prix", "commerce", "export", "import", "pib", "croissance", "salaires"
+    ],
+    "Politique": [
+        "politique", "gouvernement", "ministre", "président", "parlement", "loi",
+        "élection", "vote", "sénat", "assemblée", "commission européenne", "député",
+        "maire", "diplomatie", "traité", "coalition", "opposition", "réforme"
+    ],
+}
+
+STOPWORDS = {
+    "avec", "dans", "pour", "sur", "plus", "moins", "tout", "tous", "toute", "toutes",
+    "après", "avant", "entre", "contre", "sans", "chez", "vers", "depuis", "selon",
+    "être", "avoir", "faire", "dire", "aller", "voir", "peut", "doit", "sont", "était",
+    "sera", "cette", "ces", "leur", "leurs", "notre", "nos", "votre", "vos", "qui",
+    "que", "quoi", "dont", "où", "mais", "donc", "car", "ni", "ou", "et", "en", "au",
+    "aux", "du", "des", "les", "une", "un", "le", "la", "de", "d'", "l'", "the", "and",
+    "for", "with", "from", "that", "this", "will", "are", "was", "has", "have"
+}
 
 
-def collect_candidates(limit_per_feed=8):
-    candidates = []
+def clean_text(text: str) -> str:
+    if not text:
+        return ""
+    no_html = re.sub(r"<[^>]+>", " ", text)
+    return re.sub(r"\s+", " ", no_html).strip()
+
+
+def trim_cleanly(text: str, max_len: int = 260) -> str:
+    text = clean_text(text)
+    if len(text) <= max_len:
+        return text
+    cut = text[:max_len].rsplit(" ", 1)[0].strip()
+    return (cut or text[:max_len]).rstrip(".,;:") + "…"
+
+
+def detect_category(title: str, summary: str) -> str:
+    haystack = f"{title} {summary}".lower()
+    scores = {cat: 0 for cat in CATEGORY_KEYWORDS}
+    for cat, words in CATEGORY_KEYWORDS.items():
+        for w in words:
+            if w in haystack:
+                scores[cat] += 1
+    best_cat = max(scores, key=scores.get)
+    return best_cat if scores[best_cat] > 0 else "Faits divers"
+
+
+def significant_tokens(title: str) -> set:
+    words = re.findall(r"[a-zA-ZÀ-ÿ0-9]{4,}", title.lower())
+    return {w for w in words if w not in STOPWORDS}
+
+
+def collect_and_process(limit_per_feed: int = 8, max_items: int = 45):
+    today_str = datetime.date.today().isoformat()
+    grouped = []
+
     for zone, url in FEEDS:
         try:
-            parsed = feedparser.parse(url)
-            source_name = parsed.feed.get("title", url)
+            parsed = feedparser.parse(url, agent="Mozilla/5.0 (compatible; NewsAggregator/1.0)")
+            source_name = clean_text(parsed.feed.get("title") or url)
             for entry in parsed.entries[:limit_per_feed]:
-                title = (entry.get("title") or "").strip()
-                summary = re.sub(r"<[^>]+>", " ", entry.get("summary") or "").strip()
-                summary = re.sub(r"\s+", " ", summary)
+                title = clean_text(entry.get("title") or "")
                 link = (entry.get("link") or "").strip()
-                if title and link:
-                    candidates.append({
+                if not title or not link:
+                    continue
+
+                raw_summary = entry.get("summary") or entry.get("description") or title
+                facts = trim_cleanly(raw_summary, max_len=260)
+                category = detect_category(title, facts)
+                tokens = significant_tokens(title)
+                source_entry = {"name": source_name, "url": link}
+
+                matched_item = None
+                for item in grouped:
+                    if item["zone"] != zone:
+                        continue
+                    overlap = len(tokens & item["_tokens"])
+                    if overlap >= 2:
+                        matched_item = item
+                        break
+
+                if matched_item:
+                    existing_urls = {s["url"] for s in matched_item["sources"]}
+                    if link not in existing_urls and len(matched_item["sources"]) < 6:
+                        matched_item["sources"].append(source_entry)
+                    matched_item["_tokens"] |= tokens
+                else:
+                    grouped.append({
                         "zone": zone,
-                        "source": source_name,
-                        "title": title,
-                        "summary": summary[:400],
-                        "url": link,
+                        "category": category,
+                        "date": today_str,
+                        "title": trim_cleanly(title, max_len=140),
+                        "facts": facts,
+                        "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+                        "sources": [source_entry],
+                        "_tokens": tokens,
                     })
+                    if len(grouped) >= max_items:
+                        break
         except Exception:
             continue
-    return candidates
+        if len(grouped) >= max_items:
+            break
 
-
-def call_gemini(candidates):
-    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if not api_key or not candidates:
-        return []
-
-    prompt = f"""Tu es un extracteur de faits bruts en français.
-Voici une liste de dépêches brutes issues de flux RSS :
-{json.dumps(candidates[:60], ensure_ascii=False)}
-
-Règles strictes :
-1. Garde UNIQUEMENT des faits réels, établis, vérifiables, sans aucun avis, éditorial, adjectif subjectif ou interprétation.
-2. Garde UNIQUEMENT les faits concernant au moins 1 000 personnes (ou dont l'impact est clairement collectif/national/européen/sectorial d'au moins 1 000 personnes) et corroborés par au moins 3 organes de presse distincts dans la même zone.
-3. Zone autorisée uniquement parmi : {ALLOWED_ZONES}.
-4. Rubrique autorisée uniquement parmi : {ALLOWED_CATEGORIES}.
-5. Rédige en français neutre et factuel.
-
-Réponds EXCLUSIVEMENT avec un objet JSON valide de la forme :
-{{
-  "items": [
-    {{
-      "zone": "France",
-      "category": "Économie",
-      "date": "{datetime.date.today().isoformat()}",
-      "title": "Titre factuel court",
-      "facts": "Résumé strictement factuel.",
-      "impact": "Estimation chiffrée ou portée collective (≥ 1 000 personnes).",
-      "sources": [
-        {{"name": "Nom média 1", "url": "https://..."}}
-      ]
-    }}
-  ]
-}}
-Si aucun fait ne remplit tous ces critères stricts, retourne {{"items": []}}."""
-
-    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-4-neon:generateContent?key={api_key}"
-    payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.1},
-    }
-
-    try:
-        resp = requests.post(endpoint, json=payload, timeout=45)
-        resp.raise_for_status()
-        data = resp.json()
-        text = data["candidates"][0]["content"]["parts"][0]["text"].strip()
-        match = re.search(r"\{.*\}", text, re.DOTALL)
-        if not match:
-            return []
-        parsed_json = json.loads(match.group(0))
-        raw_items = parsed_json.get("items", [])
-        clean_items = []
-        for it in raw_items:
-            if not isinstance(it, dict):
-                continue
-            zone = it.get("zone")
-            cat = it.get("category")
-            sources = it.get("sources") if isinstance(it.get("sources"), list) else []
-            if zone in ALLOWED_ZONES and cat in ALLOWED_CATEGORIES and len(sources) >= 3:
-                clean_items.append({
-                    "zone": zone,
-                    "category": cat,
-                    "date": str(it.get("date") or datetime.date.today().isoformat()),
-                    "title": str(it.get("title") or "").strip(),
-                    "facts": str(it.get("facts") or "").strip(),
-                    "impact": str(it.get("impact") or "").strip(),
-                    "sources": sources[:6],
-                })
-        return clean_items
-    except Exception as e:
-        print("GEMINI_ERR:", e) 
-        return []
+    clean_items = []
+    for item in grouped:
+        item.pop("_tokens", None)
+        clean_items.append(item)
+    return clean_items
 
 
 def main():
-    candidates = collect_candidates()
-    items = call_gemini(candidates)
+    items = collect_and_process()
     now_str = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     output = {
         "updated_at": now_str,
