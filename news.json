@@ -1,4 +1,691 @@
 {
-  "updated_at": "2026-12-10 13:21 UTC",
-  "items": []
+  "updated_at": "2026-12-10 17:17 UTC",
+  "items": [
+    {
+      "zone": "Belgique",
+      "category": "Politique",
+      "date": "2026-12-10",
+      "title": "Liban: les manifestants du Hezbollah forcent le gouvernement à reporter sa réunion",
+      "facts": "Liban: les manifestants du Hezbollah forcent le gouvernement à reporter sa réunion",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/10/liban-les-manifestants-du-hezbollah-forcent-le-gouvernement-a-reporter-sa-reunion-WTL6PNX4UVAX3BBJDLNB7JRWPA/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "En recevant le Nobel, Pillay fustige les attaques \"honteuses\" contre la justice internationale",
+      "facts": "En recevant le Nobel, Pillay fustige les attaques \"honteuses\" contre la justice internationale",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/10/nobel-de-la-paix-navi-pillay-honoree-lors-dune-ceremonie-boudee-par-israel-RZICRI6VJBDYNKJUCGWXGIAP6M/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "Poutine se refuse à donner une date sur la fin de la guerre en Ukraine",
+      "facts": "Poutine se refuse à donner une date sur la fin de la guerre en Ukraine",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/10/lukraine-et-leconomie-au-menu-de-la-conference-annuelle-de-vladimir-poutine-JV4ZSWHGIZD6FM7U5RMUP5RACY/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "Gadi Eisenkot, le général imperturbable aux portes du pouvoir",
+      "facts": "Gadi Eisenkot, le général imperturbable aux portes du pouvoir",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/10/27/gadi-eisenkot-le-general-stoique-qui-veut-detroner-netanyahu-GLCNKGPOHRFHPNDGRHJSIM57KA/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Politique",
+      "date": "2026-12-10",
+      "title": "Israël : les principaux défis qui attendent Eisenkot s'il devient Premier ministre",
+      "facts": "Israël : les principaux défis qui attendent Eisenkot s'il devient Premier ministre",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/10/israel-les-principaux-defis-qui-attendent-eisenkot-sil-devient-premier-ministre-DNNVAIMEFBD4RGK6J3YE3GVU4U/"
+        },
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/10/israel-eisenkot-en-passe-de-detroner-netanyahu-ROVSLSGODNBVJA2UN6RHMXIJ6E/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Sports",
+      "date": "2026-12-10",
+      "title": "Diables Rouges - Courtois rêve de la Coupe du monde 2030 : \"Un beau moment pour terminer\"",
+      "facts": "Absent lors des derniers rassemblements des Diables Rouges, Thibaut Courtois n'a pas encore fait une croix sur l'équipe nationale, comme il l'a expliqué dans une interview accordée à Sporza. Le gardien du Real Madrid se fixe même encore un objectif important…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/10/diables-rouges-courtois-reve-de-la-coupe-du-monde-2030-un-beau-moment-pour-terminer-MRBBVIPLXZCAXLECL62BKE73QY/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "Matt Damon, le combat pour l'accès universel à l'eau potable",
+      "facts": "Matt Damon, le combat pour l'accès universel à l'eau potable",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/10/matt-damon-le-combat-pour-lacces-universel-a-leau-potable-STVF2RBQCJGFXEBEQ453JMS4RU/"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Sports",
+      "date": "2026-12-10",
+      "title": "Sánchez logra aplazar a enero la negociación del presupuesto europeo",
+      "facts": "El presidente del Consejo Europeo acepta la petición del presidente del Gobierno en funciones de dejar en manos de Feijóo la discusión",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/10/6b1a95f021efa09b5c8b457e.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261210/11705030/costa-cancela-cumbre-dedicada-presupuesto-europeo-peticion-sanchez.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261210/11705026/sanchez-pide-aplazar-enero-cumbre-europea-espana-tendra-nuevo-gobierno.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "El PP confirma que derogará la ley de memoria democrática y la de amnistía",
+      "facts": "La portavoz de los populares Ester Muñoz apuesta a que el 23 de diciembre ya estará encarrilado el acuerdo con Vox, que avanzan “en la línea correcta”, según fuentes del partido",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-10/el-pp-apuesta-a-que-el-23-de-diciembre-ya-habra-acuerdo-con-vox.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/10/6b1a9011fdddffe94d8b4588.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261210/11704932/pp-mantiene-compromiso-derogar-ley-amnistia-ley-memoria-democratica.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "Vox pide a Ayuso que aplique la prioridad nacional y ella advierte: “Ahora que van a gobernar nos van a demostrar si es tan fácil”",
+      "facts": "Vox le insistirá a la presidenta si aplicará la “prioridad nacional” en los servicios públicos madrileños",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/madrid/2026-12-10/ayuso-vuelve-a-la-asamblea-de-madrid-tras-cuestionar-la-limpieza-de-las-elecciones-y-oponerse-a-recibir-menores-de-ceuta.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/madrid/2026/12/10/6b1a745bfc6c8390728b457f.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "Éric Cantona: “Hijos de inmigrantes están votando a la extrema derecha. No aprendemos”",
+      "facts": "El exfutbolista estrena un documental sobre sus abuelos, represaliados del franquismo, y rememora su famosa patada a un ‘hooligan’ por un comentario racista: “La prensa me destrozó. Quizá me lo merecía”",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-10/eric-cantona-hijos-de-inmigrantes-estan-votando-a-la-extrema-derecha-no-aprendemos.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261210/11703401/radiografia-extrema-derecha-violenta-emerge-espana-skinheads-algoritmo.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "La abogada de la mujer que denunció a Dani Alves, tras la sentencia del Supremo: “Las mujeres no callarán”",
+      "facts": "El exfutbolista del Barça celebra que el tribunal haya ratificado su absolución y pide respeto por la presunción de inocencia",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/sociedad/2026-12-10/dani-alves-celebra-que-se-ha-hecho-justicia-y-denuncia-un-proceso-judicial-muy-duro.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Sports",
+      "date": "2026-12-10",
+      "title": "Así cayó Sito Miñanco: el viejo capo intentó huir lanzándose al mar y descargó su rabia a cabezazos",
+      "facts": "Los agentes lo vigilaron durante un año y descubrieron que traficaba frenéticamente confiando en los mismos escondrijos y compinches que en sus buenos tiempos",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-10/asi-cayo-sito-minanco-el-viejo-capo-intento-huir-lanzandose-al-mar-y-descargo-su-rabia-a-cabezazos.html"
+        },
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/videos/2026-12-10/documental-asi-fue-la-primera-detencion-de-sito-minanco-por-trafico-de-cocaina.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/10/6b1a8dc621efa0da648b457f.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "Amazon debe responder por el caos en nuestras calles",
+      "facts": "El alcalde de Nueva York sostiene que se debe aprobar la Ley de Protección de las Entregas para hacer que el gigante de ‘deliveries’ se haga responsable de los accidentes que causa en la ciudad",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/us/2026-12-10/amazon-debe-responder-por-el-caos-en-nuestras-calles.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Économie",
+      "date": "2026-12-10",
+      "title": "Vox reprocha al PP su postura en Europa y exhibe el primer roce en plena negociación de gobierno",
+      "facts": "La cúpula de Abascal, reunida este jueves, muestra \"perplejidad\" por el último pacto sellado en Bruselas y presiona así para mover el papel del PP en la UE&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/10/6b1a8931fc6c8333088b458c.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Sports",
+      "date": "2026-12-10",
+      "title": "PP y Vox se recelan mutuamente",
+      "facts": "Mientras se pacta un Gobierno de cine mudo, el PSOE le hace la 13-14 a Feijóo dejando en trampantojo el ánimo de \"traspaso de papeles impecable\"&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/10/6b1ac6e4e9cf4aad118b458b.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "Pedraz respalda a la UCO en el 'caso Cloacas' y recuerda que tenía la \"obligación\" de informar de los indicios contra Pedro Sánchez",
+      "facts": "El magistrado de la Audiencia Nacional acuerda interrogar a Cerdán, 'la fontanera' y Pérez Dolset antes de decidir si propone al Supremo investigar al presidente del Gobierno&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/10/6b1a9c02fc6c8333088b459d.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "Ganaderos contra el fuego: \"Los propietarios de fincas tendrían que empezar a pagarnos por pastorear los montes para prevenir los incendios\"",
+      "facts": "Proteger durante todo el año la dehesa, que es el medio natural de la ganadería extensiva, se ha convertido en una emergencia ante el avance del cambio climático y los incendios forestales&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/andalucia/2026/12/10/6aa2c325e85ece20628b458c.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "La Junta Electoral lleva a Ester Muñoz a la Fiscalía por enseñar su voto al PP el 29-N",
+      "facts": "Frente Amplio denunció a la portavoz popular por publicar un mensaje en X en el que mostraba su papeleta y aseguraba : “Por fin. 29 de noviembre. Hoy empieza todo”",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261210/11705164/junta-electoral-lleva-ester-munoz-fiscalia-ensenar-voto-pp-29-n.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "Vox enfría la entrada en el gobierno y advierte contra el pacto de populares y socialistas en Bruselas",
+      "facts": "Figaredo matiza que el texto publicado por la Fundación Disenso “no da por hecho nada”",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261210/11704833/vox-sacude-presion-entrar-gobierno-mantiene-prioridad-acuerdo-cambiar-espana.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "¿Es un peligro el PP para Junts en Catalunya?",
+      "facts": "Votantes que eligieron a Ciudadanos y luego optaron por Illa se sienten ahora seducidos por los populares",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261210/11704397/peligro-pp-junts-catalunya.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "El TSJC aplica la amnistía a Jové y Salvadó y cierra las causas judiciales del 'procés'",
+      "facts": "La Sala Civil y Penal da carpetazo definitivo a la causa contra los dos dirigentes republicanos, acusados de malversación por la organización del referéndum del 1-O",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261210/11704981/tsjc-aplica-amnistia-organizadores-1-aval-justicia-europea.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "En Afrique du Sud, le terrible scientifique « Dr. Death », un fantôme de l’apartheid qui ravive les blessures du passé",
+      "facts": "Wouter Basson, acquitté lors de la transition post-apartheid alors qu’il avait dirigé le programme secret d’armes chimiques et bactériologiques du pays, donne aujourd’hui des conférences lors desquelles il revient, sans remords, sur son rôle dans ce projet…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/10/en-afrique-du-sud-le-terrible-scientifique-dr-death-un-fantome-de-l-apartheid-qui-ravive-les-blessures-du-passe_6820220_3212.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2026-12-10",
+      "title": "Aux Pays-Bas, une étude révèle l’ampleur sous-estimée du sans-abrisme",
+      "facts": "Une nouvelle étude estime qu’entre 77 000 et 86 000 personnes sont sans domicile aux Pays-Bas, plus du double des chiffres officiels. Un choc pour l’un des pays les plus riches de l’Union européenne, dont le gouvernement avait annoncé, début novembre…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/10/aux-pays-bas-une-etude-revele-l-ampleur-sous-estimee-du-sans-abrisme_6820364_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-10",
+      "title": "La Cour européenne des droits de l’homme se penche sur l’affaire Luis Bico, tué par la police en 2017",
+      "facts": "En août 2017, alors qu’il tentait d’échapper à une arrestation au volant de sa voiture, ce quadragénaire atteint de schizophrénie, en plein épisode de décompensation, avait essuyé une vingtaine de tirs, dont deux mortels. Après un non-lieu prononcé par la…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/10/la-cour-europeenne-des-droits-de-l-homme-se-penche-sur-l-affaire-luis-bico-tue-par-la-police-en-2017_6820362_3224.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-10",
+      "title": "Jouets dotés d’IA : la haut-commissaire à l’enfance, Sarah El Haïry, va saisir la Commission européenne et la CNIL",
+      "facts": "Mme El Haïry avait déjà alerté, le 1ᵉʳ décembre, « sur les risques que représentent les jouets conversationnels avec IA pour les enfants » et demandé que les plateformes suspendent leur vente « tant que leur innocuité pour les enfants n’est pas démontrée ».",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/10/jouets-dotes-d-ia-la-haut-commissaire-a-l-enfance-sarah-el-hairy-va-saisir-la-commission-europeenne-et-la-cnil_6820359_4408996.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-10",
+      "title": "Le groupe belge Rossel finalise le rachat du groupe français Sud Ouest",
+      "facts": "L’entité ainsi formée devient le numéro trois du secteur de la presse régionale en France, avec 400 millions d’euros de chiffre d’affaires, selon un communiqué commun des deux groupes.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/10/le-groupe-belge-rossel-finalise-le-rachat-du-groupe-francais-sud-ouest_6820357_3234.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "A Marseille, cinq ans de prison requis contre un policier qui vendait des fichiers confidentiels",
+      "facts": "Thierry Z. consultait des documents policiers pour le compte d’un intermédiaire qui recrutait ses clients sur Snapchat, parmi lesquels de nombreux individus recherchés par la police.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/10/a-marseille-cinq-ans-de-prison-requis-contre-un-policier-qui-vendait-des-fichiers-confidentiels_6820356_3224.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-10",
+      "title": "Eric Coquerel, député LFI, ne se rendra pas à la gendarmerie après un signalement du député RN Julien Odoul",
+      "facts": "Des déclarations de M. Coquerel sur les contrôles policiers lors d’un hommage en juillet à Adama Traoré, jeune homme noir mort en 2016 à la suite de son arrestation par des gendarmes, avaient amené M. Odoul à dénoncer une « diffamation publique envers une…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/10/eric-coquerel-depute-lfi-ne-se-rendra-pas-a-la-gendarmerie-apres-un-signalement-du-depute-rn-julien-odoul_6820352_823448.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky affirme que Moscou prévoit de déployer 40 000 soldats à Kaliningrad",
+      "facts": "Alors que les pays de l’OTAN ont mené ces derniers mois plusieurs exercices militaires aux frontières de l’exclave, Vladimir Poutine a affirmé jeudi que la Russie allait renforcer sa présence militaire à Kaliningrad afin de dissuader tout « plan d’annexion »…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-volodymyr-zelensky-affirme-que-moscou-prevoit-de-deployer-40-000-soldats-a-kaliningrad_6818765_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-10",
+      "title": "Budget : Sébastien Lecornu durcit encore la copie et refuse de céder à Marine Le Pen",
+      "facts": "DÉCRYPTAGE - Prêt à se faire censurer, le premier ministre persiste sur la suppression de l’abattement des retraités et prévoit de profiter du 49-3 à venir pour réhausser l’effort budgétaire à 58 milliards.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/politique/budget-sebastien-lecornu-durcit-encore-la-copie-et-refuse-de-ceder-a-marine-le-pen-20261210"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-10",
+      "title": "EN DIRECT - Présidentielle 2027 : Tondelier dit que les Écologistes seront «très exigeants» sur l’antisémitisme après les messages sur le…",
+      "facts": "«Tous les responsables politiques doivent faire preuve d’une exigence particulière en la matière. A fortiori à gauche», a affirmé Marine Tondelier après la publication par Mediapart de messages antisémites partagés sur les comptes Facebook de Jean-Luc…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-le-rn-accorde-un-sursis-au-gouvernement-les-ecologistes-se-prononcent-sur-leur-alliance-avec-lfi-20261210"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/social/hausse-des-pensions-baisse-de-l-abattement-fiscal-ces-retraites-qui-seront-perdants-en-2027-20261210"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-vladimir-poutine-se-dit-pret-a-renouer-des-relations-pleines-et-entieres-avec-la-france-20261210"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/epingle-par-mediapart-melenchon-denonce-une-campagne-d-accusation-d-antisemitisme-et-plaide-une-erreur-20261209"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-10",
+      "title": "«J’ai abandonné l’idée de parler anglais» : Marine Le Pen estime qu’un président français doit parler en français",
+      "facts": "Dans un podcast publié ce mercredi, la candidate du RN dit ne pas «avoir envie» d’apprendre l’anglais car selon elle, un président français doit parler en français.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/langue-francaise/actu-des-mots/j-ai-abandonne-l-idee-de-parler-anglais-marine-le-pen-estime-qu-un-president-francais-doit-parler-en-francais-20261210"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/politique/pensez-vous-comme-marine-le-pen-qu-il-n-est-pas-indispensable-de-parler-anglais-pour-etre-president-20261210"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-10",
+      "title": "Le maire de Lyon favorable au droit de vote à 16 ans pour l’élection présidentielle",
+      "facts": "Dans la lignée des propositions lycéennes reprises par son parti et celui de La France insoumise, l’écologiste Grégory Doucet a proposé d’ouvrir le droit de vote à 16 ans dès la prochaine élection.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/lyon/le-maire-de-lyon-favorable-au-droit-de-vote-a-16-ans-pour-l-election-presidentielle-20261210"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Politique",
+      "date": "2026-12-10",
+      "title": "Israeli parliament to vote on new government that could replace Netanyahu",
+      "facts": "Israel’s parliament is set to hold a confidence vote on a government led by former military chief Gadi Eisenkot, potentially ending Benjamin Netanyahu’s premiership. The vote follows weeks of coalition talks after Netanyahu’s alliance lost its parliamentary…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-10",
+      "title": "Latest news bulletin | December 10th, 2026 – Evening",
+      "facts": "Catch up with the most important stories from around Europe and beyond this December 10th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/10/latest-news-bulletin-december-10th-2026-evening"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Politique",
+      "date": "2026-12-10",
+      "title": "Saudi-led coalition launched widespread strikes on Yemen.",
+      "facts": "Yemen was reportedly hit with multiple Saudi strikes on Thursday, including in the country's capital, Sanaa.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/10/saudi-led-coalition-launched-widespread-strikes-on-yemen"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "Moscow court jails investigative journalist over personal data case",
+      "facts": "Oleg Roldugin is known for his investigative reporting and has published several articles this year examining the wealth of senior officials.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/10/moscow-court-jails-investigative-journalist-over-personal-data-case"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "Right-wing protesters rally against Eisenkot's proposed government",
+      "facts": "Hundreds of right-wing protesters gather outside Israel's Knesset in Jerusalem to oppose Gadi Eisenkot's proposed government and its Arab party backing.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/10/right-wing-protesters-rally-against-eisenkots-proposed-government"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "Hong Kong: From running races to calligraphy, robots show off their skills",
+      "facts": "From racing against human runners to playing musical instruments and practising calligraphy, humanoid robots showcased their talents at the World Artificial Intelligence Global Innovation Conference in Hong Kong on Thursday 10 December 2026.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/10/hong-kong-from-running-races-to-calligraphy-robots-show-off-their-skills"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "Camera trap captures escaped tiger as search enters sixth day in India",
+      "facts": "Authorities in southern India continued searching for a 12-year-old tiger that escaped from a zoo near Chennai on Saturday. Two trained elephants joined teams using drones and other equipment to track the animal through forested areas.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/10/camera-trap-captures-escaped-tiger-as-search-enters-sixth-day-in-india"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-10",
+      "title": "Ecuador troops find crocodiles at drug gang 'torture centre'",
+      "facts": "Officials say the reptiles may have been used to get rid of bodies, in one of the grimmest finds yet in the country's war on drug gangs.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/10/ecuador-troops-find-crocodiles-at-drug-gang-torture-centre"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Sports",
+      "date": "2026-12-10",
+      "title": "Présidentielle 2027 : le baromètre de l’influence en ligne",
+      "facts": "JIN x POLITICO. L’agence de conseil en communication Jin s’associe avec POLITICO pour mesurer l’évolution de l’influence des principaux candidats à la présidentielle sur les réseaux sociaux, dans la presse et dans les réponses des assistants d’IA.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/presidentielle-2027-le-barometre-de-linfluence-en-ligne/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Sports",
+      "date": "2026-12-10",
+      "title": "Les Français qui pèsent en Europe",
+      "facts": "Pas moins de 6 Français se hissent dans le nouveau P28, ce classement annuel établi par POLITICO des 28 personnalités qui ont la plus grande influence sur la scène européenne. A 5 mois de la présidentielle, Emmanuel Macron n’y trouve plus sa place. En…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/podcast/playbook-paris-podcast/les-francais-qui-pesent-en-europe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-10",
+      "title": "A stronger carbon market for the next industrial era",
+      "facts": "Europe's ongoing ETS review is a chance to strengthen competitiveness and resilience. A predictable carbon market drives investment, modernizes industry, accelerates electrification, and reinforces economic resilience and energy security.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/sponsored-content/a-stronger-carbon-market-for-the-next-industrial-era/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    }
+  ]
 }
