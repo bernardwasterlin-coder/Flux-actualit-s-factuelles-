@@ -1,17 +1,35 @@
 {
-  "updated_at": "2026-12-11 17:10 UTC",
+  "updated_at": "2026-12-11 20:55 UTC",
   "items": [
     {
       "zone": "Belgique",
       "category": "Sports",
       "date": "2026-12-11",
-      "title": "La circulation des trams 51 a repris à Bruxelles",
-      "facts": "La circulation sur la ligne de tram 51 a repris vendredi en fin d'après-midi entre les arrêts Arts et Métiers et Marguerite Duras, après un incident avec un camion de chantier survenu vendredi en début d'après-midi, a indiqué la Stib. La ligne 82 avait été…",
+      "title": "Coupe du monde de ski alpin - Cornelia Hütter s'offre la première descente de la saison à Beaver Creek",
+      "facts": "L'Autrichienne Cornelia Hütter a enlevé vendredi la première descente dames de la saison de Coupe du monde de ski alpin, organisée à Beaver Creek, aux Etats-Unis. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/la-circulation-des-trams-51-a-repris-a-bruxelles-AQUVMS3CORHORHX7YQ5ANTNRHY/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/coupe-du-monde-de-ski-alpin-cornelia-hutter-soffre-la-premiere-descente-de-la-saison-a-beaver-creek-WAFWNBTZWZEQBFCKALSOYFLDUA/"
+        },
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/coupe-du-monde-de-snowboard-ward-van-tittelboom-sort-en-qualifications-et-finit-40e-a-breckenbridge-7WUEDWJ6BZHDZDOHS6U7NQHJXI/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Sports",
+      "date": "2026-12-11",
+      "title": "Conflit israélo-palestinien - Dix morts dans des frappes israéliennes à Gaza",
+      "facts": "Dix Palestiniens, dont une fillette de six ans, ont été tués vendredi dans des frappes israéliennes sur la bande de Gaza, ont annoncé les secours, moins de 24 heures après l'investiture en Israël d'un nouveau gouvernement. ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/conflit-israelo-palestinien-dix-morts-dans-des-frappes-israeliennes-a-gaza-APHL3JJ5KZDZRLW57PDDISOZYA/"
         }
       ]
     },
@@ -19,27 +37,41 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-11",
-      "title": "Paris presse à son tour Pékin sur le déficit commercial et la guerre en Ukraine",
-      "facts": "Paris presse à son tour Pékin sur le déficit commercial et la guerre en Ukraine",
+      "title": "La saison 2027 des carnavals à La Louvière commencera le 14 février à Haine-Saint-Pierre",
+      "facts": "Les festivités carnavalesques louviéroises seront lancées à Haine-Saint-Pierre les 14, 15 et 16 février 2027, soit une semaine après le carnaval de Binche, ont indiqué vendredi les autorités de La Louvière à l'occasion de la présentation des temps forts de la…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/paris-presse-a-son-tour-pekin-sur-le-deficit-commercial-et-la-guerre-en-ukraine-5XBH6LLGZFEWTBJB6XA5E5ORPU/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/la-saison-2027-des-carnavals-a-la-louviere-commencera-le-14-fevrier-a-haine-saint-pierre-ZBPEKKSMV5GAXOZEQKIMOGL7K4/"
         }
       ]
     },
     {
       "zone": "Belgique",
-      "category": "Faits divers",
+      "category": "Politique",
       "date": "2026-12-11",
-      "title": "Trump, affaibli, accueille le G20 en maître de maison",
-      "facts": "Trump, affaibli, accueille le G20 en maître de maison",
+      "title": "Un accident implique un piéton et un tram à Schaerbeek",
+      "facts": "Un accident est survenu entre un tram et un piéton vendredi soir à Schaerbeek, a confirmé le porte-parole des pompiers bruxellois, Walter Derieuw. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/trump-affaibli-accueille-le-g20-en-maitre-de-maison-S36I6IVA7ZHYNFXRRFMXL57IDE/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/un-accident-implique-un-pieton-et-un-tram-a-schaerbeek-A3D35ZRRHZDXBHLBLMYMJLR4UQ/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Sports",
+      "date": "2026-12-11",
+      "title": "Un chauffeur de bus positif à la cocaïne à Pittem",
+      "facts": "Un chauffeur de bus âgé de 46 ans a été contrôlé positif à la cocaïne vendredi après-midi alors qu'il transportait dix passagers à Pittem (province de Flandre occidentale), a confirmé la police locale. ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/un-chauffeur-de-bus-positif-a-la-cocaine-a-pittem-S7SE6SAWJFE4HJ4NFGCJ4RWUHA/"
         }
       ]
     },
@@ -72,48 +104,6 @@
       ]
     },
     {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-11",
-      "title": "Attendu aux Antilles, Macron reconnaît un bilan \"pas à la hauteur\"",
-      "facts": "Attendu aux Antilles, Macron reconnaît un bilan \"pas à la hauteur\"",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/attendu-aux-antilles-macron-reconnait-un-bilan-pas-a-la-hauteur-PTCPQRGGDRGOVFV2BV5NQYLVUQ/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Économie",
-      "date": "2026-12-11",
-      "title": "Affaibli par la guerre, l'Iran décrète un nouveau jour férié pour économiser l'énergie",
-      "facts": "Affaibli par la guerre, l'Iran décrète un nouveau jour férié pour économiser l'énergie",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/affaibli-par-la-guerre-liran-decrete-un-nouveau-jour-ferie-pour-economiser-lenergie-NLICRNFNJFEAJAFCWVQXKBUBRY/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Économie",
-      "date": "2026-12-11",
-      "title": "Budget : Lecornu entre dans le vif des sujets, le RN s'éloigne de la censure",
-      "facts": "Budget : Lecornu entre dans le vif des sujets, le RN s'éloigne de la censure",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/budget-lecornu-devrait-franchir-une-premiere-haie-mais-reste-menace-sur-le-budget-de-letat-25R4T7SU75FN3N7GLPGES7S4HU/"
-        }
-      ]
-    },
-    {
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-11",
@@ -124,6 +114,50 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/us/2026-12-11/estados-unidos-presiona-a-los-lideres-de-cuba-para-que-acepten-el-exilio-o-se-arriesguen-a-una-invasion.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-11",
+      "title": "Trump anuncia una tregua entre Rusia y Ucrania por Navidad",
+      "facts": "Moscú y Kiev confirman el alto el fuego, que se extendería del 31 de diciembre al 2 de enero, y del 6 al 8 de enero",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Économie",
+      "date": "2026-12-11",
+      "title": "El Gobierno pide que se posponga la votación europea sobre las sanciones a dirigentes venezolanos tras el choque con el PP",
+      "facts": "Feijóo reclamaba a Sánchez que se oponga a levantar los castigos a la presidenta encargada de Venezuela, Delcy Rodríguez",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/11/6b1be19ee85ece7e1f8b45a8.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/10/6b1ab8b1e85ece337e8b4590.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261211/11706087/feijoo-exige-sanchez-rechace-levanten-sanciones-delcy-rodriguez-ue.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261211/11706225/jec-expedienta-nuevo-intxaurrondo-poner-silla-vacia-feijoo.html"
         }
       ]
     },
@@ -150,32 +184,6 @@
         {
           "name": "Portada",
           "url": "https://www.lavanguardia.com/politica/20261211/11706160/jec-rechaza-recursos-pp-vox-sobre-supuesto-pucherazo-melilla.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261211/11706225/jec-expedienta-nuevo-intxaurrondo-poner-silla-vacia-feijoo.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Économie",
-      "date": "2026-12-11",
-      "title": "El Gobierno en funciones pide que se posponga la votación europea sobre las sanciones a dirigentes venezolanos tras el choque con el PP",
-      "facts": "Feijóo reclamaba a Sánchez que se oponga a levantar los castigos a la presidenta encargada de Venezuela, Delcy Rodríguez",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/11/6b1be19ee85ece7e1f8b45a8.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/10/6b1ab8b1e85ece337e8b4590.html"
         }
       ]
     },
@@ -223,29 +231,15 @@
     },
     {
       "zone": "Espagne",
-      "category": "Faits divers",
+      "category": "Sports",
       "date": "2026-12-11",
-      "title": "La memoria no puede derogarse",
-      "facts": "No hay razones para rechazar, como quiere el PP, una ley que es un avance para España y su relación con el pasado",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/opinion/2026-12-11/la-memoria-no-puede-derogarse.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-11",
-      "title": "Trump repite ultimátum: ofrece Turquía como exilio dorado a Raúl Castro y Díaz-Canel como ya hiciera hace un año con Maduro",
-      "facts": "Tanto Raúl Castro como el presidente Miguel Díaz-Canel habrían rechazado la propuesta, convencidos de que se trata de un farol geopolítico&nbsp; Leer",
+      "title": "Amer, el pueblo donde sí esperan a Puigdemont, frente a la indiferencia general: \"Queremos darle el abrazo que ha aguardado nueve años\"",
+      "facts": "El ex presidente de la Generalitat regresa este sábado a su villa natal, de la que es hijo predilecto, por primera vez desde su huida a Bélgica en 2017&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/11/6b1c0e7ce9cf4a72258b456e.html"
+          "url": "https://www.elmundo.es/cataluna/2026/12/11/6b1bfbdffdddffca3d8b458c.html"
         }
       ]
     },
@@ -267,13 +261,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-11",
-      "title": "La Policía identifica a otros cinco \"altos cargos\" marroquíes en la frontera de Ceuta, entre ellos el responsable de los servicios de…",
-      "facts": "El oficio de la Comisaría General de Información indica que todos ellos \"ostentan rangos y puestos con capacidad de decisión y coordinación en el ámbito del orden público en la zona\"&nbsp; Leer",
+      "title": "Trump repite ultimátum: ofrece Turquía como exilio dorado a Raúl Castro y Díaz-Canel como ya hiciera hace un año con Maduro",
+      "facts": "Tanto Raúl Castro como el presidente Miguel Díaz-Canel habrían rechazado la propuesta, convencidos de que se trata de un farol geopolítico&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/11/6b1be34be4d4d8b1648b45b8.html"
+          "url": "https://www.elmundo.es/internacional/2026/12/11/6b1c0e7ce9cf4a72258b456e.html"
         }
       ]
     },
@@ -282,7 +276,7 @@
       "category": "Faits divers",
       "date": "2026-12-11",
       "title": "Inés Fernández-Ordóñez, directora electa de la RAE: \"Sería un éxito si consigo la paz en la Academia\"",
-      "facts": "La primera mujer al frente de la institución en 313 años de historia recuerda que su misión es una cuestión de Estado y defiende las Humanidades.&nbsp; Leer",
+      "facts": "La primera mujer al frente de la institución en 313 años de historia recuerda que su misión es una cuestión de Estado y defiende las humanidades&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -323,6 +317,20 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-11",
+      "title": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Franco",
+      "facts": "La Sala de lo Contencioso estima la solicitud planteada por la fundación vinculada al dictador contra la decisión del Ministerio de Cultura",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261211/11706342/audiencia-nacional-suspende-cautetelarmente-extincion-fundacion-franco.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-11",
       "title": "Vox enfría un pacto inminente con el PP por “el caos y el desastre” de Sánchez",
       "facts": "Ignacio Garriga contempla que el nuevo gobierno esté en marcha a mediados de enero: “En el próximo mes y medio”",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -337,41 +345,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-11",
-      "title": "Democracia o lololocracia",
-      "facts": "Democracia o lololocracia",
+      "title": "Eisenkot estrena su gobierno con mano dura contra la violencia colona",
+      "facts": "El ministro de Defensa, Avigdor Lieberman, recupera la detención sin juicio para los colonos radicales",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/cultura/20261211/11705324/democracia-lololocracia.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-11",
-      "title": "La jueza reclama a la Comunidad de Madrid el expediente de la compra del ático de Ayuso",
-      "facts": "La instructora acuerda reclamar a Planifica Madrid una serie de datos sobre la adquisición del inmueble, a petición de la Fiscalía",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261211/11705831/jueza-reclama-comunidad-madrid-expediente-compra-atico-ayuso.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-11",
-      "title": "Eisenkot acaba con la era de Netanyahu en Israel",
-      "facts": "El Parlamento israelí elige al nuevo primer ministro con&nbsp;58 votos a favor, 50 en contra y 12 abstenciones",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261210/11705198/eisenkot-nuevo-primer-ministro-israeli-minima.html"
+          "url": "https://www.lavanguardia.com/internacional/20261211/11706315/eisenkot-estrena-gobierno-mano-dura-violencia-colona.html"
         }
       ]
     },
@@ -391,15 +371,15 @@
     },
     {
       "zone": "France",
-      "category": "Économie",
+      "category": "Politique",
       "date": "2026-12-11",
-      "title": "Vincent Bolloré et Alpha Condé comparaîtront le 22 mars, en Guinée, pour corruption autour du port de Conakry",
-      "facts": "Le parquet de la Cour de répression des infractions économiques et financières, juridiction anticorruption guinéenne, voit un lien entre le « soutien financier et matériel » du milliardaire français à l’ex-président guinéen et l’attribution du terminal du…",
+      "title": "Budget 2027 : le gouvernement évite la censure grâce à un compromis sur l’abattement fiscal des retraités",
+      "facts": "Quatre motions de censure, annoncées séparément par les socialistes, d’un côté, et les « insoumis », écologistes et communistes, de l’autre, doivent être examinées lundi. Elles ne pourront pas être adoptées sans les voix du RN, qui ne devrait pas les voter.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/11/vincent-bollore-et-alpha-conde-comparaitront-le-22-mars-en-guinee-pour-corruption-autour-du-port-de-conakry_6820735_3212.html"
+          "url": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-le-gouvernement-evite-la-censure-grace-a-un-compromis-sur-l-abattement-fiscal-des-retraites_6820774_823448.html"
         }
       ]
     },
@@ -407,27 +387,13 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-11",
-      "title": "La France insoumise annonce refuser jusqu’à nouvel ordre toute sollicitation de BFM-TV",
-      "facts": "Alors que le parti dénonce des « manquements déontologiques » sur BFM-TV, la chaîne, qui avait coupé la diffusion d’un meeting de Jean-Luc Mélenchon samedi, réaffirme dans un communiqué « son engagement à donner la parole à toutes les sensibilités politiques…",
+      "title": "« Trop vieux pour être une adresse du moment, trop jeune pour être une institution » : ces restaurants qui inventent au jour le jour la…",
+      "facts": "Plusieurs tables réputées de la capitale ont fêté leurs 10 ans cette année. Mais, loin de l’effervescence des débuts, l’heure est à l’incertitude. Partagés entre la passion pour leur métier et l’inquiétude face à la crise du pouvoir d’achat, les restaurateurs…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/11/la-france-insoumise-annonce-refuser-jusqu-a-nouvel-ordre-toute-sollicitation-de-bfm-tv_6820734_823448.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-11",
-      "title": "A l’ESAT Bastille, des travailleurs handicapés mènent leur première grève : « On fait 35 heures mais on dépend des allocations »",
-      "facts": "Le droit de grève n’existe que depuis 2024 dans les établissements et services d’accompagnement par le travail, dont les 125 000 travailleurs gagnent moins que le smic.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/11/a-l-esat-bastille-des-travailleurs-handicapes-menent-leur-premiere-greve-on-fait-35-heures-mais-on-depend-des-allocations_6820733_3224.html"
+          "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/11/a-paris-ces-restaurants-qui-resistent-malgre-tout-avant-tu-avais-un-joli-papier-dans-un-magazine-tu-etais-tranquille-pendant-un-an-tu-avais-une-etoile-tu-etais-tranquille-pendant-dix-ans-aujourd-hui-c-est-fini_6820653_4500055.html"
         }
       ]
     },
@@ -435,29 +401,13 @@
       "zone": "France",
       "category": "Économie",
       "date": "2026-12-11",
-      "title": "Budget 2027 : la copie finale de Sébastien Lecornu avant de faire adopter le texte par le biais du 49.3",
-      "facts": "Le gouvernement a déposé 118 nouveaux amendements à son projet, sur lequel il a engagé sa responsabilité. Pour tenir le déficit, il compte relever la taxe sur les grandes entreprises et ponctionner lourdement la Caisse des dépôts. Le redressement des comptes…",
+      "title": "La célèbre estampe « La Grande Vague » de Hokusai vendue 2,7 millions d’euros aux enchères à Paris",
+      "facts": "L’estampe, qui est devenue l’une des images les plus emblématiques et célèbres de l’histoire de l’art, était estimée entre 500 000 et 600 000 euros.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-la-copie-finale-de-sebastien-lecornu-avant-de-faire-adopter-le-texte-par-le-biais-du-49-3_6820729_823448.html"
-        },
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-budget-2027-la-france-insoumise-les-ecologistes-et-les-communistes-d-une-part-ainsi-que-les-socialistes-d-autre-part-annoncent-deux-motions-de-censure-apres-un-nouveau-49-3_6819389_823448.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/budget-de-la-securite-sociale-le-gouvernement-repousse-une-premiere-motion-de-censure-a-l-assemblee-20261211"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/conjoncture/budget-2027-le-gouvernement-envisage-d-alourdir-de-700-millions-d-euros-la-surtaxe-sur-les-grandes-entreprises-20261211"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-emmanuel-macron-et-jean-luc-melenchon-attendus-aux-antilles-marine-le-pen-a-la-reunion-et-mayotte-20261211"
+          "url": "https://www.lemonde.fr/culture/article/2026/12/11/la-celebre-estampe-la-grande-vague-de-hokusai-vendue-2-7-millions-d-euros-aux-encheres-a-paris_6820772_3246.html"
         }
       ]
     },
@@ -465,83 +415,17 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-11",
-      "title": "EN DIRECT, guerre en Ukraine : à Zaporijia, une frappe russe contre un autobus fait au moins 20 morts",
-      "facts": "L’attaque a aussi fait onze blessés. Des images diffusées sur les réseaux sociaux montrent un autobus municipal lourdement endommagé, immobilisé sur un pont équipé de filets de protection antidrones. Dans cette ville du sud-est de l’Ukraine, cinq personnes…",
+      "title": "EN DIRECT : en déplacement aux Antilles, Emmanuel Macron annonce de nouveaux moyens policiers et douaniers pour lutter contre le narcotrafic",
+      "facts": "Le chef de l’Etat est arrivé vendredi en Martinique, première étape d’une tournée de trois jours aux Antilles, qui le conduira également à la Guadeloupe et à Saint-Martin.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-a-zaporijia-une-frappe-russe-contre-un-autobus-fait-vingt-morts_6818765_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-11",
-      "title": "Corse : la chute de Toussaint Mocchi, « parrain mafieux » en col blanc du sud de l’île",
-      "facts": "Figure de la région du Valinco et du Sartenais, Toussaint Mocchi a été placé en détention. Incarnant ce que le procureur de la République de Marseille décrit comme « une bourgeoisie criminelle corse », cet entrepreneur du BTP a été mis en examen le 27…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "url": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-en-deplacement-aux-antilles-emmanuel-macron-doit-prononcer-un-discours_6819389_823448.html"
+        },
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/11/corse-la-chute-de-toussaint-mocchi-parrain-mafieux-en-col-blanc-du-sud-de-l-ile_6820711_3224.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-11",
-      "title": "Israël : le gouvernement de Gadi Eisenkot veut rétablir la détention administrative pour les colons violents",
-      "facts": "La procédure avait été abolie pour les citoyens israéliens sous le précédent gouvernement. Elle permet à l’armée de maintenir des suspects en détention pendant de longues périodes sans inculpation, tout en poursuivant la collecte de preuves.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/11/israel-le-gouvernement-de-gadi-eisenkot-veut-retablir-la-detention-administrative-pour-les-colons-violents_6820712_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-11",
-      "title": "Budget de la Sécu : votre député a-t-il voté les motions de censure ?",
-      "facts": "AU CŒUR DES DÉBATS – Après avoir eu recours au 49.3 pour tenter de faire adopter la première partie du projet de loi de finances, le gouvernement a fait face à deux premières motions de censure.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/politique/budget-de-la-secu-votre-depute-a-t-il-vote-les-motions-de-censure-20261211"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-11",
-      "title": "Malgré les difficultés de pouvoir d’achat et la chute de la natalité, les familles seront encore ponctionnées en 2027",
-      "facts": "DÉCRYPTAGE - Avec plusieurs mesures d’économies prévues l’année prochaine, les familles seront à nouveau considérées comme la variable d’ajustement des difficultés budgétaires de la France.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/actualite-france/malgre-les-difficultes-de-pouvoir-d-achat-et-la-chute-de-la-natalite-les-familles-seront-encore-ponctionnees-en-2027-20261211"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-11",
-      "title": "«On ne peut s’habituer à la violence» : un millier de personnes rassemblées en mémoire de Valentin, tué à coups de couteau à Nîmes",
-      "facts": "REPORTAGE - En amont des obsèques du jeune homme tué dans la nuit de samedi à dimanche dans une rue de Nîmes, le village de Langlade (Gard) a rendu hommage à son enfant, en silence.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/faits-divers/on-ne-peut-s-habituer-a-la-violence-un-millier-de-personnes-rassemblees-en-memoire-de-valentin-tue-a-coups-de-couteau-a-nimes-20261211"
+          "url": "https://www.lemonde.fr/international/article/2026/12/11/budget-de-l-ue-emmanuel-macron-confirme-qu-il-participera-aux-negociations-en-janvier-au-plus-tard_6820770_3210.html"
         }
       ]
     },
@@ -549,27 +433,189 @@
       "zone": "France",
       "category": "Sports",
       "date": "2026-12-11",
-      "title": "Marseille : le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis et un an d’inéligibilité",
-      "facts": "Le député des quartiers nord de Marseille était poursuivi pour avoir divulgué des documents privés, dérobés à un chef d’entreprise lors d’un conflit social. Une peine d’inéligibilité d’un an sans exécution provisoire a été prononcée à son encontre, ainsi…",
+      "title": "Coupe du monde 2027 : un groupe abordable pour les Bleues, qui affronteront l’Islande, la Jamaïque et le Cameroun",
+      "facts": "L’équipe de France féminine de football, qui ne parvient pas à dépasser les quarts de finale depuis plusieurs éditions, a été fixée sur son sort, vendredi 11 décembre, à Rio de Janeiro. Elles seront les favorites du groupe F du Mondial, qui se déroulera à…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/marseille/marseille-le-depute-lfi-sebastien-delogu-condamne-a-un-an-d-ineligibilite-20261211"
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/11/coupe-du-monde-2027-un-groupe-abordable-pour-les-bleues-qui-affronteront-l-islande-la-jamaique-et-le-cameroun_6820769_3242.html"
         }
       ]
     },
     {
       "zone": "France",
-      "category": "Faits divers",
+      "category": "Sports",
       "date": "2026-12-11",
-      "title": "Paris : un bébé de sept mois oublié dans une micro-crèche retrouvé seul après la fermeture de l’établissement",
-      "facts": "Venu récupérer sa fille jeudi soir, un papa a trouvé porte close. Il a dû s’en remettre aux forces de l’ordre pour accéder à la crèche. Une plainte a été déposée.",
+      "title": "Football : l’ancien capitaine des Bleus Hugo Lloris, champion du monde en 2018, prend sa retraite",
+      "facts": "Le gardien de but français mettra un terme à sa carrière professionnelle à l’issue de son contrat avec le Los Angeles FC, où il évolue depuis décembre 2023.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/11/football-l-ancien-capitaine-des-bleus-hugo-lloris-champion-du-monde-en-2018-prend-sa-retraite_6820768_3242.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-11",
+      "title": "Le renforcement des pouvoirs des préfets attaqué devant le Conseil d’Etat",
+      "facts": "La plus haute juridiction administrative a examiné, vendredi 11 décembre, des recours déposés par l’UNSA-Fonction publique contre une réforme actée en 2025 par le gouvernement de François Bayrou. Le rapporteur public a conclu au rejet des requêtes.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/11/le-renforcement-des-pouvoirs-des-prefets-attaque-devant-le-conseil-d-etat_6820767_823448.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2026-12-11",
+      "title": "Macron «ne croit pas» à la victoire de Lisnard, mais… Les indiscrets du Figaro",
+      "facts": "CONFIDENTIELS - Chaque semaine, la rédaction emmène ses lecteurs dans les coulisses de la vie politique.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/faits-divers/paris-un-bebe-de-sept-mois-oublie-dans-une-micro-creche-retrouve-seul-apres-la-fermeture-de-l-etablissement-20261211"
+          "url": "https://www.lefigaro.fr/politique/macron-ne-croit-pas-a-la-victoire-de-lisnard-mais-les-indiscrets-du-figaro-20261211"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-11",
+      "title": "Guillaume Tabard : « David Lisnard contre le RN, un gage risqué donné au centre »",
+      "facts": "CONTRE-POINT - Le maire de Cannes s’est posé en «antidote aux extrêmes» et a répété «pour la cent septième fois» qu’il ne gouvernerait «jamais» avec Marine Le Pen. Ces assurances sont de nature à rassurer ceux du «bloc central» mais la sémantique utilisée…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-david-lisnard-contre-le-rn-un-gage-risque-donne-au-centre-20261211"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/conjoncture/presidentielle-2027-pourquoi-david-lisnard-veut-mettre-la-securite-sociale-en-concurrence-avec-les-complementaires-sante-20261211"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/conjoncture/presidentielle-2027-le-grand-ecart-des-candidats-sur-le-financement-de-la-sante-20261211"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-11",
+      "title": "« Ce n’est plus la compétence qui prime désormais » : les purges redoublent alors que Xi Jinping prépare son quatrième mandat",
+      "facts": "ANALYSE - La chute de Chen Jining, le patron du Parti communiste de Shanghaï, illustre l’intensification des luttes internes à l’approche du prochain Congrès en 2027, tandis que l’économie bat de l’aile.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/ce-n-est-plus-la-competence-qui-prime-desormais-les-purges-redoublent-alors-que-xi-jinping-prepare-son-quatrieme-mandat-20261211"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-11",
+      "title": "La «Longue Marche» du président chinois Xi Jinping dans les pas de Mao Tsé-toung pour «transmettre le gène rouge»",
+      "facts": "RÉCIT - Le président chinois exalte l’épopée révolutionnaire de Mao Tsé-toung pour mieux prolonger son règne sans partage, à l’heure du ralentissement. Mais le communisme frugal se heurte aux aspirations des nouvelles générations.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/la-longue-marche-du-president-chinois-xi-jinping-dans-les-pas-de-mao-tse-toung-pour-transmettre-le-gene-rouge-20261211"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-11",
+      "title": "La Chine s’est-elle posée sur un éclat de Lune ?",
+      "facts": "DÉCRYPTAGE - La sonde Tianwen-2 a réussi l’exploit de se poser sur le plus petit astéroïde jamais visité. Il pourrait s’agir d’un morceau de roche lunaire arraché par un impact.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/sciences/la-chine-s-est-elle-posee-sur-un-eclat-de-lune-20261211"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-11",
+      "title": "«On me fabrique un monstre, ce n’est pas moi», Éric Zemmour se confie dans «Empreintes»",
+      "facts": "Le président et fondateur de Reconquête, Éric Zemmour, est l’invité de Vincent Trémolet de Villers pour un nouveau numéro d’«Empreintes». Johan Cruyff, sa mère, Sarah Knafo... le candidat à l’élection présidentielle se confie.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/on-me-fabrique-un-monstre-ce-n-est-pas-moi-eric-zemmour-se-confie-dans-empreintes-20261211"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-11",
+      "title": "Multiple victims feared in Milwaukee Islamic centre shooting",
+      "facts": "Authorities have yet to confirm the number or condition of the victims, while it remains unclear whether the suspected gunman has been taken into custody.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/11/multiple-victims-feared-in-milwaukee-islamic-centre-shooting"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-11",
+      "title": "Syrian Jewish community celebrates Hanukkah at Old Damascus synagogue for first time in a decade",
+      "facts": "Hanukkah, also known as the Festival of Lights, is an eight-day Jewish religious festival commemorating the Hasmoneans’ victory over the Seleucid Greeks during the Second Temple period.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/11/syrian-jewish-community-celebrates-hanukkah-at-old-damascus-synagogue-for-first-time-in-a-"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Sports",
+      "date": "2026-12-11",
+      "title": "UK: Rare rhino calf steals the show at Chester Zoo but still needs a name",
+      "facts": "A two-month-old greater one-horned rhinoceros calf has made his public debut at Chester Zoo on Friday 11 December 2026, two months after his birth. Visitors are being invited to help choose a name for the rare new arrival. A public vote will choose his name.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/11/uk-rare-rhino-calf-steals-the-show-at-chester-zoo-but-still-needs-a-name"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-11",
+      "title": "US military kills two in Pacific strike on suspected drug boat",
+      "facts": "The death toll from the Trump administration’s campaign against suspected drug traffickers in Latin American waters has reached at least 250, amid mounting scrutiny over the legality and effectiveness of the strikes.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat"
         }
       ]
     },
@@ -626,48 +672,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/11/french-navy-seizes-more-than-seven-tonnes-of-cocaine-in-atlantic-interception"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-11",
-      "title": "Ukraine: Russian strikes kill two and wound ten in Odesa and Dnipro",
-      "facts": "Russian strikes on Odesa and Dnipro on 10 and 11 December 2026 killed two people and injured ten others. Firefighters battled multiple blazes as residential buildings and businesses sustained extensive damage.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/11/ukraine-russian-strikes-kill-two-and-wound-ten-in-odesa-and-dnipro"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-11",
-      "title": "Ukraine: Four killed in car explosion in central Kyiv",
-      "facts": "Four people were killed in a car explosion in central Kyiv on Friday 11 December 2026, according to police and Mayor Vitali Klitschko. The incident occurred during a Russian air attack, although investigators have yet to establish any connection between the…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-11",
-      "title": "Barrot presses China on EU trade deficit during Beijing visit",
-      "facts": "AI rules, the war in Ukraine and a film about de Gaulle were also on the French foreign minister's agenda, as European leaders made a string of trips to China this week.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/11/barrot-presses-china-on-eu-trade-deficit-during-beijing-visit"
         }
       ]
     }
