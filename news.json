@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 12:49 UTC",
+  "updated_at": "2026-12-12 12:52 UTC",
   "items": [
     {
       "zone": "Belgique",
@@ -502,8 +502,16 @@
           "url": "https://www.euronews.com/video/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory"
         },
         {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated"
+        },
+        {
           "name": "POLITICO",
           "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        },
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     },
@@ -532,20 +540,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/12/anthony-joshua-beats-rival-tyson-fury-in-lackluster-bout-to-become-3-time-heavyweight-cham"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-12",
-      "title": "Major explosion in Serbia: Over 700 hundred are injured",
-      "facts": "A series of powerful explosions at an explosives factory near the Serbian capital, Belgrade, prompted a major emergency response on Saturday. Hundreds of people sought medical attention. The authorities ordered the evacuation of the affected village of Barič.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated"
         }
       ]
     },
@@ -662,20 +656,6 @@
       ]
     },
     {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-12",
-      "title": "Ukrainian general among 4 dead in central Kyiv car blast",
-      "facts": "Authorities are treating the blast as a terrorist attack.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
       "zone": "États-Unis",
       "category": "Faits divers",
       "date": "2026-12-12",
@@ -700,6 +680,34 @@
         {
           "name": "NYT > Top Stories",
           "url": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+      "facts": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "Here’s How the United States Is Ruling Venezuela",
+      "facts": "Nearly a year after a U.S. raid that captured Venezuela’s president, the Trump administration is in charge of major decisions and much of the country’s oil revenue.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html"
         }
       ]
     }
