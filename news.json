@@ -1,31 +1,61 @@
 {
-  "updated_at": "2026-12-12 09:10 UTC",
+  "updated_at": "2026-12-12 12:49 UTC",
   "items": [
     {
       "zone": "Belgique",
-      "category": "Faits divers",
+      "category": "Politique",
       "date": "2026-12-12",
-      "title": "Après Ryanair, Wizz Air aussi touchée par une fuite de données",
-      "facts": "La compagnie aérienne Wizz Air est la dernière victime en date d'une fuite de données, après que Ryanair a également signalé vendredi une cyberattaque contre ses systèmes. ...",
+      "title": "Crise gouvernementale - Chronique d'un échec annoncé, selon Ecolo",
+      "facts": "\"Ce gouvernement Arizona, son obsession austéritaire et ses disputes incessantes représentent la chronique d'un échec annoncé\", ont réagi samedi les coprésidents d'Ecolo Marie-Colline Leroy et Gilles Vanden Burre à l'annonce de la démission du gouvernement De…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/apres-ryanair-wizz-air-aussi-touchee-par-une-fuite-de-donnees-DUX6B6IV6VDI3MFZS6SAXAV74A/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/crise-gouvernementale-chronique-dun-echec-annonce-selon-ecolo-OEMUR3I3SNFR7KY2PNK24VOLFI/"
+        },
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/crise-gouvernementale-de-wever-prefere-encore-demissionner-que-de-faire-contribuer-les-multimillionnaires-GNXOFPUF7FFLRJSIDLLBRXBTCU/"
+        },
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/crise-gouvernementale-le-premier-ministre-est-arrive-au-palais-BJM3YFHWXZGKXFOTZ4WDMZBZLY/"
+        },
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/crise-gouvernementale-frederic-de-gucht-denonce-un-manque-de-vision-et-de-courage-3Y6EDAK6YFHSJCGVGICJ5KBJAM/"
+        },
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/crise-gouvernementale-il-fallait-passer-la-ligne-darrivee-a-cinq-rappelle-valerie-van-peel-L5ZOUDYINJDLDLRR7JL76F5P7U/"
         }
       ]
     },
     {
       "zone": "Belgique",
-      "category": "Économie",
+      "category": "Faits divers",
       "date": "2026-12-12",
-      "title": "L'UE va taxer le vapotage au nom de la santé publique",
-      "facts": "L'UE va taxer le vapotage au nom de la santé publique",
+      "title": "Au moins un mort et un millier de blessés dans l'explosion d'une usine en Serbie",
+      "facts": "Au moins un mort et un millier de blessés dans l'explosion d'une usine en Serbie",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/lue-va-taxer-le-vapotage-et-les-sachets-de-nicotine-au-nom-de-la-sante-publique-54PHBTH46RBPHJEGA4PA2GL5Q4/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/au-moins-un-mort-et-un-millier-de-blesses-dans-lexplosion-dune-usine-en-serbie-QN3F46YOEVBL3FHBMLW2KJWSTA/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Sports",
+      "date": "2026-12-12",
+      "title": "Coupe du monde de biathlon - Lotte Lie 18e de la poursuite féminine du Grand-Bornand enlevée par Maren Kirkeeide",
+      "facts": "Lotte Lie a pris la 18e place et Eve Bouvard la 51e, de la deuxième poursuite de la saison de Coupe du monde du monde féminine de biathlon (10 km et 4 séances de tir) samedi au Grand-Bornand, en Haute-Savoie. ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/coupe-du-monde-de-biathlon-lotte-lie-18e-de-la-poursuite-feminine-du-grand-bornand-enlevee-par-maren-kirkeeide-LCZAV6HLARBAXC2FDUJC2LHS6U/"
         }
       ]
     },
@@ -44,81 +74,11 @@
       ]
     },
     {
-      "zone": "Belgique",
-      "category": "Économie",
-      "date": "2026-12-12",
-      "title": "Le Congrès américain adopte un budget et évite la paralysie de l'État fédéral avant Noël",
-      "facts": "Le Congrès américain adopte un budget et évite la paralysie de l'État fédéral avant Noël",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/10/dernieres-heures-au-congres-americain-pour-eviter-une-paralysie-budgetaire-avant-noel-GDPE2X7LMFCM7PSPPIAYQ2MXCA/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Économie",
-      "date": "2026-12-12",
-      "title": "Budget : le risque de censure s'éloigne, Lecornu estime que la \"crise financière\" aussi",
-      "facts": "Budget : le risque de censure s'éloigne, Lecornu estime que la \"crise financière\" aussi",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/budget-lecornu-devrait-franchir-une-premiere-haie-mais-reste-menace-sur-le-budget-de-letat-25R4T7SU75FN3N7GLPGES7S4HU/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-12",
-      "title": "Ukraine: 25 morts dans des frappes russes, Poutine d'accord pour deux courtes trêves",
-      "facts": "Ukraine: 25 morts dans des frappes russes, Poutine d'accord pour deux courtes trêves",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/ukraine-25-morts-dans-des-frappes-russes-a-zaporijjia-quatre-dans-un-attentat-a-kiev-K7BLYPT7WJBGFERIGKTEMBLRRM/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-12",
-      "title": "Harry, Meghan, Tony Blair... Des passeports de personnalités apparemment compromis, Londres enquête",
-      "facts": "Harry, Meghan, Tony Blair... Des passeports de personnalités apparemment compromis, Londres enquête",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/un-pirate-affirme-avoir-infiltre-des-systemes-dimmigration-et-obtenu-des-passeports-de-personnalites-2UWZW5N24NB6HGYBYHWP4XHAVQ/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Politique",
-      "date": "2026-12-12",
-      "title": "Arabie : la coalition dit avoir intercepté des missiles et drones houthis tirés sur Riyad",
-      "facts": "Arabie : la coalition dit avoir intercepté des missiles et drones houthis tirés sur Riyad",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/les-houthis-appellent-a-evacuer-le-quartier-financier-de-riyad-et-le-port-de-jeddah-LMX7PU35NRAPLHL6SQBQUTXJDQ/"
-        }
-      ]
-    },
-    {
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-12",
-      "title": "Última hora del regreso de Carles Puigdemont a España, en directo | El ‘expresident’ aterriza en Barcelona: “Vuelvo con las convicciones…",
-      "facts": "El presidente del Parlament, Josep Rull, lo recibirá en la Cámara catalana",
+      "title": "Última hora del regreso de Carles Puigdemont a España, en directo | El ‘expresident’ pide reactivar el independentismo: “La fórmula existe…",
+      "facts": "El líder de Junts: “Vuelvo con las convicciones intactas y con ganas de continuar” | Unas 8.000 personas arropan a Puigdemont en la Ciutadella",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -130,30 +90,20 @@
           "url": "https://elpais.com/espana/catalunya/2026-12-12/carles-puigdemont-regresa-a-barcelona-y-culmina-la-aplicacion-de-la-amnistia-tras-nueve-anos-en-belgica.html"
         },
         {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/cataluna/2026/12/11/6b1bfbdffdddffca3d8b458c.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261212/11706366/puigdemont-nueve-anos.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261212/11706356/primeras-horas-puigdemont-catalunya-coche-oficial-parlament-visita-amer.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-12",
-      "title": "Todo lo que puede pasar con la vuelta de Puigdemont a Cataluña",
-      "facts": "El expresidente regresa desde Bélgica con un partido a la baja, el crecimiento de la extrema derecha independentista en Cataluña y un cambio de ciclo político en España",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/videos/2026-12-12/todo-lo-que-puede-pasar-con-la-vuelta-de-puigdemont-a-cataluna.html"
+          "url": "https://elpais.com/espana/catalunya/2026-12-12/carles-puigdemont-regreso-de-un-heroe-por-accidente.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/cataluna/2026/12/12/6b1c417921efa0e7088b4576.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/12/6b1d3dae21efa0e7088b4584.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261212/11706737/puigdemont-bordo-avion-regreso-catalunya-vuelvo-convicciones-intactas-ganas-continuar.html"
         }
       ]
     },
@@ -168,6 +118,10 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/espana/2026-12-12/confusion-en-bruselas-tras-la-exigencia-del-pp-de-mantener-las-sanciones-a-delcy-rodriguez.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/11/6b1c4703fdddff0c148b4587.html"
         }
       ]
     },
@@ -221,20 +175,6 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-12",
-      "title": "El enfrentamiento entre Sánchez y Feijóo deja en un limbo las sanciones a 68 jerarcas chavistas",
-      "facts": "&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/11/6b1c436cfdddff6e798b4588.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-12",
       "title": "Cayetana Álvarez de Toledo aterriza en Caracas: \"La libertad se abre paso en Venezuela, falta esa fase final\"",
       "facts": "La número 2 de la lista popular por Madrid participará este sábado en un acto junto a la líder democrática, María Corina Machado&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -249,50 +189,8 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-12",
-      "title": "El trauma de las renovaciones fallidas con Almunia y Rubalcaba revive en el PSOE tras Sánchez",
-      "facts": "Los sucesores de Felipe González y Zapatero son los únicos secretarios generales del partido desde la Transición que no han llegado a La Moncloa&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/11/6b1c484afc6c839c2b8b4595.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-12",
-      "title": "Vox eleva la presión tras el 29N y fuerza a Moreno a entrar en sus \"batallas culturales\": contra la agenda climática, contra el aborto y…",
-      "facts": "La \"sintonía\" en el gobierno de coalición contrasta con el tono desafiante de los portavoces de la derecha populista contra el PP-A en el Parlamento&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/andalucia/2026/12/11/6b1aeee2e9cf4ac23e8b459c.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-12",
-      "title": "De Santi a Emilio: vuelve el hombre",
-      "facts": "Abascal modera su testosterona, mientras Delgado reivindica una izquierda que vuelve a hablar de la virilidad&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/11/6b1c2c44e85ece55778b45a9.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Sports",
-      "date": "2026-12-12",
-      "title": "Al menos un muerto y 700 heridos tras fuertes detonaciones en una fábrica de explosivos en Baric (Serbia)",
-      "facts": "La primera detonación se produjo a las 03:30 horas de la mañana, hora local, y la siguieron otros estallidos de menor intensidad. La localidad ha sido evacuada&nbsp; Leer",
+      "title": "Una enorme explosión en una fábrica de explosivos en Serbia deja muertos y mil heridos y se investiga un posible sabotaje vinculado a la…",
+      "facts": "La Fiscalía contra el Crimen Organizado asume la investigación de las detonaciones en Prva Iskra. Entre los muertos hay un bombero, y la onda expansiva ha destruido el centro de la localidad de Baric, a 30 kilómetros de Belgrado&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -305,13 +203,59 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-12",
-      "title": "España en la mirada exterior",
-      "facts": "Muchos miraban a nuestro país desde las urnas que les esperan. Repasar lo que se escribió fuera sobre la campaña y las primeras reacciones al voto trasciende la taxidermia&nbsp; Leer",
+      "title": "Carlos Cuerpo viaja \"en representación\" de Sánchez a la única reunión del G20 de todo el año a la que Trump les ha invitado",
+      "facts": "El presidente en funciones se borra definitivamente y el vicepresidente primero reivindicará \"el modelo económico y social de España\" y su alto crecimiento económico&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/12/6b1c074cfdddffea5c8b459b.html"
+          "url": "https://www.elmundo.es/economia/2026/12/12/6b1d25e2e4d4d8146e8b45a2.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "Maíllo llama a los críticos a la \"máxima cohesión\" para encarar las elecciones de mayo y promete un proceso para \"refundar\" IU después",
+      "facts": "Anuncia para ya primeros cambios en la forma de comunicar y tiende la mano a los \"huérfanos\" de Podemos&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/12/6b1d39a0e85ecefa1d8b4577.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "\"La más inteligente de la familia\", el libro que destapa 21 años de hostilidades entre Letizia y la familia de Felipe VI",
+      "facts": "El primer adelanto de la biografía no autorizada 'Letizia, la intrusa que salvó a la monarquía' rememora los desplantes a los que sometieron a la esposa del Rey&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/12/6b1d32bae9cf4a12728b457f.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "Puigdemont interviene en el auditorio del Parlament",
+      "facts": "El expresident ha sido recibido entre aplausos y gritos de “president” por parte de los asistentes congregados en los alrededores de la Cámara catalana",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261212/11706432/llegada-carles-puigdemont-barcelona-catalunya-amnistia-actos-reacciones-ultima-hora-hoy-en-directo.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261212/11706356/primeras-horas-puigdemont-catalunya-coche-oficial-parlament-visita-amer.html"
         }
       ]
     },
@@ -344,58 +288,102 @@
       ]
     },
     {
-      "zone": "Espagne",
-      "category": "Économie",
-      "date": "2026-12-12",
-      "title": "El traspaso de poderes en España amenaza con paralizar la agenda de la UE",
-      "facts": "El Gobierno y el PP chocan ahora por las sanciones europeas a Delcy Rodríguez",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261212/11706399/traspaso-poderes-espana-amenaza-paralizar-agenda-ue.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Économie",
-      "date": "2026-12-12",
-      "title": "Vox juega fuerte",
-      "facts": "El partido del distintivo verde quiere que sus ideas sobre Europa estén en el centro del nuevo Gobierno",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261212/11706433/vox-juega-fuerte.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Économie",
-      "date": "2026-12-12",
-      "title": "España, ante la tentación antieuropeísta",
-      "facts": "Las extremas derechas de Francia e Italia, de acuerdo con Vox, pretenden arrastrar al gobierno de Feijóo a un frente antieuropeo",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261212/11706401/newsletter-europa-ue-espana-francia-italia-abascal-le-pen-meloni-feijoo.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
+      "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-12",
-      "title": "Ideas para la cultura que viene",
-      "facts": "Ideas para la cultura que viene",
+      "title": "Au Yémen, 55 morts dans le bombardement d’une prison, selon les houthistes",
+      "facts": "Le ministère de la santé du mouvement pro-iranien avait fait état de 41 morts, vendredi. Par ailleurs, une explosion a été signalée à Sanaa, la capitale, aux mains des houthistes, après des tirs de missiles en direction de l’Arabie saoudite.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/cultura/culturas/20261212/11704995/ideas-cultura-viene.html"
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/au-yemen-55-morts-dans-le-bombardement-d-une-prison-selon-les-houthistes_6821162_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-12",
+      "title": "De plus en plus critiqué, le Syndicat de la magistrature se prépare au pire",
+      "facts": "Le syndicat, historiquement à gauche, renouvelle son bureau samedi 12 décembre. S’il recueille encore 25 % à 30 % des voix aux élections professionnelles, son positionnement politique assumé fait l’objet de critiques de plus en plus vives, y compris au sein…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/12/de-plus-en-plus-critique-pour-ses-prises-de-position-le-syndicat-de-la-magistrature-se-prepare-au-pire_6821157_3224.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-12",
+      "title": "Dans la bande de Gaza, des bombardements israéliens font 4 morts, selon les secours",
+      "facts": "Ces tirs surviennent deux jours après l’arrivée de Gadi Eisenkot à la tête du gouvernement israélien. La veille, des frappes israéliennes avaient fait 11 morts, dont une fillette, dans l’enclave, selon la défense civile.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/dans-la-bande-de-gaza-des-bombardements-israeliens-font-4-morts-selon-les-secours_6821158_3210.html"
+        },
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/en-serbie-environ-300-blesses-admis-aux-urgences-a-belgrade-apres-des-deflagrations-dans-une-usine-d-explosifs_6821137_3210.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/flash-actu/plusieurs-victimes-apres-d-enormes-explosions-dans-une-usine-de-serbie-20261212"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/bombardee-par-l-otan-endeuillee-en-2006-prva-iskra-l-histoire-mouvementee-de-l-usine-d-explosifs-devastee-en-serbie-20261212"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/explosion-en-serbie-les-images-des-impressionnants-degats-apres-de-violentes-deflagrations-dans-une-usine-d-armement-20261212"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "EN DIRECT, guerre en Ukraine : à Zaporijia, le bilan s’alourdit avec 27 personnes tuées, dont un enfant, dans le bombardement d’un car et…",
+      "facts": "Le dernier bilan communiqué par le service d’Etat pour les situations d’urgence fait, en outre, état de 50 blessés, dont 5 enfants. Vendredi matin, à Kiev, une attaque à la voiture piégée a par ailleurs tué quatre militaires ukrainiens, dont un haut gradé.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/12/en-direct-guerre-en-ukraine-a-zaporijia-le-bilan-s-alourdit-avec-27-personnes-tuees-dont-un-enfant-apres-le-bombardement-d-un-car-et-d-un-minibus_6818765_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "Marine Le Pen à Mayotte pour relancer le thème de l’immigration",
+      "facts": "Selon son entourage, la candidate du Rassemblement national doit délivrer un classique message de fermeté articulé autour de la fin du droit du sol, de la menace de mettre fin à l’aide au développement des Comores et de l’arrêt des régularisations.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/12/marine-le-pen-a-mayotte-pour-relancer-le-theme-de-l-immigration_6821153_823448.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "L’hommage national à Ginette Kolinka aura lieu jeudi matin",
+      "facts": "Ginette Kolinka, née à Paris en 1925 dans une famille juive et déportée en 1944 à l’âge de 19 ans, était devenue une inlassable passeuse de mémoire de l’enfer d’Auschwitz.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/12/l-hommage-national-a-ginette-kolinka-aura-lieu-jeudi-matin_6820672_823449.html"
         }
       ]
     },
@@ -415,143 +403,15 @@
     },
     {
       "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-12",
-      "title": "En Serbie, environ 300 blessés admis aux urgences à Belgrade en raison des déflagrations survenues dans une usine d’explosifs",
-      "facts": "L’Institut national de sismologie a enregistré une secousse de magnitude 2,8 à une trentaine de kilomètres au sud-ouest de la capitale, où se trouve l’usine Prva Iskra.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/12/en-serbie-environ-300-blesses-admis-aux-urgences-a-belgrade-apres-des-deflagrations-dans-une-usine-d-explosifs_6821137_3210.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/flash-actu/plusieurs-victimes-apres-d-enormes-explosions-dans-une-usine-de-serbie-20261212"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/explosion-en-serbie-les-images-des-impressionnants-degats-apres-de-violentes-deflagrations-dans-une-usine-d-armement-20261212"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-12",
-      "title": "CNews : des appels à manifester dans plusieurs villes pour « débrancher » la chaîne",
-      "facts": "Les organisateurs, réunis au sein d’une coalition baptisée « CMort », veulent une manifestation « solennelle, pour honorer les victimes du racisme, mais également festive ». Des rassemblements sont prévus à Paris, Nice, Marseille et Lyon.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/12/cnews-des-appels-a-manifester-dans-plusieurs-villes-pour-debrancher-la-chaine_6821135_823448.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-12",
-      "title": "Aux Antilles, Emmanuel Macron fait son mea culpa et annonce de nouvelles mesures",
-      "facts": "Le chef de l’Etat a invité les acteurs économiques martiniquais à « l’audace » d’une réflexion institutionnelle. Sans le détailler, il a évoqué un système qui ne serait « pas l’autonomie institutionnelle », mais « donnerait plus de liberté ».",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/12/aux-antilles-emmanuel-macron-fait-son-mea-culpa-et-annonce-de-nouvelles-mesures_6821134_823448.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/emmanuel-macron-et-jean-luc-melenchon-aux-antilles-le-pen-a-mayotte-david-lisnard-et-natacha-polony-en-meeting-suivez-l-actualite-politique-du-week-end-20261212"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-12",
-      "title": "David Lisnard, un vieux routier du libéralisme sous le costume de l’homme neuf",
-      "facts": "Phénomène sondagier de l’automne, le candidat Nouvelle Energie a derrière lui une longue carrière politique. Personnage plus complexe que son image sur les réseaux sociaux, le maire de Cannes a longtemps douté de lui avant de devenir le nouveau champion d’un…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/12/presidentielle-2027-david-lisnard-un-vieux-routier-du-liberalisme-decomplexe-sous-le-costume-de-l-homme-neuf_6821123_823448.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-12",
-      "title": "Mark Carney reçoit Narendra Modi pour parachever la réconciliation entre le Canada et l’Inde après une grave crise diplomatique",
-      "facts": "Les deux dirigeants doivent signer un accord de libre-échange au terme de mois de négociations. Les relations s’étaient détériorées en 2023 lorsque Ottawa avait accusé New Delhi d’avoir orchestré le meurtre à Vancouver d’un séparatiste sikh naturalisé…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/12/mark-carney-recoit-narendra-modi-pour-parachever-la-reconciliation-entre-le-canada-et-l-inde-apres-une-grave-crise-diplomatique_6821132_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
       "category": "Sports",
       "date": "2026-12-12",
-      "title": "Boxe : Anthony Joshua bat Tyson Fury aux points, au terme d’une « bataille d’Angleterre » sans étincelle",
-      "facts": "« Quelqu’un doit gagner et quelqu’un doit perdre et j’ai été le meilleur ce soir. Je fanfaronne un peu mais je respecte Tyson et son équipe, et je suis juste heureux de la victoire », a affirmé sur le ring le boxeur de Londres, devenu triple champion du monde…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/sport/article/2026/12/12/boxe-anthony-joshua-bat-tyson-fury-aux-points-au-terme-d-une-bataille-d-angleterre-sans-etincelle_6821126_3242.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-12",
-      "title": "Cryptorapts : quatre suspects mis en examen pour séquestrations et extorsions",
-      "facts": "Les vols de cryptomonnaies et violences reprochées ont été commis à Dompierre-sur-Mer (Charente-Maritime) et Challes-les-Eaux (Savoie) entre novembre et décembre 2025.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/12/cryptorapts-quatre-suspects-mis-en-examen-pour-sequestrations-et-extorsions_6821121_3224.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-12",
-      "title": "Entre refus de «compromission» et crainte de «disparaître», les adhérents écologistes se déchirent sur le projet d’une coalition avec LFI",
-      "facts": "TÉMOIGNAGES - Les quelque 12.000 adhérents écologistes doivent trancher d’ici dimanche sur la proposition d’une coalition sous la bannière Insoumise à la présidentielle.",
+      "title": "Lutins démembrés, sapins arrachés, Père Noël volé : les marchés de Noël en proie au vandalisme",
+      "facts": "Plusieurs communes ont annoncé vouloir s’équiper de caméras de surveillance afin de pouvoir mieux lutter contre ces actes coûteux.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/politique/entre-refus-de-compromission-et-crainte-de-disparaitre-les-adherents-ecologistes-se-dechirent-sur-le-projet-d-une-coalition-avec-lfi-20261212"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-12",
-      "title": "«Ne pas financer la santé mondiale, ce n’est pas de la rigueur, c’est de l’imprévoyance» : des ONG interpellent les candidats à la…",
-      "facts": "TRIBUNE - À l’occasion de la Journée mondiale de la couverture sanitaire universelle, le 12 décembre, un collectif d’ONG de santé mondiale interpelle les candidats à l’élection présidentielle : en sacrifiant la solidarité internationale, la France ne fait pas…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://sante.lefigaro.fr/social/sante-publique/ne-pas-financer-la-sante-mondiale-ce-n-est-pas-de-la-rigueur-c-est-de-l-imprevoyance-des-ong-interpellent-les-candidats-a-la-presidentielle-20261212"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://immobilier.lefigaro.fr/article/droits-de-succession-de-l-abolition-a-la-confiscation-que-proposent-les-candidats-a-l-election-presidentielle-20261212"
+          "url": "https://www.lefigaro.fr/actualite-france/lutins-demembres-sapins-arraches-pere-noel-vole-les-marches-de-noel-en-proie-au-vandalisme-20261212"
         }
       ]
     },
@@ -559,13 +419,13 @@
       "zone": "France",
       "category": "Économie",
       "date": "2026-12-12",
-      "title": "Les 4 bonnes décisions fiscales à prendre avant la fin de l’année",
-      "facts": "NOS CONSEILS - Le mois de décembre est le dernier moment pour agir sur le montant de vos futurs impôts. Voici quelques actions simples et efficaces pour réduire intelligemment vos contributions en évitant les dispositifs trompeurs.",
+      "title": "« Le marché de Noël a perdu son âme » : à Bordeaux, l’invasion des affiches générées par IA gâche la magie des fêtes",
+      "facts": "REPORTAGE - Pères Noël, spécialités gourmandes et décors féeriques : les visuels générés par l’intelligence artificielle ont envahi les chalets du marché de Noël de Bordeaux. Une facilité pour les commerçants, au grand dam des visiteurs, qui déplorent la…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/placement/les-4-bonnes-decisions-fiscales-a-prendre-avant-la-fin-de-l-annee-20261212"
+          "url": "https://www.lefigaro.fr/bordeaux/le-marche-de-noel-a-perdu-son-ame-a-bordeaux-l-invasion-des-affiches-generees-par-l-ia-gache-la-magie-des-fetes-20261212"
         }
       ]
     },
@@ -573,13 +433,59 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-12",
-      "title": "Victimes, croix gammée, diffusion en direct : ce que l’on sait de la fusillade du centre islamique de Milwaukee",
-      "facts": "Un tireur de 19 ans a fait plusieurs victimes vendredi dans un centre islamique de Milwaukee, dans le nord des États-Unis.",
+      "title": "«Claude bosse pendant que moi, je fais autre chose !» : ces Français qui utilisent un agent IA pour leurs courses de Noël",
+      "facts": "RÉCIT - Ces nouvelles intelligences artificielles à qui l’on peut confier des tâches à réaliser en toute autonomie s’imposent dans le quotidien de plus en plus de Français.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/etats-unis-plusieurs-victimes-dans-une-fusillade-dans-un-centre-islamique-de-milwaukee-20261211"
+          "url": "https://www.lefigaro.fr/secteur/high-tech/claude-bosse-pendant-que-moi-je-fais-autre-chose-ces-francais-qui-utilisent-un-agent-ia-pour-leurs-courses-de-noel-20261212"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-12",
+      "title": "«Installer le doute sur ce qui existe et ce qui n’existe pas» : la «slopaganda», ce phénomène IA qui mélange communication politique et…",
+      "facts": "DÉCRYPTAGE - Élu mot de l’année par l’Université d’Oxford, ce néologisme désigne des contenus de propagande de faible qualité fabriqués à l’aide d’IA avec des visées politiques. Le phénomène inonde les réseaux sociaux et confronte les utilisateurs à de…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/installer-le-doute-sur-ce-qui-existe-et-ce-qui-n-existe-pas-la-slopaganda-ce-phenomene-ia-qui-melange-communication-politique-et-manipulation-sur-internet-20261212"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "Alcoolémie, mobile, passé judiciaire de la victime… Le point sur l’enquête sur la mort de Valentin",
+      "facts": "La procureure de la République de Nîmes annonce dans un communiqué que Valentin était visé par une plainte pour viol qui aurait eu lieu lors de «fêtes votives en 2024.»",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/faits-divers/alcoolemie-mobile-passe-judiciaire-de-la-victime-le-point-sur-l-enquete-sur-la-mort-de-valentin-20261212"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-12",
+      "title": "Latest news bulletin | December 12th, 2026 – Midday",
+      "facts": "Catch up with the most important stories from around Europe and beyond this December 12th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-midday"
+        },
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-morning"
         }
       ]
     },
@@ -594,6 +500,10 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/video/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory"
+        },
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     },
@@ -629,6 +539,20 @@
       "zone": "Union européenne",
       "category": "Faits divers",
       "date": "2026-12-12",
+      "title": "Major explosion in Serbia: Over 700 hundred are injured",
+      "facts": "A series of powerful explosions at an explosives factory near the Serbian capital, Belgrade, prompted a major emergency response on Saturday. Hundreds of people sought medical attention. The authorities ordered the evacuation of the affected village of Barič.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-12",
       "title": "Moroccan, Tunisian and Libyan Jewish heritage in Israel’s new government",
       "facts": "References to this heritage do not imply that these figures identify as Arab or that their political views are linked to their families’ countries of origin. They refer solely to ancestral ties to Jewish communities that lived in the region before emigrating…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -636,20 +560,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/12/moroccan-tunisian-and-libyan-jewish-heritage-in-israels-new-government"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-12",
-      "title": "Latest news bulletin | December 12th, 2026 – Morning",
-      "facts": "Catch up with the most important stories from around Europe and beyond this December 12th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-morning"
         }
       ]
     },
@@ -664,6 +574,132 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/12/winter-getaways-in-kazakhstan-five-destinations-to-visit-this-holiday-season"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "Trump wants Poland in the G20. Russia is standing in the way.",
+      "facts": "Warsaw is courting skeptical emerging powers as it seeks a permanent place among the world’s leading economies.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/trump-wants-poland-in-the-g20-russia-is-standing-in-the-way/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-12",
+      "title": "Belgian PM De Wever to hand his government’s resignation",
+      "facts": "Budget talks concluded without an agreement in the early hours of Saturday.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-12",
+      "title": "Sánchez passes poisoned EU budget chalice to Feijóo",
+      "facts": "Spain's incoming right-wing administration is fuming about the way that Pedro Sánchez's outgoing Socialists passed over an unpopular EU budget decision.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/sanchez-passes-poisoned-eu-budget-chalice-to-feijoo/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "Le Pen doesn’t want to speak English. Will she have a choice?",
+      "facts": "The far-right front-runner's refusal to learn English draws on an old French tradition. Diplomats are divided over what it would cost Paris.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/former-diplomats-split-over-le-pens-vow-to-shun-english/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "France’s Mélenchon still eyes quick NATO exit despite deal with Greens",
+      "facts": "Green Party members are currently voting on whether to endorse Mélenchon’s campaign.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/natos-withdrawal-remains-melenchons-priority-despite-his-alliance-with-the-greens/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Politique",
+      "date": "2026-12-12",
+      "title": "Comment David Lisnard a explosé sur les réseaux sociaux",
+      "facts": "Si les militants lisnardiens se sont pour beaucoup organisés spontanément, le parti du maire de Cannes a su en profiter et les soutenir.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/comment-david-lisnard-a-explose-sur-les-reseaux-sociaux/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "Ukrainian general among 4 dead in central Kyiv car blast",
+      "facts": "Authorities are treating the blast as a terrorist attack.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "Trump Expands Use of Political Appointees Across Federal Government",
+      "facts": "In his second term, President Trump has placed more allies who do not need Senate confirmation in key agencies, helping drive his agenda as the civilian work force has shrunk.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "Supreme Court Will Review Trump’s U.S. Attorney Appointments",
+      "facts": "The justices will decide whether the administration’s appointments violate a federal law outlining the process for filling federal government vacancies.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html"
         }
       ]
     }
