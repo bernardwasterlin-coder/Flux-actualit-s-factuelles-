@@ -1,17 +1,35 @@
 {
-  "updated_at": "2026-12-12 01:00 UTC",
+  "updated_at": "2026-12-12 05:07 UTC",
   "items": [
     {
       "zone": "Belgique",
-      "category": "Sports",
+      "category": "Faits divers",
       "date": "2026-12-12",
-      "title": "Foot : Hugo Lloris, capitaine des Bleus lors du deuxième titre mondial, prend sa retraite",
-      "facts": "Foot : Hugo Lloris, capitaine des Bleus lors du deuxième titre mondial, prend sa retraite",
+      "title": "Après neuf années d'exil en Belgique, Carles Puigdemont rentre en Espagne",
+      "facts": "Le dirigeant indépendantiste catalan Carles Puigdemont va rentrer samedi en Espagne, neuf ans après son départ précipité à la suite de la tentative avortée de sécession de la Catalogne et à quelques semaines du retour attendu de la droite au pouvoir à Madrid…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/foot-hugo-lloris-capitaine-des-bleus-lors-du-deuxieme-titre-mondial-prend-sa-retraite-7ABMZRTTNZHQFL7554AZZA3T6M/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/apres-neuf-annees-dexil-en-belgique-carles-puigdemont-rentre-en-espagne-7DWZINU64NCXHPPOLSM75EZVZQ/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Économie",
+      "date": "2026-12-12",
+      "title": "Le Congrès américain adopte un budget et évite la paralysie de l'État fédéral avant Noël",
+      "facts": "Les États-Unis ont évité de justesse vendredi une paralysie de l'État fédéral avant Noël grâce à l'adoption au Sénat d'un texte budgétaire, à quelques heures seulement de l'échéance de minuit. ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/le-congres-americain-adopte-un-budget-et-evite-la-paralysie-de-letat-federal-avant-noel-OXQJJTU3JRDIFCZ4QDDYU4P55A/"
+        },
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/10/dernieres-heures-au-congres-americain-pour-eviter-une-paralysie-budgetaire-avant-noel-GDPE2X7LMFCM7PSPPIAYQ2MXCA/"
         }
       ]
     },
@@ -47,27 +65,13 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-12",
-      "title": "\"Nous l'emporterons\" : Macron annonce de nouveaux moyens contre le narcotrafic aux Antilles",
-      "facts": "\"Nous l'emporterons\" : Macron annonce de nouveaux moyens contre le narcotrafic aux Antilles",
+      "title": "Aux Antilles, Macron fait son mea culpa et annonce de nouvelles mesures",
+      "facts": "Aux Antilles, Macron fait son mea culpa et annonce de nouvelles mesures",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/attendu-aux-antilles-macron-reconnait-un-bilan-pas-a-la-hauteur-PTCPQRGGDRGOVFV2BV5NQYLVUQ/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-12",
-      "title": "Le Congrès américain proche d'éviter une paralysie budgétaire juste avant Noël",
-      "facts": "Le Congrès américain proche d'éviter une paralysie budgétaire juste avant Noël",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/10/dernieres-heures-au-congres-americain-pour-eviter-une-paralysie-budgetaire-avant-noel-GDPE2X7LMFCM7PSPPIAYQ2MXCA/"
         }
       ]
     },
@@ -100,80 +104,20 @@
       ]
     },
     {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-12",
-      "title": "Harry, Meghan, Tony Blair... Des passeports de personnalités apparemment compromis, Londres enquête",
-      "facts": "Harry, Meghan, Tony Blair... Des passeports de personnalités apparemment compromis, Londres enquête",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/un-pirate-affirme-avoir-infiltre-des-systemes-dimmigration-et-obtenu-des-passeports-de-personnalites-2UWZW5N24NB6HGYBYHWP4XHAVQ/"
-        }
-      ]
-    },
-    {
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-12",
-      "title": "Estados Unidos presiona a los líderes de Cuba para que acepten el exilio o se arriesguen a una invasión",
-      "facts": "Según ‘The New York Times’, la cúpula castrista se niega a ceder el poder pese a la oferta de un exilio en Turquía, la misma que Washington hizo a Nicolás Maduro",
+      "title": "Abascal sopesa sus opciones para encajar en un gobierno presidido por Feijóo sin desgastarse",
+      "facts": "El líder de Vox estudia las ventajas de ser vicepresidente, sin cartera o con las competencias de Defensa",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/us/2026-12-11/estados-unidos-presiona-a-los-lideres-de-cuba-para-que-acepten-el-exilio-o-se-arriesguen-a-una-invasion.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-12",
-      "title": "Trump anuncia una tregua entre Rusia y Ucrania por Navidad",
-      "facts": "Moscú y Kiev confirman el alto el fuego, que se extendería del 31 de diciembre al 2 de enero, y del 6 al 8 de enero",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Économie",
-      "date": "2026-12-12",
-      "title": "El Gobierno pide que se posponga la votación europea sobre las sanciones a dirigentes venezolanos tras el choque con el PP",
-      "facts": "Feijóo reclamaba a Sánchez que se oponga a levantar los castigos a la presidenta encargada de Venezuela, Delcy Rodríguez",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-12",
-      "title": "La Junta Electoral Central rechaza por unanimidad el recurso del PP y Vox sobre las elecciones en Melilla",
-      "facts": "El órgano que vigila las elecciones ordena mantener íntegramente los resultados y descarta otra docena de reclamaciones sobre el voto exterior que están fuera de plazo",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-rechaza-el-recurso-del-pp-y-vox-sobre-las-elecciones-en-melilla.html"
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-12/abascal-sopesa-sus-opciones-para-encajar-en-un-gobierno-presidido-por-feijoo-sin-desgastarse.html"
         },
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-abre-un-segundo-expediente-a-silvia-intxaurrondo-por-criticar-la-negativa-de-feijoo-a-ser-entrevistado.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261211/11706160/jec-rechaza-recursos-pp-vox-sobre-supuesto-pucherazo-melilla.html"
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/auditorias-hoteles-y-sospechas-feijoo-sigue-la-pista-de-juan-manuel-moreno-para-pactar-con-vox.html"
         },
         {
           "name": "Portada",
@@ -185,21 +129,27 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-12",
-      "title": "Álvarez de Toledo presenta las credenciales de Feijóo en el exterior: un giro radical respecto a Sánchez",
-      "facts": "La diputada del PP multiplica su presencia en medios extranjeros en los que sostiene que España cumplirá con la OTAN y se refiere a Israel como una “democracia hermana”",
+      "title": "Confusión en Bruselas tras la exigencia del PP de mantener las sanciones a Delcy Rodríguez",
+      "facts": "La decisión pondría en riesgo el resto de medidas contra responsables venezolanos",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/alvarez-de-toledo-presenta-las-credenciales-de-feijoo-en-el-exterior-un-giro-radical-respecto-a-sanchez.html"
-        },
+          "url": "https://elpais.com/espana/2026-12-12/confusion-en-bruselas-tras-la-exigencia-del-pp-de-mantener-las-sanciones-a-delcy-rodriguez.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Sports",
+      "date": "2026-12-12",
+      "title": "Los 50 mejores libros de 2026",
+      "facts": "La historia familiar de Emmanuel Carrère, a través de la que se cuentan los grandes conflictos del siglo XX hasta la guerra de Ucrania, se impone en una votación en la que han participado 90 expertos. La no ficción literaria y grandes novelas firmadas por…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/11/6b1c436cfdddff6e798b4588.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/12/6b1c81f5e85ecee9188b4591.html"
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/babelia/2026-12-12/los-50-mejores-libros-de-2026.html"
         }
       ]
     },
@@ -207,13 +157,41 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-12",
-      "title": "“A más grande, más alcalde”: cómo los insultos gordofóbicos contra Zohran Mamdani se han vuelto a favor del líder socialista",
-      "facts": "Las últimas apariciones del mandatario, más robusto desde su llegada al cargo, han suscitado burlas que muchos de sus seguidores celebran: si se habla del físico, debe de haber poco que criticar de sus políticas",
+      "title": "El jurado literario de ‘Babelia’ en 2026",
+      "facts": "La selección de los mejores libros de este año ha contado con la participación de un panel de 90 expertos: escritores y críticos, profesores universitarios y periodistas culturales. Estos son sus integrantes",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/icon/2026-12-11/a-mas-grande-mas-alcalde-como-los-insultos-gordofobicos-contra-zohran-mamdani-se-han-vuelto-a-favor-del-lider-socialista.html"
+          "url": "https://elpais.com/babelia/2026-12-12/el-jurado-literario-de-babelia-en-2026.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "Los títulos que este 2026 han impactado a Aitana Sánchez Gijón, Enrique Vila-Matas, Judeline y otros protagonistas del año cultural",
+      "facts": "La ganadora del Premio Cervantes Cristina Fernández Cubas, el dramaturgo Alberto Conejero o la directora premiada con el Goya Alauda Ruiz de Azúa descubren su mejor lectura de este año",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/babelia/2026-12-12/los-titulos-que-este-2026-han-impactado-a-aitana-sanchez-gijon-enrique-vila-matas-judeline-y-otros-protagonistas-del-ano-cultural.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "¿Cómo votaron ricos y pobres? Vox y SALF crecieron en los barrios humildes",
+      "facts": "La derechización se ha producido en barrios de todas las rentas, sobre todo en los de menos ingresos. El 29-N, la suma de PP, Vox y SALF superó a la izquierda en 99 de los 100 tramos de renta; en 2023, PSOE y Sumar se impusieron en más de la mitad",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-12/como-votaron-ricos-y-pobres-vox-y-salf-crecieron-en-los-barrios-humildes.html"
         }
       ]
     },
@@ -221,13 +199,41 @@
       "zone": "Espagne",
       "category": "Économie",
       "date": "2026-12-12",
-      "title": "Salvar a Julieta, una operación solo posible en la sanidad pública y con un coste de 500.000 euros: “En otro país mi hija estaría muerta”",
-      "facts": "El doble trasplante pulmonar a la bebé en el hospital La Paz de Madrid es una gesta de la sanidad pública, que desde hace tres décadas es líder mundial en este tipo de intervenciones",
+      "title": "Cuando mueren los últimos",
+      "facts": "El fascismo vuelve a Europa cuando no quedan testigos que puedan denunciarlo",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/madrid/2026-12-11/salvar-a-julieta-una-operacion-solo-posible-en-la-sanidad-publica-y-con-un-coste-de-500000-euros-en-otro-pais-mi-hija-estaria-muerta.html"
+          "url": "https://elpais.com/opinion/2026-12-12/cuando-mueren-los-ultimos.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "El enfrentamiento entre Sánchez y Feijóo deja en un limbo las sanciones a 68 jerarcas chavistas",
+      "facts": "&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/11/6b1c436cfdddff6e798b4588.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "Cayetana Álvarez de Toledo aterriza en Caracas: \"La libertad se abre paso en Venezuela, falta esa fase final\"",
+      "facts": "La número 2 de la lista popular por Madrid participará este sábado en un acto junto a la líder democrática, María Corina Machado&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/12/6b1c81f5e85ecee9188b4591.html"
         }
       ]
     },
@@ -355,6 +361,20 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-12",
+      "title": "La JEC rechaza los recursos de PP y Vox sobre el supuesto pucherazo en Melilla",
+      "facts": "Los jueces electorales desestiman también los recursos del partido de Abascal sobre el voto extranjero y los diputados afectados ya pueden recoger sus credenciales",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261211/11706160/jec-rechaza-recursos-pp-vox-sobre-supuesto-pucherazo-melilla.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-12",
       "title": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Franco",
       "facts": "La Sala de lo Contencioso estima la solicitud planteada por la fundación vinculada al dictador contra la decisión del Ministerio de Cultura",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -383,8 +403,58 @@
       "zone": "France",
       "category": "Sports",
       "date": "2026-12-12",
+      "title": "Boston s’adjuge la NBA Cup face aux Spurs, nouveau revers en finale pour Victor Wembanyama",
+      "facts": "Malgré une nouvelle performance de haut niveau, le joueur tricolore de 22 ans s’est heurté à l’implacable défense de Boston, qui s’est imposé, vendredi soir, à Indianapolis.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/12/boston-s-adjuge-la-nba-cup-face-aux-spurs-nouveau-revers-en-finale-pour-victor-wembanyama_6821109_3242.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "Cyberattaques et IA : Donald Trump ordonne un audit des risques sur les systèmes fédéraux américains",
+      "facts": "L’Etat fédéral a trois mois pour traquer ses failles de sécurité, les risques ayant augmenté ces derniers mois avec les progrès fulgurants de l’intelligence artificielle.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/cyberattaques-et-ia-donald-trump-ordonne-un-audit-des-risques-sur-les-systemes-federaux-americains_6821005_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-12",
+      "title": "Aux Etats-Unis, le shutdown évité de justesse avant Noël avec l’adoption au Sénat d’un budget provisoire",
+      "facts": "Le texte, adopté par 82 voix contre 14, vendredi, doit à présent être promulgué par Donald Trump dans la soirée, pour officiellement écarter le spectre d’une paralysie budgétaire à l’approche des fêtes de fin d’année.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/aux-etats-unis-le-shutdown-evite-de-justesse-avant-noel-avec-l-adoption-au-senat-d-un-budget-provisoire_6820972_3210.html"
+        },
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/12/les-etats-unis-durcissent-les-regles-d-exportation-sur-l-informatique-quantique-pour-proteger-la-securite-nationale_6820939_3234.html"
+        },
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/l-ambassadeur-d-israel-aux-etats-unis-demissionne-apres-l-arrivee-du-nouveau-premier-ministre-gadi-eisenkot_6820906_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2026-12-12",
       "title": "La Britannique Ethel Caterham, doyenne de l’humanité, est morte à l’âge de 117 ans",
-      "facts": "Née cinq ans avant le début de la première guerre mondiale, en 1909, dans un village du sud de l’Angleterre, Ethel Caterham était l’avant-dernière d’une fratrie de huit enfants. Le roi Charles III lui avait rendu visite en 2025, dans sa maison de retraite.",
+      "facts": "Née cinq ans avant le début de la première guerre mondiale, dans un village du sud de l’Angleterre, Ethel Caterham était l’avant-dernière d’une fratrie de huit enfants. Le roi Charles III lui avait rendu visite en 2025, dans sa maison de retraite.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -431,24 +501,6 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-12",
-      "title": "L’ambassadeur d’Israël aux Etats-Unis démissionne après l’arrivée du nouveau premier ministre Gadi Eisenkot",
-      "facts": "Yechiel Leiter, proche de Benyamin Nétanyahou, a déclaré à son successeur « comprendre la nécessité de disposer d’un homme de confiance à un poste aussi sensible », alors que son pays tente de redorer son image auprès des pays occidentaux.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/12/l-ambassadeur-d-israel-aux-etats-unis-demissionne-apres-l-arrivee-du-nouveau-premier-ministre-gadi-eisenkot_6820906_3210.html"
-        },
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/12/etats-unis-deux-morts-et-un-blesse-dans-une-fusillade-au-centre-islamique-de-milwaukee_6820807_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-12",
       "title": "Vol de rouleaux de la Torah à Levallois-Perret : deux suspects écroués",
       "facts": "L’enquête révèle que les précieux manuscrits, toujours introuvables, ont été dérobés en juillet lors d’une opération soigneusement préparée, créant beaucoup d’émoi au sein de la communauté juive.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -456,48 +508,6 @@
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/societe/article/2026/12/12/vol-de-rouleaux-de-la-torah-a-levallois-perret-deux-suspects-ecroues_6820874_3224.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-12",
-      "title": "Jusqu’à dix-huit mois de prison avec sursis requis contre sept policiers municipaux de Villeneuve-Saint-Georges, jugés pour violences…",
-      "facts": "La procureure a également requis, pour six des sept prévenus, une interdiction d’exercer la fonction de policier et de détenir une arme pendant un à trois ans. Dans cette affaire, six personnes ont porté plainte.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/12/jusqu-a-18-mois-de-prison-avec-sursis-requis-contre-sept-policiers-municipaux-de-villeneuve-saint-georges-juges-pour-violences-aggravees_6820873_3224.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-12",
-      "title": "Budget 2027 : le gouvernement évite la censure grâce à un compromis sur l’abattement fiscal des retraités",
-      "facts": "Quatre motions de censure, annoncées séparément par les socialistes, d’un côté, et les « insoumis », écologistes et communistes, de l’autre, doivent être examinées lundi. Elles ne pourront pas être adoptées sans les voix du RN, qui ne devrait pas les voter.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-le-gouvernement-evite-la-censure-grace-a-un-compromis-sur-l-abattement-fiscal-des-retraites_6820774_823448.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-12",
-      "title": "« Trop vieux pour être une adresse du moment, trop jeune pour être une institution » : ces restaurants qui inventent au jour le jour la…",
-      "facts": "Plusieurs tables réputées de la capitale ont fêté leurs 10 ans cette année. Mais, loin de l’effervescence des débuts, l’heure est à l’incertitude. Partagés entre la passion pour leur métier et l’inquiétude face à la crise du pouvoir d’achat, les restaurateurs…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/11/a-paris-ces-restaurants-qui-resistent-malgre-tout-avant-tu-avais-un-joli-papier-dans-un-magazine-tu-etais-tranquille-pendant-un-an-tu-avais-une-etoile-tu-etais-tranquille-pendant-dix-ans-aujourd-hui-c-est-fini_6820653_4500055.html"
         }
       ]
     },
@@ -647,6 +657,20 @@
     },
     {
       "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-12",
+      "title": "Sánchez passes poisoned EU budget chalice to Feijóo",
+      "facts": "Spain's incoming right-wing administration is fuming about the way that Pedro Sánchez's outgoing Socialists passed over an unpopular EU budget decision.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/sanchez-passes-poisoned-eu-budget-chalice-to-feijoo/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
       "category": "Politique",
       "date": "2026-12-12",
       "title": "Comment David Lisnard a explosé sur les réseaux sociaux",
@@ -656,34 +680,6 @@
         {
           "name": "POLITICO",
           "url": "https://www.politico.eu/article/comment-david-lisnard-a-explose-sur-les-reseaux-sociaux/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-12",
-      "title": "Ukrainian general among 4 dead in central Kyiv car blast",
-      "facts": "Authorities are treating the blast as a terrorist attack.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-12",
-      "title": "EU approves new sanctions on Russian athletes, ex-fighters, crypto",
-      "facts": "It is the bloc’s 22nd package of sanctions since Moscow invaded Ukraine in 2022.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     }
