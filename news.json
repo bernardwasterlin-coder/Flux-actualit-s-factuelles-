@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 09:09 UTC",
+  "updated_at": "2026-12-12 09:10 UTC",
   "items": [
     {
       "zone": "Belgique",
@@ -127,11 +127,11 @@
         },
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/catalunya/2026-12-12/el-regreso-de-carles-puigdemont-a-cataluna-cierra-el-ciclo-politico-del-proces.html"
+          "url": "https://elpais.com/espana/catalunya/2026-12-12/carles-puigdemont-regresa-a-barcelona-y-culmina-la-aplicacion-de-la-amnistia-tras-nueve-anos-en-belgica.html"
         },
         {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/videos/2026-12-12/todo-lo-que-puede-pasar-con-la-vuelta-de-puigdemont-a-cataluna.html"
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/cataluna/2026/12/11/6b1bfbdffdddffca3d8b458c.html"
         },
         {
           "name": "Portada",
@@ -140,6 +140,20 @@
         {
           "name": "Portada",
           "url": "https://www.lavanguardia.com/politica/20261212/11706356/primeras-horas-puigdemont-catalunya-coche-oficial-parlament-visita-amer.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-12",
+      "title": "Todo lo que puede pasar con la vuelta de Puigdemont a Cataluña",
+      "facts": "El expresidente regresa desde Bélgica con un partido a la baja, el crecimiento de la extrema derecha independentista en Cataluña y un cambio de ciclo político en España",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/videos/2026-12-12/todo-lo-que-puede-pasar-con-la-vuelta-de-puigdemont-a-cataluna.html"
         }
       ]
     },
@@ -242,20 +256,6 @@
         {
           "name": "Portada // elmundo",
           "url": "https://www.elmundo.es/espana/2026/12/11/6b1c484afc6c839c2b8b4595.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Sports",
-      "date": "2026-12-12",
-      "title": "Amer, el pueblo donde sí esperan a Puigdemont, frente a la indiferencia general: \"Queremos darle el abrazo que ha aguardado nueve años\"",
-      "facts": "El ex presidente de la Generalitat regresa este sábado a su villa natal, de la que es hijo predilecto, por primera vez desde su huida a Bélgica en 2017&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/cataluna/2026/12/11/6b1bfbdffdddffca3d8b458c.html"
         }
       ]
     },
