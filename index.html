@@ -3,280 +3,384 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Faits Vérifiables — Belgique, Espagne, France, UE, USA</title>
+  <title>Dépêches Factuelles — Tableau par Pays et Rubrique</title>
   <style>
     :root {
-      --bg: #f6f7f9;
-      --card: #ffffff;
-      --text: #14171a;
-      --muted: #536471;
-      --line: #e1e8ed;
-      --accent: #0f4c81;
+      --bg-paper: #faf8f5;
+      --bg-card: #ffffff;
+      --bg-header: #f1ede4;
+      --ink-main: #1c1b1a;
+      --ink-muted: #5c574f;
+      --border-line: #d6cfc2;
+      --accent-press: #8b1e24;
+      --ad-bg: #f4f1ea;
     }
-    * { box-sizing: border-box; }
-    body {
+
+    * {
+      box-sizing: border-box;
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.5;
+      padding: 0;
     }
-    header {
-      background: var(--card);
-      border-bottom: 1px solid var(--line);
+
+    body {
+      background-color: var(--bg-paper);
+      color: var(--ink-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.45;
       padding: 16px;
     }
-    .wrap {
-      max-width: 920px;
+
+    .container {
+      max-width: 1280px;
       margin: 0 auto;
-      padding: 0 4px;
     }
+
+    /* En-tête style journal */
+    header {
+      border-top: 3px solid var(--ink-main);
+      border-bottom: 1px solid var(--ink-main);
+      padding: 16px 0 12px;
+      margin-bottom: 16px;
+    }
+
     .top-bar {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
-      align-items: center;
-      gap: 12px;
+      align-items: baseline;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      border-bottom: 1px solid var(--border-line);
+      padding-bottom: 8px;
+      margin-bottom: 12px;
     }
+
     h1 {
-      margin: 0;
-      font-size: 1.35rem;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.6rem, 3vw, 2.3rem);
+      font-weight: 700;
       letter-spacing: -0.02em;
+      color: var(--ink-main);
     }
+
     .subtitle {
-      margin: 4px 0 0;
-      font-size: 0.9rem;
-      color: var(--muted);
+      font-family: Georgia, "Times New Roman", serif;
+      font-style: italic;
+      color: var(--ink-muted);
+      font-size: 0.98rem;
+      margin-top: 4px;
     }
-    .meta-bar {
-      margin-top: 12px;
-      padding-top: 10px;
-      border-top: 1px solid var(--line);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 8px;
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
+
+    /* Zones de monétisation (prêtes pour AdSense / régie / sponsor) */
+    .ad-slot {
+      background-color: var(--ad-bg);
+      border: 1px dashed var(--border-line);
+      color: var(--ink-muted);
+      text-align: center;
+      padding: 12px;
       margin: 16px 0;
+      min-height: 90px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.78rem;
     }
-    select, button.filter-btn {
-      background: var(--card);
-      color: var(--text);
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      padding: 8px 12px;
+
+    .ad-label {
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 0.68rem;
+      color: #847d72;
+      margin-bottom: 4px;
+    }
+
+    /* Barre de filtres rapides */
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      margin: 14px 0;
+      padding: 10px 12px;
+      background: var(--bg-header);
+      border: 1px solid var(--border-line);
+    }
+
+    .controls input {
+      padding: 7px 10px;
+      border: 1px solid var(--border-line);
+      background: var(--bg-card);
+      color: var(--ink-main);
       font-size: 0.9rem;
-      cursor: pointer;
+      min-width: 220px;
     }
-    button.filter-btn.active {
-      background: var(--accent);
-      color: #fff;
-      border-color: var(--accent);
+
+    .stats {
+      font-size: 0.85rem;
+      color: var(--ink-muted);
     }
-    .grid {
-      display: grid;
-      gap: 14px;
-      margin-bottom: 32px;
+
+    /* Tableau double entrée */
+    .table-wrapper {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid var(--border-line);
+      background: var(--bg-card);
     }
-    article.item {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      padding: 16px;
+
+    table {
+      width: 100%;
+      min-width: 920px;
+      border-collapse: collapse;
+      table-layout: fixed;
     }
-    .tags {
+
+    th, td {
+      border: 1px solid var(--border-line);
+      vertical-align: top;
+      padding: 12px;
+      text-align: left;
+    }
+
+    thead th {
+      background-color: var(--bg-header);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--ink-main);
+      border-bottom: 2px solid var(--ink-main);
+    }
+
+    thead th:first-child {
+      width: 165px;
+    }
+
+    tbody th {
+      background-color: #f7f4ed;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--accent-press);
+      position: sticky;
+      left: 0;
+      z-index: 1;
+    }
+
+    .news-item {
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid #ece7dd;
+    }
+
+    .news-item:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .news-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--ink-main);
+      margin-bottom: 4px;
+    }
+
+    .news-facts {
+      font-size: 0.82rem;
+      color: #36332f;
+      margin-bottom: 6px;
+    }
+
+    .news-sources {
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
-      font-size: 0.78rem;
-      color: var(--muted);
-      margin-bottom: 8px;
+      font-size: 0.75rem;
     }
-    .tag {
-      background: var(--bg);
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      padding: 2px 9px;
-    }
-    .item h2 {
-      margin: 0 0 8px;
-      font-size: 1.08rem;
-    }
-    .facts {
-      margin: 0 0 10px;
-      color: var(--text);
-      font-size: 0.95rem;
-    }
-    .impact {
-      font-size: 0.86rem;
-      color: var(--muted);
-      margin-bottom: 10px;
-    }
-    .sources {
-      font-size: 0.84rem;
-      color: var(--muted);
-      border-top: 1px solid var(--line);
-      padding-top: 8px;
-    }
-    .sources a {
-      color: var(--accent);
+
+    .news-sources a {
+      color: var(--accent-press);
       text-decoration: none;
-      margin-right: 10px;
+      border-bottom: 1px solid transparent;
     }
-    .sources a:hover { text-decoration: underline; }
-    .empty {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 10px;
+
+    .news-sources a:hover {
+      border-bottom-color: var(--accent-press);
+    }
+
+    .empty-cell {
+      font-size: 0.8rem;
+      color: #9a9387;
+      font-style: italic;
+    }
+
+    .status-box {
       padding: 20px;
       text-align: center;
-      color: var(--muted);
+      font-size: 0.95rem;
+      color: var(--ink-muted);
     }
+
     footer {
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.82rem;
-      padding: 20px 16px 36px;
-    }
-    /* Emplacement réservé pour régie pub une fois validée */
-    .ad-slot {
-      margin: 16px 0;
-      min-height: 1px;
+      margin-top: 24px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-line);
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="wrap">
+  <div class="container">
+    <header>
       <div class="top-bar">
-        <div>
-          <h1>Faits Vérifiables</h1>
-          <p class="subtitle">Faits établis (≥ 3 médias par zone, impact ≥ 1 000 personnes) — Sans avis ni interprétation</p>
-        </div>
-        <div id="google_translate_element"></div>
+        <span>SYNTHÈSE FACTUELLE PAR ZONE &amp; RUBRIQUE</span>
+        <span id="updated-at">Mise à jour : chargement…</span>
       </div>
-      <div class="meta-bar">
-        <span id="last-update">Dernière mise à jour : en attente de la première publication</span>
-        <span>Fréquence : 00:00 puis toutes les 4h</span>
-      </div>
-    </div>
-  </header>
+      <h1>Le Tableau des Dépêches</h1>
+      <p class="subtitle">Suivi direct des flux de presse par zone géographique et par thématique</p>
+    </header>
 
-  <main class="wrap">
-    <div class="filters" aria-label="Filtres par zone">
-      <button class="filter-btn active" data-zone="Toutes">Toutes zones</button>
-      <button class="filter-btn" data-zone="Belgique">Belgique</button>
-      <button class="filter-btn" data-zone="Espagne">Espagne</button>
-      <button class="filter-btn" data-zone="France">France</button>
-      <button class="filter-btn" data-zone="Union européenne">Union européenne</button>
-      <button class="filter-btn" data-zone="États-Unis">États-Unis</button>
+    <!-- EMPLACEMENT PUB 1 : Bannière haute (coller ici votre code Google AdSense ou régie) -->
+    <aside class="ad-slot" aria-label="Espace publicitaire haut">
+      <span class="ad-label">Espace partenaire / Régie publicitaire (728×90)</span>
+      <span>Emplacement prêt pour votre script publicitaire ou encart sponsorisé</span>
+    </aside>
+
+    <div class="controls">
+      <input type="search" id="search-input" placeholder="Filtrer par mot-clé (ex. budget, élections, football…)" />
+      <div class="stats" id="stats-bar">Chargement des dépêches…</div>
     </div>
 
-    <div class="filters" aria-label="Filtre par rubrique">
-      <select id="category-filter" aria-label="Rubrique">
-        <option value="Toutes">Toutes les rubriques</option>
-        <option value="Faits divers">Faits divers</option>
-        <option value="Économie">Économie</option>
-        <option value="Politique">Politique</option>
-        <option value="Sports">Sports</option>
-      </select>
-    </div>
+    <main class="table-wrapper">
+      <div id="status-box" class="status-box">Chargement des actualités en cours…</div>
+      <table id="matrix-table" style="display: none;">
+        <thead>
+          <tr id="table-head-row">
+            <th>Zone / Rubrique</th>
+          </tr>
+        </thead>
+        <tbody id="table-body"></tbody>
+      </table>
+    </main>
 
-    <div class="ad-slot" id="ad-top"></div>
+    <!-- EMPLACEMENT PUB 2 : Bannière basse (coller ici votre second bloc publicitaire ou affiliation) -->
+    <aside class="ad-slot" aria-label="Espace publicitaire bas">
+      <span class="ad-label">Espace partenaire / Affiliation (728×90)</span>
+      <span>Emplacement prêt pour un second bloc publicitaire ou une offre sponsorisée</span>
+    </aside>
 
-    <section class="grid" id="news-list">
-      <div class="empty">
-        Chargement des faits en cours... Si le flux est encore vide, la prochaine mise à jour automatique publiera les dépêches validées.
-      </div>
-    </section>
-
-    <div class="ad-slot" id="ad-bottom"></div>
-  </main>
-
-  <footer>
-    Informations synthétisées automatiquement à partir de sources concordantes. Aucun commentaire éditorial.
-  </footer>
+    <footer>
+      <span>Sources vérifiées via flux officiels des rédactions citées.</span>
+      <span>Contact &amp; partenariats éditoriaux</span>
+    </footer>
+  </div>
 
   <script>
-    let selectedZone = "Toutes";
-    let selectedCategory = "Toutes";
-    let items = [];
+    const ZONES = ["Belgique", "Espagne", "France", "Union européenne", "États-Unis"];
+    const CATEGORIES = ["Politique", "Économie", "Faits divers", "Sports"];
+    const MAX_PER_CELL = 3;
 
-    function render() {
-      const container = document.getElementById("news-list");
-      const filtered = items.filter((it) => {
-        const okZone = selectedZone === "Toutes" || it.zone === selectedZone;
-        const okCat = selectedCategory === "Toutes" || it.category === selectedCategory;
-        return okZone && okCat;
-      });
+    let allItems = [];
 
-      if (!filtered.length) {
-        container.innerHTML = '<div class="empty">Aucun fait validé ne correspond à ce filtre pour le moment.</div>';
-        return;
-      }
-
-      container.innerHTML = filtered.map((it) => {
-        const sourcesHtml = (it.sources || [])
-          .map((s) => `<a href="${s.url}" target="_blank" rel="noopener noreferrer">${s.name}</a>`)
-          .join("");
-        return `
-          <article class="item">
-            <div class="tags">
-              <span class="tag">${it.zone || ""}</span>
-              <span class="tag">${it.category || ""}</span>
-              ${it.date ? `<span class="tag">${it.date}</span>` : ""}
-            </div>
-            <h2>${it.title || ""}</h2>
-            <p class="facts">${it.facts || ""}</p>
-            ${it.impact ? `<div class="impact"><strong>Portée / impact :</strong> ${it.impact}</div>` : ""}
-            <div class="sources"><strong>Sources concordantes :</strong> ${sourcesHtml || "Non précisées"}</div>
-          </article>
-        `;
-      }).join("");
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
     }
 
-    document.querySelectorAll(".filter-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        selectedZone = btn.dataset.zone;
-        render();
+    function renderMatrix(filterText = "") {
+      const query = filterText.trim().toLowerCase();
+      const filtered = query
+        ? allItems.filter(it =>
+            (it.title || "").toLowerCase().includes(query) ||
+            (it.facts || "").toLowerCase().includes(query) ||
+            (it.zone || "").toLowerCase().includes(query) ||
+            (it.category || "").toLowerCase().includes(query)
+          )
+        : allItems;
+
+      document.getElementById("stats-bar").textContent =
+        `${filtered.length} dépêche${filtered.length > 1 ? "s" : ""} affichée${filtered.length > 1 ? "s" : ""}`;
+
+      const headRow = document.getElementById("table-head-row");
+      headRow.innerHTML = "<th>Pays / Zone</th>" +
+        CATEGORIES.map(cat => `<th>${escapeHtml(cat)}</th>`).join("");
+
+      const tbody = document.getElementById("table-body");
+      tbody.innerHTML = "";
+
+      ZONES.forEach(zone => {
+        const tr = document.createElement("tr");
+        const th = document.createElement("th");
+        th.textContent = zone;
+        tr.appendChild(th);
+
+        CATEGORIES.forEach(cat => {
+          const td = document.createElement("td");
+          const cellItems = filtered
+            .filter(it => it.zone === zone && it.category === cat)
+            .slice(0, MAX_PER_CELL);
+
+          if (cellItems.length === 0) {
+            td.innerHTML = `<span class="empty-cell">Aucune dépêche sur ce créneau</span>`;
+          } else {
+            td.innerHTML = cellItems.map(it => {
+              const sourcesHtml = (it.sources || [])
+                .map(s => `<a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">↗ ${escapeHtml(s.name)}</a>`)
+                .join(" ");
+              return `
+                <article class="news-item">
+                  <div class="news-title">${escapeHtml(it.title)}</div>
+                  <div class="news-facts">${escapeHtml(it.facts)}</div>
+                  <div class="news-sources">${sourcesHtml}</div>
+                </article>
+              `;
+            }).join("");
+          }
+          tr.appendChild(td);
+        });
+
+        tbody.appendChild(tr);
       });
-    });
+    }
 
-    document.getElementById("category-filter").addEventListener("change", (e) => {
-      selectedCategory = e.target.value;
-      render();
-    });
-
-    fetch("./news.json?t=" + Date.now())
-      .then((r) => (r.ok ? r.json() : Promise.reject()))
-      .then((data) => {
-        items = Array.isArray(data.items) ? data.items : [];
-        if (data.updated_at) {
-          document.getElementById("last-update").textContent = "Dernière mise à jour : " + data.updated_at;
+    async function loadNews() {
+      const statusBox = document.getElementById("status-box");
+      const table = document.getElementById("matrix-table");
+      try {
+        const response = await fetch("./news.json?t=" + Date.now());
+        if (!response.ok) {
+          throw new Error("HTTP " + response.status);
         }
-        render();
-      })
-      .catch(() => {
-        render();
-      });
-  </script>
+        const data = await response.json();
+        allItems = Array.isArray(data.items) ? data.items : [];
+        document.getElementById("updated-at").textContent =
+          "Dernière mise à jour : " + (data.updated_at || "inconnue");
 
-  <script>
-    function googleTranslateElementInit() {
-      new google.translate.TranslateElement(
-        { pageLanguage: "fr", layout: google.translate.TranslateElement.InlineLayout.SIMPLE },
-        "google_translate_element"
-      );
+        statusBox.style.display = "none";
+        table.style.display = "table";
+        renderMatrix();
+      } catch (err) {
+        statusBox.textContent = "Impossible de charger news.json pour le moment (" + err.message + ").";
+      }
     }
+
+    document.getElementById("search-input").addEventListener("input", (e) => {
+      renderMatrix(e.target.value);
+    });
+
+    loadNews();
   </script>
-  <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>
