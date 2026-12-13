@@ -1,31 +1,17 @@
 {
-  "updated_at": "2026-12-13 05:52 UTC",
+  "updated_at": "2026-12-13 09:30 UTC",
   "items": [
     {
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "Météo - Un dimanche mitigé entre pluie et éclaircies",
-      "facts": "Il pleuvra d'abord dimanche matin, mais dans l'ouest, le temps sera déjà généralement sec avec des éclaircies. Ensuite, il fera sec dans le centre et graduellement il fera aussi plus sec sur l'est. En Ardenne, il y aura d'abord un risque de brouillard. En…",
+      "title": "Plusieurs blessés après un accident d'autocar dans le nord de l'Allemagne",
+      "facts": "Plusieurs personnes ont été blessées dimanche matin dans un accident d'autocar survenu sur une autoroute du Land de Mecklembourg-Poméranie-Occidentale, dans le nord de l'Allemagne, a indiqué la police. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/meteo-un-dimanche-mitige-entre-pluie-et-eclaircies-GYTWAIFTRNDZVNMQT7HIEVASNI/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Inde: un insaisissable tigre capturé après huit jours de cavale",
-      "facts": "Un tigre évadé d'un zoo du sud de l'Inde qui narguait les centaines de chasseurs, chiens, drones et même éléphants lancés à sa recherche a été capturé dimanche matin après huit jours de cavale, ont annoncé les autorités. ...",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/inde-un-insaisissable-tigre-capture-apres-huit-jours-de-cavale-TSE3WZC3JZGWBI7GMHTKUKJII4/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/plusieurs-blesses-apres-un-accident-dautocar-dans-le-nord-de-lallemagne-KD4ZTEC7E5CZ5O6H7AI4MKT65Q/"
         }
       ]
     },
@@ -114,6 +100,20 @@
       ]
     },
     {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-13",
+      "title": "Les dirigeants du G20 arrivent à Miami, Poutine attendu en visioconférence",
+      "facts": "Les dirigeants du G20 arrivent à Miami, Poutine attendu en visioconférence",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/les-dirigeants-du-g20-arrivent-a-miami-pour-un-sommet-dans-le-golf-prive-de-trump-VAURV27EE5A7LATZVBKLDSF4JE/"
+        }
+      ]
+    },
+    {
       "zone": "Espagne",
       "category": "Économie",
       "date": "2026-12-13",
@@ -159,13 +159,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "Trump sobre una posible acción militar contra Cuba: “Todavía no he pensado en eso”, pero “algo sucederá en un futuro no muy lejano”",
-      "facts": "El presidente de Estados Unidos descarta por ahora una intervención militar inminente en la isla, pero advierte de un desenlace próximo ante el colapso económico",
+      "title": "Lisnard, el Milei francés que amenaza a Le Pen",
+      "facts": "El alcalde ultraliberal de Cannes, que propone desmantelar el Estado del bienestar, está disparado en las encuestas y parece ahora mismo el único capaz de disputarle una segunda vuelta a la líder de la extrema derecha",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html"
+          "url": "https://elpais.com/internacional/2026-12-13/lisnard-el-milei-frances-que-amenaza-a-le-pen.html"
         }
       ]
     },
@@ -173,13 +173,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "Díaz-Canel ante el plan de intervención de Estados Unidos en Cuba: “Ninguna fuerza del mundo podrá ser capaz de vencernos”",
-      "facts": "El mandatario cubano advierte a Washington de que Cuba no se rendirá ante una intervención militar, pero insiste en la vía del diálogo",
+      "title": "El plan de la extrema derecha alemana para laminar la sociedad civil en su primer Gobierno en 80 años",
+      "facts": "El nuevo Ejecutivo de AfD en el ‘land’ de Sajonia-Anhalt esboza un plan para laminar la sociedad civil, la igualdad de género, la educación cívica y la política migratoria",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/us/2026-12-13/diaz-canel-ante-el-plan-de-intervencion-de-estados-unidos-en-cuba-ninguna-fuerza-del-mundo-podra-ser-capaz-de-vencernos.html"
+          "url": "https://elpais.com/internacional/2026-12-13/el-subversivo-plan-de-la-extrema-derecha-alemana-para-su-primer-gobierno-en-80-anos.html"
         }
       ]
     },
@@ -243,13 +243,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "El 'eje de la malicia' y las últimas brasas de 2026",
-      "facts": "&nbsp; Leer",
+      "title": "Los ministros candidatos de Sánchez se recolocan en el Senado para no perder visibilidad",
+      "facts": "Torres ha recibido ya el aval del PSOE canario, la opción de Morant se estudia en Valencia y López podría hacer lo propio tras las elecciones en Madrid&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/13/6b1d657afc6c8301698b45ba.html"
+          "url": "https://www.elmundo.es/espana/2026/12/13/6b1d25c9e85ece00208b45a7.html"
         }
       ]
     },
@@ -282,6 +282,10 @@
         {
           "name": "Portada // elmundo",
           "url": "https://www.elmundo.es/espana/2026/12/12/6b1d9fcde9cf4ab5508b458b.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20261212/11706950/abascal-invoca-eje-roma-madrid-paris-refundar-europa.html"
         }
       ]
     },
@@ -303,24 +307,6 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "Se agrava el estado de salud del ex presidente de la Generalitat y ex alcalde de Barcelona Pasqual Maragall, enfermo de Alzhéimer",
-      "facts": "\"Está en casa, tranquilo y acompañado de su familia. En estos momentos delicados, pedimos respeto por la intimidad del presidente y de su familia\"&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/cataluna/2026/12/12/6b1d48b8fdddff224f8b45a7.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261212/11706835/maragall-grave.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-13",
       "title": "Un invitado incómodo en el corazón del federalismo alemán",
       "facts": "La elección de Ulrich Siegmund en Sajonia-Anhalt traslada el bloqueo a la ultraderecha desde los partidos hasta las relaciones entre gobiernos y divide a conservadores y socialdemócratas sobre cómo contenerla&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -335,8 +321,106 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "El bautismo del ‘Cat Force One’",
-      "facts": "Los únicos políticos que acompañaron a Puigdemont en el vuelo de retorno fueron los flamencos que le han ayudado estos años",
+      "title": "Los siete frentes abiertos que hereda Gadi Eisenkot",
+      "facts": "El líder centrista no seguirá la política del anterior Gobierno que no supo -o no quiso- cerrar los frentes abiertos tras el ataque del 7 de octubre del 2023&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/13/6b1d953de85ece263e8b457b.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Économie",
+      "date": "2026-12-13",
+      "title": "La ultraderecha que ya está moldeando Europa",
+      "facts": "La mayor presencia institucional de estas fuerzas políticas dificultaría el gobierno de la UE",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20261213/11706896/ultraderecha-esta-moldeaando-europa.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-13",
+      "title": "Marine Le Pen entierra el eje francoalemán",
+      "facts": "La candidata ultra al Elíseo no cree en el tándem con Berlín y acusa a la UE de favorecer los intereses alemanes",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20261213/11706934/marine-le-pen-entierra-eje-francoaleman.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-13",
+      "title": "Miedo a perder el control",
+      "facts": "Miedo a perder el control",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261213/11707021/miedo-perder-control.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-13",
+      "title": "Cómo ser a la vez idiota y útil",
+      "facts": "El cinismo de Rusia podría resultar cómico si sus consecuencias potenciales no fueran tan serias",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/opinion/20261213/11706887/como-vez-idiota-util.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-13",
+      "title": "Promesas del este: los latinoamericanos engañados por Moscú que luchan en Ucrania",
+      "facts": "Hasta 8.000 soldados, muchos peruanos, aceptan un empleo 'civil' atraídos por un sueldo ruso diez veces mayor que en su país",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20261213/11706864/promesas-latinoamericanos-enganados-moscu-luchan-ucrania.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-13",
+      "title": "Pasqual Maragall, en estado grave",
+      "facts": "El expresident de la Generalitat y exalcalde de Barcelona está en casa acompañado de su familia, que pide “respeto a su intimidad en este delicado momento”",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261212/11706835/maragall-grave.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-13",
+      "title": "El bautismo del ‘Cat Force One’ de Puigdemont",
+      "facts": "Los únicos políticos que acompañaron al líder de Junts en el vuelo de retorno fueron los flamencos que le han ayudado estos años",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -346,76 +430,32 @@
       ]
     },
     {
-      "zone": "Espagne",
-      "category": "Faits divers",
+      "zone": "France",
+      "category": "Politique",
       "date": "2026-12-13",
-      "title": "Puigdemont reivindica el 1-O y recupera la retórica del ‘procés’ en su retorno",
-      "facts": "El también líder de Junts apela a la unidad para relanzar el independentismo y remarca su voluntad de continuar en primera fila&nbsp;",
+      "title": "Les militants des Ecologistes choisissent de soutenir Jean-Luc Mélenchon, avec 67 % des voix. Suivez notre direct",
+      "facts": "Les adhérents écologistes ont approuvé ce dimanche l’accord de coalition signé avec LFI, à l’issue d’un vote qui atteint une participation de 75 %.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261212/11707017/puigdemont-reivindica-1-recupera-retorica-proces-retorno.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "La inesperada parada de Puigdemont en Sant Just Desvern de camino al Parlament",
-      "facts": "El expresident ha querido rendir homenaje a Daniel Cardona, líder independentista en las décadas de 1920 y 1930",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261212/11707022/inesperada-parada-puigdemont-sant-just-desvern-aeropuerto-parlament.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "El regreso de Carles Puigdemont a Catalunya, en imágenes",
-      "facts": "El expresident de la Generalitat vuelve tras nueve años de exilio después de que el Tribunal Supremo le haya aplicado la ley de amnistía",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261212/11706744/regreso-carles-puigdemont-catalunya-imagenes.html"
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-les-militants-des-ecologistes-choisissent-de-soutenir-jean-luc-melenchon-avec-67-des-voix_6821351_823448.html"
         },
         {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261212/11706857/pp-vox-cargan-regreso-puigdemont-ley-amnistia.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Simbología frente a realidad",
-      "facts": "Nadie le pide a Puigdemont que cambie sus convicciones, pero ahora podrá bajar a conocer la realidad del país",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-les-ecologistes-donnent-leur-feu-vert-a-jean-luc-melenchon-20261213"
+        },
         {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/opinion/20261213/11707029/simbologia-frente-realidad.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Entre los tilos y la retama primaveral",
-      "facts": "Entre los tilos y la retama primaveral",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/les-ecologistes-ont-ils-raison-de-se-rallier-a-melenchon-pour-la-presidentielle-20261213"
+        },
         {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261212/11706936/tilos-retama-primaveral.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/melenchon-en-martinique-le-pen-a-mayotte-lisnard-en-meeting-suivez-l-actualite-politique-de-ce-dimanche-20261213"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-david-lisnard-en-embuscade-derriere-jean-luc-melenchon-pour-se-qualifier-au-second-tour-selon-un-sondage-20261212"
         }
       ]
     },
@@ -423,21 +463,17 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-13",
-      "title": "Cuba : Donald Trump écarte une intervention militaire imminente",
-      "facts": "Le président américain prévient toutefois que « quelque chose va se passer » sur l’île, « dans un futur pas trop lointain », alors que la presse américaine évoque des offres d’exil pour les dirigeants cubain et des réflexions américaines sur un possible coup…",
+      "title": "La justice interdit la fermeture d’un parc de Washington dont Donald Trump souhaite faire un golf haut de gamme",
+      "facts": "L’administration fédérale avait demandé en novembre la fermeture de l’East Potomac Park, que le président souhaite réaménager pour en faire un site à même d’accueillir des compétitions de haut niveau.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/la-justice-interdit-la-fermeture-d-un-parc-de-washington-dont-donald-trump-souhaite-faire-un-golf-haut-de-gamme_6821366_3210.html"
+        },
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/international/article/2026/12/13/cuba-donald-trump-ecarte-une-intervention-militaire-imminente_6821352_3210.html"
-        },
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-vladimir-poutine-participera-au-sommet-du-g20-par-visioconference-selon-donald-trump_6821338_3210.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/les-dirigeants-du-g20-arrivent-a-miami-poutine-attendu-en-visioconference-20261213"
         }
       ]
     },
@@ -445,29 +481,53 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-13",
-      "title": "EN DIRECT, présidentielle 2027 : s’allier à Jean-Luc Mélenchon ou maintenir une candidature autonome ? Le résultat de la consultation des…",
-      "facts": "Depuis jeudi, Les adhérents écologistes votent sur la stratégie de leur parti pour la présidentielle et pourraient entériner le retrait de Marine Tondelier au profit du candidat « insoumis ». Le résultat de cette consultation doit être dévoilé dans la matinée…",
+      "title": "Disparition de Marion Wagon : le père demande à Emmanuel Macron l’intégration de l’ADN de sa fille au fichier national automatisé des…",
+      "facts": "Michel Wagon se dit contraint de lancer un appel au président de la République en raison de l’absence de décret d’application de la loi qui prévoit l’enregistrement au fichier national des empreintes génétiques des victimes de crimes non élucidés.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-s-allier-a-jean-luc-melenchon-ou-maintenir-une-candidature-autonome-le-resultat-de-la-consultation-des-ecologistes-devoile_6821351_823448.html"
+          "url": "https://www.lemonde.fr/societe/article/2026/12/13/disparition-de-marion-wagon-le-pere-demande-a-emmanuel-macron-l-integration-de-l-adn-de-sa-fille-au-fichier-national-automatise-des-empreintes-genetiques_6821360_3224.html"
         },
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-les-ecologistes-dans-l-attente-des-resultats-de-la-consultation-sur-le-ralliement-a-jean-luc-melenchon_6821269_823448.html"
+          "url": "https://www.lemonde.fr/politique/article/2026/12/13/emmanuel-macron-premier-president-a-marie-galante-depuis-valery-giscard-d-estaing_6821359_823448.html"
         },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/le-sacre-de-shana-mendes-la-bourde-de-jean-pierre-foucault-les-tops-et-flops-des-discours-ce-qu-il-faut-retenir-de-la-ceremonie-miss-france-2027-20261213"
+          "url": "https://www.lefigaro.fr/elections/presidentielles/de-la-ou-je-serai-aux-antilles-emmanuel-macron-a-la-recherche-d-un-adieu-20261213"
         },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/en-direct-vivez-ce-soir-l-election-de-miss-france-2027-20261212"
-        },
+          "url": "https://www.lefigaro.fr/politique/macron-a-marie-galante-premier-president-sur-l-ile-depuis-giscard-d-estaing-20261213"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-13",
+      "title": "A l’offensive sur terre, l’Ukraine peine dans les airs face aux drones à réaction de Moscou et au cycle très court des innovations russes",
+      "facts": "Pluie de missiles balistiques et de drones à réaction, intégration de l’IA : dans la course d’ajustement entre le glaive et le bouclier, les Russes font preuve dans les airs d’une agilité bien supérieure à ce qui est observé dans la guerre terrestre.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/des-accusations-non-etayees-premiere-polemique-a-miss-france-2027-le-comite-de-miss-reunion-reagit-20261212"
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/en-ukraine-la-defense-antiaerienne-peine-a-s-adapter-au-cycle-tres-court-des-innovations-russes_6821347_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-13",
+      "title": "La Serbie entame un deuil national de trois jours après l’explosion meurtrière d’une usine ; la piste d’un sabotage n’est pas exclue",
+      "facts": "Onze morts ont été confirmées par les autorités, dont celles d’un pompier et d’une gendarme. La déflagration a fait près de 1 800 blessés, dont environ 180 ont été hospitalisés, selon le ministre de l’intérieur par intérim, Ivica Dacic.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/la-serbie-entame-un-deuil-national-de-trois-jours-apres-l-explosion-meurtiere-d-une-usine-la-piste-d-un-sabotage-n-est-pas-exclue_6821355_3210.html"
         }
       ]
     },
@@ -489,67 +549,17 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-13",
-      "title": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, est couronnée à 19 ans",
-      "facts": "L’étudiante en langues, qui a été désignée, samedi à l’Arena Futuroscope de Poitiers, par un vote combinant jury et téléspectateurs de TF1, succède à la Tahitienne Hinaupoko Devèze. Pour la première fois, une candidate mariée et mère de famille de 38 ans a…",
+      "title": "« Partout où elle passe, elle gagne » : Alexandra Borchio-Fontimp, la sénatrice qui œuvre en coulisses à l’ascension de David Lisnard",
+      "facts": "PORTRAIT - Ancienne directrice de campagne d’Éric Ciotti, cette sénatrice LR des Alpes-Maritimes s’impose aujourd’hui comme l’un des rouages du dispositif présidentiel de David Lisnard. Loin des caméras, elle s’emploie à rallier les parlementaires à la cause…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/13/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-est-couronnee-a-19-ans_6821335_3246.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/nice/partout-ou-elle-passe-elle-gagne-alexandra-borchio-fontimp-la-senatrice-qui-oeuvre-en-coulisses-a-l-ascension-de-david-lisnard-20261213"
         },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/shana-mendes-miss-france-2027-je-suis-montee-sur-scene-avec-l-idee-de-decrocher-cette-couronne-20261213"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee-20261213"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/miss-france-2027-shana-mendes-une-grande-timide-a-la-tete-bien-faite-20261213"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Jean-Christophe Mitterrand, ex-conseiller aux affaires africaines et fils aîné de François Mitterrand, est mort à 79 ans",
-      "facts": "D’abord journaliste, puis figure marquante de la « Françafrique » durant les mandats de son père, avant d’être consultant, Jean-Christophe Mitterrand avait fini par être rattrapé par plusieurs affaires judiciaires dans les années 2000.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/13/jean-christophe-mitterrand-ex-conseiller-aux-affaires-africaines-et-fils-aine-de-francois-mitterrand-meurt-a-79-ans_6821236_3382.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Le Canada et l’Inde signent un accord de libre-échange « historique »",
-      "facts": "Cet accord commercial doit plus que doubler les échanges entre les deux pays et raviver leurs relations diplomatiques, qui s’étaient abîmées en 2023 à la suite d’un incident en lien avec la communauté sikh, très implantée au Canada.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-13",
-      "title": "JD Vance affirme que «l'ère de la globalisation est terminée» avant le G20",
-      "facts": "Son discours appelant au «patriotisme économique» envoie aussi un message sans équivoque aux dirigeants mondiaux participant au G20 qui ont tous été affectés par la politique protectionniste de Donald Trump en matière de droits de douane.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/jd-vance-affirme-que-l-ere-de-la-globalisation-est-terminee-avant-le-g20-20261213"
+          "url": "https://www.lefigaro.fr/actualite-france/suppression-de-la-carte-scolaire-et-instauration-du-cheque-education-les-propositions-educatives-de-david-lisnard-bousculent-les-equilibres-20261213"
         }
       ]
     },
@@ -557,10 +567,14 @@
       "zone": "Union européenne",
       "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "Tokayev praises Trump's Ukraine peace effort ahead of G20",
-      "facts": "Kazakhstan will participate in the G20 Leaders’ Summit for the first time in Miami. Representing it, at the invitation by the US President Donald Trump, will be the head of state, President Kassym-Jomart Tokayev.",
+      "title": "Trump confident Putin will 'stop' escalating Ukraine war",
+      "facts": "Trump also announced that Putin would be joining the upcoming G20 leaders’ summit in Miami via Zoom.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war"
+        },
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/12/tokayev-praises-trumps-ukraine-peace-effort-ahead-of-g20"
@@ -569,19 +583,33 @@
     },
     {
       "zone": "Union européenne",
-      "category": "Économie",
+      "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "Latest news bulletin | December 12th, 2026 – Evening",
-      "facts": "Catch up with the most important stories from around Europe and beyond this December 12th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "title": "Rallies for and against Israel's new government sweep Tel Aviv",
+      "facts": "Police deployed water cannons and stun grenades in a bid to disperse protesters. Four officers were injured and 16 people were arrested as the rallies unfolded, police said.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-evening"
+          "url": "https://www.euronews.com/2026/12/13/rallies-for-and-against-israels-new-government-sweep-tel-aviv"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-13",
+      "title": "Latest news bulletin | December 13th, 2026 – Morning",
+      "facts": "Catch up with the most important stories from around Europe and beyond this December 13th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-morning"
         },
         {
           "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-midday"
+          "url": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-evening"
         }
       ]
     },
@@ -610,10 +638,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/video/2026/12/12/spain-standing-ovation-for-puigdemont-on-his-return-to-catalan-parliament"
-        },
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/12/puigdemont-returns-to-barcelona-a-free-man-as-catalan-independence-movement-loses-momentum"
         }
       ]
     },
@@ -635,24 +659,6 @@
       "zone": "Union européenne",
       "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
-      "facts": "A series of explosions at an explosives factory near Belgrade damaged much of the surrounding town and forced residents to evacuate, with officials reporting many injured and fearing deaths.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory"
-        },
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-13",
       "title": "Security Sunday: AfD an der Macht – ein Risiko für Deutschlands Sicherheit? Mit Peter Neumann",
       "facts": "Das Szenario einer Machtübernahme durch Ulrich Siegmund löst bei internationalen Geheimdiensten höchste Alarmbereitschaft aus. Wenn eine als gesichert rechtsextrem eingestufte Partei Zugang zum Sicherheitsapparat erhält, steht die Kooperation mit…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -667,27 +673,13 @@
       "zone": "Union européenne",
       "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "Die AfD regiert und die Ära Schwesig beginnt. Mit Rasmus Buchsteiner",
-      "facts": "Ein roter Machtkampf auf offener Bühne: Manuela Schwesig greift nach dem SPD-Vorsitz, doch der Platz an ihrer Seite wird zum Ränkespiel. Während Lars Klingbeil parteiintern bereits abgeschrieben scheint, bringt sich Hubertus Heil als Favorit in Stellung. Wer…",
+      "title": "Robots will rule the battlefield, says Ukraine’s former defense minister",
+      "facts": "Mykhailo Fedorov also said he was not speaking \"at all\" with Volodymyr Zelenskyy, a few months after the Ukrainian president ousted him.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "POLITICO",
-          "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/die-afd-regiert-und-die-ara-schwesig-beginnt-mit-rasmus-buchsteiner/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Trump wants Poland in the G20. Russia is standing in the way.",
-      "facts": "Warsaw is courting skeptical emerging powers as it seeks a permanent place among the world’s leading economies.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/trump-wants-poland-in-the-g20-russia-is-standing-in-the-way/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+          "url": "https://www.politico.eu/article/robots-rule-battlefield-ukraine-former-defense-minister-mykhailo-fedorov/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     }
