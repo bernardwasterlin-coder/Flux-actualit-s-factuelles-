@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-13 01:11 UTC",
+  "updated_at": "2026-12-13 05:52 UTC",
   "items": [
     {
       "zone": "Belgique",
-      "category": "Sports",
+      "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "3x3 World Tour - Anvers passe en quarts de finale du World Tour",
-      "facts": "Anvers s'est qualifié pour les quarts de finale du World Tour de basket 3x3 samedi à Rio de Janeiro au Brésil. ...",
+      "title": "Météo - Un dimanche mitigé entre pluie et éclaircies",
+      "facts": "Il pleuvra d'abord dimanche matin, mais dans l'ouest, le temps sera déjà généralement sec avec des éclaircies. Ensuite, il fera sec dans le centre et graduellement il fera aussi plus sec sur l'est. En Ardenne, il y aura d'abord un risque de brouillard. En…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/3x3-world-tour-anvers-passe-en-quarts-de-finale-du-world-tour-54PZUPDJYNDA7KIEUMH2ARFSWU/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/meteo-un-dimanche-mitige-entre-pluie-et-eclaircies-GYTWAIFTRNDZVNMQT7HIEVASNI/"
         }
       ]
     },
@@ -19,27 +19,13 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "Le Pen joue sa carte immigration à Mayotte, Mélenchon teste sa popularité en Martinique",
-      "facts": "Le Pen joue sa carte immigration à Mayotte, Mélenchon teste sa popularité en Martinique",
+      "title": "Inde: un insaisissable tigre capturé après huit jours de cavale",
+      "facts": "Un tigre évadé d'un zoo du sud de l'Inde qui narguait les centaines de chasseurs, chiens, drones et même éléphants lancés à sa recherche a été capturé dimanche matin après huit jours de cavale, ont annoncé les autorités. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/depuis-mayotte-le-pen-joue-sa-carte-immigration-et-le-match-a-distance-avec-melenchon-SHVBBPSC3RAF5BP2JSGEBQXUVE/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Yémen : les autorités font état de quatre morts dans une attaque des Houthis à Aden",
-      "facts": "Yémen : les autorités font état de quatre morts dans une attaque des Houthis à Aden",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/yemen-les-autorites-font-etat-de-quatre-morts-dans-une-attaque-des-houthis-a-aden-MOUQNZPWBJHXZGADZQQHQMAXEI/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/inde-un-insaisissable-tigre-capture-apres-huit-jours-de-cavale-TSE3WZC3JZGWBI7GMHTKUKJII4/"
         }
       ]
     },
@@ -114,32 +100,30 @@
       ]
     },
     {
-      "zone": "Espagne",
+      "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "Carles Puigdemont regresa a Barcelona y culmina la aplicación de la amnistía tras nueve años en Bélgica",
-      "facts": "El expresidente catalán ha aterrizado en el aeropuerto de El Prat en un vuelo chárter procedente de Bruselas y se ha dirigido al Parlament",
+      "title": "Pour ou contre un ralliement à Mélenchon? les Écologistes dans l'attente",
+      "facts": "Pour ou contre un ralliement à Mélenchon? les Écologistes dans l'attente",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/pour-ou-contre-un-ralliement-a-melenchon-les-ecologistes-dans-lattente-TDWORTOGWNGATFT524TT6IWGAM/"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Économie",
+      "date": "2026-12-13",
+      "title": "El PP busca encaje legal a la “remigración” de Vox en el nuevo reglamento europeo de retorno",
+      "facts": "El futuro gobierno de Feijóo y Abascal podría ampliar las expulsiones de los extranjeros que delincan, endurecer los requisitos de residencia y crear centros de acogida en terceros países, pero la norma comunitaria no ampara las deportaciones indiscriminadas…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/catalunya/2026-12-12/carles-puigdemont-regresa-a-barcelona-y-culmina-la-aplicacion-de-la-amnistia-tras-nueve-anos-en-belgica.html"
-        },
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/catalunya/2026-12-12/carles-puigdemont-regreso-de-un-heroe-por-accidente.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/cronica/2026/12/12/6b1c3569e9cf4a3f578b4585.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261212/11706744/regreso-carles-puigdemont-catalunya-imagenes.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261212/11706857/pp-vox-cargan-regreso-puigdemont-ley-amnistia.html"
+          "url": "https://elpais.com/espana/2026-12-13/el-pp-busca-encaje-legal-a-la-remigracion-de-vox-en-el-nuevo-reglamento-europeo-de-retorno.html"
         }
       ]
     },
@@ -147,13 +131,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "Puigdemont, en otra Cataluña",
-      "facts": "El ‘expresident’ regresa tras nueve años con un discurso anclado en el pasado a un país que ha superado el ‘procés’",
+      "title": "Inmigrantes entre la confianza y el miedo: “No podrán hacer lo que quieran, las calles son del pueblo todavía”",
+      "facts": "La población extranjera muestra temor de que el nuevo gobierno cumpla sus promesas xenófobas pero cree que el día a día en el poder se lo impedirá",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/opinion/2026-12-13/puigdemont-en-otra-cataluna.html"
+          "url": "https://elpais.com/espana/2026-12-13/inmigrantes-entre-la-confianza-y-el-miedo-no-podran-hacer-lo-que-quieran-las-calles-son-del-pueblo-todavia.html"
         }
       ]
     },
@@ -161,13 +145,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "Abascal reivindica junto a Meloni una alianza ultra global: “Está Roma, Madrid y París si los franceses lo deciden en primavera”",
-      "facts": "El líder de Vox participa en la fiesta del partido de la primera ministra italiana y advierte sobre el Gobierno en España: “No nos votaron para ocupar un sitio, sino para un cambio de rumbo profundo, pero tranquilo”",
+      "title": "El narco gallego, fuera de control: “Está más activo que nunca”",
+      "facts": "La presión policial en el Estrecho devuelve el foco a Galicia, donde la detención de Sito Miñanco es solo la punta del iceberg de un ecosistema contra el que es difícil luchar",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-12/abascal-reivindica-junto-a-meloni-una-alianza-ultra-global-esta-roma-madrid-y-paris-si-los-franceses-lo-deciden-en-primavera.html"
+          "url": "https://elpais.com/espana/2026-12-13/el-narco-gallego-fuera-de-control-esta-mas-activo-que-nunca.html"
         }
       ]
     },
@@ -175,17 +159,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "Álvarez de Toledo insiste en Venezuela en exigir un cronograma electoral y en no levantar las sanciones a Delcy Rodríguez",
-      "facts": "La dirigente popular es recibida personalmente por María Corina Machado en Caracas",
+      "title": "Trump sobre una posible acción militar contra Cuba: “Todavía no he pensado en eso”, pero “algo sucederá en un futuro no muy lejano”",
+      "facts": "El presidente de Estados Unidos descarta por ahora una intervención militar inminente en la isla, pero advierte de un desenlace próximo ante el colapso económico",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-12/alvarez-de-toledo-insiste-en-venezuela-en-exigir-un-cronograma-electoral-y-en-no-levantar-las-sanciones-a-delcy-rodriguez.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/12/6b1d8758e4d4d87b018b458b.html"
+          "url": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html"
         }
       ]
     },
@@ -193,35 +173,27 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "El expresidente de la Generalitat Pasqual Maragall, en estado grave",
-      "facts": "Su familia comunica que se encuentra en su casa, “tranquilo y acompañado” y pide respeto a su intimidad",
+      "title": "Díaz-Canel ante el plan de intervención de Estados Unidos en Cuba: “Ninguna fuerza del mundo podrá ser capaz de vencernos”",
+      "facts": "El mandatario cubano advierte a Washington de que Cuba no se rendirá ante una intervención militar, pero insiste en la vía del diálogo",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/catalunya/2026-12-12/el-expresidente-de-la-generalitat-pasqual-maragall-en-estado-grave.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/cataluna/2026/12/12/6b1d48b8fdddff224f8b45a7.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261212/11706835/maragall-grave.html"
+          "url": "https://elpais.com/us/2026-12-13/diaz-canel-ante-el-plan-de-intervencion-de-estados-unidos-en-cuba-ninguna-fuerza-del-mundo-podra-ser-capaz-de-vencernos.html"
         }
       ]
     },
     {
       "zone": "Espagne",
-      "category": "Sports",
+      "category": "Économie",
       "date": "2026-12-13",
-      "title": "Los 50 mejores libros de 2026",
-      "facts": "La historia familiar de Emmanuel Carrère, a través de la que se cuentan los grandes conflictos del siglo XX hasta la guerra de Ucrania, se impone en una votación en la que han participado 90 expertos. La no ficción literaria y grandes novelas firmadas por…",
+      "title": "Trabajadores y pobres: “Estamos pendientes de cada céntimo”",
+      "facts": "España, una de las economías europeas que más crece, no encuentra la fórmula para combatir la pobreza. Las historias de Carlos Andrés, Carmen, Katherine y Ainhoa demuestran que un empleo ya no garantiza tener lo básico cubierto",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/babelia/2026-12-12/los-50-mejores-libros-de-2026.html"
+          "url": "https://elpais.com/sociedad/2026-12-13/trabajadores-y-pobres-estamos-pendientes-de-cada-centimo.html"
         }
       ]
     },
@@ -229,13 +201,27 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "¿Cuál es el mejor libro del año para los lectores de EL PAÍS?",
-      "facts": "Los suscriptores de EL PAÍS también pueden votan para decidir cuál ha sido el mejor libro que han leído este año",
+      "title": "Puig, cuestión de olfato",
+      "facts": "Nos adentramos en fábricas, estudios, desfiles y oficinas de la empresa de belleza prémium que más ha crecido en el mundo en los últimos cinco años. De Nueva York a París a Barcelona, así se piensan y diseñan los productos de esta compañía española de…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/babelia/2026-12-12/cual-es-el-mejor-libro-del-ano-para-los-lectores-de-el-pais.html"
+          "url": "https://elpais.com/eps/2026-12-13/puig-cuestion-de-olfato.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-13",
+      "title": "Léonie Cassel, hija de Monica Bellucci: sueño de una noche siciliana",
+      "facts": "La incipiente modelo debutó en el desfile de Alta Moda de Dolce & Gabbana: la sorpresa estaba servida, el mensaje del peso del legado también",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/smoda/moda/2026-12-13/leonie-cassel-hija-de-monica-bellucci-sueno-de-una-noche-siciliana.html"
         }
       ]
     },
@@ -269,6 +255,20 @@
     },
     {
       "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-13",
+      "title": "43 años tras Sito Miñanco, el 'narcoabuelo' imposible de reinsertar: \"No sabe hacer otra cosa. O trafica o se muere\"",
+      "facts": "En más de cuatro décadas de trayectoria criminal, la pasión por el narco no ha cedido ni un milímetro en el ya setentón Sito Miñanco. Hablan los investigadores y abogados que llevan jugando al gato y al ratón con él desde 1983. \"Un día me dijo: querido, meter…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/cronica/2026/12/12/6b1c3569e9cf4a3f578b4585.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
       "category": "Économie",
       "date": "2026-12-13",
       "title": "Dos mensajes en 48 horas contra el \"cordón del miedo\": Vox presiona al PP para cambiar las alianzas de España en Europa",
@@ -282,6 +282,38 @@
         {
           "name": "Portada // elmundo",
           "url": "https://www.elmundo.es/espana/2026/12/12/6b1d9fcde9cf4ab5508b458b.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-13",
+      "title": "Álvarez de Toledo vincula el levantamiento de las sanciones a Delcy Rodríguez con la liberación de los presos políticos",
+      "facts": "\"Una transición con presos políticos es un simulacro, una farsa. No puede haber una transición con rehenes\", dice la dirigente 'popular'&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/12/6b1d8758e4d4d87b018b458b.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-13",
+      "title": "Se agrava el estado de salud del ex presidente de la Generalitat y ex alcalde de Barcelona Pasqual Maragall, enfermo de Alzhéimer",
+      "facts": "\"Está en casa, tranquilo y acompañado de su familia. En estos momentos delicados, pedimos respeto por la intimidad del presidente y de su familia\"&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/cataluna/2026/12/12/6b1d48b8fdddff224f8b45a7.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261212/11706835/maragall-grave.html"
         }
       ]
     },
@@ -345,6 +377,24 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-13",
+      "title": "El regreso de Carles Puigdemont a Catalunya, en imágenes",
+      "facts": "El expresident de la Generalitat vuelve tras nueve años de exilio después de que el Tribunal Supremo le haya aplicado la ley de amnistía",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261212/11706744/regreso-carles-puigdemont-catalunya-imagenes.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261212/11706857/pp-vox-cargan-regreso-puigdemont-ley-amnistia.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-13",
       "title": "Simbología frente a realidad",
       "facts": "Nadie le pide a Puigdemont que cambie sus convicciones, pero ahora podrá bajar a conocer la realidad del país",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -371,6 +421,98 @@
     },
     {
       "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-13",
+      "title": "Cuba : Donald Trump écarte une intervention militaire imminente",
+      "facts": "Le président américain prévient toutefois que « quelque chose va se passer » sur l’île, « dans un futur pas trop lointain », alors que la presse américaine évoque des offres d’exil pour les dirigeants cubain et des réflexions américaines sur un possible coup…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/cuba-donald-trump-ecarte-une-intervention-militaire-imminente_6821352_3210.html"
+        },
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-vladimir-poutine-participera-au-sommet-du-g20-par-visioconference-selon-donald-trump_6821338_3210.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/les-dirigeants-du-g20-arrivent-a-miami-poutine-attendu-en-visioconference-20261213"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-13",
+      "title": "EN DIRECT, présidentielle 2027 : s’allier à Jean-Luc Mélenchon ou maintenir une candidature autonome ? Le résultat de la consultation des…",
+      "facts": "Depuis jeudi, Les adhérents écologistes votent sur la stratégie de leur parti pour la présidentielle et pourraient entériner le retrait de Marine Tondelier au profit du candidat « insoumis ». Le résultat de cette consultation doit être dévoilé dans la matinée…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-s-allier-a-jean-luc-melenchon-ou-maintenir-une-candidature-autonome-le-resultat-de-la-consultation-des-ecologistes-devoile_6821351_823448.html"
+        },
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-les-ecologistes-dans-l-attente-des-resultats-de-la-consultation-sur-le-ralliement-a-jean-luc-melenchon_6821269_823448.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/le-sacre-de-shana-mendes-la-bourde-de-jean-pierre-foucault-les-tops-et-flops-des-discours-ce-qu-il-faut-retenir-de-la-ceremonie-miss-france-2027-20261213"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/en-direct-vivez-ce-soir-l-election-de-miss-france-2027-20261212"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/des-accusations-non-etayees-premiere-polemique-a-miss-france-2027-le-comite-de-miss-reunion-reagit-20261212"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-13",
+      "title": "Israël : manifestations rivales à Tel-Aviv entre partisans de Gadi Eisenkot et de Benyamin Nétanyahou",
+      "facts": "Dans la soirée, les partisans du nouveau premier ministre, Gadi Eisenkot, se sont réunis par milliers sur la place des Otages, tandis que ceux de son prédécesseur se rassemblaient rue Kaplan, à quelques pâtés de maisons de là.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/israel-manifestations-rivales-a-tel-aviv-entre-partisans-de-gadi-eisenkot-et-de-benyamin-netanyahou_6821341_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-13",
+      "title": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, est couronnée à 19 ans",
+      "facts": "L’étudiante en langues, qui a été désignée, samedi à l’Arena Futuroscope de Poitiers, par un vote combinant jury et téléspectateurs de TF1, succède à la Tahitienne Hinaupoko Devèze. Pour la première fois, une candidate mariée et mère de famille de 38 ans a…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/13/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-est-couronnee-a-19-ans_6821335_3246.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/shana-mendes-miss-france-2027-je-suis-montee-sur-scene-avec-l-idee-de-decrocher-cette-couronne-20261213"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee-20261213"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/miss-france-2027-shana-mendes-une-grande-timide-a-la-tete-bien-faite-20261213"
+        }
+      ]
+    },
+    {
+      "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-13",
       "title": "Jean-Christophe Mitterrand, ex-conseiller aux affaires africaines et fils aîné de François Mitterrand, est mort à 79 ans",
@@ -380,10 +522,6 @@
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/disparitions/article/2026/12/13/jean-christophe-mitterrand-ex-conseiller-aux-affaires-africaines-et-fils-aine-de-francois-mitterrand-meurt-a-79-ans_6821236_3382.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/politique/le-fils-aine-de-francois-mitterrand-jean-christophe-est-mort-a-79-ans-20261212"
         }
       ]
     },
@@ -403,133 +541,15 @@
     },
     {
       "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-13",
-      "title": "En Israël, un parti ultraorthodoxe reproche à Yaïr Lapid, ministre des affaires étrangères, d’avoir travaillé pendant le shabbat",
-      "facts": "Yaïr Lapid s’est entretenu avec plusieurs dirigeants internationaux depuis sa prise de fonctions jeudi soir. « Cette activité, qui ne vise pas à sauver des vies (…) constitue une provocation délibérée à l’encontre de millions de juifs en Israël et dans le…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/12/en-israel-un-parti-ultraorthodoxe-reproche-a-yair-lapid-ministre-des-affaires-etrangeres-d-avoir-travaille-pendant-le-shabbat_6821206_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Gérard Filoche, ancienne figure de l’aile gauche du Parti socialiste, est mort à l’âge de 80 ans",
-      "facts": "« C’était un militant, un dirigeant, d’une inépuisable fidélité à l’idéal révolutionnaire du socialisme, à la lutte antifasciste et antiraciste », a réagi Jean-Luc Mélenchon. Gérard Filoche avait été exclu du PS à la fin de 2017 après la publication d’un…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/12/gerard-filoche-ancienne-figure-de-l-aile-gauche-du-parti-socialiste-est-mort-a-l-age-de-80-ans_6821205_3382.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
       "category": "Économie",
       "date": "2026-12-13",
-      "title": "Les ministères de la santé, du travail et de l’économie visés par des cyberattaques, sans vol de données",
-      "facts": "Jeudi, la Commission nationale de l’informatique et des libertés avait mis en demeure la direction générale des finances publiques pour « de nombreux manquements », après deux intrusions cet été qui ont conduit au vol des données de près de 1 million de…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Le Pérou a perdu près de 60 % de sa surface glacière en 62 ans en raison du réchauffement climatique, selon le ministère de l’environnement",
-      "facts": "Au cours des quatre dernières années, la surface glaciaire du Pérou a diminué de 70 kilomètres carrés. « De 2020 à 2024, 121 glaciers ont disparu et, depuis 1962, 1 635 glaciers ont été perdus », a souligné la directrice de l’Institut national de recherche…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-13",
-      "title": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le…",
-      "facts": "Tous les ministères seront concernés, a précisé le ministre au « Parisien », « à l’exception de ceux qui ont connu des crises structurelles cette année », à l’instar de l’enseignement supérieur, l’éducation nationale, et l’agriculture.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Epidémie de rougeole aux Etats-Unis : chez les amish, les ravages du virus et des antivax",
-      "facts": "La rougeole est de retour aux Etats-Unis, où elle a fait une vingtaine de morts depuis 2025. La Pennsylvanie est en première ligne de cette flambée de l’épidémie. Les communautés amish qui y vivent sont pointées du doigt alors que leur résistance à la…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/epidemie-de-rougeole-aux-etats-unis-chez-les-amish-les-ravages-du-virus-et-des-antivax_6821110_4500055.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-13",
-      "title": "Miss France 2027 : Shana Mendes, Miss Nord Pas-de-Calais, couronnée au Futuroscope",
-      "facts": "EN IMAGES - La 97e édition du concours de beauté, qui se déroulait samedi soir au Futuroscope, près de Poitiers, et était diffusée en direct sur TF1, s’est terminée avec la victoire de la Nordiste.",
+      "title": "JD Vance affirme que «l'ère de la globalisation est terminée» avant le G20",
+      "facts": "Son discours appelant au «patriotisme économique» envoie aussi un message sans équivoque aux dirigeants mondiaux participant au G20 qui ont tous été affectés par la politique protectionniste de Donald Trump en matière de droits de douane.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee-20261213"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/le-sacre-de-shana-mendes-la-bourde-de-jean-pierre-foucault-les-tops-et-flops-des-discours-ce-qu-il-faut-retenir-de-la-ceremonie-miss-france-2027-20261213"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/en-direct-vivez-ce-soir-l-election-de-miss-france-2027-20261212"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/miss-france/des-accusations-non-etayees-premiere-polemique-a-miss-france-2027-le-comite-de-miss-reunion-reagit-20261212"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-david-lisnard-en-embuscade-derriere-jean-luc-melenchon-pour-se-qualifier-au-second-tour-selon-un-sondage-20261212"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/vox/politique/albert-zennou-david-lisnard-le-pari-de-la-reconquete-de-la-droite-par-la-droite-20261212"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Dans les coulisses du retour de Carles Puigdemont dans une Catalogne qui a changé sans lui",
-      "facts": "REPORTAGE - Après neuf années passées en Belgique, le chef indépendantiste a orchestré son retour à Barcelone à bord d’un Airbus affrété pour l’occasion. Accueilli par ses fidèles, il retrouve une Catalogne où la question indépendantiste n’est plus au cœur…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/dans-les-coulisses-du-retour-de-carles-puigdemont-dans-une-catalogne-qui-a-change-sans-lui-20261212"
+          "url": "https://www.lefigaro.fr/international/jd-vance-affirme-que-l-ere-de-la-globalisation-est-terminee-avant-le-g20-20261213"
         }
       ]
     },
@@ -626,10 +646,20 @@
         {
           "name": "POLITICO",
           "url": "https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        },
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-13",
+      "title": "Security Sunday: AfD an der Macht – ein Risiko für Deutschlands Sicherheit? Mit Peter Neumann",
+      "facts": "Das Szenario einer Machtübernahme durch Ulrich Siegmund löst bei internationalen Geheimdiensten höchste Alarmbereitschaft aus. Wenn eine als gesichert rechtsextrem eingestufte Partei Zugang zum Sicherheitsapparat erhält, steht die Kooperation mit…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
           "name": "POLITICO",
-          "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+          "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-afd-an-der-macht-ein-risiko-fur-deutschlands-sicherheit-mit-peter-neumann/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     },
@@ -658,48 +688,6 @@
         {
           "name": "POLITICO",
           "url": "https://www.politico.eu/article/trump-wants-poland-in-the-g20-russia-is-standing-in-the-way/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-13",
-      "title": "Belgian PM De Wever resigns as budget stalemate fractures coalition",
-      "facts": "King Philippe asked Bart de Wever to carry on as caretaker.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-13",
-      "title": "Sánchez passes poisoned EU budget chalice to Feijóo",
-      "facts": "Spain's incoming right-wing administration is fuming about the way that Pedro Sánchez's outgoing Socialists passed over an unpopular EU budget decision.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/sanchez-passes-poisoned-eu-budget-chalice-to-feijoo/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Le Pen doesn’t want to speak English. Will she have a choice?",
-      "facts": "The far-right front-runner's refusal to learn English draws on an old French tradition. Diplomats are divided over what it would cost Paris.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/former-diplomats-split-over-le-pens-vow-to-shun-english/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     }
