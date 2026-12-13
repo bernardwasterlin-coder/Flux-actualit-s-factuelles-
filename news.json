@@ -1,31 +1,21 @@
 {
-  "updated_at": "2026-12-13 16:54 UTC",
+  "updated_at": "2026-12-13 20:43 UTC",
   "items": [
     {
       "zone": "Belgique",
-      "category": "Politique",
+      "category": "Sports",
       "date": "2026-12-13",
-      "title": "Elections législatives en Israël - Von der Leyen promet à Eisenkot un nouveau départ dans les relations entre l'UE et Israël",
-      "facts": "L'Europe est prête à entamer un \"nouveau chapitre\" dans ses relations avec Israël, a assuré la présidente de la Commission européenne, Ursula von der Leyen, au nouveau Premier ministre, Gadi Eisenkot, dans un entretien téléphonique, au cours duquel elle l'a…",
+      "title": "Jupiler Pro League - Bernd Hollerbach est le nouvel entraîneur de Malines",
+      "facts": "Jupiler Pro League - Bernd Hollerbach est le nouvel entraîneur de Malines",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/elections-legislatives-en-israel-von-der-leyen-promet-a-eisenkot-un-nouveau-depart-dans-les-relations-entre-lue-et-israel-D3N3HVACOBBEBOTR7MU3JXJ6RY/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Deux morts et 20 blessés dans un accident d'autocar Flixbus dans le nord de l'Allemagne",
-      "facts": "Deux personnes ont perdu la vie et vingt autres ont été blessées, dont une grièvement, dimanche matin dans un accident d'autocar Flixbus survenu sur une autoroute du Land de Mecklembourg-Poméranie-Occidentale, dans le nord de l'Allemagne, selon différents…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/jupiler-pro-league-bernd-hollerbach-est-le-nouvel-entraineur-de-malines-BOO4DLOD2VDCNJVNTRWRIJ2XRI/"
+        },
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/deux-morts-et-20-blesses-dans-un-accident-dautocar-flixbus-dans-le-nord-de-lallemagne-REVCKA6MYNCBPCWZXUEPIV25LY/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/jupiler-pro-league-lunion-saint-gilloise-domine-largement-malines-et-conforte-sa-place-de-leader-EESZXN6B3ZCWZHI2MMH2WTZKJA/"
         }
       ]
     },
@@ -33,13 +23,69 @@
       "zone": "Belgique",
       "category": "Sports",
       "date": "2026-12-13",
-      "title": "Les Belges à l'étranger - Vanhoutte perd un match spectaculaire avec Feyenoord, Vertessen à l'assist avec Salzbourg",
-      "facts": "Feyenoord s'est incliné à Groningue au terme d'une rencontre marquée par un festival de buts (6-5) dimanche dans le cadre de la 16e journée d'Eredivisie. Les partenaires de Charles Vanhoutte, titulaire et remplacé à la 71e, sont en pleine crise et n'ont plus…",
+      "title": "Coupe du monde de ski alpin - Sofia Goggia s'offre le premier Super-G de la saison à Beaver Creek",
+      "facts": "L'Italienne Sofia Goggia s'est offert le premier Super-G de la saison dans la Coupe du monde féminine de ski alpin, dimanche à Beaver Creek, aux États-Unis. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/les-belges-a-letranger-vanhoutte-perd-un-match-spectaculaire-avec-feyenoord-vertessen-a-lassist-avec-salzbourg-MC3CBJCFPRHBVIZLQTRGKCHGQM/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/coupe-du-monde-de-ski-alpin-sofia-goggia-soffre-le-premier-super-g-de-la-saison-a-beaver-creek-MPIJLFKAUNBOHK3HSOCFBCMRAM/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Sports",
+      "date": "2026-12-13",
+      "title": "3x3 World Tour - Anvers éliminé en quarts de finale de la grande finale du World Tour",
+      "facts": "Anvers a été éliminé en quarts de finale de la grande finale du World Tour de basket 3x3 dimanche à Rio de Janeiro au Brésil. ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/3x3-world-tour-anvers-elimine-en-quarts-de-finale-de-la-grande-finale-du-world-tour-AI6EKJPYVVFFJDTMQTYE4M4GQM/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Sports",
+      "date": "2026-12-13",
+      "title": "Les Belges à l'étranger - Parme et Keita quittent la lanterne rouge, Matthys conforte sa 1ère place avec Castellón",
+      "facts": "Parme, avec Mandela Keita pendant 69 minutes, s'est imposé à domicile face à la Fiorentina (1-0) pour le compte de la 15e journée de Serie A. Nesta Elphege a inscrit l'unique but de la partie qui permet aux Parmesans de quitter la dernière place du classement…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/les-belges-a-letranger-parme-et-keita-quittent-la-lanterne-rouge-matthys-conforte-sa-1ere-place-avec-castellon-QR7YQR5C2RHGDOEFNF6FSHAPMQ/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Politique",
+      "date": "2026-12-13",
+      "title": "Elections législatives en Israël - Le nouveau Premier ministre israélien Eisenkot veut rencontrer rapidement Donald Trump",
+      "facts": "Le nouveau Premier ministre israélien, Gadi Eisenkot, souhaite rendre visite rapidement au président américain Donald Trump, a appris l'agence de presse allemande DPA auprès de sources au sein du gouvernement israélien. Une telle rencontre pourrait avoir lieu…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/elections-legislatives-en-israel-le-nouveau-premier-ministre-israelien-eisenkot-veut-rencontrer-rapidement-donald-trump-RRQJELFVYNANNPAW54SWCG6Q5Q/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Sports",
+      "date": "2026-12-13",
+      "title": "Lotto Volley League - Roulers gagne sans trembler à Guibertin et reprend la tête",
+      "facts": "Roulers s'est imposé 0-3 à Guibertin dimanche dans le cadre de la 10e journée de Lotto Volley League. Un succès qui permet aux Roulariens de conserver la tête du championnat de Belgique de volley. ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/lotto-volley-league-roulers-gagne-sans-trembler-a-guibertin-et-reprend-la-tete-KNCEGQKYNBGQ5L6LEYBVIQO6QI/"
         }
       ]
     },
@@ -47,69 +93,13 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "La Miss Nord-Pas-de-Calais Shana Mendes devient, à 19 ans, Miss France 2027",
-      "facts": "La Miss Nord-Pas-de-Calais Shana Mendes devient, à 19 ans, Miss France 2027",
+      "title": "Des dizaines de disparus après une explosion dans une mine de charbon en Inde",
+      "facts": "De nombreuses personnes ont été ensevelies lors d'une explosion dans une mine de charbon dans l'est de l'Inde, rapportent des médias locaux. Au moins un ouvrier a perdu la vie et l'on craint pour la vie d'une soixantaine d'autres mineurs, voire davantage…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/la-miss-nord-pas-de-calais-shana-mendes-devient-a-19-ans-miss-france-2027-WGGQ4JHTFFDJPEIKZI2OZ6LLOI/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Au Liban, des rescapés des bipeurs piégés du Hezbollah montent sur scène",
-      "facts": "Au Liban, des rescapés des bipeurs piégés du Hezbollah montent sur scène",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/au-liban-des-rescapes-des-bipeurs-pieges-du-hezbollah-montent-sur-scene-VWOKFBAQCREA3IUZKHGJDQXD4Q/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "En Inde, quand Bollywood perd ses vieilles affiches de cinéma",
-      "facts": "En Inde, quand Bollywood perd ses vieilles affiches de cinéma",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/en-inde-quand-bollywood-perd-ses-vieilles-affiches-de-cinema-AQL2TQDMFZB5VE4ZHFQLCGCXKA/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Moisissures, humidité, marchands de sommeil...: en Provence, les plaies du mal-logement",
-      "facts": "Moisissures, humidité, marchands de sommeil...: en Provence, les plaies du mal-logement",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/moisissures-humidite-marchands-de-sommeil-en-provence-les-plaies-du-mal-logement-CAQCKQBZRZHYDOLAP2IPKMKR6U/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Hôpital pédiatrique, port de pêche: à Mayotte, Le Pen multiplie les promesses",
-      "facts": "Hôpital pédiatrique, port de pêche: à Mayotte, Le Pen multiplie les promesses",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/hopital-pediatrique-port-de-peche-a-mayotte-le-pen-multiplie-les-promesses-TZFDI7ZS4JCLLKXM5MTZL7BUAE/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/des-dizaines-de-disparus-apres-une-explosion-dans-une-mine-de-charbon-en-inde-HNAGHAPCOJFZ3LVFZBVFL3DF34/"
         }
       ]
     },
@@ -124,6 +114,10 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20261213/11707367/israel-anuncia-devolvera-embajadora-espana-reabrira-embajada-irlanda.html"
         }
       ]
     },
@@ -185,6 +179,20 @@
     },
     {
       "zone": "Espagne",
+      "category": "Économie",
+      "date": "2026-12-13",
+      "title": "Álex Grijelmo ingresa en la RAE: “Los antiguos eran más exigentes con sus oradores que nosotros con los nuestros”",
+      "facts": "El periodista entra en la Academia con un discurso lleno de humor en el que pasó examen a la prensa actual y defendió la importancia del estilo",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/cultura/2026-12-13/alex-grijelmo-ingresa-en-la-rae-los-antiguos-eran-mas-exigentes-con-sus-oradores-que-nosotros-con-los-nuestros.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-13",
       "title": "El ascenso increíble de Louzán: de arreglar una carretera a levantar la Copa del Mundo",
@@ -215,60 +223,18 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "Léonie Cassel, hija de Monica Bellucci: sueño de una noche siciliana",
-      "facts": "La incipiente modelo debutó en el desfile de Alta Moda de Dolce & Gabbana: la sorpresa estaba servida, el mensaje del peso del legado también",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/smoda/moda/2026-12-13/leonie-cassel-hija-de-monica-bellucci-sueno-de-una-noche-siciliana.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Un dilema dentro de una jugarreta",
-      "facts": "&nbsp; Leer",
+      "title": "Sánchez se enclaustra en Moncloa, renuncia a tutelar su relevo y cunde la preocupación en el PSOE: \"No convence ninguno de los nombres para…",
+      "facts": "El baile de candidatos a secretario general será inevitable. Y es probable que interfiera en las elecciones municipales y autonómicas, en las que el PSOE se examina por primera vez tras Sánchez&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/13/6b1d726cfdddff587d8b459e.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Sports",
-      "date": "2026-12-13",
-      "title": "El PSOE cuenta con un 'colchón' de seis millones para rescatar a sus contratados que pierdan ahora cargos públicos tras el 29-N",
-      "facts": "La gerente socialista defiende esta provisión para recuperar o indemnizar a los que dejarán ahora la Administración y el Tribunal de Cuentas afea que la partida esté tan inflada en la contabilidad del partido&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "url": "https://www.elmundo.es/espana/2026/12/13/6b1d725cfdddff055f8b4579.html"
+        },
         {
           "name": "Portada // elmundo",
           "url": "https://www.elmundo.es/espana/2026/12/12/6b1d3752fc6c8341538b458a.html"
         },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/economia/empresas/2026/12/13/6b1a737021efa089798b4570.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261213/11707347/feijoo-pedira-sanchez-crear-equipo-negociador-traspaso-poderes.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Feijóo pedirá mañana a Sánchez la designación formal de un equipo negociador para el traspaso de poderes \"y el intercambio de documentación\"",
-      "facts": "La reunión de este lunes en La Moncloa se produce en un clima de desconfianza mutua y tras tres años sin apenas interlocución&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
         {
           "name": "Portada // elmundo",
           "url": "https://www.elmundo.es/espana/2026/12/13/6b1e7cb7e4d4d88c2e8b4599.html"
@@ -276,6 +242,10 @@
         {
           "name": "Portada // elmundo",
           "url": "https://www.elmundo.es/espana/2026/12/13/6b1d25c9e85ece00208b45a7.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261213/11707347/feijoo-pedira-sanchez-crear-equipo-negociador-traspaso-poderes.html"
         }
       ]
     },
@@ -329,6 +299,20 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-13",
+      "title": "España llora por quinta vez ante el maldito Mundial sub'17 que se lleva Italia",
+      "facts": "Los de Cubillo, siempre a remolque, no pueden con un conjunto italiano que controló el partido desde el tanto de Landi. Tunkara&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/deportes/futbol/2026/12/13/6b1ec06be4d4d8391f8b4575.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-13",
       "title": "Miedo a perder el control",
       "facts": "Miedo a perder el control",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -371,20 +355,6 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "¿Tuvo la izquierda alguna posibilidad el 29-N?",
-      "facts": "La conversión en voto útil de las papeletas progresistas que no se tradujeron en escaños habría recortado la mayoría de la derecha",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261213/11705255/tuvo-izquierda-posibilidad-29-n.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-13",
       "title": "El PP evita el choque con Vox por la economía",
       "facts": "El PP evita el choque con Vox por la economía",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -399,27 +369,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "Pasqual Maragall, en estado grave",
-      "facts": "El expresident de la Generalitat y exalcalde de Barcelona está en casa acompañado de su familia, que pide “respeto a su intimidad en este delicado momento”",
+      "title": "¿Tuvo la izquierda alguna posibilidad el 29-N?",
+      "facts": "La conversión en voto útil de las papeletas progresistas que no se tradujeron en escaños habría recortado la mayoría de la derecha",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261212/11706835/maragall-grave.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Ce qu’il faut retenir de l’actualité du week-end des 12 et 13 décembre",
-      "facts": "Vous n’avez pas suivi l’actualité ces derniers jours ? Voici ce qu’il s’est passé pendant ces dernières quarante-huit heures.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/13/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-12-et-13-decembre_6821399_4355770.html"
+          "url": "https://www.lavanguardia.com/politica/20261213/11705255/tuvo-izquierda-posibilidad-29-n.html"
         }
       ]
     },
@@ -427,13 +383,111 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-13",
-      "title": "EN DIRECT, guerre en Ukraine : à la veille du sommet du G20 à Miami, Volodymyr Zelensky demande aux participants de ne pas oublier qui est…",
-      "facts": "« Pour mettre durablement fin à cette guerre, nous ne devons pas oublier qui est véritablement l’agresseur », écrit le président ukrainien sur les réseaux sociaux, à la veille du sommet du G20, auquel Vladimir Poutine doit participer par visioconférence…",
+      "title": "EN DIRECT, guerre en Ukraine : à la veille du sommet du G20 à Miami, auquel Vladimir Poutine devrait participer par visioconférence…",
+      "facts": "Le président ukrainien, qui n’a pas été invité, a appelé ses partenaires à « ne pas oublier » que la Russie est l’agresseur et à soutenir Kiev.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-a-la-veille-du-sommet-du-g20-a-miami-volodymyr-zelensky-demande-aux-participants-de-ne-pas-oublier-qui-est-l-agresseur_6821338_3210.html"
+          "url": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-a-la-veille-du-sommet-du-g20-a-miami-auquel-vladimir-poutine-devrait-participer-par-visioconference-volodymyr-zelensky-demande-aux-participants-de-ne-pas-oublier-qui-est-l-agresseur_6821338_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-13",
+      "title": "Grève sur le RER A et les lignes L et J du Transilien : le trafic perturbé lundi par un mouvement social opposé à la concurrence",
+      "facts": "Les salariés veulent défendre « le maintien de leurs droits sociaux » face à l’arrivée de la concurrence sur ces lignes.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/13/plusieurs-lignes-de-rer-et-trains-de-l-ouest-francilien-fortement-perturbees-lundi-14-decembre-par-une-greve-contre-la-concurrence_6821420_3224.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2026-12-13",
+      "title": "Steve Witkoff et Jared Kushner, les envoyés très spécieux de Donald Trump pour résoudre le conflit ukrainien",
+      "facts": "Le G20 se réunit à partir de lundi 14 décembre à Miami, où Steve Witkoff et Jared Kushner, les émissaires de Donald Trump, mènent la plupart de leurs discussions. Alors que leur bilan est très médiocre, surtout en Ukraine, les deux hommes d’affaires se…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/steve-witkoff-et-jared-kushner-les-envoyes-tres-specieux-de-donald-trump-pour-resoudre-le-conflit-ukrainien_6821415_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-13",
+      "title": "Gaza : changement de ton de la diplomatie israélienne sous l’impulsion du nouveau gouvernement, qui qualifie « la souffrance » des Gazaouis…",
+      "facts": "Le nouveau gouvernement nommé jeudi 10 décembre veut trancher dans le domaine diplomatique avec le gouvernement de Benyamin Nétanyahou. Il a d’ores et déjà annoncé le retour de ses ambassadeurs en Irlande et en Espagne, deux pays hostiles à la politique de…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/changement-de-ton-de-la-diplomatie-israelienne-sous-l-impulsion-du-nouveau-gouvernement-qui-reconnait-la-tragedie-humaine-a-gaza_6821417_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2026-12-13",
+      "title": "A l’Euro féminin de handball, les Bleues subissent leur première défaite du tournoi contre l’Allemagne",
+      "facts": "L’équipe de France s’est inclinée face aux Allemandes (22-23), dimanche, lors de son deuxième match du tour principal du championnat d’Europe. Pour assurer sa présence dans le dernier carré, elle devra se relancer contre la Suède et la Croatie.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/13/a-l-euro-feminin-de-handball-les-bleues-subissent-leur-premiere-defaite-du-tournoi-contre-l-allemagne_6821414_3242.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-13",
+      "title": "Explosion dans une usine en Serbie : le bilan passe à 14 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil…",
+      "facts": "L’usine est spécialisée dans la fabrication d’explosifs à usages militaire et civil. Il est impossible à ce stade « de dire avec certitude s’il s’agit d’un acte de sabotage, d’un accident isolé ou encore d’une erreur humaine », selon les autorités.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-14-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-13",
+      "title": "Le palais de Buckingham s’était inquiété en 2019 des liens financiers de l’ex-prince Andrew, selon la BBC",
+      "facts": "Selon le groupe audiovisuel britannique, le palais a alerté le premier ministre luxembourgeois de l’époque après avoir appris que David Rowland, homme d’affaires et banquier proche d’Andrew, s’était rendu en Corée du Nord pour discuter d’opérations…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/le-palais-de-buckingham-s-etait-inquiete-en-2019-des-liens-financiers-de-l-ex-prince-andrew-selon-la-bbc_6821409_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-13",
+      "title": "L’UE est « prête à relancer » les relations avec Israël, affirme Ursula von der Leyen, après l’investiture de Gadi Eisenkot",
+      "facts": "Sous le mandat de Benyamin Nétanyahou, les relations entre les Vingt-Sept et Israël ont été mises à rude épreuve par la guerre à Gaza et la recrudescence des actes de violence commis par les colons en Cisjordanie.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/l-ue-est-prete-a-relancer-les-relations-avec-israel-affirme-ursula-von-der-leyen-apres-l-investiture-de-gadi-eisenkot_6821408_3210.html"
         }
       ]
     },
@@ -441,59 +495,27 @@
       "zone": "France",
       "category": "Économie",
       "date": "2026-12-13",
-      "title": "En Normandie, des maires mettent en place une aide au carburant : « J’ai déjà fait un plein avec, c’est toujours bon à prendre »",
-      "facts": "A Caudebec-lès-Elbeuf et à Pont-Audemer, les habitants modestes qui n’ont d’autre choix que de prendre leur voiture pour aller travailler ont reçu un bon d’achat de 80 euros.",
+      "title": "« C’est la fin d’un monde où cette technologie était subventionnée » : la flambée de la facture de l’IA préoccupe les entreprises",
+      "facts": "Le passage du banc d’essai au déploiement à grande échelle de l’intelligence artificielle réserve de mauvaises surprises aux sociétés. Les coûts explosent, souvent de manière imprévisible et incontrôlée. Les dirigeants s’efforcent de reprendre la main.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/13/en-seine-maritime-et-dans-l-eure-deux-maires-mettent-en-place-une-aide-au-carburant-j-ai-deja-fait-un-plein-avec-c-est-toujours-bon-a-prendre_6821336_823448.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Mouvement lycéen : la Préfecture de police de Paris interdit tout rassemblement près de 16 établissements de la capitale la semaine…",
-      "facts": "Le syndicat étudiant Unef a annoncé « qu’en solidarité avec les lycéens, les étudiants contesteront cette ultime décision liberticide qui vise à mater une fois de plus la colère qui perdure ».",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/13/mouvement-lyceen-la-prefecture-de-police-de-paris-interdit-tout-rassemblement-pres-de-16-etablissements-de-la-capitale-la-semaine-prochaine_6821393_3224.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "L’acteur Lee Majors, qui incarnait le héros bionique de la série « L’homme qui valait 3 milliards », est mort",
-      "facts": "Cette série a marqué l’histoire de la télévision avec sa centaine d’épisodes produits de 1973 à 1978. Dans les années 1980, « L’Homme qui tombe à pic », une autre série au succès international, lui vaut une étoile sur Hollywood Boulevard. Il s’est éteint le…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html"
-        },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/flash-actu/l-homme-qui-valait-trois-milliards-l-acteur-lee-majors-est-decede-20261213"
+          "url": "https://www.lefigaro.fr/secteur/high-tech/c-est-la-fin-d-un-monde-ou-cette-technologie-etait-subventionnee-la-flambee-de-la-facture-de-l-ia-preoccupe-les-entreprises-20261213"
         }
       ]
     },
     {
       "zone": "France",
-      "category": "Faits divers",
+      "category": "Économie",
       "date": "2026-12-13",
-      "title": "Abattage de loups : le quota relevé de 21 à 23 % de la population globale en 2026",
-      "facts": "« Les loups n’attendent pas le 1ᵉʳ janvier pour attaquer nos troupeaux ! Il était inconcevable de laisser les éleveurs sans moyens de défense », a salué la Fédération nationale ovine. Au total, 227 loups ont été abattus en 2026, en date de samedi.",
+      "title": "Perte d’identité, déficit d’apprentissage, érosion du collectif… Les effets secondaires de l’IA constatés en entreprise",
+      "facts": "DÉCRYPTAGE - Au-delà des gains de productivité espérés et d’une facture de plus en plus tangible, l’intelligence artificielle laisse derrière elle des « dettes » que les sociétés peinent à anticiper. Une étude réalisée par LaborIA et de Datacraft tente de les…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/planete/article/2026/12/13/abattage-de-loups-le-quota-releve-de-21-a-23-de-la-population-globale-en-2026_6821386_3244.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/perte-d-identite-deficit-d-apprentissage-erosion-du-collectif-les-effets-secondaires-de-l-ia-constates-en-entreprise-20261213"
         }
       ]
     },
@@ -501,47 +523,49 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-13",
-      "title": "EN DIRECT, présidentielle 2027 | David Lisnard, lors de son meeting à Lyon, redit sa volonté de créer « un contrat de travail unique », en…",
-      "facts": "Le candidat libéral du parti Nouvelle Energie a pris la parole dimanche après-midi à Lyon devant près de 15 000 personnes. Jean-Luc Mélenchon poursuit son déplacement aux Antilles et Marine Le Pen à Mayotte, où elle a improvisé un meeting.",
+      "title": "Présidentielle 2027 : la nouvelle campagne en solitaire de Marine Le Pen",
+      "facts": "DÉCRYPTAGE - Alors qu’elle culmine à 30 % dans les sondages, la candidate nationaliste mène enfin la campagne présidentielle qu’elle a toujours imaginée, malgré les absences et les vents contraires.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-marine-le-pen-improvise-un-meeting-a-mayotte-tandis-que-david-lisnard-s-apprete-a-faire-son-premier-grand-discours-a-lyon_6821351_823448.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-la-nouvelle-campagne-en-solitaire-de-marine-le-pen-20261213"
         },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-pour-dominique-de-villepin-le-phenomene-lisnard-est-un-malentendu-20261213"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-13",
+      "title": "Grâce au RN, Sébastien Lecornu va échapper à la censure malgré un budget qui ne satisfait personne",
+      "facts": "DÉCRYPTAGE - Le premier ministre va affronter plusieurs motions de censure déposées par la gauche mais qui ne devraient pas être votées par le parti de Marine Le Pen.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/grace-au-rn-sebastien-lecornu-va-echapper-a-la-censure-malgre-un-budget-qui-ne-satisfait-personne-20261213"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-13",
+      "title": "EN DIRECT - Fin des 35 heures, retraite par capitalisation, immigration par quotas… David Lisnard a déroulé son programme",
+      "facts": "Fort de sa percée dans les sondages, le maire de Cannes a réuni plus de 12.000 personnes ce dimanche à Lyon pour son premier grand meeting présidentiel. Un rendez-vous crucial pour asseoir son statut de «troisième homme» avant la trêve de Noël.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/elections/presidentielles/melenchon-en-martinique-le-pen-a-mayotte-lisnard-en-meeting-suivez-l-actualite-politique-de-ce-dimanche-20261213"
         },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/nice/partout-ou-elle-passe-elle-gagne-alexandra-borchio-fontimp-la-senatrice-qui-oeuvre-en-coulisses-a-l-ascension-de-david-lisnard-20261213"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/elections/presidentielles/pour-david-lisnard-chaque-jour-qui-passe-rend-la-primaire-de-la-droite-moins-probable-20261213"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/politique/il-peut-gagner-a-l-eurexpo-de-lyon-les-sympathisants-impatients-d-accueillir-david-lisnard-20261213"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/conjoncture/presidentielle-2027-pourquoi-david-lisnard-veut-mettre-la-securite-sociale-en-concurrence-avec-les-complementaires-sante-20261211"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "« Les contenus générés par IA ne sont pas des livres » : plus de 170 écrivains appellent à défendre la création littéraire",
-      "facts": "Un collectif de romanciers, de poètes, d’auteurs de romans dessinés et de traducteurs demande, dans une tribune au « Monde », que soit retiré aux contenus produits par une machine le nom de « livres ». Ils estiment qu’à la différence de ces derniers, qui…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/13/les-contenus-generes-par-ia-ne-sont-pas-des-livres-muriel-barbery-philippe-jaenada-virginie-despentes-herve-le-tellier-et-plus-de-170-ecrivains-s-inquietent-des-attaques-contre-la-creation-et-le-savoir_6821350_3232.html"
         }
       ]
     },
@@ -560,16 +584,30 @@
       ]
     },
     {
-      "zone": "France",
-      "category": "Politique",
+      "zone": "Union européenne",
+      "category": "Faits divers",
       "date": "2026-12-13",
-      "title": "À Miami, Xi Jinping et Donald Trump tentent de maintenir à flot la fragile détente sino-américaine",
-      "facts": "DÉCRYPTAGE - En quête de répit à la veille d’une année 2027 chargée sur le front intérieur, le président chinois espère devancer le retour des « faucons » à Washington dans le sillage de l’affaire Nvidia.",
+      "title": "Israel to return ambassador to Spain as Eisenkot government seeks to mend ties",
+      "facts": "The new government of Gadi Eisenkot announces the return of the Israeli ambassador to Madrid and the reopening of its embassy in Dublin after years of tensions over the war in Gaza.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/a-miami-xi-jinping-et-donald-trump-tentent-de-maintenir-a-flot-la-fragile-detente-sino-americaine-20261213"
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/13/israel-to-return-ambassador-to-spain-as-eisenkot-government-seeks-to-mend-ties"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-13",
+      "title": "Latest news bulletin | December 13th, 2026 – Evening",
+      "facts": "Catch up with the most important stories from around Europe and beyond this December 13th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-evening"
         }
       ]
     },
@@ -630,48 +668,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/13/us-gears-up-to-host-g20-leaders-summit-in-miami-as-global-conflicts-loom-large"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "US: Killing of Chinese chef sparks nationwide protests",
-      "facts": "Across the United States, thousands of people took part in marches and vigils on Saturday 12 December 2026 to honour Liang Jiecai, a 42-year-old Chinese immigrant who died following an assault in the New York subway.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/13/us-killing-of-chinese-chef-sparks-nationwide-protests"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "Israeli PM Eisenkot moves to establish state commission of inquiry into 7 October attacks",
-      "facts": "Eisenkot, who has vowed to \"write a new chapter for Israel,\" has said the public \"deserves to know what happened before, during and after\" the Hamas-led attacks.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-13",
-      "title": "“Shift” in nature of economic cooperation with US, says Azerbaijan, as deals signed ahead of G20",
-      "facts": "Azerbaijan and the US sign new energy and technology deals over the weekend ahead of the G20 summit, which officially starts on Monday 14 December. This shows a “shift in the nature of economic cooperation” between the two countries says Azerbaijan’s Economy…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/13/shift-in-nature-of-economic-cooperation-with-us-says-azerbaijan-as-deals-signed-ahead-of-g"
         }
       ]
     }
