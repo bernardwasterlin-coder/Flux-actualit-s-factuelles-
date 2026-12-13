@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 16:53 UTC",
+  "updated_at": "2026-12-13 16:54 UTC",
   "items": [
     {
       "zone": "Belgique",
@@ -411,6 +411,20 @@
     },
     {
       "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-13",
+      "title": "Ce qu’il faut retenir de l’actualité du week-end des 12 et 13 décembre",
+      "facts": "Vous n’avez pas suivi l’actualité ces derniers jours ? Voici ce qu’il s’est passé pendant ces dernières quarante-huit heures.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/13/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-12-et-13-decembre_6821399_4355770.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
       "category": "Politique",
       "date": "2026-12-13",
       "title": "EN DIRECT, guerre en Ukraine : à la veille du sommet du G20 à Miami, Volodymyr Zelensky demande aux participants de ne pas oublier qui est…",
@@ -528,20 +542,6 @@
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/idees/article/2026/12/13/les-contenus-generes-par-ia-ne-sont-pas-des-livres-muriel-barbery-philippe-jaenada-virginie-despentes-herve-le-tellier-et-plus-de-170-ecrivains-s-inquietent-des-attaques-contre-la-creation-et-le-savoir_6821350_3232.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-13",
-      "title": "Biathlon : Lou Jeanmonnot décroche son premier succès de la saison au Grand-Bornand",
-      "facts": "La Française de 28 ans a remporté, dimanche, la mass start de la troisième étape de la Coupe du monde de biathlon, qui se déroule en Haute-Savoie. Une délivrance pour la tenante du titre du gros globe de cristal, qui vivait jusque-là un début de saison…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/sport/article/2026/12/13/biathlon-lou-jeanmonnot-decroche-son-premier-succes-de-la-saison-au-grand-bornand_6821379_3242.html"
         }
       ]
     },
