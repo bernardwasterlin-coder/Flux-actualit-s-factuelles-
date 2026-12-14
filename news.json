@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 10:12 UTC",
+  "updated_at": "2026-12-14 10:13 UTC",
   "items": [
     {
       "zone": "Belgique",
@@ -371,6 +371,28 @@
     },
     {
       "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-14",
+      "title": "En F1, Frédéric Vasseur démissionne de son poste de directeur de Ferrari pour « raisons personnelles »",
+      "facts": "Après quatre saisons, le Français a décidé de mettre un terme à son aventure au sein de l’écurie italienne. Les tensions entre ses pilotes Lewis Hamilton et Charles Leclerc ont rythmé sa dernière année en fonction.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/14/en-f1-frederic-vasseur-demissionne-de-son-poste-de-directeur-de-ferrari-pour-raisons-personnelles_6821549_3242.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/sports/formule-1/formule-1-revolution-chez-ferrari-le-francais-frederic-vasseur-demissionne-de-son-poste-de-directeur-20261214"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/sports/formule-1/f1-le-directeur-de-ferrari-frederic-vasseur-en-colere-contre-leclerc-apres-l-accrochage-avec-hamilton-20261122"
+        }
+      ]
+    },
+    {
+      "zone": "France",
       "category": "Politique",
       "date": "2026-12-14",
       "title": "EN DIRECT, guerre en Ukraine : le Kremlin annonce une prochaine déclaration sur la possibilité d’une trêve de Noël en Ukraine",
@@ -387,7 +409,7 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "Inde : une explosion dans une mine de charbon fait au moins deux morts, une cinquantaine de mineurs bloqués",
+      "title": "En Inde, une explosion dans une mine de charbon fait au moins deux morts, une cinquantaine de mineurs bloqués",
       "facts": "L’explosion a eu lieu dimanche 13 décembre, et les secours ne pouvaient, lundi, toujours pas accéder sous le 13ᵉ niveau de l’installation pour extraire les 28 mineurs retenus au fond de la mine, en raison de la présence de fortes concentrations de monoxyde de…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
@@ -491,20 +513,6 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "Instagram, Facebook et d’autres plateformes de Meta affectés par des interruptions de service dans le monde",
-      "facts": "Selon le site DownDetector, qui recense les signalements de pannes, des dizaines de milliers d’utilisateurs de différentes plateformes de Meta ont été concernés par des perturbations depuis dimanche soir aux Etats-Unis.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/14/instagram-facebook-et-d-autres-plateformes-de-meta-affectes-par-des-interruptions-de-service-dans-le-monde_6821529_4408996.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-14",
       "title": "Jean-Pierre Robin : «Comment instaurer une dose de retraite par capitalisation que les Français souhaitent»",
       "facts": "CHRONIQUE - Les trois quarts des Français sont aujourd’hui d’accord pour se constituer un capital en prévision de leur retraite.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -512,24 +520,6 @@
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/conjoncture/jean-pierre-robin-comment-instaurer-une-dose-de-retraite-par-capitalisation-que-les-francais-souhaitent-20261213"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-14",
-      "title": "Formule 1 : révolution chez Ferrari, le Français Frédéric Vasseur démissionne de son poste de directeur",
-      "facts": "Le Français met un terme à son aventure à Maranello avec huit victoires à son actif.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/sports/formule-1/formule-1-revolution-chez-ferrari-le-francais-frederic-vasseur-demissionne-de-son-poste-de-directeur-20261214"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/sports/formule-1/f1-le-directeur-de-ferrari-frederic-vasseur-en-colere-contre-leclerc-apres-l-accrochage-avec-hamilton-20261122"
         }
       ]
     },
@@ -688,6 +678,20 @@
         {
           "name": "POLITICO",
           "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/parliament-wargames-the-end-of-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-14",
+      "title": "G20-Gipfel: Wie Trump Merz und Europa unter Druck setzt",
+      "facts": "Während der Kanzler beim G20-Gipfel in Miami weilt und ihm erneut ein heikles Aufeinandertreffen mit Donald Trump bevorsteht, versinkt die SPD in ihrer offenen Führungsdebatte. Manuela Schwesig ist als neue Co-Vorsitzende so gut wie gesetzt, doch die Frage…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/gipfel-in-miami-machtkampf-in-berlin-merz-bei-trump-die-spd-im-fuhrungsstreit/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     }
