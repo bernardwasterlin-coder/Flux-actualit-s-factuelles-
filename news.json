@@ -1,17 +1,31 @@
 {
-  "updated_at": "2026-12-14 01:01 UTC",
+  "updated_at": "2026-12-14 05:33 UTC",
   "items": [
     {
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "Au Liban, des rescapés des bipeurs piégés du Hezbollah montent sur scène",
-      "facts": "Au Liban, des rescapés des bipeurs piégés du Hezbollah montent sur scène",
+      "title": "Inde : 2 mineurs tués et 48 autres bloqués après une explosion dans une mine de charbon",
+      "facts": "Au moins deux ouvriers ont été tués par une explosion survenue dimanche dans une mine de charbon du nord-est de l'Inde, et les secours sont engagés pour sauver 48 autres retenus prisonniers, a-t-on appris lundi de source officielle. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/au-liban-des-rescapes-des-bipeurs-pieges-du-hezbollah-montent-sur-scene-VWOKFBAQCREA3IUZKHGJDQXD4Q/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/inde-2-mineurs-tues-et-48-autres-bloques-apres-une-explosion-dans-une-mine-de-charbon-LZEPK2Y6N5GZBKVL5RCSNYG3ZI/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Sports",
+      "date": "2026-12-14",
+      "title": "Météo - Début de semaine sous la grisaille",
+      "facts": "Le ciel sera d'abord partiellement nuageux lundi. En Ardenne, la matinée sera grise avec de mauvaises visibilités sur les hauteurs, selon les prévisions de l'Institut royal météorologique (IRM). Le ciel redeviendra ensuite très nuageux avec parfois quelques…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/meteo-debut-de-semaine-sous-la-grisaille-J2DERC72ONB3PCS7WEB2TUZSYE/"
         }
       ]
     },
@@ -19,13 +33,13 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "En Inde, quand Bollywood perd ses vieilles affiches de cinéma",
-      "facts": "En Inde, quand Bollywood perd ses vieilles affiches de cinéma",
+      "title": "Chine : au moins 39 morts dans un séisme dans le nord-ouest",
+      "facts": "Un séisme de magnitude 5,8 a fait au moins 39 morts et des dizaines de blessés lundi matin dans le nord-ouest de la Chine, ont rapporté les médias d'Etat citant les autorités locales. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/en-inde-quand-bollywood-perd-ses-vieilles-affiches-de-cinema-AQL2TQDMFZB5VE4ZHFQLCGCXKA/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/chine-au-moins-39-morts-dans-un-seisme-dans-le-nord-ouest-KEO5BZNQ3ZGIVLULZF7HUIOCJE/"
         }
       ]
     },
@@ -96,10 +110,6 @@
         {
           "name": "Lalibre.be - Dernières dépeches",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/a-obrenovac-en-serbie-les-survivants-de-la-deflagration-encore-sonnes-ZXAYSDMYYFC5PMMTJ2CG54VM2I/"
-        },
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/la-serbie-entre-en-deuil-national-apres-lexplosion-meurtriere-2SBCWUJ3S5A4TNUGY6KIKY7W3I/"
         }
       ]
     },
@@ -181,15 +191,19 @@
     },
     {
       "zone": "Espagne",
-      "category": "Économie",
+      "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "Álex Grijelmo ingresa en la RAE: “Los antiguos eran más exigentes con sus oradores que nosotros con los nuestros”",
-      "facts": "El periodista entra en la Academia con un discurso lleno de humor en el que pasó examen a la prensa actual y defendió la importancia del estilo",
+      "title": "Sánchez y Feijóo mantienen las espadas en alto hasta el final",
+      "facts": "Los líderes se reúnen casi dos años después en un ambiente de total desconfianza aunque está previsto pactar los equipos de transición. La Moncloa cree que el PP quiere gobernar antes de la investidura, algo que consideran ilegal, y Génova sostiene que el…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/cultura/2026-12-13/alex-grijelmo-ingresa-en-la-rae-los-antiguos-eran-mas-exigentes-con-sus-oradores-que-nosotros-con-los-nuestros.html"
+          "url": "https://elpais.com/espana/2026-12-14/sanchez-y-feijoo-mantienen-las-espadas-en-alto-hasta-el-final.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/14/6b1ed6c6e4d4d8563f8b4571.html"
         }
       ]
     },
@@ -204,20 +218,6 @@
         {
           "name": "Portada // elmundo",
           "url": "https://www.elmundo.es/espana/2026/12/13/6b1ea10fe9cf4aac7b8b4570.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-14",
-      "title": "Una cita tensa con Feijóo tras los \"días rarísimos\" de Sánchez en La Moncloa",
-      "facts": "El presidente en funciones, que permanece ajeno a todo, aborda hoy el traspaso de poderes con su futuro sucesor&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/14/6b1ed6c6e4d4d8563f8b4571.html"
         }
       ]
     },
@@ -323,13 +323,33 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-14",
-      "title": "En Colombie, six militaires tués dans une nouvelle attaque de drones chargés d’explosifs",
-      "facts": "Ces engins piégés, dont l’utilisation est de plus en plus fréquente, « constituent l’un des plus grands défis pour la sécurité nationale », a écrit le président Abelardo de la Espriella, ajoutant que son gouvernement allait se doter « de toute la technologie…",
+      "title": "Au G20 de Miami, les Européens spectateurs du « show » de Donald Trump",
+      "facts": "Après la défaite des républicains aux élections de mi-mandat, les dirigeants du Vieux Continent ignorent ce que prépare le président américain pour la fin de son mandat. A l’approche du sommet des 14 et 15 décembre, ils prennent contact avec les futurs élus…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/14/en-colombie-six-militaires-tues-dans-une-nouvelle-attaque-de-drones-charges-d-explosifs_6821434_3210.html"
+          "url": "https://www.lemonde.fr/international/article/2026/12/14/au-g20-de-miami-les-europeens-spectateurs-du-show-de-donald-trump_6821507_3210.html"
+        },
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-a-la-veille-du-sommet-du-g20-a-miami-auquel-vladimir-poutine-devrait-participer-par-visioconference-volodymyr-zelensky-demande-aux-participants-de-ne-pas-oublier-qui-est-l-agresseur_6821338_3210.html"
+        },
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/steve-witkoff-et-jared-kushner-les-envoyes-tres-specieux-de-donald-trump-pour-resoudre-le-conflit-ukrainien_6821415_3210.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/en-direct-g20-a-miami-xi-dit-que-la-chine-n-est-pas-la-source-des-problemes-de-l-ue-20261214"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/macron-dit-avoir-insiste-aupres-de-trump-sur-le-soutien-a-l-ukraine-a-la-veille-du-g20-20261214"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/a-miami-donald-trump-recoit-le-g20-dans-le-rejet-du-multilateralisme-20261213"
         }
       ]
     },
@@ -337,13 +357,41 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-14",
-      "title": "EN DIRECT, guerre en Ukraine : à la veille du sommet du G20 à Miami, auquel Vladimir Poutine devrait participer par visioconférence…",
-      "facts": "Le président ukrainien, qui n’a pas été invité, a appelé ses partenaires à « ne pas oublier » que la Russie est l’agresseur et à soutenir Kiev.",
+      "title": "Un séisme de magnitude 5,8 fait 61 morts dans le nord-ouest de la Chine",
+      "facts": "Le tremblement de terre, qui s’est produit dans la province du Gansu, tôt lundi, a aussi fait une centaine de blessés. Le président Xi Jinping a donné l’ordre que « tout soit mis en œuvre » pour porter secours aux personnes affectées par la catastrophe.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-a-la-veille-du-sommet-du-g20-a-miami-auquel-vladimir-poutine-devrait-participer-par-visioconference-volodymyr-zelensky-demande-aux-participants-de-ne-pas-oublier-qui-est-l-agresseur_6821338_3210.html"
+          "url": "https://www.lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-14",
+      "title": "EN DIRECT, présidentielle 2027 | Jean-Luc Mélenchon en Martinique, David Lisnard à Lyon… Retrouvez les dernières informations de la campagne",
+      "facts": "En déplacement dans les Antilles, le candidat « insoumis » a répondu, dimanche soir, à son rival libéral, qui l’avait ciblé quelques heures plus tôt lors de son premier grand meeting de campagne, accusant le maire de Cannes de vouloir « tout détruire autour…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-presidentielle-2027-jean-luc-melenchon-en-martinique-david-lisnard-a-lyon-retrouvez-les-dernieres-informations-de-la-campagne_6821351_823448.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-14",
+      "title": "En Colombie, six militaires tués dans une nouvelle attaque de drones chargés d’explosifs",
+      "facts": "Ces engins piégés, dont l’utilisation est de plus en plus fréquente, « constituent l’un des plus grands défis pour la sécurité nationale », a écrit le président Abelardo de la Espriella, ajoutant que son gouvernement allait se doter « de toute la technologie…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/14/en-colombie-six-militaires-tues-dans-une-nouvelle-attaque-de-drones-charges-d-explosifs_6821434_3210.html"
         }
       ]
     },
@@ -363,28 +411,6 @@
     },
     {
       "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-14",
-      "title": "Steve Witkoff et Jared Kushner, les envoyés très spécieux de Donald Trump pour résoudre le conflit ukrainien",
-      "facts": "Le G20 se réunit à partir de lundi 14 décembre à Miami, où Steve Witkoff et Jared Kushner, les émissaires de Donald Trump, mènent la plupart de leurs discussions. Alors que leur bilan est très médiocre, surtout en Ukraine, les deux hommes d’affaires se…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/13/steve-witkoff-et-jared-kushner-les-envoyes-tres-specieux-de-donald-trump-pour-resoudre-le-conflit-ukrainien_6821415_3210.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/a-miami-donald-trump-recoit-le-g20-dans-le-rejet-du-multilateralisme-20261213"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/a-miami-xi-jinping-et-donald-trump-tentent-de-maintenir-a-flot-la-fragile-detente-sino-americaine-20261213"
-        }
-      ]
-    },
-    {
-      "zone": "France",
       "category": "Politique",
       "date": "2026-12-14",
       "title": "Gaza : changement de ton de la diplomatie israélienne sous l’impulsion du nouveau gouvernement, qui qualifie « la souffrance » des Gazaouis…",
@@ -399,52 +425,10 @@
     },
     {
       "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-14",
-      "title": "A l’Euro féminin de handball, les Bleues subissent leur première défaite du tournoi contre l’Allemagne",
-      "facts": "L’équipe de France s’est inclinée face aux Allemandes (22-23), dimanche, lors de son deuxième match du tour principal du championnat d’Europe. Pour assurer sa présence dans le dernier carré, elle devra se relancer contre la Suède et la Croatie.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/sport/article/2026/12/13/a-l-euro-feminin-de-handball-les-bleues-subissent-leur-premiere-defaite-du-tournoi-contre-l-allemagne_6821414_3242.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "Explosion dans une usine en Serbie : le bilan passe à 14 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil…",
-      "facts": "L’usine est spécialisée dans la fabrication d’explosifs à usages militaire et civil. Il est impossible à ce stade « de dire avec certitude s’il s’agit d’un acte de sabotage, d’un accident isolé ou encore d’une erreur humaine », selon les autorités.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-14-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-14",
-      "title": "Le palais de Buckingham s’était inquiété en 2019 des liens financiers de l’ex-prince Andrew, selon la BBC",
-      "facts": "Selon le groupe audiovisuel britannique, le palais a alerté le premier ministre luxembourgeois de l’époque après avoir appris que David Rowland, homme d’affaires et banquier proche d’Andrew, s’était rendu en Corée du Nord pour discuter d’opérations…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/13/le-palais-de-buckingham-s-etait-inquiete-en-2019-des-liens-financiers-de-l-ex-prince-andrew-selon-la-bbc_6821409_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-14",
-      "title": "Moscou va intensifier ses attaques hybrides contre l'Otan",
-      "facts": "Le chef d’état-major des armées du Royaume-Uni doit s’exprimer lundi à ce sujet devant le Royal United Services Institute (Rusi), un cercle de réflexion spécialisé dans la défense basé à Londres.",
+      "title": "La Russie va intensifier ses attaques hybrides contre l'Otan en 2027, soutient le chef des armées britanniques",
+      "facts": "Ces commentaires font écho aux propos tenus par le chef du renseignement militaire britannique, Matthew Jones. «Je peux affirmer avec une certaine confiance que la Russie ne cherche pas activement la guerre avec l’Otan», avait-il dit.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -455,15 +439,15 @@
     },
     {
       "zone": "France",
-      "category": "Politique",
+      "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "Le premier ministre britannique Andy Burnham s'engage à «interpeller» Poutine s'il participe au G20 via Zoom",
-      "facts": "Le président russe pourrait participer au sommet par visioconférence, selon Donald Trump.",
+      "title": "«Nous ne savons pas ce qu'il se passe à l'intérieur» des IA, prévient le patron d'Anthropic",
+      "facts": "Dario Amodei est une personnalité à part dans le monde des patrons en général, évoquant régulièrement les dangers de la technologie qu’il développe, jusqu’à parler de risque pour l’humanité.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/le-premier-ministre-britannique-andy-burnham-s-engage-a-interpeller-poutine-s-il-participe-au-g20-via-zoom-20261213"
+          "url": "https://www.lefigaro.fr/secteur/high-tech/nous-ne-savons-pas-ce-qu-il-se-passe-a-l-interieur-des-ia-previent-le-patron-d-anthropic-20261214"
         }
       ]
     },
@@ -471,35 +455,69 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-14",
-      "title": "Ran Halévi : « Le trumpisme est en train de sortir de l’histoire »",
-      "facts": "TRIBUNE - La débâcle des républicains aux élections de mi-mandat en novembre dernier n’a pas signé la fin du populisme, dont les ressorts restent intacts, mais celle du trumpisme, qui n’a pas tenu ses promesses et a vu la corruption s’imposer comme un enjeu…",
+      "title": "Budget 2027 : le Sénat vent debout contre les derniers arbitrages du gouvernement",
+      "facts": "DÉCRYPTAGE - La rapporteur générale de la commission des finances de la Chambre haute, Christine Lavarde, dénonce un budget « caractérisé par un manque d’ambition, un pilotage à vue et un matraquage fiscal ».",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/vox/monde/ran-halevi-le-trumpisme-est-en-train-de-sortir-de-l-histoire-20261213"
+          "url": "https://www.lefigaro.fr/conjoncture/budget-2027-le-senat-vent-debout-contre-les-derniers-arbitrages-du-gouvernement-20261213"
         }
       ]
     },
     {
       "zone": "France",
-      "category": "Économie",
+      "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "« Ils ne m’ont pas vu venir » : à Lyon, David Lisnard s’affiche en candidat antisystème et se glisse dans le costume présidentiel",
-      "facts": "REPORTAGE - Devant 15 000 militants dimanche, le patron de Nouvelle Énergie a salué l’émergence d’une « vague » et promet de s’engager contre le « fatalisme ».",
+      "title": "Jean-Pierre Robin : «Comment instaurer une dose de retraite par capitalisation que les Français souhaitent»",
+      "facts": "CHRONIQUE - Les trois quarts des Français sont aujourd’hui d’accord pour se constituer un capital en prévision de leur retraite.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/politique/il-peut-gagner-a-l-eurexpo-de-lyon-les-sympathisants-impatients-d-accueillir-david-lisnard-20261213"
-        },
+          "url": "https://www.lefigaro.fr/conjoncture/jean-pierre-robin-comment-instaurer-une-dose-de-retraite-par-capitalisation-que-les-francais-souhaitent-20261213"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-14",
+      "title": "At least seven Palestinians, including one child, killed in Israeli attacks across Gaza, civil defence says",
+      "facts": "The Gaza-based agency says it has recorded at least 24 deaths since Friday in various Israeli attacks across the enclave. The attacks have continued despite an ongoing ceasefire, brokered by the US, and Israel’s newly appointed government led by Gadi Eisenkot.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/nice/partout-ou-elle-passe-elle-gagne-alexandra-borchio-fontimp-la-senatrice-qui-oeuvre-en-coulisses-a-l-ascension-de-david-lisnard-20261213"
-        },
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-14",
+      "title": "Kuwaiti authorities report drone interceptions early on Monday amid suspicions of renewed Iranian attacks",
+      "facts": "Regional media outlets say Tehran was targeting a US drone centre in the country it suspects was supporting efforts to defy the blockade of the Hormuz strait and of “smuggling” oil via the key waterway.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-david-lisnard-le-retour-de-l-espoir-a-droite-20261213"
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/14/kuwaiti-authorities-report-drone-interceptions-early-on-monday-amid-suspicions-of-renewed-"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-14",
+      "title": "Powerful 5.8 magnitude earthquake kills at least 39 people in China's northwestern Gansu province",
+      "facts": "Local officials warn that powerful aftershocks may continue in the hours to come and have urged residents of the affected areas to exercise caution and heed official instruction.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro"
         }
       ]
     },
@@ -528,10 +546,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/13/israel-to-return-ambassador-to-spain-as-eisenkot-government-seeks-to-mend-ties"
-        },
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/von-der-leyen-europe-ready-to-reset-with-israels-new-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     },
@@ -579,33 +593,57 @@
     },
     {
       "zone": "Union européenne",
-      "category": "Faits divers",
+      "category": "Sports",
       "date": "2026-12-14",
-      "title": "Serbia: Volunteer vets care for dogs rescued after deadly factory blasts",
-      "facts": "Volunteer veterinarians and veterinary students were caring for dogs rescued from the disaster-stricken town of Barič on Sunday 13 December 2026, a day after explosions at the Prva Iskra explosives factory killed 13 people and injured more than 1,700.",
+      "title": "Parliament wargames the end of the EU",
+      "facts": "The EU’s 22nd package of Russia sanctions looks set to be formally approved today by the Foreign Affairs Council &#8230; but the thorny issue of banning Russian tourists entering the bloc remains. On today’s show, Zoya Sheftalovich and Nick Vinocur discuss…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/13/serbia-volunteer-vets-care-for-dogs-rescued-after-deadly-factory-blasts"
-        },
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/13/serbia-smoke-still-rises-over-baric-a-day-after-blasts-kill-13-and-injure-1800"
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/parliament-wargames-the-end-of-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     },
     {
       "zone": "Union européenne",
-      "category": "Sports",
+      "category": "Économie",
       "date": "2026-12-14",
-      "title": "US gears up to host G20 leaders' summit in Miami as global conflicts loom large",
-      "facts": "Ukrainian President Volodymyr Zelenskyy is a notable absentee from the invite list, with Trump telling reporters on Saturday that the Ukrainian leader \"is not a member of the G20.\"",
+      "title": "G20-Gipfel: Wie Trump Merz und Europa unter Druck setzt",
+      "facts": "Während der Kanzler beim G20-Gipfel in Miami weilt und ihm erneut ein heikles Aufeinandertreffen mit Donald Trump bevorsteht, versinkt die SPD in ihrer offenen Führungsdebatte. Manuela Schwesig ist als neue Co-Vorsitzende so gut wie gesetzt, doch die Frage…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/13/us-gears-up-to-host-g20-leaders-summit-in-miami-as-global-conflicts-loom-large"
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/gipfel-in-miami-machtkampf-in-berlin-merz-bei-trump-die-spd-im-fuhrungsstreit/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-14",
+      "title": "Le Joe Rogan expérience: French election favorites embrace new media",
+      "facts": "Jean-Luc Mélenchon and Marine Le Pen are scaling back traditional interviews in favor of new media.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/joe-rogan-experience-france-election-new-media/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-14",
+      "title": "European Parliament games out the unraveling of the EU by 2040",
+      "facts": "From a Europe of opt-outs to a more centralized union, lawmakers are exploring how future shocks could reshape the bloc.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/european-parliament-games-out-unraveling-of-eu-by-2040/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     },
@@ -634,52 +672,6 @@
         {
           "name": "POLITICO",
           "url": "https://www.politico.eu/article/france-david-lisnard-takes-aim-at-macron-heirs-and-eu-first-major-campaign-rally/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        },
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/european-commission-david-lisnard-france-president-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-14",
-      "title": "Le Pen pushes for further delay to EU budget talks",
-      "facts": "French President Emmanuel Macron must leave responsibility for approving the budget to his successor, the far-right presidential candidate said Sunday.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/marine-le-pen-delay-eu-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Politique",
-      "date": "2026-12-14",
-      "title": "Deal with Greens clears possible ‘path to victory’ in French election, says Mélenchon",
-      "facts": "Green members voted to support the far-left veteran's candidacy in the French presidential election, the party announced Sunday.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/deal-greens-path-victory-france-election-jean-luc-melenchon/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-14",
-      "title": "Security Sunday: AfD an der Macht – ein Risiko für Deutschlands Sicherheit? Mit Peter Neumann",
-      "facts": "Das Szenario einer Machtübernahme durch Ulrich Siegmund löst bei internationalen Geheimdiensten höchste Alarmbereitschaft aus. Wenn eine als gesichert rechtsextrem eingestufte Partei Zugang zum Sicherheitsapparat erhält, steht die Kooperation mit…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-afd-an-der-macht-ein-risiko-fur-deutschlands-sicherheit-mit-peter-neumann/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     }
