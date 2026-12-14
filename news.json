@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 17:21 UTC",
+  "updated_at": "2026-12-14 17:23 UTC",
   "items": [
     {
       "zone": "Belgique",
@@ -170,6 +170,10 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/internacional/2026-12-14/trump-inaugura-la-cumbre-del-g-20-en-doral-con-guinos-a-xi-y-putin.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/14/6b201ca1e4d4d84b258b4591.html"
         }
       ]
     },
@@ -308,20 +312,6 @@
         {
           "name": "Portada // elmundo",
           "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/14/6b1e6b61fdddffce1d8b4596.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-14",
-      "title": "Los guardias civiles, en la diana del narco en Huelva: \"Ya no hay límites, tenemos que protegernos casi como lo hacíamos en el País Vasco\"",
-      "facts": "La violencia contra los agentes escala en el sur con ataques fuera de servicio y amenazas: «Sé quién eres, te voy a matar», le dijeron a un guardia al que intentaron degollar esta semana mientras estaba con sus amigos&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/cronica/2026/12/13/6b1be1bbfdddff162d8b4584.html"
         }
       ]
     },
@@ -656,6 +646,20 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/video/2026/12/14/serbia-scenes-of-devastation-as-residents-return-to-blast-hit-baric"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-14",
+      "title": "Uzbekistan seeks closer US ties and eyes new routes to Europe ahead of G20",
+      "facts": "Uzbekistan's President Shavkat Mirziyoyev is attending the summit in Miami for the first time at the invitation of his US counterpart Donald Trump. Critical minerals, civil nuclear energy and digital infrastructure dominated talks with senior officials and…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/14/uzbekistan-seeks-closer-us-ties-and-eyes-new-routes-to-europe-ahead-of-g20"
         }
       ]
     }
