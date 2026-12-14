@@ -1,59 +1,31 @@
 {
-  "updated_at": "2026-12-14 10:13 UTC",
+  "updated_at": "2026-12-14 13:30 UTC",
   "items": [
     {
       "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-14",
-      "title": "TC Anvers - Cinq ans de prison pour Flor Bressers, commanditaire d'une attaque contre un gardien",
-      "facts": "Le trafiquant de drogue Flor Bressers (40 ans) a été condamné lundi par le tribunal correctionnel d'Anvers à cinq ans d'emprisonnement pour avoir ordonné, depuis sa cellule, l'agression d'un gardien de la prison de Beveren (province de Flandre-Orientale). Le…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/tc-anvers-cinq-ans-de-prison-pour-flor-bressers-commanditaire-dune-attaque-contre-un-gardien-PG6IZFTRKRCEZFKAJUKRNK2VQY/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
       "category": "Politique",
       "date": "2026-12-14",
-      "title": "Première mondiale en chirurgie robotisée de la rétine dans un hôpital bruxellois",
-      "facts": "L'ophtalmologue Fanny Nerinckx a réalisé une première mondiale à l'hôpital Delta, à Bruxelles, en procédant au pelage complet d'une membrane épirétinienne à l'aide d'un robot, annonce lundi le groupe hospitalier Chirec dans un communiqué. Ces fines couches de…",
+      "title": "Chute du gouvernement - \"L'initiative est au Premier ministre\"",
+      "facts": "Il revient au Premier ministre de soumettre une nouvelle proposition susceptible de rassembler les cinq partis de la coalition. Tel était le message entendu lundi à l'issue du Bureau du MR. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/premiere-mondiale-en-chirurgie-robotisee-de-la-retine-dans-un-hopital-bruxellois-T4GDIOAGDJHXBEJWEFKZAAQXNI/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/chute-du-gouvernement-linitiative-est-au-premier-ministre-VE65CR7REBAJNLH642XB66W74A/"
         }
       ]
     },
     {
       "zone": "Belgique",
-      "category": "Politique",
+      "category": "Économie",
       "date": "2026-12-14",
-      "title": "Chute du gouvernement - Pour le MR, la solution demeure la relance de l'Arizona",
-      "facts": "Le MR ne s'inscrit pas pour le moment dans un autre scénario que la relance de la coalition Arizona, ont laissé entendre lundi matin plusieurs de ses mandataires à leur arrivée au siège du parti. ...",
+      "title": "\"Mentalité SpaceX\" : la start-up franco-allemande TEC à l'assaut du vol habité européen",
+      "facts": "\"Mentalité SpaceX\" : la start-up franco-allemande TEC à l'assaut du vol habité européen",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/chute-du-gouvernement-pour-le-mr-la-solution-demeure-la-relance-de-larizona-KPA62VTLFFHPVE53DSB5QKXTEQ/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-14",
-      "title": "Près d'un million de voyages enregistrés sur Travellers Online en 10 ans",
-      "facts": "Travellers Online existe depuis 2014 et 600.000 comptes ont été créés et près d'un million de voyages ont été enregistrés, représentant au total 2 millions de voyageurs, indique lundi le SPF Affaires étrangères dans un communiqué. Rien qu'en 2025, 234.000…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/pres-dun-million-de-voyages-enregistres-sur-travellers-online-en-10-ans-CYIWK2Z23NDIXMOBYBCNVDHYPU/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/mentalite-spacex-la-start-up-franco-allemande-tec-a-lassaut-du-vol-habite-europeen-PMLOPYDU5FC3FDGJSOG6GVUVDU/"
         }
       ]
     },
@@ -61,13 +33,13 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "Une personne décédée à la suite d'un incendie au sein d'une résidence à Grandrieu",
-      "facts": "Une personne résidant au sein d'un centre d'hébergement pour personnes atteintes d'une déficience mentale rue du Fief à Grandrieu (Sivry-Rance, Hainaut) a perdu la vie durant la nuit de dimanche à lundi à la suite d'un incendie, a indiqué lundi en matinée le…",
+      "title": "Bruxelles laisse la voie libre à la France pour interdire les réseaux sociaux aux moins de 15 ans",
+      "facts": "Bruxelles laisse la voie libre à la France pour interdire les réseaux sociaux aux moins de 15 ans",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/une-personne-decedee-a-la-suite-dun-incendie-au-sein-dune-residence-a-grandrieu-XTB5FKQTZRBOXJAUSZLXWE3EQE/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/bruxelles-laisse-la-voie-libre-a-la-france-pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans-EXK57KV7XBC2FNTZKFMWFCGDRE/"
         }
       ]
     },
@@ -75,27 +47,13 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "L'UZ Brussel lance un protocole de don d'organes après euthanasie débutant à domicile",
-      "facts": "L'UZ Brussel a développé un protocole de don d'organes après une euthanasie qui débute par une phase initiale à domicile, a indiqué l'institution universitaire lundi dans un communiqué. Il s'agit du premier hôpital en Belgique à le faire. ...",
+      "title": "Un séisme fait 62 morts dans le nord-ouest de la Chine",
+      "facts": "Un séisme fait 62 morts dans le nord-ouest de la Chine",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/luz-brussel-lance-un-protocole-de-don-dorganes-apres-euthanasie-debutant-a-domicile-S5XZ5Y7MFRB6FE76IDQ2YOES4I/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Politique",
-      "date": "2026-12-14",
-      "title": "Changement de ton de la diplomatie israélienne, qui reconnaît la \"tragédie humaine\" à Gaza",
-      "facts": "Changement de ton de la diplomatie israélienne, qui reconnaît la \"tragédie humaine\" à Gaza",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/en-israel-le-nouveau-chef-de-la-diplomatie-promet-de-changer-dapproche-77GQE3MYUBFNPANLPILDZ324NM/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/un-seisme-fait-61-morts-dans-le-nord-ouest-de-la-chine-WY2PYHDSUBEVREJVKPAREIN76E/"
         }
       ]
     },
@@ -103,13 +61,55 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "La Serbie en deuil après l'explosion encore inexpliquée qui a fait 14 morts",
-      "facts": "La Serbie en deuil après l'explosion encore inexpliquée qui a fait 14 morts",
+      "title": "Dupés, des travailleurs d'Asie du Sud-Est finissent en chair à canon sur le front russe",
+      "facts": "Dupés, des travailleurs d'Asie du Sud-Est finissent en chair à canon sur le front russe",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/la-serbie-entre-en-deuil-national-apres-lexplosion-meurtriere-2SBCWUJ3S5A4TNUGY6KIKY7W3I/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/dupes-des-travailleurs-dasie-du-sud-est-finissent-en-chair-a-canon-sur-le-front-russe-BZVWY5FGVREUHDVYAT4WKOKO6I/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-14",
+      "title": "Londres accuse Moscou d'une cyberattaque inédite contre son secteur énergétique",
+      "facts": "Londres accuse Moscou d'une cyberattaque inédite contre son secteur énergétique",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/londres-accuse-moscou-dune-cyberattaque-inedite-contre-son-secteur-energetique-NRA47QTJC5CKZAQWFECBTW2VNU/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-14",
+      "title": "Israël : Eisenkot approuve une commission d'enquête indépendante sur le 7-Octobre",
+      "facts": "Israël : Eisenkot approuve une commission d'enquête indépendante sur le 7-Octobre",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/israel-eisenkot-approuve-une-commission-denquete-independante-sur-le-7-octobre-DEL5P376DRGWPCMPPJYQSCCU2I/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-14",
+      "title": "Violences sur mineurs : le procès de six religieux de Riaumont renvoyé en raison d'irrégularités",
+      "facts": "Violences sur mineurs : le procès de six religieux de Riaumont renvoyé en raison d'irrégularités",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/le-proces-de-six-religieux-de-la-communaute-de-riaumont-accuses-de-violences-sur-mineurs-souvre-lundi-XOJ5OBBLHBASHEJMJHHS3FHSYY/"
         }
       ]
     },
@@ -117,8 +117,8 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "Última hora de la actualidad política, en directo | Sánchez y Feijóo se reúnen para fijar la hoja de ruta del traspaso de poderes",
-      "facts": "El Gobierno acusa a Feijóo de pedirles que se salten la ley “pidiendo documentación reservada”",
+      "title": "Última hora de la actualidad política, en directo | Vox participará en el traspaso de poderes por invitación de Feijóo",
+      "facts": "El Ejecutivo en funciones propone a Bolaños y Rubio para coordinar la transición y el PP, a Ezcurra y Varela | La reunión se ha desarrollado con “cordialidad institucional y respeto mutuo”, según Sánchez, y con “normalidad”, según Feijóo",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -126,16 +126,8 @@
           "url": "https://elpais.com/espana/2026-12-14/ultima-hora-de-la-actualidad-politica-en-directo.html"
         },
         {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-14/sanchez-y-feijoo-mantienen-las-espadas-en-alto-hasta-el-final.html"
-        },
-        {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/14/6b1ed6c6e4d4d8563f8b4571.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261214/11707852/sanchez-reivindica-legado-politico-maragall-feijoo-dimension-humana.html"
+          "url": "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html"
         }
       ]
     },
@@ -150,10 +142,6 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/espana/2026-12-14/bruselas-acepta-la-peticion-de-espana-de-posponer-la-votacion-sobre-las-sanciones-contra-delcy-rodriguez.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/14/6b1f954ce4d4d84d4b8b459b.html"
         }
       ]
     },
@@ -168,6 +156,10 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/espana/2026-12-14/la-inmigracion-destaca-como-el-asunto-politico-mas-divisivo-y-el-30-defiende-ni-tocarlo-en-navidad-para-evitar-broncas.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261214/11707852/sanchez-reivindica-legado-politico-maragall-feijoo-dimension-humana.html"
         }
       ]
     },
@@ -212,20 +204,16 @@
           "url": "https://elpais.com/espana/catalunya/2026-12-13/fallece-pasqual-maragall-el-politico-olimpico-que-quiso-cambiar-espana.html"
         },
         {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/opinion/2026-12-13/pasqual-maragall-una-manera-de-entender-la-convivencia-un-ejemplo-a-seguir.html"
-        },
-        {
           "name": "Portada",
           "url": "https://www.lavanguardia.com/politica/20261213/11544272/muere-pasqual-maragall-adios-rebelde.html"
         },
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/fotos/20261213/11706870/pasqual-maragall-mas-politica.html"
+          "url": "https://www.lavanguardia.com/politica/20261214/11707925/asi-sera-protocolo-canonges-funeral-institucional-pasqual-maragall.html"
         },
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261214/11707772/pasqual-maragall-muere-luto-catalunya-generalitat-decreto.html"
+          "url": "https://www.lavanguardia.com/fotos/20261213/11706870/pasqual-maragall-mas-politica.html"
         }
       ]
     },
@@ -233,13 +221,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "Así burla Delcy Rodríguez las sanciones internacionales con el petróleo venezolano: \"Podemos pagarle 18,6 millones de dólares en una cuenta…",
-      "facts": "El juez dispone de cartas remitidas por la compañía petrolera suiza asociada con el empresario español Víctor Aldama a la presidenta encargada de Venezuela&nbsp; Leer",
+      "title": "Vidas paralelas",
+      "facts": "Los dos creíamos que para entender las cosas había que pasar muchas horas en la biblioteca y muchas horas en la calle. Luego, seguimos caminos distintos: él pasó a la acción y yo me limité a escribir la crónica del partido",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/13/6b1ea10fe9cf4aac7b8b4570.html"
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/opinion/2026-12-14/vidas-paralelas.html"
         }
       ]
     },
@@ -247,13 +235,27 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "Cayetana Álvarez de Toledo, desde Caracas: \"España puede ser protagonista en la creación de un nuevo espacio atlántico de libertad\"",
-      "facts": "La 'número dos' de Feijóo al Congreso atiende a EL MUNDO desde Caracas, donde se ha reunido con María Corina Machado y marcado la posición de su formación ante el posible levantamiento de las sanciones de la UE al régimen chavista&nbsp; Leer",
+      "title": "“Pierdo la memoria, pero no los sentimientos”",
+      "facts": "Maragall quería lanzar un mensaje a los amigos, para que tuviesen en cuenta que, aunque él ya no los conociese, sentiría su presencia",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/catalunya/2026-12-13/pierdo-la-memoria-pero-no-los-sentimientos.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-14",
+      "title": "Sánchez atenderá las exigencias de Feijóo \"dentro del marco de la legalidad\" y designa un equipo negociador \"flexible\" comandado por Rubio…",
+      "facts": "Ambos se han reunido en La Moncloa por espacio de dos horas. El presidente en funciones le ha detallado la documentación técnica y los dossiers de gestión que elaboran los ministerios&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/13/6b1ed69de4d4d8aa418b4580.html"
+          "url": "https://www.elmundo.es/espana/2026/12/14/6b1fcf19fc6c833a408b4594.html"
         }
       ]
     },
@@ -289,13 +291,27 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "Las familias, rehenes de una huelga educativa",
-      "facts": "Hay una simpatía natural de los padres hacia el profesor con el que dejan a sus hijos siete horas al día, pero es inevitable la colisión entre el derecho a la huelga y el derecho a la educación&nbsp; Leer",
+      "title": "Así burla Delcy Rodríguez las sanciones internacionales con el petróleo venezolano: \"Podemos pagarle 18,6 millones de dólares en una cuenta…",
+      "facts": "El juez dispone de cartas remitidas por la compañía petrolera suiza asociada con el empresario español Víctor Aldama a la presidenta encargada de Venezuela&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/14/6b1ee40ce9cf4a0b218b4587.html"
+          "url": "https://www.elmundo.es/espana/2026/12/13/6b1ea10fe9cf4aac7b8b4570.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-14",
+      "title": "Cayetana Álvarez de Toledo, desde Caracas: \"España puede ser protagonista en la creación de un nuevo espacio atlántico de libertad\"",
+      "facts": "La 'número dos' de Feijóo al Congreso atiende a EL MUNDO desde Caracas, donde se ha reunido con María Corina Machado y marcado la posición de su formación ante el posible levantamiento de las sanciones de la UE al régimen chavista&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/13/6b1ed69de4d4d8aa418b4580.html"
         }
       ]
     },
@@ -317,13 +333,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "El alcalde que puso unos Juegos al servicio de Barcelona",
-      "facts": "El alcalde que puso unos Juegos al servicio de Barcelona",
+      "title": "Las familias, rehenes de una huelga educativa",
+      "facts": "Hay una simpatía natural de los padres hacia el profesor con el que dejan a sus hijos siete horas al día, pero es inevitable la colisión entre el derecho a la huelga y el derecho a la educación&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261213/11706954/alcalde-puso-juegos-servicio-barcelona.html"
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/14/6b1ee40ce9cf4a0b218b4587.html"
         }
       ]
     },
@@ -331,13 +347,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "Una transformación irrepetible",
-      "facts": "Una transformación irrepetible",
+      "title": "El alcalde que puso unos Juegos al servicio de Barcelona",
+      "facts": "El alcalde que puso unos Juegos al servicio de Barcelona",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261213/11552816/transformacion-irrepetible.html"
+          "url": "https://www.lavanguardia.com/politica/20261213/11706954/alcalde-puso-juegos-servicio-barcelona.html"
         }
       ]
     },
@@ -359,91 +375,27 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "Collboni: “Maragall fue el mejor alcalde de la historia de nuestra ciudad”",
-      "facts": "El actual alcalde resalta su visión de una Barcelona internacional, abierta y sin olvidar sus raíces, que llama a mantener",
+      "title": "Un genio incomprendido",
+      "facts": "Catalunya le debe mucho a Maragall y hubiera estado bien que España le hubiera escuchado más",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261214/11707784/pasqual-maragall-collboni-alcalde-barcelona.html"
+          "url": "https://www.lavanguardia.com/opinion/20261214/11707534/genio-incomprendido.html"
         }
       ]
     },
     {
-      "zone": "France",
+      "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "En F1, Frédéric Vasseur démissionne de son poste de directeur de Ferrari pour « raisons personnelles »",
-      "facts": "Après quatre saisons, le Français a décidé de mettre un terme à son aventure au sein de l’écurie italienne. Les tensions entre ses pilotes Lewis Hamilton et Charles Leclerc ont rythmé sa dernière année en fonction.",
+      "title": "El milagro de las ‘maragalladas’",
+      "facts": "El alcalde olímpico supo trufar el acto más grande del mundo con el urbanismo quirúrgico en barrios periféricos",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/sport/article/2026/12/14/en-f1-frederic-vasseur-demissionne-de-son-poste-de-directeur-de-ferrari-pour-raisons-personnelles_6821549_3242.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/sports/formule-1/formule-1-revolution-chez-ferrari-le-francais-frederic-vasseur-demissionne-de-son-poste-de-directeur-20261214"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/sports/formule-1/f1-le-directeur-de-ferrari-frederic-vasseur-en-colere-contre-leclerc-apres-l-accrochage-avec-hamilton-20261122"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-14",
-      "title": "EN DIRECT, guerre en Ukraine : le Kremlin annonce une prochaine déclaration sur la possibilité d’une trêve de Noël en Ukraine",
-      "facts": "Le porte-parole du Kremlin, Dmitri Peskov, a également annoncé que le président russe, Vladimir Poutine, s’exprimerait par visioconférence au sommet du G20, à Miami, après 18 heures (16 heures à Paris). Il n’est toutefois pas prévu qu’il participe aux…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-le-kremlin-annonce-une-prochaine-declaration-sur-la-possibilite-d-une-treve-de-noel-en-ukraine_6821338_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-14",
-      "title": "En Inde, une explosion dans une mine de charbon fait au moins deux morts, une cinquantaine de mineurs bloqués",
-      "facts": "L’explosion a eu lieu dimanche 13 décembre, et les secours ne pouvaient, lundi, toujours pas accéder sous le 13ᵉ niveau de l’installation pour extraire les 28 mineurs retenus au fond de la mine, en raison de la présence de fortes concentrations de monoxyde de…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/14/inde-une-explosion-dans-une-mine-de-charbon-fait-au-moins-deux-morts-une-cinquantaine-de-mineurs-bloques_6821545_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-14",
-      "title": "Sydney : l’Australie rend hommage aux victimes de la tuerie antisémite de la plage de Bondi",
-      "facts": "Un an après l’attentat qui a fait 16 morts, le pays se recueille. Les services de renseignements australiens avertissent que les citoyens de confession juive sont toujours confrontés à une menace persistante, notamment celle d’attaques par imitation.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/14/sydney-l-australie-rend-hommage-aux-victimes-de-la-tuerie-antisemite-de-la-plage-de-bondi_6821543_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-14",
-      "title": "Arrêts de travail : les partenaires sociaux envisagent de prolonger la négociation",
-      "facts": "Organisations de salariés et d’employeurs se réunissent lundi et ont prévu de demander un « temps d’échange supplémentaire » et un report de la négociation sur la prise en charge des salariés amenés à s’absenter pour une raison de santé ou un accident…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/14/arrets-de-travail-les-partenaires-sociaux-envisagent-de-prolonger-la-negociation_6821540_823448.html"
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261213/11707317/milagro-maragalladas.html"
         }
       ]
     },
@@ -451,27 +403,17 @@
       "zone": "France",
       "category": "Économie",
       "date": "2026-12-14",
-      "title": "Comment la toxicité du fongicide fluazinam, néfaste pour le développement du cerveau, a été dissimulée pendant plus de quinze ans",
-      "facts": "Une étude publiée dans la revue « Environmental Health » illustre de manière saisissante les failles du système européen d’évaluation des risques des pesticides.",
+      "title": "L’UE impose des sanctions à l’Iran en réponse aux cyberattaques ayant visé des réfrigérateurs en France",
+      "facts": "L’Union européenne a annoncé lundi avoir imposé des sanctions à trois individus et une entité en Iran. Le ministre des affaires étrangères, Jean-Noël Barrot, s’est félicité de ces sanctions, décidées moins de deux mois après ces attaques.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/planete/article/2026/12/14/pesticides-comment-la-toxicite-du-fluazinam-pour-le-developpement-du-cerveau-a-ete-dissimulee-pendant-plus-de-quinze-ans_6821519_3244.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-14",
-      "title": "Ile-de-France : trois lignes de RER et trains régionaux perturbées par une grève contre la concurrence",
-      "facts": "Le trafic était conforme, lundi matin, aux annonces du groupe ferroviaire dimanche soir : un train par heure sur la ligne L, un train sur trois sur la ligne J et trois trains sur quatre sur le RER A, selon SNCF Voyageurs.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "url": "https://www.lemonde.fr/international/article/2026/12/14/l-ue-impose-des-sanctions-a-l-iran-en-reponse-aux-cyberattaques-ayant-vise-des-refrigerateurs-en-france_6821568_3210.html"
+        },
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/14/ile-de-france-trois-lignes-de-rer-et-trains-regionaux-perturbees-par-une-greve-contre-la-concurrence_6821535_3234.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/l-union-europeenne-a-annonce-imposer-des-sanctions-a-l-iran-apres-des-cyberattaques-visant-des-refrigerateurs-en-france-20261214"
         }
       ]
     },
@@ -479,33 +421,137 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-14",
-      "title": "EN DIRECT, budget 2027 : le RN et l’UDR ne voteront pas les motions de censure sur le budget de la « Sécu », mais « ce ne sont pas les…",
-      "facts": "« Vos solutions de régulation et de redressement ne nous conviennent vraiment pas », a fait valoir la députée (RN) des Bouches-du-Rhône Joëlle Mélin. « Mais comme vous avez fini par céder sur nos lignes rouges en matière de Sécurité sociale, nous ne voterons…",
+      "title": "Interdiction des réseaux sociaux aux moins de 15 ans : la Commission européenne laisse la voie libre à la France pour appliquer son projet…",
+      "facts": "Si Bruxelles avait établi un moratoire d’un an à l’application de tout projet de loi nationale visant à interdire les réseaux sociaux aux mineurs, la France n’était pas concernée et avait soumis un projet de loi à la Commission en septembre.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-budget-2027-suivez-la-discussion-des-quatre-motions-de-censure-deposees-par-la-gauche_6821351_823448.html"
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/14/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-la-commission-europeenne-laisse-la-voie-libre-a-la-france-pour-appliquer-son-projet-de-loi_6821566_4408996.html"
         },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/bruxelles-donne-son-feu-vert-a-la-france-pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans-20261214"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/interdiction-des-reseaux-sociaux-aux-mineurs-pourquoi-l-australie-s-apprete-a-poursuivre-facebook-instagram-et-tiktok-20261020"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-14",
+      "title": "Budget : l’agence KBRA menace à son tour d’abaisser la note de la France",
+      "facts": "Après S&amp;P fin novembre, l’agence américaine a, elle aussi, assorti d’une perspective négative la note actuelle de la dette française. Cela ouvre la voie à une possible dégradation à moyen terme.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/14/budget-l-agence-kbra-menace-a-son-tour-d-abaisser-la-note-de-la-france_6821565_823448.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-14",
+      "title": "Le navigateur Kevin Escoffier condamné à deux ans de prison avec sursis pour agressions sexuelles",
+      "facts": "La procureure du tribunal de Lorient avait requis deux ans de prisons avec sursis lors du jugement du skippeur breton, en novembre.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/14/le-navigateur-kevin-escoffier-condamne-a-deux-ans-de-prison-avec-sursis-pour-agressions-sexuelles_6821564_3224.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/faits-divers/le-navigateur-kevin-escoffier-condamne-a-2-ans-de-prison-avec-sursis-pour-agressions-sexuelles-20261214"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-14",
+      "title": "EN DIRECT, G20 de Miami : Donald Trump s’apprête à accueillir les chefs d’Etat et de gouvernement en Floride",
+      "facts": "Le président américain va recevoir chez lui, lundi et mardi, les dirigeants du G20, pour un sommet qui pourrait sceller une nouvelle trêve commerciale entre Washington et Pékin.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-g20-de-miami-donald-trump-s-apprete-a-accueillir-les-chefs-d-etat-et-de-gouvernement-en-floride_6821562_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-14",
+      "title": "Affaire de Riaumont : le procès de six religieux poursuivis pour violences sur mineurs renvoyé à juin 2027",
+      "facts": "En raison de vices de procédure et de forme, ces religieux de la communauté catholique traditionaliste de Riaumont, accusés de violences aggravées sur près de 40 mineurs, ne seront pas jugés les 14 et 15 décembre, comme prévu initialement après un précédent…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/14/affaire-de-riaumont-le-proces-de-six-religieux-poursuivis-pour-violences-sur-mineurs-renvoye-a-juin-2027_6821561_3224.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-14",
+      "title": "Paris-Amsterdam en train : la compagnie low cost GoVolta met fin au monopole d’Eurostar sur le trajet",
+      "facts": "La compagnie néerlandaise poursuit ses efforts pour faire concurrence aux grandes entreprises ferroviaires européennes, entamés en début d’année avec son trajet Amsterdam-Berlin.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/14/paris-amsterdam-en-train-une-compagnie-low-cost-met-fin-au-monopole-d-eurostar-sur-le-trajet-selon-l-operateur-neerlandais_6821560_3234.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-14",
+      "title": "Tour Eiffel : Isabelle Knafou devient nouvelle directrice générale, après l’affaire de l’éviction d’employées qui avait embarrassée son…",
+      "facts": "Isabelle Knafou prendra ses fonctions en janvier 2027, en remplacement de Patrick Branco Ruivo, en poste depuis 2018, qui avait annoncé en septembre son départ dans le sillage de l’affaire des salariées évincées de la visite d’un groupe de religieux hindous.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/14/tour-eiffel-isabelle-knafou-devient-nouvelle-directrice-generale-apres-l-affaire-de-l-eviction-d-employees-qui-avait-embarrassee-son-predecesseur_6821558_3234.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-14",
+      "title": "EN DIRECT - Budget de l’État : le volet «recettes» adopté, un nouveau 49.3 enclenché pour le volet «dépenses»",
+      "facts": "Le premier ministre a fustigé lundi le «bal des faux-culs» et les «chantages» à la censure de la classe politique, lors de l’examen de nouvelles motions déposées par la gauche contre le budget de la Sécurité sociale.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/politique/en-direct-budget-2027-motions-censure-sebastien-lecornu-gauche-rn-49-3-assemblee-economies-20261214"
-        },
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-14",
+      "title": "Budget : le gouvernement échappe à trois nouvelles motions de censure",
+      "facts": "Quatre motions de censure sont débattues ce lundi, sur le budget de la Sécu (PLFSS) et celui de l’État (PLF). Les trois premières n’ont pas permis de renverser le gouvernement.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/conjoncture/budget-2027-le-senat-vent-debout-contre-les-derniers-arbitrages-du-gouvernement-20261213"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/grace-au-rn-sebastien-lecornu-va-echapper-a-la-censure-malgre-un-budget-qui-ne-satisfait-personne-20261213"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-jean-luc-melenchon-david-lisnard-meeting-lyon-marine-tondelier-20261214"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-la-nouvelle-campagne-en-solitaire-de-marine-le-pen-20261213"
+          "url": "https://www.lefigaro.fr/elections/presidentielles/budget-de-la-secu-le-gouvernement-echappe-a-une-nouvelle-motion-de-censure-20261214"
         }
       ]
     },
@@ -513,13 +559,27 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "Jean-Pierre Robin : «Comment instaurer une dose de retraite par capitalisation que les Français souhaitent»",
-      "facts": "CHRONIQUE - Les trois quarts des Français sont aujourd’hui d’accord pour se constituer un capital en prévision de leur retraite.",
+      "title": "Mort de la petite Kamilya à Vallauris : entre cris et sanglots, le motard auteur d’une meurtrière roue arrière envoyé en prison",
+      "facts": "COMPTE RENDU D’AUDIENCE - Le tribunal correctionnel de Grasse a condamné lundi le jeune homme de 22 ans à cinq ans d’emprisonnement, dont trente mois ferme.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/conjoncture/jean-pierre-robin-comment-instaurer-une-dose-de-retraite-par-capitalisation-que-les-francais-souhaitent-20261213"
+          "url": "https://www.lefigaro.fr/nice/mort-de-la-petite-kamilya-a-vallauris-entre-cris-et-sanglots-le-motard-auteur-d-une-fatale-roue-arriere-envoye-en-prison-20261214"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-14",
+      "title": "Plongée dans les opérations secrètes de Shahid Kaveh, l’armée de l’ombre iranienne suspectée d’avoir saboté les frigos de supermarchés…",
+      "facts": "DÉCRYPTAGE - Aussi connus sous le nom de «CyberAv3ngers» et de «Intelligence Team 13», ces hackeurs iraniens, liés au régime de Téhéran, sont considérés par nombre d’observateurs comme l’«une des unités les plus agressives» des Gardiens de la Révolution…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/plongee-dans-les-operations-secretes-de-shahid-kaveh-l-armee-de-l-ombre-iranienne-suspectee-d-avoir-sabote-les-frigos-de-supermarches-francais-20261109"
         }
       ]
     },
@@ -527,87 +587,13 @@
       "zone": "Union européenne",
       "category": "Faits divers",
       "date": "2026-12-14",
-      "title": "US: Oxfam activists mock world leaders ahead of Miami G20 summit",
-      "facts": "Giant caricatures of Donald Trump and other world leaders appeared on a Miami beach as Oxfam staged a satirical protest highlighting rising inequality and the global cost-of-living crisis ahead of the G20 summit.",
+      "title": "Serbia: Scenes of devastation as residents return to blast-hit Barič",
+      "facts": "Residents of Barič returned to their devastated homes on Monday 14 December 2026 to retrieve belongings and assess the damage caused by explosions at the nearby explosives factory, which killed 14 people and injured more than 1,700. In Belgrade, blood donors…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit"
-        },
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/ukraine-volodymyr-zelenskyy-should-be-at-g20-summit-in-miami-kallas-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-14",
-      "title": "Crowds fall silent on Australia's Bondi Beach to remember mass shooting one year on",
-      "facts": "At dawn on Bondi Beach, hundreds of surf lifesavers, whose members are credited with rescuing dozens of people in the immediate aftermath of the shooting, gathered in a moment of unity.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/14/crowds-fall-silent-on-australias-bondi-beach-to-remember-mass-shooting-one-year-on"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-14",
-      "title": "China: Buildings shake violently as deadly earthquake strikes Gansu Province",
-      "facts": "At least 39 people have been killed in a magnitude 5.8 earthquake in northwestern province of Gansu early on Monday 14 December 2026. Hundreds of rescuers are searching for survivors beneath collapsed buildings in freezing winter conditions.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/14/china-buildings-shake-violently-as-deadly-earthquake-strikes-gansu-province"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-14",
-      "title": "Donald Trump floats daughter Ivanka as next ambassador to the UN, she declines",
-      "facts": "The UN ambassador role has been vacant since Mike Waltz was selected to replace Karoline Leavitt, who stepped down as press secretary in August.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/14/donald-trump-floats-daughter-ivanka-as-next-ambassador-to-the-un-she-declines"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Sports",
-      "date": "2026-12-14",
-      "title": "Trump and Kim both 'feel the need' to meet again, South Korea's Lee says",
-      "facts": "The US president repeatedly made overtures to Kim ahead of his trip to China in November, but they went unanswered.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/14/trump-and-kim-both-feel-the-need-to-meet-again-south-koreas-lee-says"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-14",
-      "title": "Ecuador declares 90-day national emergency over El Niño-related storm damage",
-      "facts": "This year's El Niño climate phenomenon is the strongest since modern records began in 1950, according to the UN's World Meteorological Organisation.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/14/ecuador-declares-90-day-national-emergency-over-el-nino-related-storm-damage"
+          "url": "https://www.euronews.com/video/2026/12/14/serbia-scenes-of-devastation-as-residents-return-to-blast-hit-baric"
         }
       ]
     },
@@ -615,69 +601,13 @@
       "zone": "Union européenne",
       "category": "Économie",
       "date": "2026-12-14",
-      "title": "Latest news bulletin | December 14th, 2026 – Morning",
-      "facts": "Catch up with the most important stories from around Europe and beyond this December 14th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "title": "Uzbekistan seeks closer US ties and eyes new routes to Europe ahead of G20",
+      "facts": "Uzbekistan's President Shavkat Mirziyoyev is attending the summit in Miami for the first time at the invitation of his US counterpart Donald Trump. Critical minerals, civil nuclear energy and digital infrastructure dominated talks with senior officials and…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/14/latest-news-bulletin-december-14th-2026-morning"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-14",
-      "title": "At least seven Palestinians, including one child, killed in Israeli attacks across Gaza, civil defence says",
-      "facts": "The Gaza-based agency says it has recorded at least 24 deaths since Friday in various Israeli attacks across the enclave. The attacks have continued despite an ongoing ceasefire, brokered by the US, and Israel’s newly appointed government led by Gadi Eisenkot.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-14",
-      "title": "Trump, Putin and Burnham: Today’s G20 flashpoints",
-      "facts": "Presented by Marsh.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/podcast/politics-at-sam-and-annes/trump-putin-and-burnham-todays-g20-flashpoints/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-14",
-      "title": "Britain says Russian intelligence conducted cyberattack on UK energy sector",
-      "facts": "Prime Minister Andy Burnham announced the finding ahead of the G20 summit in Miami.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/britain-concludes-russian-intelligence-conducted-cyberattack-on-uk-energy-sector/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Sports",
-      "date": "2026-12-14",
-      "title": "Parliament wargames the end of the EU",
-      "facts": "The EU’s 22nd package of Russia sanctions looks set to be formally approved today by the Foreign Affairs Council &#8230; but the thorny issue of banning Russian tourists entering the bloc remains. On today’s show, Zoya Sheftalovich and Nick Vinocur discuss…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/parliament-wargames-the-end-of-the-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+          "url": "https://www.euronews.com/2026/12/14/uzbekistan-seeks-closer-us-ties-and-eyes-new-routes-to-europe-ahead-of-g20"
         }
       ]
     },
@@ -685,13 +615,55 @@
       "zone": "Union européenne",
       "category": "Économie",
       "date": "2026-12-14",
-      "title": "G20-Gipfel: Wie Trump Merz und Europa unter Druck setzt",
-      "facts": "Während der Kanzler beim G20-Gipfel in Miami weilt und ihm erneut ein heikles Aufeinandertreffen mit Donald Trump bevorsteht, versinkt die SPD in ihrer offenen Führungsdebatte. Manuela Schwesig ist als neue Co-Vorsitzende so gut wie gesetzt, doch die Frage…",
+      "title": "Russia hits trains, hospitals in Ukraine; Ukraine strikes depots in Taganrog, Voronezh",
+      "facts": "British intelligence chiefs say Russia is likely to escalate its war in Ukraine and step up hybrid attacks across Europe in 2027 while avoiding open war with the West, as London blames Moscow for a cyberattack on its energy sector.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/gipfel-in-miami-machtkampf-in-berlin-merz-bei-trump-die-spd-im-fuhrungsstreit/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/14/russia-hits-trains-hospitals-in-ukraine-ukraine-strikes-depots-in-taganrog-voronezh"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-14",
+      "title": "US: 20,000 teddy bears symbolise Ukrainian children taken by Russia",
+      "facts": "Some 20,000 teddy bears were displayed outside a Ukrainian church in Miami ahead of the G20 summit, symbolising children reportedly forcibly deported or displaced by Russia since its full-scale invasion of Ukraine.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/14/us-20000-teddy-bears-symbolise-ukrainian-children-taken-by-russia"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-14",
+      "title": "US-Saudi nuclear deal faces uncertainty over Washington's demand for Israel recognition",
+      "facts": "Washington wants Riyadh to recognise Israel before the 30-year nuclear agreement signed in July moves forward, while Saudi Arabia insists on a path to Palestinian statehood before establishing diplomatic ties.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/14/us-saudi-nuclear-deal-faces-uncertainty-over-washingtons-demand-for-israel-recognition"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-14",
+      "title": "Tehran residents tell Euronews of daily struggles as Iran faces 91% inflation and food prices surge 114%",
+      "facts": "Food prices in Iran have more than doubled over the past year, forcing some families to cut back on meat and dairy and others to sell household belongings to make ends meet.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/14/tehran-residents-tell-euronews-of-daily-struggles-as-iran-faces-91-inflation-and-food-pric"
         }
       ]
     }
