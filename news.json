@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 17:09 UTC",
+  "updated_at": "2026-12-15 17:11 UTC",
   "items": [
     {
       "zone": "Belgique",
@@ -169,7 +169,7 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-15",
-      "title": "Condena por la manipulación de Estado",
+      "title": "Condena por la manipulación del Estado",
       "facts": "Lo que se castiga, la puesta en marcha de una operación policial con recursos del Estado para beneficiar a un partido, es la máxima contradicción en la que pueden incurrir servidores públicos",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
@@ -525,6 +525,24 @@
     },
     {
       "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-15",
+      "title": "Latest news bulletin | December 15th, 2026 – Evening",
+      "facts": "Catch up with the most important stories from around Europe and beyond this December 15th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening"
+        },
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-midday"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
       "category": "Sports",
       "date": "2026-12-15",
       "title": "Surveillance video shows confrontation before Chinese chef Jie Cai Liang's fatal New York subway beating",
@@ -609,34 +627,6 @@
     },
     {
       "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-15",
-      "title": "Latest news bulletin | December 15th, 2026 – Midday",
-      "facts": "Catch up with the most important stories from around Europe and beyond this December 15th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-midday"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-15",
-      "title": "North Korea says US, South Korea, Japan threats prompt nuclear policy shift",
-      "facts": "North Korea has become a key ally of the Kremlin, sending troops to support Russia's invasion of Ukraine in return for economic benefits and military technology.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/15/north-korea-says-us-south-korea-japan-threats-prompt-nuclear-policy-shift"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
       "category": "Faits divers",
       "date": "2026-12-15",
       "title": "Burnham backs ambassador to US after ‘regrettable’ leak of Trump remarks",
@@ -660,6 +650,20 @@
         {
           "name": "POLITICO",
           "url": "https://www.politico.eu/podcast/playbook-paris-podcast/g20-le-fosse-se-creuse-entre-trump-et-les-europeens-sur-lukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-15",
+      "title": "Trump-sanctioned ICC pleads for banking lifeline",
+      "facts": "Time is running out for the International Criminal Court to find a safe haven from U.S. sanctions.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/donald-trump-sanctions-icc-european-banking-lifeline/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     }
