@@ -1,35 +1,17 @@
 {
-  "updated_at": "2026-12-16 16:22 UTC",
+  "updated_at": "2026-12-16 20:23 UTC",
   "items": [
     {
       "zone": "Belgique",
-      "category": "Faits divers",
+      "category": "Politique",
       "date": "2026-12-16",
-      "title": "Macron et Zelensky font le point sur un projet d'intercepteur de missiles balistiques russes",
-      "facts": "Macron et Zelensky font le point sur un projet d'intercepteur de missiles balistiques russes",
+      "title": "Élection du chef de l'ONU: Guterres évoque la possibilité d'un intérim",
+      "facts": "Le secrétaire général des Nations unies Antonio Guterres, qui quitte ses fonctions le 31 décembre, a évoqué mercredi la possibilité d'un intérim si le Conseil de sécurité ne parvenait pas à s'entendre d'ici là sur un successeur. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/macron-et-zelensky-font-le-point-sur-un-projet-dintercepteur-de-missiles-balistiques-russes-MHSWD6TXDZF5FNTGZMB5QIBZ6I/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-16",
-      "title": "Tommy Robinson, figure de l'extrême droite britannique, échappe à la prison",
-      "facts": "Tommy Robinson, figure de l'extrême droite britannique, échappe à la prison",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/tommy-robinson-figure-de-lextreme-droite-britannique-risque-un-retour-en-prison-VMU75BDMHBEJ5M5XOMPF4AMMEM/"
-        },
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/extreme-droite-en-saxe-anhalt-la-resiliation-des-contrats-avec-les-medias-publics-votee-YMCWI4BRVNEEXCZATUWE7UAIMA/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/election-du-chef-de-lonu-guterres-evoque-la-possibilite-dun-interim-RUNUFQPQBREQRJIXS3XM43UDY4/"
         }
       ]
     },
@@ -37,13 +19,27 @@
       "zone": "Belgique",
       "category": "Politique",
       "date": "2026-12-16",
-      "title": "Le Bangladesh sous tension avant le retour annoncé de l'ex-Première ministre Sheikh Hasina",
-      "facts": "Le Bangladesh sous tension avant le retour annoncé de l'ex-Première ministre Sheikh Hasina",
+      "title": "L'opposition boycotte le conseil communal à Péruwelz: le vote du budget 2027 est reporté",
+      "facts": "Le budget communal 2027 n'a pas pu être examiné à Péruwelz (Hainaut) ce mercredi soir, pas plus que le budget du CPAS. Les treize conseillers communaux de l'opposition, onze MR-IC et deux indépendants, ont décidé de ne pas siéger pour protester contre…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/le-bangladesh-sous-tension-avant-le-retour-annonce-de-lex-premiere-ministre-sheikh-hasina-ZUCRE2RGTRDZNAC2KJXPKBSCNI/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/lopposition-boycotte-le-conseil-communal-a-peruwelz-le-vote-du-budget-2027-est-reporte-XKUZJK7SKJBMLKUDWZT7HHSOPU/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Économie",
+      "date": "2026-12-16",
+      "title": "Ladies Qualifying School - Sophie Bert et Emma Defleur commencent mal le tournoi final à Marrakesh",
+      "facts": "Emma Defleur et Sophie Bert occupent respectivement les 103e et 112e positions après le premier tour du tournoi qualificatif final pour le Ladies European Tour de golf, mercredi, à Marrakech. ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/ladies-qualifying-school-sophie-bert-et-emma-defleur-commencent-mal-le-tournoi-final-a-marrakesh-HFIXP77LLJAVZBQSPKPUCGBQ2Q/"
         }
       ]
     },
@@ -51,13 +47,13 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "Turquie : la famille d'un journaliste tué en 2007 veut rouvrir l'enquête",
-      "facts": "Turquie : la famille d'un journaliste tué en 2007 veut rouvrir l'enquête",
+      "title": "Ukraine et Russie échangent 502 prisonniers de guerre en présence des émissaires américains",
+      "facts": "Ukraine et Russie échangent 502 prisonniers de guerre en présence des émissaires américains",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/turquie-la-famille-dun-journaliste-tue-en-2007-veut-rouvrir-lenquete-KQZHSGHFSZAWNDYUJOYYJFGLIQ/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/sept-morts-a-kiev-les-emissaires-de-trump-au-belarus-pour-un-echange-de-prisonniers-YALDTB5BAFADJJMHSNALFEMSPU/"
         }
       ]
     },
@@ -65,8 +61,50 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "Brésil : entre sanglots et danses, le peuple de Raoni rend un dernier hommage au cacique",
-      "facts": "Brésil : entre sanglots et danses, le peuple de Raoni rend un dernier hommage au cacique",
+      "title": "La Corée du Nord tire plusieurs projectiles, dont des missiles balistiques, selon Séoul",
+      "facts": "La Corée du Nord tire plusieurs projectiles, dont des missiles balistiques, selon Séoul",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/la-coree-du-nord-tire-plusieurs-projectiles-dont-des-missiles-balistiques-selon-seoul-MR7T6H4Q2VBKDA3EUIFQUS6GRQ/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-16",
+      "title": "Les derniers 49.3 dégainés, la fin de la séquence budgétaire approche",
+      "facts": "Les derniers 49.3 dégainés, la fin de la séquence budgétaire approche",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/budgets-2027-journee-marathon-au-parlement-avant-ladoption-definitive-prevue-vendredi-WF6TJGLJ5VG6ZAOTP6ZARZFRKE/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-16",
+      "title": "Pour rebondir, Teddy Riner tente de se faire petit",
+      "facts": "Pour rebondir, Teddy Riner tente de se faire petit",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/pour-rebondir-teddy-riner-tente-de-se-faire-petit-GXRXQT756ZBJNHVT4VBUWE637Y/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-16",
+      "title": "Amazonie: Raoni inhumé par son peuple, pour \"devenir forêt\"",
+      "facts": "Amazonie: Raoni inhumé par son peuple, pour \"devenir forêt\"",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -76,38 +114,10 @@
       ]
     },
     {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-16",
-      "title": "Israël : Eisenkot promet de réprimer les violences \"racistes\" contre les citoyens arabes",
-      "facts": "Israël : Eisenkot promet de réprimer les violences \"racistes\" contre les citoyens arabes",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/israel-eisenkot-promet-de-reprimer-les-violences-racistes-contre-les-citoyens-arabes-LRKPMBQBTNDOHNCP7UJKI6HXV4/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-16",
-      "title": "Sylvain Prudhomme remporte le Choix Goncourt de la Belgique 2026",
-      "facts": "L'écrivain français Sylvain Prudhomme est le lauréat de la 11e édition du Choix Goncourt de la Belgique pour son roman 'De l'autre côté du lac', publié aux Éditions de Minuit, a annoncé mercredi l'ambassade de France dans un communiqué. ...",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/sylvain-prudhomme-remporte-le-choix-goncourt-de-la-belgique-2026-OMUMMMNEY5DGZKTCOXS43C5IBU/"
-        }
-      ]
-    },
-    {
       "zone": "Espagne",
       "category": "Économie",
       "date": "2026-12-16",
-      "title": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé",
+      "title": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé para investigarlo por fraude y malversación",
       "facts": "Vox defiende la inocencia del eurodiputado y asegura que la solicitud responde a la persecución de Sánchez al partido",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
@@ -118,10 +128,6 @@
         {
           "name": "Portada // elmundo",
           "url": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/16/6b22779321efa0942e8b4583.html"
         }
       ]
     },
@@ -143,11 +149,11 @@
         },
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/16/6b227712e9cf4aaf198b45a6.html"
+          "url": "https://www.elmundo.es/espana/2026/12/16/6b22efa2e4d4d8af348b4591.html"
         },
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/16/6b22550ee4d4d84d4b8b45b0.html"
+          "url": "https://www.elmundo.es/espana/2026/12/16/6b227712e9cf4aaf198b45a6.html"
         }
       ]
     },
@@ -155,13 +161,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
-      "facts": "El ‘Boletín Oficial del Estado’ detalla el suelo y el máximo de las prestaciones. También prorroga las cuotas de autónomos",
+      "title": "La ONU camina hacia un liderazgo interino tras fracasar la undécima votación para sustituir a Guterres",
+      "facts": "El bloqueo se mantiene por el veto de Londres a la emiratí Nusseibeh, muy polémica por el papel de su país en Sudán, y el bloqueo de Washington y Moscú a la costarricense Grynspan",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html"
+          "url": "https://elpais.com/internacional/2026-12-16/la-onu-camina-hacia-un-liderazgo-interino-tras-fracasar-la-undecima-votacion-para-sustituir-a-guterres.html"
         }
       ]
     },
@@ -169,21 +175,27 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "Largas colas para despedir a Pasqual Maragall: “Este gentío es el ejemplo de que no todos los políticos son iguales”",
-      "facts": "La capilla ardiente permanecerá abierta al público en el Palau de la Generalitat hasta las 21.00 horas para dar el último adiós al ‘expresident’ y exalcalde de Barcelona",
+      "title": "El Banco de España exige seis medidas al sector ante el ciberataque a las tarjetas",
+      "facts": "El supervisor reclama cambios en la información a los clientes y una revisión de las políticas",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/catalunya/2026-12-16/largas-colas-para-despedir-a-pasqual-maragall-en-la-capilla-ardiente-instalada-en-el-palau.html"
-        },
+          "url": "https://elpais.com/economia/2026-12-16/el-banco-de-espana-exige-seis-medidas-al-sector-ante-el-ciberataque-a-las-tarjetas.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-16",
+      "title": "La NASA y los Departamentos de Justicia y de Energía, víctimas de una oleada de ciberataques impulsados con IA",
+      "facts": "El nuevo ataque a más de 80 organismos gubernamentales de Estados Unidos ha dejado al descubierto datos personales y credenciales",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261216/11709443/elogio-pasqual-maragall.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/cultura/20261216/11709848/pasqual-maragall-higuera-paraiso.html"
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/us/2026-12-16/la-nasa-y-los-departamentos-de-justicia-y-de-energia-victimas-de-una-oleada-de-ciberataques-impulsados-con-ia.html"
         }
       ]
     },
@@ -217,34 +229,6 @@
     },
     {
       "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-16",
-      "title": "Inmigración y despoblación: extinguirse antes que mezclarse",
-      "facts": "Por lo visto, es compatible presumir de arte andalusí, de la España de las tres culturas y de antiguas y ricas juderías, mientras se reclama un presente monocromo",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/opinion/2026-12-16/inmigracion-y-despoblacion-extinguirse-antes-que-mezclarse.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-16",
-      "title": "El día que Bárcenas \"se quedó estupefacto\" al exhibirle EL MUNDO su clave de Movistar",
-      "facts": "La sentencia relata cómo el ex tesorero del PP nunca se creyó la existencia de una operación de Interior para robarle hasta que este periódico le mostró su \"clave de acceso a Movistar\"&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/15/6b21a6b9fdddffb07f8b45a7.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
       "category": "Sports",
       "date": "2026-12-16",
       "title": "Las 12 horas de terror a bordo de un buque cisterna atacado dos veces por Irán",
@@ -273,15 +257,43 @@
     },
     {
       "zone": "Espagne",
-      "category": "Sports",
+      "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "Los transportistas levantan la huelga de Navidad pero pactan un paro indefinido desde el 15 de enero y abren un conflicto al próximo…",
-      "facts": "Los sindicatos acuerdan redoblar la presión sobre la Seguridad Social por el bloqueo en la jubilación anticipada&nbsp; Leer",
+      "title": "Aena advierte de que un hackeo a sus datos el pasado 14 de diciembre robó información personal de sus clientes",
+      "facts": "Informa a los usuarios de Aena Parking que fueron sustraídos sus datos identificativos y las matrículas de sus coches&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/economia/2026/12/16/6b2282a0e85ece78578b45c4.html"
+          "url": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22dd6621efa0a3208b4596.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-16",
+      "title": "Detenido el actor porno Nacho Vidal por una supuesta agresión sexual",
+      "facts": "Nacho Vidal fue condenado en abril por tráfico de drogas y tiene pendiente otro juicio en el que está acusado de homicidio imprudente&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/16/6b22ac09fc6c8340638b45a8.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-16",
+      "title": "Repsol firma un nuevo acuerdo para aumentar su producción en Venezuela en pleno choque entre Delcy Rodríguez y Feijóo",
+      "facts": "La operación permitirá a la petrolera española reactivar la operación de crudo de Carabobo en colaboración con las indias Reliance y ONGC Videsh para extraer hasta 210.000 barriles diarios&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22dbd1e9cf4a2a778b45aa.html"
         }
       ]
     },
@@ -307,13 +319,17 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "La mañana de la despedida",
-      "facts": "La mañana de la despedida",
+      "title": "El Govern alarga el horario para visitar la capilla ardiente de Pasqual Maragall",
+      "facts": "La gran afluencia de visitantes obliga a prorrogar el horario de visitas más allá de las 21.00 h.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261216/11709824/manana-despedida.html"
+          "url": "https://www.lavanguardia.com/politica/20261216/11710353/alarga-horario-capilla-ardiente-pasqual-maragall.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261216/11709443/elogio-pasqual-maragall.html"
         }
       ]
     },
@@ -349,6 +365,20 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-16",
+      "title": "La mañana de la despedida",
+      "facts": "La mañana de la despedida",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261216/11709824/manana-despedida.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-16",
       "title": "¿Acabará Fernández Díaz en la cárcel?",
       "facts": "La Audiencia Nacional tendrá que resolver la petición del PSOE de enviar a prisión de manera preventiva al exministro del Interior",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -361,15 +391,15 @@
     },
     {
       "zone": "France",
-      "category": "Faits divers",
+      "category": "Politique",
       "date": "2026-12-16",
-      "title": "Après le 17 octobre, une hausse inédite des surveillances administratives calquée sur un modèle de lutte contre le terrorisme",
-      "facts": "Pour éviter de nouveaux débordements, les demandes « en urgence » de placement sous surveillance administrative par les services secrets ont atteint « un niveau inhabituellement élevé ». Le gendarme des renseignements a veillé à la conformité des requêtes…",
+      "title": "Mobilisation lycéenne : la région Ile-de-France suspend une aide à la ville de Saint-Denis",
+      "facts": "La majorité de droite de la région suspend une subvention à la commune de Saint-Denis - Pierrefitte. Elle reproche au maire La France insoumise Bally Bagayoko des propos qui auraient semblé légitimer la violence lors du mouvement lycéen, ce dont il s’était…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/16/apres-le-17-octobre-une-hausse-inedite-des-surveillances-administratives-calquee-sur-un-modele-de-lutte-contre-le-terrorisme_6822233_3224.html"
+          "url": "https://www.lemonde.fr/politique/article/2026/12/16/mobilisation-lyceenne-la-region-ile-de-france-suspend-une-aide-a-la-ville-de-saint-denis_6822277_823448.html"
         }
       ]
     },
@@ -377,87 +407,13 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "Des casques bleus népalais tués en Syrie par un tir accidentel des forces israéliennes",
-      "facts": "La chaîne N12 fait état de deux tués parmi les membres d’un bataillon népalais de casques bleus et d’une quinzaine de blessés. Les faits se sont, selon elle, produits sur les pentes du mont Hermon.",
+      "title": "L’application Linxo victime d’un vol de données ; 400 000 personnes « potentiellement concernées »",
+      "facts": "Linxo assure que les identifiants et mots de passe des comptes bancaires agrégés au sein de l’application n’ont pas été compromis et qu’aucune opération bancaire n’a pu être réalisée sans l’accord des utilisateurs.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/16/des-casques-bleus-nepalais-tues-en-syrie-par-un-tir-accidentel-des-forces-israeliennes_6822234_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-16",
-      "title": "Pas d’embellie en vue pour l’économie française en 2027, sur laquelle devraient peser les incertitudes liées à la présidentielle, la baisse…",
-      "facts": "Selon l’Insee, l’activité au quatrième trimestre progressera de 0,2 %, puis de 0,1 % pour les premier et deuxième trimestres 2027.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/16/pas-d-embellie-en-vue-pour-l-economie-francaise-en-2027-sur-laquelle-devraient-peser-les-incertitudes-liees-a-la-presidentielle-la-baisse-du-pouvoir-d-achat-la-remontee-du-chomage-et-le-cout-de-la-dette_6822231_3234.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-marine-le-pen-assume-le-choc-frontal-avec-david-lisnard-20261215"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-16",
-      "title": "Soudan : des frappes de drones de paramilitaires à la frontière avec l’Ethiopie ; les pays du G7 et l’UE appellent à la « désescalade »",
-      "facts": "L’Ethiopie, qui partage au nord-ouest une frontière de près de 750 kilomètres avec le Soudan, est régulièrement accusée d’être alliée aux paramilitaires soudanais des Forces de soutien rapide, contre l’armée soudanaise.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/16/soudan-des-frappes-de-drones-de-paramilitaires-a-la-frontiere-avec-l-ethiopie-les-pays-du-g7-et-l-ue-appellent-a-la-desescalade_6822230_3212.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-16",
-      "title": "La Bibliothèque nationale de France acquiert 900 manuscrits et documents de l’écrivain Marcel Proust",
-      "facts": "La BNF a pris possession de ce fonds, qui était en mains privées, pour un montant de 7,7 millions d’euros, récoltés à la fois auprès des souscripteurs, de mécènes et de l’Etat.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/16/la-bibliotheque-nationale-de-france-acquiert-900-manuscrits-et-documents-de-l-ecrivain-marcel-proust_6822221_3246.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-16",
-      "title": "Cdiscount victime d’un piratage ; les coordonnées bancaires des clients non compromises",
-      "facts": "Il n’y a pas eu d’intrusion dans le système d’information de l’entreprise, mais les noms, prénoms, dates de naissance, adresses et mots de passe ont pu être récupérés, dit-elle.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/16/cdiscount-victime-d-un-piratage-les-coordonnees-bancaires-des-clients-non-compromises_6822218_4408996.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-16",
-      "title": "Taxe de séjour à Oléron : l’amende de Booking alourdie en appel",
-      "facts": "La plateforme de réservation de nuitée touristique est condamnée pour plusieurs manquements dont l’absence de déclaration et de reversement de la taxe de séjour entre 2020 et 2021.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/16/taxe-de-sejour-a-oleron-l-amende-de-booking-alourdie-en-appel_6822217_3234.html"
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/16/l-application-linxo-victime-d-un-vol-de-donnees-400-000-personnes-potentiellement-concernees_6822276_4408996.html"
         }
       ]
     },
@@ -465,39 +421,27 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-16",
-      "title": "Data centers : Plaine Commune, l’intercommunalité présidée par Bally Bagayoko, en Seine-Saint-Denis, vote un moratoire sur leur installation",
-      "facts": "Le territoire de Plaine Commune regroupant huit villes de Seine-Saint-Denis a voté un moratoire sur l’installation de nouveaux centres de données. La Seine-Saint-Denis a longtemps été un eldorado pour les opérateurs de data centers.",
+      "title": "La loi sur le logement est adoptée en nouvelle lecture à l’Assemblée nationale",
+      "facts": "Ce projet de loi, dont une première version avait achoppé en commission paritaire mixte au début de décembre, vise à accélérer la construction, à remettre des biens immobiliers sur le marché et à élargir les avantages fiscaux pour les particuliers qui louent.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/16/data-centers-plaine-commune-l-intercommunalite-presidee-par-bally-bagayoko-en-seine-saint-denis-vote-un-moratoire-sur-leur-installation_6822210_3234.html"
+          "url": "https://www.lemonde.fr/politique/article/2026/12/16/la-loi-sur-le-logement-est-adoptee-en-nouvelle-lecture-a-l-assemblee-nationale_6822275_823448.html"
         }
       ]
     },
     {
       "zone": "France",
-      "category": "Faits divers",
+      "category": "Économie",
       "date": "2026-12-16",
-      "title": "Hommage à Ginette Kolinka : sa famille sera bien présente aux Invalides malgré la présence d’élus du RN",
-      "facts": "La famille de Ginette Kolinka, décédée le 9 décembre et rescapée des camps d’extermination allemands, s’oppose à la présence d’élus du Rassemblement National lors de l’hommage prévu aux Invalides ce jeudi 17 décembre.",
+      "title": "France Télévisions : malgré un budget bouclé in extremis, les personnels sont appelés à se mettre en grève jeudi 17 décembre",
+      "facts": "Le conseil d’administration de l’entreprise dirigée par Delphine Ernotte devrait approuver le budget pour 2027, qui acte la baisse de 47 millions d’euros des concours publics. Le groupe table sur 170 millions d’euros d’économies.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/flash-actu/hommage-a-ginette-kolinka-sa-famille-bien-presente-malgre-la-presence-d-elus-du-rn-20261216"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/politique/presence-du-rn-a-l-hommage-a-ginette-kolinka-emmanuel-macron-ne-comprend-rien-a-la-republique-estime-marine-le-pen-20261216"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/politique/le-rn-doit-il-assister-a-l-hommage-national-a-ginette-kolinka-20261216"
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/actualite-medias/article/2026/12/16/france-televisions-malgre-un-budget-boucle-in-extremis-les-personnels-sont-appeles-a-se-mettre-en-greve-jeudi-17-decembre_6822274_3236.html"
         }
       ]
     },
@@ -505,13 +449,85 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-16",
-      "title": "Marine Le Pen : une étape judiciaire décisive dans la course à la présidentielle",
-      "facts": "DÉCRYPTAGE - La Cour de cassation doit juger, ce mercredi, si elle transmet ou non une question prioritaire de constitutionnalité. De cette décision pourrait dépendre l’éligibilité de la candidate RN.",
+      "title": "Aux Etats-Unis, le crépuscule des « malls », ou la fin d’un modèle de consommation",
+      "facts": "Partout en Amérique, des centres commerciaux par dizaines sont rasés, transformés, voire abandonnés. Parmi ceux qui résistent, une petite frange prospère grâce à une nouvelle offre de loisirs et d’expériences onéreuses.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/16/aux-etats-unis-le-crepuscule-des-malls-ou-la-fin-d-un-modele-de-consommation_6822143_3234.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2026-12-16",
+      "title": "Le PSG remporte sa deuxième Coupe intercontinentale et étoffe un peu plus sa collection de trophées",
+      "facts": "Les Parisiens se sont imposés en finale de cette compétition internationale, mercredi, contre le club sud-africain de Mamelodi Sundowns (2-0). Ils conservent un trophée qu’ils avaient déjà remporté en 2025.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/16/le-psg-remporte-sa-deuxieme-coupe-intercontinentale-et-etoffe-un-peu-plus-sa-collection-de-trophees_6822270_3242.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-16",
+      "title": "Soupçons de fuites vers le RN : après son éviction, le haut fonctionnaire Hugues Moutouh rebondit dans le secteur privé",
+      "facts": "Démis de ses fonctions de préfet du Loiret et de la région Centre-Val de Loire, le 25 novembre, Hugues Moutouh annonce rejoindre une société de conseil qu’il a lui-même créée et où il a exercé avant d’occuper plusieurs postes dans la préfectorale.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/16/soupcons-de-fuites-vers-le-rn-apres-son-eviction-le-haut-fonctionnaire-hugues-moutouh-rebondit-dans-le-secteur-prive_6822269_823448.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-16",
+      "title": "Quatre ans de prison avec sursis requis contre Vincent Bolloré pour corruption au Togo",
+      "facts": "L’homme d’affaires français, dont le procès s’achèvera jeudi, est accusé d’avoir obtenu des concessions du port de Lomé, entre 2009 et 2011, en échange de la prise en charge de prestations de communication politique fournies au président, Faure Gnassingbé.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/16/quatre-ans-de-prison-avec-sursis-requis-contre-vincent-bollore-pour-corruption-au-togo_6822268_3224.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-16",
+      "title": "Malgré les polémiques et la poussée de David Lisnard, Jean-Luc Mélenchon poursuit sa campagne « pieds sous la table »",
+      "facts": "DÉCRYPTAGE - En tournée aux Antilles depuis vendredi, l’Insoumis en chef se tient loin des controverses qui le rattrapent dans l’Hexagone et assure qu’il ne déviera pas de sa « trajectoire » présidentielle.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/actualite-france/marine-le-pen-une-etape-judiciaire-decisive-dans-la-course-a-la-presidentielle-20261215"
+          "url": "https://www.lefigaro.fr/elections/presidentielles/malgre-les-polemiques-et-la-poussee-de-david-lisnard-jean-luc-melenchon-poursuit-sa-campagne-pieds-sous-la-table-20261216"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-tiree-par-melenchon-et-glucksmann-la-gauche-se-remobilise-face-a-lisnard-decouvrez-le-sondage-du-figaro-20261216"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-marine-le-pen-david-lisnard-marine-tondelier-jean-luc-melenchon-20261216"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/politique/presidentielle-2027-marine-le-pen-chahutee-a-la-reunion-lors-d-un-hommage-a-l-abolition-de-l-esclavage-20261216"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-raphael-glucksmann-lance-un-cahier-de-noel-pour-aider-ses-militants-lors-des-repas-de-famille-20261216"
         }
       ]
     },
@@ -519,13 +535,13 @@
       "zone": "France",
       "category": "Économie",
       "date": "2026-12-16",
-      "title": "Le statut de député européen peut-il sauver Marine Le Pen de l’inéligibilité ?",
-      "facts": "COMPTE RENDU D’AUDIENCE - C’est la question qui sous-tendait l’audience de ce mercredi, au terme de laquelle la Cour de cassation décidera de transférer ou non une question prioritaire de constitutionnalité.",
+      "title": "«J’ai voté pour Emmanuel Grégoire mais là ce n’est pas possible» : les Parisiens outrés par la future hausse du stationnement à 100 euros…",
+      "facts": "Le maire PS de Paris Emmanuel Grégoire est à l’initiative d’un vaste projet de révision du prix du stationnement dans la capitale. Il devrait permettre 100 millions de recettes supplémentaires pour 2027.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/actualite-france/le-statut-de-depute-europeen-peut-il-sauver-marine-le-pen-de-l-ineligibilite-20261216"
+          "url": "https://www.lefigaro.fr/actualite-france/j-ai-vote-pour-emmanuel-gregoire-mais-la-ce-n-est-pas-possible-les-parisiens-outres-par-la-future-hausse-du-stationnement-a-100-euros-les-quatre-heures-20261216"
         }
       ]
     },
@@ -533,13 +549,59 @@
       "zone": "France",
       "category": "Économie",
       "date": "2026-12-16",
-      "title": "Après le rejet de deux nouvelles motions de censure, le budget de l’État adopté en nouvelle lecture à l’Assemblée nationale",
-      "facts": "En l’absence de soutien du RN, deux motions déposées d’un côté par les Insoumis, écologistes et communistes et de l’autre par le PS ont échoué à plus d’une centaine de voix de la majorité absolue nécessaire.",
+      "title": "Budget : Sébastien Lecornu active les deux derniers 49.3 pour son adoption avant 2027",
+      "facts": "La gauche devrait une nouvelle fois déposer des motions de censure, vouées à l’échec, en l’absence du soutien du Rassemblement national.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/conjoncture/le-budget-de-l-etat-adopte-en-nouvelle-lecture-a-l-assemblee-nationale-20261216"
+          "url": "https://www.lefigaro.fr/politique/budget-lecornu-active-les-deux-derniers-49-3-pour-son-adoption-avant-2027-20261216"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/conjoncture/budget-2027-ce-que-vous-pourriez-payer-en-plus-sur-les-indemnites-de-licenciement-et-de-rupture-conventionnelle-percues-en-2026-20261216"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-16",
+      "title": "Serbia: Rescuers comb through shattered homes after deadly factory blasts",
+      "facts": "Rescuers continue to search devastated homes in Serbia following factory explosions that killed at least 14 people. With winter approaching, survivors face homelessness and uncertainty. The disaster killed at least 14 people and injured more than 1,800…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-16",
+      "title": "Israeli strike on UN site in Syria kills two Nepalese peacekeepers and injures a dozen others",
+      "facts": "The attack comes amid a wider dispute over Israel's military presence in a UN-monitored buffer zone, established under a 1974 agreement with Syria.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-16",
+      "title": "Latest news bulletin | December 16th, 2026 – Evening",
+      "facts": "Catch up with the most important stories from around Europe and beyond this December 16th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/16/latest-news-bulletin-december-16th-2026-evening"
         }
       ]
     },
@@ -554,6 +616,20 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/16/at-least-341-journalists-behind-bars-worldwide-half-facing-state-security-charges-press-ri"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-16",
+      "title": "Cyclist rides 160km through freezing temperatures in Kazakhstan, setting a record",
+      "facts": "Kazakh cyclist and television journalist Ernat Rakhmetolla has completed a 160-kilometre ride through the winter cold in Astana, taking almost 17 hours to reach the finish. His achievement has been recognised by Global Best of Records, which lists the ride as…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/16/cyclist-rides-160km-through-freezing-temperatures-in-kazakhstan-setting-a-record"
         }
       ]
     },
@@ -596,94 +672,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/16/protests-spread-across-iranian-universities-over-dormitory-eviction-orders"
-        },
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/16/iranian-analysts-say-new-protests-are-possible-as-living-costs-soar"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-16",
-      "title": "Russia-Ukraine prisoner exchange continues with 3,404 releases planned",
-      "facts": "Freed Russian soldiers celebrated their return to Moscow as Ukrainian prisoners of war arrived in Belarus. The operation is expected to secure the release of 3,404 servicemen from both sides.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/16/russia-ukraine-prisoner-exchange-continues-with-3404-releases-planned"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-16",
-      "title": "Latest news bulletin | December 16th, 2026 – Midday",
-      "facts": "Catch up with the most important stories from around Europe and beyond this December 16th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/16/latest-news-bulletin-december-16th-2026-midday"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Sports",
-      "date": "2026-12-16",
-      "title": "Anthrax-infected hippo meat kills five people and sends 23 to hospital in Kenya",
-      "facts": "Anthrax, which spreads through bacteria in soil, commonly infects grazing livestock and wild animals but can kill humans with symptoms including skin lesions, blisters and swollen lymph nodes.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/16/anthrax-infected-hippo-meat-kills-five-people-and-sends-23-to-hospital-in-kenya"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-16",
-      "title": "EU and India sign landmark trade deal",
-      "facts": "Nearly two decades in the making, the pact brings Brussels and New Delhi closer as they navigate trade tensions with the U.S. and China.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/eu-india-sign-landmark-trade-deal/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-16",
-      "title": "How David Lisnard used social media to barge into the French presidential race",
-      "facts": "The mayor of Cannes’ online campaign is a playbook for populist candidates.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/how-david-lisnard-used-social-media-to-barge-into-the-french-presidential-race/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-16",
-      "title": "Belgium, Canada join western missile shield project as Putin looms",
-      "facts": "Project Freyja aims to build an air defense system that European countries can produce themselves at a fraction of the cost of the American one.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/belgium-canada-join-multinational-missile-shield-project/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     }
