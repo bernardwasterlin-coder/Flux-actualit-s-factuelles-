@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-16 12:34 UTC",
+  "updated_at": "2026-12-16 16:21 UTC",
   "items": [
     {
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "Juliana Cuevas, voix colombienne qui brandit l'\"émotion\" face à l'IA",
-      "facts": "Juliana Cuevas, voix colombienne qui brandit l'\"émotion\" face à l'IA",
+      "title": "Macron et Zelensky font le point sur un projet d'intercepteur de missiles balistiques russes",
+      "facts": "Macron et Zelensky font le point sur un projet d'intercepteur de missiles balistiques russes",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/juliana-cuevas-voix-colombienne-qui-brandit-lemotion-face-a-lia-H4GC2TTPTFBGPANCDMBIJMZ2KE/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/macron-et-zelensky-font-le-point-sur-un-projet-dintercepteur-de-missiles-balistiques-russes-MHSWD6TXDZF5FNTGZMB5QIBZ6I/"
         }
       ]
     },
@@ -19,27 +19,17 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "De la terre à la terre : la Suisse explore le compostage de corps humains",
-      "facts": "De la terre à la terre : la Suisse explore le compostage de corps humains",
+      "title": "Tommy Robinson, figure de l'extrême droite britannique, échappe à la prison",
+      "facts": "Tommy Robinson, figure de l'extrême droite britannique, échappe à la prison",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/de-la-terre-a-la-terre-la-suisse-explore-le-compostage-de-corps-humains-2474A7VSD5FTNJGTZI3BAQS35U/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Politique",
-      "date": "2026-12-16",
-      "title": "Projet de loi racisme et antisémitisme : vote unanime au Sénat, malgré des réserves",
-      "facts": "Projet de loi racisme et antisémitisme : vote unanime au Sénat, malgré des réserves",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/tommy-robinson-figure-de-lextreme-droite-britannique-risque-un-retour-en-prison-VMU75BDMHBEJ5M5XOMPF4AMMEM/"
+        },
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/projet-de-loi-racisme-et-antisemitisme-vote-unanime-au-senat-malgre-des-reserves-DL33QQASDVFU3CGGZ5EZZBN4CM/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/extreme-droite-en-saxe-anhalt-la-resiliation-des-contrats-avec-les-medias-publics-votee-YMCWI4BRVNEEXCZATUWE7UAIMA/"
         }
       ]
     },
@@ -61,8 +51,22 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "Brésil : le cacique Raoni va reposer dans la terre de ses ancêtres",
-      "facts": "Brésil : le cacique Raoni va reposer dans la terre de ses ancêtres",
+      "title": "Turquie : la famille d'un journaliste tué en 2007 veut rouvrir l'enquête",
+      "facts": "Turquie : la famille d'un journaliste tué en 2007 veut rouvrir l'enquête",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/turquie-la-famille-dun-journaliste-tue-en-2007-veut-rouvrir-lenquete-KQZHSGHFSZAWNDYUJOYYJFGLIQ/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-16",
+      "title": "Brésil : entre sanglots et danses, le peuple de Raoni rend un dernier hommage au cacique",
+      "facts": "Brésil : entre sanglots et danses, le peuple de Raoni rend un dernier hommage au cacique",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -75,13 +79,13 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "Jour de réquisitoire au procès pour corruption de Vincent Bolloré",
-      "facts": "Jour de réquisitoire au procès pour corruption de Vincent Bolloré",
+      "title": "Israël : Eisenkot promet de réprimer les violences \"racistes\" contre les citoyens arabes",
+      "facts": "Israël : Eisenkot promet de réprimer les violences \"racistes\" contre les citoyens arabes",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/jour-de-requisitoire-au-proces-pour-corruption-de-vincent-bollore-V2SPZ5FN7FDWZJD3VMF3HABNUQ/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/israel-eisenkot-promet-de-reprimer-les-violences-racistes-contre-les-citoyens-arabes-LRKPMBQBTNDOHNCP7UJKI6HXV4/"
         }
       ]
     },
@@ -89,27 +93,13 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "Au G20, Trump affirme que Poutine veut la paix mais doute de Zelensky",
-      "facts": "Au G20, Trump affirme que Poutine veut la paix mais doute de Zelensky",
+      "title": "Sylvain Prudhomme remporte le Choix Goncourt de la Belgique 2026",
+      "facts": "L'écrivain français Sylvain Prudhomme est le lauréat de la 11e édition du Choix Goncourt de la Belgique pour son roman 'De l'autre côté du lac', publié aux Éditions de Minuit, a annoncé mercredi l'ambassade de France dans un communiqué. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/15/place-a-lia-ou-la-superintelligence-chere-a-trump-au-sommet-du-g20-JPSB5EMWMZAMRPRVTPXMNLK234/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-16",
-      "title": "Les émissaires de Trump au Bélarus pour un échange de prisonniers russes et ukrainiens",
-      "facts": "Les émissaires de Trump au Bélarus pour un échange de prisonniers russes et ukrainiens",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/sept-morts-a-kiev-les-emissaires-de-trump-au-belarus-pour-un-echange-de-prisonniers-YALDTB5BAFADJJMHSNALFEMSPU/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/sylvain-prudhomme-remporte-le-choix-goncourt-de-la-belgique-2026-OMUMMMNEY5DGZKTCOXS43C5IBU/"
         }
       ]
     },
@@ -139,38 +129,14 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "Última hora de la actualidad política, en directo | Rajoy: “Respeto las decisiones de los tribunales, me parezcan bien o me parezcan mal”",
-      "facts": "El PSOE exige a Feijóo que pida perdón tras la “demoledora” sentencia del ‘caso Kitchen’ | El PP defiende al expresidente: “Si hubiera habido la más mínima duda de que era consciente, nos habríamos enterado”",
+      "title": "Rajoy, tras la sentencia del ‘caso Kitchen’: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
+      "facts": "El expresidente del Gobierno apoyó a su cúpula de Interior en su declaración como testigo en el juicio de la Audiencia Nacional",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-16/ultima-hora-de-la-actualidad-politica-en-directo.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-16",
-      "title": "La Audiencia declara “probado” que el Gobierno de Rajoy trató de “evitar” ilegalmente que ‘Gürtel’ afectara a más altos cargos del PP",
-      "facts": "La sentencia de Kitchen recalca que la trama buscaba robar a Bárcenas material “incriminatorio” del partido y grabaciones del entonces presidente del Gobierno",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-16/la-audiencia-declara-probado-que-el-gobierno-de-rajoy-trato-de-evitar-ilegalmente-que-gurtel-afectara-a-mas-altos-cargos-del-pp.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-16",
-      "title": "Radiografía paso a paso de la sentencia del ‘caso Kitchen’: claves, detalles y argumentos jurídicos",
-      "facts": "Navegue por los pasajes más relevantes de la resolución de la Audiencia Nacional y profundice en los argumentos jurídicos que sustentan la condena",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "url": "https://elpais.com/espana/2026-12-16/rajoy-tras-la-sentencia-del-caso-kitchen-respeto-las-decisiones-de-los-tribunales-me-parezcan-bien-o-mal.html"
+        },
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/espana/2026-12-16/radiografia-paso-a-paso-de-la-sentencia-del-caso-kitchen-claves-detalles-y-argumentos-juridicos.html"
@@ -189,24 +155,6 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "Ascenso y caída de Jorge Fernández Díaz, el hombre para todo de Rajoy",
-      "facts": "El exministro del Interior no fue un dirigente más: siempre estuvo cerca del expresidente pese a quedar manchado por varias operaciones",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-16/ascenso-y-caida-de-jorge-fernandez-diaz-el-hombre-para-todo-de-rajoy.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261216/11709438/audiencia-da-probado-cupula-interior-rajoy-orquesto-operacion-kitchen.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-16",
       "title": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
       "facts": "El ‘Boletín Oficial del Estado’ detalla el suelo y el máximo de las prestaciones. También prorroga las cuotas de autónomos",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -214,6 +162,42 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-16",
+      "title": "Largas colas para despedir a Pasqual Maragall: “Este gentío es el ejemplo de que no todos los políticos son iguales”",
+      "facts": "La capilla ardiente permanecerá abierta al público en el Palau de la Generalitat hasta las 21.00 horas para dar el último adiós al ‘expresident’ y exalcalde de Barcelona",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/catalunya/2026-12-16/largas-colas-para-despedir-a-pasqual-maragall-en-la-capilla-ardiente-instalada-en-el-palau.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261216/11709443/elogio-pasqual-maragall.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/cultura/20261216/11709848/pasqual-maragall-higuera-paraiso.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-16",
+      "title": "Los secuestradores de la AP-7, unos especialistas en ‘vuelcos’ con chalecos antibalas, pistolas y equipos de transmisión",
+      "facts": "Los detenidos, seis de ellos en prisión, torturaron a la víctima, que ‘perdió’ 2.000 kilos de hachís, y exigieron un pago",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/catalunya/2026-12-16/los-secuestradores-de-la-ap-7-unos-especialistas-en-vuelcos-con-chalecos-antibalas-pistolas-y-equipos-de-transmision.html"
         }
       ]
     },
@@ -261,15 +245,15 @@
     },
     {
       "zone": "Espagne",
-      "category": "Faits divers",
+      "category": "Sports",
       "date": "2026-12-16",
-      "title": "El 'topo' ministerial que cobró 5,2 millones de Forestalia forzó otro permiso para Red Eléctrica que ahora la Justicia tumba",
-      "facts": "Eugenio Domínguez aprobó en 2019 el uso de un permiso firmado por Teresa Ribera en 2011 que ya había caducado para una línea eléctrica en Teruel&nbsp; Leer",
+      "title": "Las 12 horas de terror a bordo de un buque cisterna atacado dos veces por Irán",
+      "facts": "Los ataques con misiles contra el 'Tara Gas' ponen de manifiesto el coste humano de mantener el flujo de petróleo y gas desde las aguas del Golfo&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/15/6b216137e9cf4a91118b4590.html"
+          "url": "https://www.elmundo.es/internacional/2026/12/15/6b21607ffc6c83083a8b45a9.html"
         }
       ]
     },
@@ -277,13 +261,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "Cancelación de tarjetas, cortafuegos y más seguridad: así afrontan los bancos el mayor ciberataque al sector en España",
-      "facts": "Redsys ha abierto una investigación para aclarar lo sucedido. Las entidades refuerzan sus sistemas de seguridad y prevención como respuesta. Hay medio millón de tarjetas en España y Andorra afectadas&nbsp; Leer",
+      "title": "Vox elige a Montserrat Lluis como interlocutora en el traspaso de poderes y le confía la primera vez del partido en La Moncloa",
+      "facts": "Se reunirá mañana con los representantes del Gobierno y del PP en la comisión encargada de coordinar el cambio de signo en el Ejecutivo&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/16/6b215777e85ece58738b458c.html"
+          "url": "https://www.elmundo.es/espana/2026/12/16/6b22adcbfdddffff2a8b4572.html"
         }
       ]
     },
@@ -291,27 +275,13 @@
       "zone": "Espagne",
       "category": "Sports",
       "date": "2026-12-16",
-      "title": "\"Me dejaron ciego de un ojo y me partieron dos costillas, pero hay cicatrices que duelen más\": las estremecedoras torturas de los presos…",
-      "facts": "El exmilitar Alberto Salazar pierde a su padre tras abandonar El Rodeo 1, \"el infierno en la tierra\"&nbsp; Leer",
+      "title": "Los transportistas levantan la huelga de Navidad pero pactan un paro indefinido desde el 15 de enero y abren un conflicto al próximo…",
+      "facts": "Los sindicatos acuerdan redoblar la presión sobre la Seguridad Social por el bloqueo en la jubilación anticipada&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/15/6b219b05fc6c83d6698b45c5.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Sports",
-      "date": "2026-12-16",
-      "title": "Lo de la viga en el ojo propio",
-      "facts": "El PP ya tiene también a un ministro castigado con penas­ de cárcel",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/opinion/20261216/11709471/viga-ojo-propio.html"
+          "url": "https://www.elmundo.es/economia/2026/12/16/6b2282a0e85ece78578b45c4.html"
         }
       ]
     },
@@ -319,13 +289,17 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "La sociedad catalana se despide de Maragall en la Generalitat",
-      "facts": "La sede del Govern acoge la capilla ardiente del president tras un emotivo acto",
+      "title": "La ciudadanía da su último adiós a Maragall, “el alcalde excepcional y el president humanista”",
+      "facts": "Las largas colas superan los 600 metros y llegan hasta la calle dels Arcs, cerca del Portal de l'Àngel",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261216/11709428/sociedad-catalana-despide-miercoles-pasqual-maragall-generalitat.html"
+          "url": "https://www.lavanguardia.com/politica/20261216/11710102/ciudadania-da-ultimo-adios-pasqual-maragall-alcalde-excepcional-president-humanista.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/local/barcelona/20261216/11710059/pleno-extraordinario-barcelona-honra-maragall-alcalde-leccion-pensar-grande.html"
         }
       ]
     },
@@ -333,17 +307,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "En las colas de la capilla ardiente de Maragall: “La mañana de la despedida”",
-      "facts": "En las colas de la capilla ardiente de Maragall: “La mañana de la despedida”",
+      "title": "La mañana de la despedida",
+      "facts": "La mañana de la despedida",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
           "url": "https://www.lavanguardia.com/politica/20261216/11709824/manana-despedida.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261216/11709048/capilla-ardiente-maragall-quiso.html"
         }
       ]
     },
@@ -351,27 +321,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "Elogio de Pasqual Maragall",
-      "facts": "Elogio de Pasqual Maragall",
+      "title": "Miles de personas y autoridades despiden al “irrepetible” Maragall",
+      "facts": "El presidente del Gobierno en funciones, Pedro Sánchez, visita la capilla ardiente",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261216/11709443/elogio-pasqual-maragall.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-16",
-      "title": "Pasión por Barcelona",
-      "facts": "Pasión por Barcelona",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261216/11709401/pasion-barcelona.html"
+          "url": "https://www.lavanguardia.com/politica/20261216/11710004/miles-personas-autoridades-heterogeneas-despiden-irrepetible-pasqual-maragall.html"
         }
       ]
     },
@@ -390,16 +346,16 @@
       ]
     },
     {
-      "zone": "France",
-      "category": "Économie",
+      "zone": "Espagne",
+      "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "Affaire Epstein : les soupçons de la Deutsche Bank sur l’utilisation d’une société liée à Caroline Lang à des fins d’exploitation sexuelle",
-      "facts": "Dès 2019, la banque allemande s’interrogeait au sujet de plusieurs virements adressés à des artistes par Prytanee, la société de Caroline Lang et Jeffrey Epstein, selon un document confidentiel obtenu par « Le Monde ».",
+      "title": "¿Acabará Fernández Díaz en la cárcel?",
+      "facts": "La Audiencia Nacional tendrá que resolver la petición del PSOE de enviar a prisión de manera preventiva al exministro del Interior",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/la-societe-de-jeffrey-epstein-et-caroline-lang-a-ete-dans-le-viseur-de-la-deutsche-bank-pour-risques-de-blanchiment-et-d-exploitation-sexuelle_6822142_4355770.html"
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261216/11710109/acabara-fernandez-diaz-carcel.html"
         }
       ]
     },
@@ -407,13 +363,13 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "Une épidémie d’anthrax liée à la consommation de viande d’hippopotame au Kenya, au moins 5 personnes tuées",
-      "facts": "Plusieurs localités situées le long du fleuve Sabaki, où la dépouille d’un animal contaminé avait été retrouvée, connaissent depuis une épidémie d’anthrax, 1 456 personnes exposées à la bactérie ayant été recensées, selon les autorités locales.",
+      "title": "Après le 17 octobre, une hausse inédite des surveillances administratives calquée sur un modèle de lutte contre le terrorisme",
+      "facts": "Pour éviter de nouveaux débordements, les demandes « en urgence » de placement sous surveillance administrative par les services secrets ont atteint « un niveau inhabituellement élevé ». Le gendarme des renseignements a veillé à la conformité des requêtes…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/16/au-kenya-une-epidemie-d-anthrax-liee-a-la-consommation-de-viande-d-hippopotame-a-fait-cinq-morts_6822189_3212.html"
+          "url": "https://www.lemonde.fr/societe/article/2026/12/16/apres-le-17-octobre-une-hausse-inedite-des-surveillances-administratives-calquee-sur-un-modele-de-lutte-contre-le-terrorisme_6822233_3224.html"
         }
       ]
     },
@@ -421,27 +377,13 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-16",
-      "title": "La Corée du Nord tire plusieurs projectiles, dont des missiles balistiques, dans un contexte de tensions avec Tokyo",
-      "facts": "Pyongyang multiplie, ces dernières semaines, les tests de missiles et continue d’accroître son potentiel nucléaire.",
+      "title": "Des casques bleus népalais tués en Syrie par un tir accidentel des forces israéliennes",
+      "facts": "La chaîne N12 fait état de deux tués parmi les membres d’un bataillon népalais de casques bleus et d’une quinzaine de blessés. Les faits se sont, selon elle, produits sur les pentes du mont Hermon.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/16/la-coree-du-nord-tire-plusieurs-projectiles-dont-des-missiles-balistiques-dans-un-contexte-de-tensions-avec-tokyo_6822183_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-16",
-      "title": "Le nombre de journalistes emprisonnés dans le monde s’élève à 341, en grande partie pour des accusations d’atteinte à la sûreté de l’Etat",
-      "facts": "Le Comité pour la protection des journalistes alerte sur une dérive dans des pays dits « démocratiques », comme la France, les Etats-Unis ou l’Argentine, où « des journalistes ont été présentés comme des menaces pour la sécurité nationale ».",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/16/le-nombre-de-journalistes-emprisonnes-dans-le-monde-s-eleve-a-341-en-grande-partie-pour-des-accusations-d-atteinte-a-la-surete-de-l-etat_6822181_3224.html"
+          "url": "https://www.lemonde.fr/international/article/2026/12/16/des-casques-bleus-nepalais-tues-en-syrie-par-un-tir-accidentel-des-forces-israeliennes_6822234_3210.html"
         }
       ]
     },
@@ -449,69 +391,31 @@
       "zone": "France",
       "category": "Économie",
       "date": "2026-12-16",
-      "title": "Négociations salariales : Jean-Pierre Farandou et le patronat saluent une « dynamique », les syndicats attendent des avancées concrètes",
-      "facts": "Le ministre du travail a réuni, mardi, le « comité de suivi des salaires » – créé dans la foulée de la conférence sociale du 9 novembre –, afin de dresser un état des lieux de l’avancée des discussions sur les augmentations de rémunérations dans le privé.",
+      "title": "Pas d’embellie en vue pour l’économie française en 2027, sur laquelle devraient peser les incertitudes liées à la présidentielle, la baisse…",
+      "facts": "Selon l’Insee, l’activité au quatrième trimestre progressera de 0,2 %, puis de 0,1 % pour les premier et deuxième trimestres 2027.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/16/negociations-salariales-jean-pierre-farandou-et-le-patronat-saluent-une-dynamique-les-syndicats-attendent-qu-elle-se-concretise_6822145_3234.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-16",
-      "title": "L’UE conclut un accord sur les quotas de pêche en 2027, avec une baisse pour la sole",
-      "facts": "Au terme de négociations âpres, les Vingt-Sept se sont mis d’accord pour la baisse du taux de capture des soles dans le golfe de Gascogne, la question des sardines reste pour sa part en suspens.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-conclut-un-accord-sur-les-quotas-de-peche-en-2027-avec-une-baisse-pour-la-sole_6822176_3244.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-16",
-      "title": "Grève très suivie sur la ligne L du Transilien, première ligne ferroviaire ouverte à la concurrence en Ile-de-France",
-      "facts": "Le trafic est perturbé dans l’ouest de la région sur les lignes J et L de la SNCF, mais aussi sur la section du RER A, en raison d’une grève contre les transferts de personnels organisés dans le cadre de l’ouverture du réseau à la concurrence.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/16/greve-tres-suivie-sur-la-ligne-l-du-transilien-premiere-ligne-ferroviaire-ouverte-a-la-concurrence-en-ile-de-france_6822174_3234.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-16",
-      "title": "Affaire Patrick Bruel : la cour d’appel de Versailles demande l’instruction des faits de viol remontant à 2000",
-      "facts": "La justice estime que les juges « n’ont pas procédé à toutes les vérifications, ni commencé à instruire sur les autres faits, ce qui pourrait amener à découvrir, éventuellement, des éléments interruptifs de prescription ».",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-patrick-bruel-la-cour-d-appel-de-versailles-demande-l-instruction-des-faits-de-viol-remontant-a-2000_6822173_3224.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-16",
-      "title": "EN DIRECT - Guerre en Ukraine : Volodymyr Zelensky accueilli par Emmanuel Macron à l’Élysée, la défense antibalistique au menu des…",
-      "facts": "L’intensification des frappes russes sur les infrastructures civiles, à l’arrière du front, «fait peser un danger imminent sur la capacité de l’Ukraine à tenir durant cet hiver», a souligné la présidence française.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "url": "https://www.lemonde.fr/economie/article/2026/12/16/pas-d-embellie-en-vue-pour-l-economie-francaise-en-2027-sur-laquelle-devraient-peser-les-incertitudes-liees-a-la-presidentielle-la-baisse-du-pouvoir-d-achat-la-remontee-du-chomage-et-le-cout-de-la-dette_6822231_3234.html"
+        },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-ukraine-volodymyr-zelensky-paris-emmanuel-macron-defense-antiaerienne-donald-trump-20261216"
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-marine-le-pen-assume-le-choc-frontal-avec-david-lisnard-20261215"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-16",
+      "title": "Soudan : des frappes de drones de paramilitaires à la frontière avec l’Ethiopie ; les pays du G7 et l’UE appellent à la « désescalade »",
+      "facts": "L’Ethiopie, qui partage au nord-ouest une frontière de près de 750 kilomètres avec le Soudan, est régulièrement accusée d’être alliée aux paramilitaires soudanais des Forces de soutien rapide, contre l’armée soudanaise.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/16/soudan-des-frappes-de-drones-de-paramilitaires-a-la-frontiere-avec-l-ethiopie-les-pays-du-g7-et-l-ue-appellent-a-la-desescalade_6822230_3212.html"
         }
       ]
     },
@@ -519,13 +423,13 @@
       "zone": "France",
       "category": "Économie",
       "date": "2026-12-16",
-      "title": "Prison de Condé-sur-Sarthe : un important narcotrafiquant remis en liberté à la suite d’une erreur de procédure",
-      "facts": "Mouez Kattoursi, 47 ans, a été placé sous contrôle judiciaire le 10 décembre après une demande de mise en liberté dont les délais n’ont pas été respectés. La Chancellerie a annoncé l’ouverture d’une enquête administrative.",
+      "title": "La Bibliothèque nationale de France acquiert 900 manuscrits et documents de l’écrivain Marcel Proust",
+      "facts": "La BNF a pris possession de ce fonds, qui était en mains privées, pour un montant de 7,7 millions d’euros, récoltés à la fois auprès des souscripteurs, de mécènes et de l’Etat.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/faits-divers/prison-de-conde-sur-sarthe-un-important-narcotrafiquant-remis-en-liberte-suite-a-une-erreur-de-delais-judiciaires-20261216"
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/16/la-bibliotheque-nationale-de-france-acquiert-900-manuscrits-et-documents-de-l-ecrivain-marcel-proust_6822221_3246.html"
         }
       ]
     },
@@ -533,13 +437,27 @@
       "zone": "France",
       "category": "Économie",
       "date": "2026-12-16",
-      "title": "À Lyon, un narcotrafiquant découvre que les revenus de la drogue sont aussi imposables : 4,7 millions d’euros réclamés par le fisc",
-      "facts": "Si la déclaration de revenus ne comporte pas de case «trafic de stupéfiants», le fisc sait faire preuve d’imagination pour recouvrer son dû. Deux tonnes et demie de cannabis et 1,8 million d’euros en liquide saisis par les policiers en 2020 ont ainsi servi de…",
+      "title": "Cdiscount victime d’un piratage ; les coordonnées bancaires des clients non compromises",
+      "facts": "Il n’y a pas eu d’intrusion dans le système d’information de l’entreprise, mais les noms, prénoms, dates de naissance, adresses et mots de passe ont pu être récupérés, dit-elle.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/lyon/a-lyon-un-narcotrafiquant-decouvre-que-les-revenus-de-la-drogue-sont-aussi-imposables-4-7-millions-d-euros-reclames-par-le-fisc-20261216"
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/16/cdiscount-victime-d-un-piratage-les-coordonnees-bancaires-des-clients-non-compromises_6822218_4408996.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-16",
+      "title": "Taxe de séjour à Oléron : l’amende de Booking alourdie en appel",
+      "facts": "La plateforme de réservation de nuitée touristique est condamnée pour plusieurs manquements dont l’absence de déclaration et de reversement de la taxe de séjour entre 2020 et 2021.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/16/taxe-de-sejour-a-oleron-l-amende-de-booking-alourdie-en-appel_6822217_3234.html"
         }
       ]
     },
@@ -547,17 +465,39 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-16",
-      "title": "EN DIRECT - Présidentielle 2027 : Teddy Riner reprend sa campagne à Toulouse après 15 jours discrets",
-      "facts": "Le candidat déclaré à l’élection présidentielle est en déplacement sur la thématique de l’industrie à Toulouse, où il doit se rendre chez Airbus. Un peu plus d’un mois après l’annonce de sa candidature, l’ancien sportif peine à décoller dans les sondages.",
+      "title": "Data centers : Plaine Commune, l’intercommunalité présidée par Bally Bagayoko, en Seine-Saint-Denis, vote un moratoire sur leur installation",
+      "facts": "Le territoire de Plaine Commune regroupant huit villes de Seine-Saint-Denis a voté un moratoire sur l’installation de nouveaux centres de données. La Seine-Saint-Denis a longtemps été un eldorado pour les opérateurs de data centers.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/16/data-centers-plaine-commune-l-intercommunalite-presidee-par-bally-bagayoko-en-seine-saint-denis-vote-un-moratoire-sur-leur-installation_6822210_3234.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-16",
+      "title": "Hommage à Ginette Kolinka : sa famille sera bien présente aux Invalides malgré la présence d’élus du RN",
+      "facts": "La famille de Ginette Kolinka, décédée le 9 décembre et rescapée des camps d’extermination allemands, s’oppose à la présence d’élus du Rassemblement National lors de l’hommage prévu aux Invalides ce jeudi 17 décembre.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-marine-le-pen-david-lisnard-marine-tondelier-jean-luc-melenchon-20261216"
+          "url": "https://www.lefigaro.fr/flash-actu/hommage-a-ginette-kolinka-sa-famille-bien-presente-malgre-la-presence-d-elus-du-rn-20261216"
         },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-marine-le-pen-assume-le-choc-frontal-avec-david-lisnard-20261215"
+          "url": "https://www.lefigaro.fr/politique/presence-du-rn-a-l-hommage-a-ginette-kolinka-emmanuel-macron-ne-comprend-rien-a-la-republique-estime-marine-le-pen-20261216"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/politique/le-rn-doit-il-assister-a-l-hommage-national-a-ginette-kolinka-20261216"
         }
       ]
     },
@@ -577,29 +517,71 @@
     },
     {
       "zone": "France",
-      "category": "Politique",
+      "category": "Économie",
       "date": "2026-12-16",
-      "title": "«Il n’y a pas beaucoup de monde pour aller au combat» : derrière l’objectif Élysée de Marine Le Pen, le défi de l’Assemblée pour le RN",
-      "facts": "RÉCIT - Le nouveau président des députés lepénistes, Sébastien Chenu, tente de faire monter en compétences les 120 parlementaires de Marine Le Pen au Palais Bourbon. Pour l’heure, le groupe peine à faire émerger de nouvelles figures.",
+      "title": "Le statut de député européen peut-il sauver Marine Le Pen de l’inéligibilité ?",
+      "facts": "COMPTE RENDU D’AUDIENCE - C’est la question qui sous-tendait l’audience de ce mercredi, au terme de laquelle la Cour de cassation décidera de transférer ou non une question prioritaire de constitutionnalité.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/il-n-y-a-pas-beaucoup-de-monde-pour-aller-au-combat-derriere-l-objectif-elysee-de-marine-le-pen-le-defi-de-l-assemblee-pour-le-rn-20261215"
+          "url": "https://www.lefigaro.fr/actualite-france/le-statut-de-depute-europeen-peut-il-sauver-marine-le-pen-de-l-ineligibilite-20261216"
         }
       ]
     },
     {
       "zone": "France",
-      "category": "Politique",
+      "category": "Économie",
       "date": "2026-12-16",
-      "title": "Hommage à Ginette Kolinka : le grand rabbin de France invite le RN à faire «un pas de retrait»",
-      "facts": "Haïm Korsia a rappelé le précédent de l’hommage national à Robert Badinter, auquel le RN avait renoncé à assister à la demande de la famille, relevant toutefois la proximité de l’élection présidentielle cette fois-ci.",
+      "title": "Après le rejet de deux nouvelles motions de censure, le budget de l’État adopté en nouvelle lecture à l’Assemblée nationale",
+      "facts": "En l’absence de soutien du RN, deux motions déposées d’un côté par les Insoumis, écologistes et communistes et de l’autre par le PS ont échoué à plus d’une centaine de voix de la majorité absolue nécessaire.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/actualite-france/hommage-a-ginette-kolinka-le-grand-rabbin-de-france-invite-le-rn-a-faire-un-pas-de-retrait-20261216"
+          "url": "https://www.lefigaro.fr/conjoncture/le-budget-de-l-etat-adopte-en-nouvelle-lecture-a-l-assemblee-nationale-20261216"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-16",
+      "title": "At least 341 journalists behind bars worldwide, half facing state security charges: press rights group",
+      "facts": "China has the highest number of imprisoned journalists for the fourth consecutive year, while the Middle East and North Africa have become the world's worst-hit regions.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/16/at-least-341-journalists-behind-bars-worldwide-half-facing-state-security-charges-press-ri"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-16",
+      "title": "Indonesia: Four-year-old girl's unusual bond with a six-metre python",
+      "facts": "A six-metre-long python weighing 100 kilograms has become an unlikely attraction for children in the village of Cipeundeuy, near Subang, in West Java. Among them is four-year-old Neng Ambar, whose father, Abdul Azis Albar, has raised the reptile, named Abo…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/16/indonesia-four-year-old-girls-unusual-bond-with-a-six-metre-python"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-16",
+      "title": "Empty shelves at Australia's Woolworths after cyberattack",
+      "facts": "Australian supermarket giant Woolworths is facing supply disruptions after a cyberattack forced it to shut down its online shopping service. A week later, the company is struggling to process fresh produce deliveries as it switches to manual systems, leaving…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/16/empty-shelves-at-australias-woolworths-after-cyberattack"
         }
       ]
     },
@@ -660,6 +642,48 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/16/anthrax-infected-hippo-meat-kills-five-people-and-sends-23-to-hospital-in-kenya"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-16",
+      "title": "EU and India sign landmark trade deal",
+      "facts": "Nearly two decades in the making, the pact brings Brussels and New Delhi closer as they navigate trade tensions with the U.S. and China.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/eu-india-sign-landmark-trade-deal/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-16",
+      "title": "How David Lisnard used social media to barge into the French presidential race",
+      "facts": "The mayor of Cannes’ online campaign is a playbook for populist candidates.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/how-david-lisnard-used-social-media-to-barge-into-the-french-presidential-race/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-16",
+      "title": "Belgium, Canada join western missile shield project as Putin looms",
+      "facts": "Project Freyja aims to build an air defense system that European countries can produce themselves at a fraction of the cost of the American one.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/belgium-canada-join-multinational-missile-shield-project/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     }
