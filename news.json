@@ -1,48 +1,6 @@
 {
-  "updated_at": "2026-12-17 00:28 UTC",
+  "updated_at": "2026-12-17 04:31 UTC",
   "items": [
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-17",
-      "title": "Ukraine et Russie échangent 502 prisonniers de guerre en présence des émissaires américains",
-      "facts": "Ukraine et Russie échangent 502 prisonniers de guerre en présence des émissaires américains",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/sept-morts-a-kiev-les-emissaires-de-trump-au-belarus-pour-un-echange-de-prisonniers-YALDTB5BAFADJJMHSNALFEMSPU/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Économie",
-      "date": "2026-12-17",
-      "title": "Salaires: la plupart des branches négocient mais peu d'accords pour l'instant",
-      "facts": "Salaires: la plupart des branches négocient mais peu d'accords pour l'instant",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/15/negociations-salariales-lheure-des-comptes-DNVWLNRWSFCWDFYEP5FRWGDTQM/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-17",
-      "title": "La Cour de cassation rejette la QPC de Marine Le Pen, audience au fond le 4 mars",
-      "facts": "La Cour de cassation rejette la QPC de Marine Le Pen, audience au fond le 4 mars",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/premiere-audience-mercredi-pour-marine-le-pen-devant-la-cour-de-cassation-WP5IFZN7HNHHXDBGKARZHOLVFA/"
-        }
-      ]
-    },
     {
       "zone": "Belgique",
       "category": "Faits divers",
@@ -82,6 +40,10 @@
         {
           "name": "Lalibre.be - Dernières dépeches",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/le-rn-appele-a-la-decence-par-macron-maintient-sa-presence-a-lhommage-a-ginette-kolinka-QBVKN4WOSBGCVEH2W5QAYOBVLM/"
+        },
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/17/macron-preside-la-ceremonie-dhommage-a-ginette-kolinka-en-presence-du-rn-FX52PZVRCNFA7HDT33APDLY3UM/"
         }
       ]
     },
@@ -110,6 +72,34 @@
         {
           "name": "Lalibre.be - Dernières dépeches",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/12/17/le-parlement-en-passe-de-graver-dans-le-marbre-limprescriptibilite-des-crimes-sexuels-sur-des-mineurs-5RKYOE5D7FEFPLBWVLXOIDSLNM/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-17",
+      "title": "Burnham attendu au tournant avec son plan sur dix ans pour le Royaume-Uni",
+      "facts": "Burnham attendu au tournant avec son plan sur dix ans pour le Royaume-Uni",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/17/burnham-attendu-au-tournant-avec-son-plan-sur-dix-ans-pour-le-royaume-uni-62IA5IOVHJDABP5ZX5DN5BUZKQ/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-17",
+      "title": "Procès MoDem : François Bayrou fixé sur son sort en appel",
+      "facts": "Procès MoDem : François Bayrou fixé sur son sort en appel",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/17/proces-modem-francois-bayrou-fixe-sur-son-sort-en-appel-I3NH7ZB5Y5ANPICEZFU5BBXJM4/"
         }
       ]
     },
@@ -381,6 +371,34 @@
     },
     {
       "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-17",
+      "title": "Le président algérien relance la France sur l’indemnisation des victimes des essais nucléaires",
+      "facts": "La France « doit payer, qu’elle le veuille ou non, et nettoyer » les sites contaminés, a déclaré Abdelmadjid Tebboune, mercredi, alors que le gouvernement français a saisi le Conseil constitutionnel après l’adoption d’une loi sur l’indemnisation des victimes…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/17/le-president-algerien-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires_6822391_3212.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-17",
+      "title": "EN DIRECT, guerre en Ukraine : les dirigeants européens, réunis en sommet à Bruxelles, font à nouveau front commun avec Volodymyr Zelensky",
+      "facts": "« Nous préservons notre unité », s’est félicité le président ukrainien, après une brève apparition devant le sommet européen, mercredi soir. Les dirigeants de l’UE ont notamment fait un pas supplémentaire dans le long et laborieux processus qui pourrait…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-les-dirigeants-europeens-reunis-en-sommet-a-bruxelles-font-a-nouveau-front-commun-avec-volodymyr-zelensky_6821338_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
       "category": "Sports",
       "date": "2026-12-17",
       "title": "Au Soudan du Sud, des combats violents font plusieurs morts et provoquent des déplacements de population",
@@ -467,14 +485,10 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-17",
-      "title": "EN DIRECT, présidentielle 2027 : l’examen des dernières motions de censure débutera vendredi, à 16 heures",
-      "facts": "Ces motions de censure, qui font suite aux deux derniers 49.3 de Sébastien Lecornu, seront discutées successivement sur le projet de loi de finances et le projet de financement de la Sécurité sociale, avant d’être mises au vote à partir de 20 h 10, vendredi…",
+      "title": "Présidentielle 2027 : tirée par Mélenchon et Glucksmann, la gauche se remobilise face à Lisnard… Découvrez le sondage du Figaro",
+      "facts": "EXCLUSIF - À quatre mois du scrutin, les leaders de La France insoumise et de Place publique gagnent un peu de terrain alors que le maire de Cannes se stabilise, révèle un sondage Ifop-Fiducial pour Le Figaro, LCI et Sud Radio. Ils restent relégués loin de…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-l-examen-des-dernieres-motions-de-censure-debutera-vendredi-a-16-heures_6821351_823448.html"
-        },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-tiree-par-melenchon-et-glucksmann-la-gauche-se-remobilise-face-a-lisnard-decouvrez-le-sondage-du-figaro-20261216"
@@ -501,21 +515,39 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-17",
-      "title": "Affaire des assistants parlementaires européens du FN : la Cour de cassation écarte les questions prioritaires de constitutionnalité…",
-      "facts": "La chambre criminelle a estimé, mercredi, que les onze QPC déposées par la candidate du Rassemblement national à l’élection présidentielle de 2027 et les députés européens de son parti n’étaient pas « sérieuses » et n’avaient pas à être transmises au Conseil…",
+      "title": "La Cour de cassation refuse de transmettre des QPC et maintient Marine Le Pen sous pression judiciaire",
+      "facts": "DÉCRYPTAGE - En déboutant la leader du Rassemblement national, la Cour fait ressurgir la question de l’exécution provisoire de sa peine d’inéligibilité, à quelques mois du premier tour de l’élection.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html"
-        },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/actualite-france/la-cour-de-cassation-refuse-de-transmettre-des-qpc-et-maintient-marine-le-pen-sous-pression-judiciaire-20261216"
         },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/politique/decision-de-la-cour-de-cassation-sur-le-pen-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-20261217"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/actualite-france/marine-le-pen-une-etape-judiciaire-decisive-dans-la-course-a-la-presidentielle-20261215"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-17",
+      "title": "Death toll from Israel's 'accidental strike' on UN outpost in Syria rises to four, UN says",
+      "facts": "The European Union welcomed PM Eisenkot’s investigation into the incident and expressed sadness over the loss of lives. Eisenkot, who recently replaced hardline predecessor Benjamin Netanyahu, campaigned on a ticket to reform Israel’s image to the world.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says"
+        },
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth"
         }
       ]
     },
@@ -544,20 +576,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-17",
-      "title": "Israeli strike on UN site in Syria kills three Nepalese peacekeepers and injures a dozen others",
-      "facts": "The attack comes amid a wider dispute over Israel's military presence in a UN-monitored buffer zone, established under a 1974 agreement with Syria.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth"
         }
       ]
     },
@@ -621,13 +639,41 @@
       "zone": "Union européenne",
       "category": "Faits divers",
       "date": "2026-12-17",
-      "title": "Empty shelves at Australia's Woolworths after cyberattack",
-      "facts": "Australian supermarket giant Woolworths is facing supply disruptions after a cyberattack forced it to shut down its online shopping service. A week later, the company is struggling to process fresh produce deliveries as it switches to manual systems, leaving…",
+      "title": "Schwesig und das Heil-Dilemma der SPD",
+      "facts": "Die designierte SPD-Doppelspitze aus Manuela Schwesig und Hubertus Heil soll ab Januar für Stabilität sorgen, doch hinter den Kulissen läuft weiter ein Machtkampf. Der mächtige Landesverband Nordrhein-Westfalen ist gegen Heil, der in der neuen Hierarchie…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/16/empty-shelves-at-australias-woolworths-after-cyberattack"
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/schwesig-und-das-heil-dilemma-der-spd/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-17",
+      "title": "Poland’s veto war: Tusk makes high-risk gambit to bypass president",
+      "facts": "Blocked by nationalist President Karol Nawrocki, the pro-EU prime minister is betting on a disputed court to deliver reforms before next year’s election.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/poland-veto-war-tusk-makes-high-risk-gambit-to-bypass-president/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Sports",
+      "date": "2026-12-17",
+      "title": "EU’s summit-lite leaves all the tough stuff for next year",
+      "facts": "Funding for Ukraine and getting a deal on the EU's seven-year budget have been booted to 2027. But Kyiv got a positive signal on membership talks.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/eu-summit-tough-stuff-next-year/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     },
@@ -642,48 +688,6 @@
         {
           "name": "POLITICO",
           "url": "https://www.politico.eu/article/eu-leaders-summit-india-ukraine-swerve-tough-budget-questions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-17",
-      "title": "Le Pen’s legal dilemma: Clear her name or smooth her path to the Elysée",
-      "facts": "The far-right presidential candidate may need to lose a battle in order to win the war.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/le-pen-legal-dilemma-clear-her-name-or-smooth-her-path-to-the-elysee/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-17",
-      "title": "La dynamique Lisnard peut-elle faire dérailler la campagne le Pen?",
-      "facts": "Depuis la Réunion, Marine le Pen a tiré à boulets rouges sur le candidat de Nouvelle énergie, dont elle a dénoncé la “radicalité”. Au RN, où le phénomène a longtemps été dépeint comme une “bulle”, la menace Lisnard est prise de plus en plus au sérieux. Le…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/podcast/playbook-paris-podcast/la-dynamique-lisnard-peut-elle-faire-derailler-la-campagne-le-pen/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-17",
-      "title": "Kaja Kallas’ Israel reset",
-      "facts": "The top EU diplomat's trip to the Middle East this week involved much more than an exchange of diplomatic pleasantries.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/kaja-kallas-israel-reset/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     }
