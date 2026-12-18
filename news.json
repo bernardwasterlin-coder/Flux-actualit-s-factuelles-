@@ -1,38 +1,10 @@
 {
-  "updated_at": "2026-12-17 20:23 UTC",
+  "updated_at": "2026-12-18 00:24 UTC",
   "items": [
     {
       "zone": "Belgique",
       "category": "Économie",
-      "date": "2026-12-17",
-      "title": "L'Inde ouvre grand ses portes aux \"polluants éternels\" que l'Europe veut restreindre",
-      "facts": "L'Inde ouvre grand ses portes aux \"polluants éternels\" que l'Europe veut restreindre",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/17/linde-ouvre-grand-ses-portes-aux-polluants-eternels-que-leurope-veut-restreindre-U2JS2EP57BGI7L47ICSSLFKBOU/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-17",
-      "title": "La BCE relève ses taux face à un choc énergétique plus durable qu'anticipé",
-      "facts": "La BCE relève ses taux face à un choc énergétique plus durable qu'anticipé",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/17/bce-probable-dernier-tour-de-vis-monetaire-sous-la-presidence-lagarde-LI3IULDO3NGJRN4CNAPRP5J6ME/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Économie",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "Entouré des Européens, Zelensky réclame \"la paix\" pour 2027",
       "facts": "Entouré des Européens, Zelensky réclame \"la paix\" pour 2027",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -46,7 +18,7 @@
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "\"Une voix contre l'oubli\" et les \"assassins de mémoire\" : Macron rend hommage à Ginette Kolinka",
       "facts": "\"Une voix contre l'oubli\" et les \"assassins de mémoire\" : Macron rend hommage à Ginette Kolinka",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -60,7 +32,7 @@
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "Procès MoDem : François Bayrou à nouveau relaxé en appel",
       "facts": "Procès MoDem : François Bayrou à nouveau relaxé en appel",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -74,7 +46,7 @@
     {
       "zone": "Belgique",
       "category": "Politique",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "Philippines : la vice-présidente Sara Duterte destituée par le Sénat",
       "facts": "Philippines : la vice-présidente Sara Duterte destituée par le Sénat",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -88,7 +60,7 @@
     {
       "zone": "Belgique",
       "category": "Sports",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "Affaire Epstein : le Congrès contourne le veto de Trump et lui inflige un revers humiliant",
       "facts": "Affaire Epstein : le Congrès contourne le veto de Trump et lui inflige un revers humiliant",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -102,7 +74,7 @@
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "Parcoursup: la carte des formations dévoilée jeudi, des lycéens et étudiants toujours mobilisés",
       "facts": "Parcoursup: la carte des formations dévoilée jeudi, des lycéens et étudiants toujours mobilisés",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -114,9 +86,37 @@
       ]
     },
     {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-18",
+      "title": "Un dispositif de sécurité massif reconduit pour un samedi classé à \"haut risque\"",
+      "facts": "Un dispositif de sécurité massif reconduit pour un samedi classé à \"haut risque\"",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/17/un-dispositif-de-securite-massif-reconduit-pour-un-samedi-classe-a-haut-risque-PCDJ26624JAPRIMPMSSUX7FF2M/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-18",
+      "title": "Bolloré était \"l'homme qu'il fallait atteindre\", plaide sa défense à son procès",
+      "facts": "Bolloré était \"l'homme qu'il fallait atteindre\", plaide sa défense à son procès",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/17/bollore-etait-lhomme-quil-fallait-atteindre-plaide-sa-defense-a-son-proces-7EPKSIHNFZBZNIVFX4QFB7HEMU/"
+        }
+      ]
+    },
+    {
       "zone": "Espagne",
       "category": "Économie",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
       "facts": "El ministerio público investiga si el eurodiputado Jorge Buxadé cometió irregularidades en el uso de fondos comunitarios",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -135,7 +135,7 @@
         },
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-17/buxade-el-ministrable-al-que-la-fiscalia-europea-puede-dejar-en-la-cuneta.html"
+          "url": "https://elpais.com/espana/2026-12-17/buxade-tras-el-registro-de-vox-si-me-hubiesen-avisado-hubiese-entregado-la-documentacion-y-ya-esta.html"
         },
         {
           "name": "Portada // elmundo",
@@ -150,7 +150,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "Gobierno, PP y Vox se emplazan a nuevas reuniones sobre economía y política exterior para el traspaso de poderes",
       "facts": "El Partido Popular ha insistido en pedir al Ejecutivo que no indulte al exfiscal general del Estado Álvaro García y Bolaños ha dejado en el aire la posibilidad. Vox apenas intervino",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -162,13 +162,17 @@
         {
           "name": "Portada // elmundo",
           "url": "https://www.elmundo.es/espana/2026/12/17/6b24175e21efa0c8088b457d.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261217/11711111/seis-retos-politica-exterior-relevo-moncloa-ultimo-informe-elcano.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "La Agencia Tributaria alerta de consultas masivas no autorizadas de datos de contribuyentes en su web",
       "facts": "La información sustraída entre el 4 y el 9 de diciembre se limita a la identidad, pero Hacienda alerta del posible uso de esos datos para cometer estafas mediante correos y SMS fraudulentos",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -186,7 +190,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
       "facts": "Los legisladores cargan contra el presidente republicano por dificultar la divulgación de documentos sobre la red de abusos sexuales del financiero",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -200,35 +204,39 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-17",
-      "title": "El emotivo y viral anuncio navideño de Iberia: “La prioridad, a veces, debería ser la de otros”",
-      "facts": "La compañía ha lanzado un ‘spot’ titulado ‘Desembarque prioritario’ en el que reivindica la generosidad. “La empatía está en el ADN de Iberia y eso lo trasladamos a las campañas”, dicen desde la agencia creativa",
+      "date": "2026-12-18",
+      "title": "El Madrid hace de Madrid en Ávila",
+      "facts": "En un partido muy serio, el equipo de Mourinho se deshace de un corajudo rival con goles de Dumfries, Espí y Vinicius y pasa a octavos",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/television/2026-12-17/el-emotivo-y-viral-anuncio-navideno-de-iberia-la-prioridad-a-veces-deberia-ser-la-de-otros.html"
+          "url": "https://elpais.com/deportes/futbol/2026-12-17/el-madrid-hace-de-madrid-en-avila.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/deportes/futbol/copa-del-rey/2026/12/17/6b2452f4e85ece19168b4572.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Économie",
-      "date": "2026-12-17",
-      "title": "Todos los interrogantes que abre la investigación a Buxadé: ¿es otro 'caso Le Pen'? ¿afectará al futuro gobierno?",
-      "facts": "El caso analizado por la Fiscalía Europea irrumpe en plena negociación del futuro ejecutivo, en el que el dirigente investigado es candidato a tener peso&nbsp; Leer",
+      "date": "2026-12-18",
+      "title": "Buxadé responde a la investigación: \"Todos los trabajadores contratados como asistentes locales trabajan para Vox en Europa\"",
+      "facts": "Agita la tesis de la \"persecución\" que expone su partido: \"Hay poderes europeos que no les gusta lo que hemos hecho, lo que decimos, lo que hacemos y lo que proponemos\"&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/17/6b23a15cfdddffb3068b4585.html"
+          "url": "https://www.elmundo.es/espana/2026/12/17/6b24432de85ece18258b45bb.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Sports",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "El BCE sube el precio del dinero al 2,75%, el máximo de los últimos dos años, para frenar el avance de la inflación",
       "facts": "El temor del BCE es que el encarecimiento de la energía termine trasladándose al conjunto de la economía&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -242,7 +250,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "En el regreso de la alta velocidad entre Madrid y Andalucía, 51 días después de la tragedia de Urda: \"Sé que no va a pasar nada pero como…",
       "facts": "El primer AVE entre Madrid y Sevilla tras la reapertura de la línea se para en Adamuz por una incidencia técnica. La reapertura de la línea se ha fijado inicialmente al 60% de la capacidad operativa&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -256,7 +264,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "Óscar Freire, detenido por una presunta agresión a su ex mujer y a un acompañante",
       "facts": "El ex ciclista acudió al domicilio de ella en Santillana del Mar (Cantabria) tras ver por las cámaras que estaba con un amigo. El hombre ha sido intervenido de un corte cerca de la yugular&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -269,22 +277,36 @@
     },
     {
       "zone": "Espagne",
-      "category": "Sports",
-      "date": "2026-12-17",
-      "title": "El extraño reencuentro entre Andorra y Tenerife: una charla bajo el aguanieve, una pancarta retenida en la aduana y un \"tampoco vamos a…",
-      "facts": "44 días después de la muerte de Jesús de Miguel, ambas aficiones compartieron un homenaje deslucido por un gol local en el minuto nueve. Los seguidores del Andorra denuncian el hostigamiento sufrido en las redes sociales desde la tragedia.&nbsp; Leer",
+      "category": "Économie",
+      "date": "2026-12-18",
+      "title": "Buxadé, la cabeza jurídica de Vox que puede ser ministro",
+      "facts": "Abogado del Estado y número uno de su promoción, ejerce como eurodiputado del partido desde 2019 y lidera el grupo parlamentario en Europa",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/deportes/futbol/copa-del-rey/2026/12/17/6b2435a6e85ecece3e8b4595.html"
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261217/11710787/buxade-cabeza-juridica-vox-ministro.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
+      "title": "El PSOE y Frente Amplio resaltan que la UDEF entra en Vox el día en que Feijóo le abre las puertas de la Moncloa",
+      "facts": "Los socialistas siguen cargando contra el “silencio” de Feijóo tras la sentencia de la Kitchen: “Ante la corrupción, calladito”",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261217/11710818/psoe-resalta-udef-entra-vox-dia-feijoo-le-abre-puertas-moncloa.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-18",
       "title": "El Gobierno en funciones evita comprometerse a no indultar al ex fiscal general",
       "facts": "Bolaños deja sin respuesta la petición “expresa” de PP y Vox respecto de Álvaro García Ortiz",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -298,7 +320,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "Montse Lluís, la discreta hacedora de pactos y mano derecha de Abascal",
       "facts": "La periodista, nacida en Tarragona, se ha convertido en una dirigente clave en el partido de Abascal desde su llegada en el 2022",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -312,7 +334,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "El PP acota la “remigración” a “retornos individualizados con todo el proceso de garantías”",
       "facts": "Los populares apuestan por “más funcionarios” para “acelerar” las devoluciones&nbsp;",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -324,23 +346,83 @@
       ]
     },
     {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-17",
-      "title": "Un acto lleno de simbolismo y emoción pone fin al funeral de Pasqual Maragall",
-      "facts": "La ceremonia de despedida, laica y sobria, estuvo marcada por la música tradicional y la glosa de Josep Maria Muñoz, excolaborador del president",
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-18",
+      "title": "Le Conseil d’Etat contredit le tribunal administratif de Paris et rétablit, pour une journée, l’interdiction de rassemblement autour de…",
+      "facts": "La décision de la Préfecture de police sera bien en vigueur vendredi, le ministère de l’intérieur ayant fait valoir la « radicalisation » du mouvement lycéen et la poursuite des blocages, constitutifs selon lui de « troubles à l’ordre public ».",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261217/11710748/acto-lleno-simbolismo-emocion-pone-funeral-pasqual-maragall.html"
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/18/le-conseil-d-etat-contredit-le-tribunal-administratif-de-paris-et-retablit-pour-une-journee-l-interdiction-de-rassemblement-autour-de-seize-lycees-parisiens_6822655_3224.html"
         }
       ]
     },
     {
       "zone": "France",
       "category": "Économie",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
+      "title": "Le Congrès américain interdit l’importation de voitures chinoises",
+      "facts": "Les voitures importées de Chine sont déjà, dans les faits, exclues du marché américain en raison des droits de douane prohibitifs imposés par les Etats-Unis",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/17/le-congres-americain-interdit-l-importation-de-voitures-chinoises_6822625_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-18",
+      "title": "Les Etats-Unis enregistrent un solde migratoire négatif pour la première fois depuis « des décennies »",
+      "facts": "Dans son rapport, le bureau du recensement américain relève que 17 Etats, ainsi que la capitale, Washington, ont perdu en population entre 2025 et 2026, notamment en raison de la baisse de la migration internationale sous l’effet de la politique de Donald…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/17/les-etats-unis-enregistrent-un-solde-migratoire-negatif-pour-la-premiere-fois-depuis-des-decennies_6822624_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-18",
+      "title": "SNCF : la grève sur la ligne L, en banlieue ouest de Paris, reconduite jusqu’à lundi",
+      "facts": "Selon les principaux syndicats, le transfert des cheminots de cette ligne de la SNCF vers une nouvelle entreprise, seule candidate à l’appel d’offres, sert à dégrader les conditions de travail au profit de la rentabilité.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/17/sncf-la-greve-sur-la-ligne-l-en-banlieue-ouest-de-paris-reconduite-jusqu-a-lundi_6822623_3234.html"
+        },
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/17/paris-toulouse-des-degats-tres-importants-sur-200-kilometres-de-voies-sur-la-ligne-intercites-selon-la-sncf_6822617_3234.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-18",
+      "title": "Cuba dénonce une intensification des vols de reconnaissance militaire américains en 2026",
+      "facts": "Le chef d’état-major cubain, Roberto Legra Sotolongo, a fait état, devant le Parlement de l’île, d’« un niveau accru d’activités de reconnaissance de toutes sortes contre Cuba » par les Etats-Unis depuis février 2026, en particulier à l’aide de drones et…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/17/cuba-denonce-une-intensification-des-vols-de-reconnaissance-militaire-americains-en-2026_6822622_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-18",
       "title": "Présidentielle 2027 : Raphaël Glucksmann en « activiste de la réindustrialisation » à Florange, avant un ralliement de Bernard Cazeneuve",
       "facts": "En déplacement en Moselle, jeudi 17 décembre, dans un lieu hautement symbolique pour la gauche, le candidat du Parti socialiste et de Place publique a réaffirmé sa volonté de relancer l’industrie française. Avant de tenir, vendredi, une conférence de presse…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -357,128 +439,22 @@
     },
     {
       "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-17",
-      "title": "Paris-Toulouse : des « dégâts très importants » sur 200 kilomètres de voies sur la ligne Intercités, selon la SNCF",
-      "facts": "Trois enquêtes ont été ordonnées, selon le ministère des transports, pour connaître les raisons du déraillement d’une rame d’essai sur la ligne Paris-Toulouse, le 10 décembre. « Je ne dispose pas à ce jour des conclusions », a affirmé le PDG de la SNCF, Jean…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/17/paris-toulouse-des-degats-tres-importants-sur-200-kilometres-de-voies-sur-la-ligne-intercites-selon-la-sncf_6822617_3234.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
       "category": "Politique",
-      "date": "2026-12-17",
-      "title": "Affaire Epstein : le Congrès américain vote à la quasi-unanimité pour annuler le veto de Donald Trump sur une loi exigeant plus de…",
-      "facts": "Cette décision du Congrès, prise avec une rapidité remarquable à la quasi-unanimité des deux chambres, inflige un camouflet cinglant au président américain.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-une-large-majorite-de-deputes-republicains-et-democrates-votent-pour-contourner-le-veto-de-donald-trump-a-une-loi-sur-la-transparence_6822583_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-17",
-      "title": "EN DIRECT, guerre en Ukraine : la Russie est « prête » à se défendre contre toute attaque, répète Vladimir Poutine",
-      "facts": "Le président russe a de nouveau vanté, jeudi, l’arsenal militaire russe et la capacité du pays à « repousser toute agression », lors d’une réunion annuelle de responsables du ministère de la défense.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-la-russie-est-prete-a-se-defendre-contre-toute-attaque-repete-vladimir-poutine_6821338_3210.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/veronika-igor-karolina-ils-ont-entre-15-et-20-ans-dans-la-russie-en-guerre-de-vladimir-poutine-le-figaro-est-alle-a-leur-rencontre-20261217"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/russie-moscou-est-pret-a-se-defendre-contre-toute-attaque-affirme-vladimir-poutine-20261217"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-17",
-      "title": "La mairie de Vierzon, d’extrême droite, maintient une crèche de Noël, malgré une décision de justice exigeant son retrait au nom de la…",
-      "facts": "Le tribunal administratif d’Orléans estime que cette crèche « méconnaît le principe de neutralité des personnes publiques » de la loi de 1905 concernant la séparation des Eglises et de l’Etat.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/17/la-mairie-d-extreme-droite-de-vierzon-maintient-une-creche-de-noel-malgre-une-decision-de-justice-exigeant-son-retrait-au-nom-de-la-laicite_6822612_823448.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-17",
-      "title": "Le bizutage dans le sport, un tabou tenace : « Des parents nous disent “OK, c’est un jeu de cons” mais ont du mal à comprendre que c’est un…",
-      "facts": "Petite chanson d’arrivée en club, soumission ou agressions physiques et psychologiques… Les pratiques humiliantes restent encore trop souvent silencieuses, les victimes craignant les représailles ou la mise à l’écart.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/sport/article/2026/12/17/le-bizutage-dans-le-sport-un-tabou-tenace-des-parents-nous-disent-ok-c-est-un-jeu-de-cons-mais-ont-du-mal-a-comprendre-que-c-est-un-delit-penal_6822602_3242.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-17",
-      "title": "« Le Parisien » : un plan stratégique attendu début 2027, après 35 millions d’euros de pertes en 2026",
-      "facts": "A l’exception du quotidien économique « Les Echos », les médias du groupe LVMH affichent des pertes financières importantes.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/17/le-parisien-un-plan-strategique-attendu-debut-2027-apres-35-millions-d-euros-de-pertes-en-2026_6822599_3234.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-17",
-      "title": "« L’armée russe a enclenché ses préparatifs en vue d’une possible attaque contre l’Otan » : l’alerte de Martin Herem, ministre estonien de…",
-      "facts": "ENTRETIEN - En multipliant les actes hostiles envers les pays d’Europe, Moscou entend en « fracturer » les sociétés et surcharger leurs services de sécurité et de renseignements, avance le ministre chargé de la Défense de l’Estonie.",
+      "date": "2026-12-18",
+      "title": "Mélenchon chez les très jeunes, Le Pen et Lisnard chez les retraités : le spectre d’un choc des générations plane sur l’élection…",
+      "facts": "DÉCRYPTAGE - À mesure que le scrutin se rapproche, les sondages font apparaître une ligne de fracture entre les deux bouts de la pyramide des âges. Au point de dessiner deux France aux valeurs et aux priorités parfois aux antipodes.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/l-armee-russe-a-enclenche-ses-preparatifs-en-vue-d-une-possible-attaque-contre-l-otan-l-alerte-de-martin-herem-ministre-estonien-de-la-defense-20261217"
+          "url": "https://www.lefigaro.fr/elections/presidentielles/melenchon-chez-les-tres-jeunes-le-pen-et-lisnard-chez-les-retraites-le-spectre-d-un-choc-des-generations-plane-sur-l-election-presidentielle-20261217"
         }
       ]
     },
     {
       "zone": "France",
       "category": "Faits divers",
-      "date": "2026-12-17",
-      "title": "Alençon : une course-poursuite provoque un grave accident de la route, sept blessés dont six en urgence absolue",
-      "facts": "Une voiture qui cherchait à fuir la police a percuté un autre véhicule ce jeudi midi. Cette grave collision a fait sept blessés, dont six en urgence absolue, selon le parquet d’Alençon.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/faits-divers/alencon-une-course-poursuite-provoque-un-grave-accident-de-la-route-sept-blesses-dont-cinq-en-urgence-absolue-20261217"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "« Nos enfants vont encore nous pousser à bout avec leurs idées wokistes » : comment LFI s’invite sous le sapin de Noël",
       "facts": "TÉMOIGNAGES - Pour les fêtes de fin d’année, Mathilde Panot a appelé les jeunes militants à « convaincre leurs parents et leurs grands-parents ». Des aînés et des petits-enfants qui ne partagent pas les mêmes convictions racontent comment ils se préparent à…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -492,21 +468,7 @@
     {
       "zone": "France",
       "category": "Politique",
-      "date": "2026-12-17",
-      "title": "Mélenchon chez les très jeunes, Le Pen et Lisnard chez les retraités : le spectre d’un choc des générations plane sur l’élection…",
-      "facts": "DÉCRYPTAGE - À mesure que le scrutin se rapproche, les sondages font apparaître une ligne de fracture entre les deux bouts de la pyramide des âges. Au point de dessiner deux France aux valeurs et aux priorités parfois aux antipodes.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/melenchon-chez-les-tres-jeunes-le-pen-et-lisnard-chez-les-retraites-le-spectre-d-un-choc-des-generations-plane-sur-l-election-presidentielle-20261217"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "«Je ne viendrai plus te voir à Noël» : sept Français sur dix choqués par le chantage affectif de Mathilde Panot",
       "facts": "SONDAGE - Début décembre, la chef des députés de La France insoumise a encouragé les jeunes à tourner le dos à leurs grands-parents s’ils ne votent pas pour Jean-Luc Mélenchon. Selon notre étude Odoxa-Backbone pour Le Figaro, 72% des interrogés se disent…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -520,7 +482,7 @@
     {
       "zone": "France",
       "category": "Faits divers",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "Autain, Corbière, Garrido… Les anciens Insoumis, «purgés» de LFI, se rangent quand même derrière Mélenchon",
       "facts": "Exclu de l’accord législatif conclu entre LFI et les Écologistes, le parti fondé par ces dissidents, baptisé L’Après, a malgré tout officialisé ce jeudi son soutien au quadruple candidat.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -532,9 +494,69 @@
       ]
     },
     {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2026-12-18",
+      "title": "L’éditorial d’Yves Thréard : « Jean-Luc Mélenchon, le papy flingueur des familles »",
+      "facts": "En bon trotskiste, le chef des Insoumis sait qu’il faut partout s’introduire pour conflictualiser et changer l’ordre des choses. À la lutte des classes, des castes et des races, il ajoute celle des générations.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/vox/politique/l-editorial-d-yves-threard-jean-luc-melenchon-le-papy-flingueur-des-familles-20261217"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-18",
+      "title": "« L’armée russe a enclenché ses préparatifs en vue d’une possible attaque contre l’Otan » : l’alerte de Martin Herem, ministre estonien de…",
+      "facts": "ENTRETIEN - En multipliant les actes hostiles envers les pays d’Europe, Moscou entend en « fracturer » les sociétés et surcharger leurs services de sécurité et de renseignements, avance le ministre chargé de la Défense de l’Estonie.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/l-armee-russe-a-enclenche-ses-preparatifs-en-vue-d-une-possible-attaque-contre-l-otan-l-alerte-de-martin-herem-ministre-estonien-de-la-defense-20261217"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-18",
+      "title": "Russie : Moscou est «prêt» à se défendre contre toute attaque, affirme Vladimir Poutine",
+      "facts": "Dans un contexte de fortes tensions entre l’Europe et la Russie, notamment observées au G20 de Miami, Vladimir Poutine a vanté les capacités militaires russes et mis en garde les Européens contre toute «provocation».",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/russie-moscou-est-pret-a-se-defendre-contre-toute-attaque-affirme-vladimir-poutine-20261217"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/veronika-igor-karolina-ils-ont-entre-15-et-20-ans-dans-la-russie-en-guerre-de-vladimir-poutine-le-figaro-est-alle-a-leur-rencontre-20261217"
+        }
+      ]
+    },
+    {
       "zone": "Union européenne",
       "category": "Faits divers",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
+      "title": "US population grows at slowest rate on record as immigration numbers turn negative",
+      "facts": "The US Census Bureau also noted that 17 states and the District of Columbia lost population in 2026, up from just five states the previous year.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-18",
       "title": "ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity",
       "facts": "The two officials are accused of alleged crimes against humanity including torture, rape and political persecution.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -548,7 +570,7 @@
     {
       "zone": "Union européenne",
       "category": "Sports",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "Tanzania: Dar es Salaam neighbourhoods submerged as flood death toll reaches five",
       "facts": "Heavy rains have submerged residential neighbourhoods in Dar es Salaam, the country's largest city, leaving hundreds of people homeless and disrupting major transport routes. Authorities have confirmed fatalities but have yet to release a death toll.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -562,7 +584,7 @@
     {
       "zone": "Union européenne",
       "category": "Économie",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "Latest news bulletin | December 17th, 2026 – Evening",
       "facts": "Catch up with the most important stories from around Europe and beyond this December 17th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -576,7 +598,7 @@
     {
       "zone": "Union européenne",
       "category": "Économie",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "US commerce chief Lutnick says Alice Huang will be indicted 'very soon'",
       "facts": "Lutnick, a close ally of US President Donald Trump, opened his remarks to the Senate Banking Committee with a fiery defence, saying “national security is personal for me.”",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -590,7 +612,7 @@
     {
       "zone": "Union européenne",
       "category": "Faits divers",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "Gaza: Displaced families struggle to keep their belongings dry",
       "facts": "Heavy rains continued to flood displacement camps on Thursday 17 December 2026, leaving families struggling to salvage their belongings. Damaged sanitation infrastructure is raising fears of infectious diseases.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -604,7 +626,7 @@
     {
       "zone": "Union européenne",
       "category": "Faits divers",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "Serbia: Residents return to devastated homes after deadly factory blasts",
       "facts": "Five days after deadly factory explosions devastated Barič, residents returned on Thursday to find deserted streets, wrecked vehicles and badly damaged homes. Nearly 6,000 people were evacuated from the Serbian town and remain unable to return for good.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -618,7 +640,7 @@
     {
       "zone": "Union européenne",
       "category": "Économie",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "EU's Gulf envoy foresees 'a new era' for strategic EU-Gulf alliance",
       "facts": "As Qatar and the Gulf countries continue seeking intensified cooperation with Europe as one bloc in a joint effort to address global wars and geopolitical rivalries, the EU’s special envoy to the Gulf outlined to Euronews this year’s achievements and the 2027…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -632,21 +654,21 @@
     {
       "zone": "Union européenne",
       "category": "Économie",
-      "date": "2026-12-17",
-      "title": "Europe must break reliance on US and China, Rory Stewart warns",
-      "facts": "Former UK cabinet minister turned popular podcaster Rory Stewart told Euronews that Washington's allies are \"over a barrel\" and Europe must build an alternative to the US and China.",
+      "date": "2026-12-18",
+      "title": "Zelenskyy has given up on Trump — and Ukraine’s allies are worried",
+      "facts": "European officials fear what comes next as relations between Kyiv and the White House hit a wall.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/17/europe-must-break-reliance-on-us-and-china-rory-stewart-warns"
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/zelenskyy-has-given-up-on-trump-and-ukraine-allies-are-worried/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     },
     {
       "zone": "Union européenne",
       "category": "Économie",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "Mobile spyware used to target 2 POLITICO journalists",
       "facts": "The tactics were likely used by a nondemocratic state or wealthy figure to target individuals with knowledge of European political decision-making, according to Belgian intelligence officials.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -654,20 +676,6 @@
         {
           "name": "POLITICO",
           "url": "https://www.politico.eu/article/mobile-spyware-used-to-target-2-politico-journalists/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-17",
-      "title": "Burnham’s long-range manifesto for Britain sparks a swift fight",
-      "facts": "The U.K. prime minister even triggered a reaction from Buckingham Palace over his plan to abolish the House of Lords.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/burnham-long-range-manifesto-britain-sparks-swift-fight-plan-abolish-house-lords/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     }
