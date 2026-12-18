@@ -1,17 +1,31 @@
 {
-  "updated_at": "2026-12-18 00:27 UTC",
+  "updated_at": "2026-12-18 04:33 UTC",
   "items": [
     {
       "zone": "Belgique",
-      "category": "Économie",
+      "category": "Politique",
       "date": "2026-12-18",
-      "title": "Entouré des Européens, Zelensky réclame \"la paix\" pour 2027",
-      "facts": "Entouré des Européens, Zelensky réclame \"la paix\" pour 2027",
+      "title": "Gouvernement bruxellois - L'ULB et la VUB chargées d'une recherche universitaire sur l'IA à l'école",
+      "facts": "La Région bruxelloise a décidé de consacrer 1,5 million d'euros à une recherche de l'ULB et de la VUB sur l'apport potentiel de l'IA à l'école, initiée par le ministre-président Boris Dilliès et le ministre de la Transition Numérique Dirk De Smedt. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/17/entoure-des-europeens-zelensky-reclame-la-paix-pour-2027-KDEWFPZFBFG4TOONYSZZZB346U/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/18/gouvernement-bruxellois-lulb-et-la-vub-chargees-dune-recherche-universitaire-sur-lia-a-lecole-ACTQJGQD2VBIFEU3OGRDJ2GQF4/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-18",
+      "title": "Attentat de Sydney: l'enquête met en cause l'octroi d'un port d'armes à l'un des tireurs",
+      "facts": "La commission d'enquête royale fédérale, la plus haute instance d'enquête en Australie, a mis en cause l'octroi par la police locale d'un port d'armes à l'un des deux auteurs de l'attentat antisémite qui avait fait 16 morts sur une plage de Sydney en 2025. ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/18/attentat-de-sydney-lenquete-met-en-cause-loctroi-dun-port-darmes-a-lun-des-tireurs-SUBDUR62WFHIDHPPL7T5UQ5KR4/"
         }
       ]
     },
@@ -100,20 +114,6 @@
       ]
     },
     {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-18",
-      "title": "Bolloré était \"l'homme qu'il fallait atteindre\", plaide sa défense à son procès",
-      "facts": "Bolloré était \"l'homme qu'il fallait atteindre\", plaide sa défense à son procès",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/17/bollore-etait-lhomme-quil-fallait-atteindre-plaide-sa-defense-a-son-proces-7EPKSIHNFZBZNIVFX4QFB7HEMU/"
-        }
-      ]
-    },
-    {
       "zone": "Espagne",
       "category": "Économie",
       "date": "2026-12-18",
@@ -138,12 +138,12 @@
           "url": "https://elpais.com/espana/2026-12-17/buxade-tras-el-registro-de-vox-si-me-hubiesen-avisado-hubiese-entregado-la-documentacion-y-ya-esta.html"
         },
         {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html"
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261217/11710737/fiscalia-europea-envia-udef-sede-vox-presunto-fraude-contratos.html"
         },
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261217/11710737/fiscalia-europea-envia-udef-sede-vox-presunto-fraude-contratos.html"
+          "url": "https://www.lavanguardia.com/politica/20261218/11711634/buxade-cree-actuacion-fiscalia-intenta-afectar-negociaciones-pp.html"
         }
       ]
     },
@@ -158,10 +158,6 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/espana/2026-12-17/gobierno-pp-y-vox-se-emplazan-a-nuevas-reuniones-sobre-economia-y-politica-exterior-para-el-traspaso-de-poderes.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/17/6b24175e21efa0c8088b457d.html"
         },
         {
           "name": "Portada",
@@ -180,10 +176,6 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/17/6b241d1de4d4d8920c8b457f.html"
         }
       ]
     },
@@ -212,10 +204,62 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/deportes/futbol/2026-12-17/el-madrid-hace-de-madrid-en-avila.html"
-        },
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-18",
+      "title": "El PP no plantará al Gobierno aunque indulte a García Ortiz: \"No renunciaremos a la información aunque el sanchismo dé sus últimos…",
+      "facts": "En La Moncloa siguen manteniendo la puerta abierta a conceder la medida de gracia al ex fiscal general del Estado&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/deportes/futbol/copa-del-rey/2026/12/17/6b2452f4e85ece19168b4572.html"
+          "url": "https://www.elmundo.es/espana/2026/12/17/6b244fbbfdddff314f8b45a7.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-18",
+      "title": "Así fueron los 80 minutos de Vox en Moncloa: \"Ni una palabra\" en medio de bromas sobre Martín Lutero",
+      "facts": "Ambas partes acuerdan celebrar reuniones técnicas sobre economía y política exterior&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/17/6b24517ee9cf4ade3b8b458c.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-18",
+      "title": "La negociación de PP y Vox avanza con \"remigración\" y \"prioridad nacional\" antes de la encrucijada de los ministerios",
+      "facts": "\"Lo principal del acuerdo ya está hecho, sin necesidad de hablarlo\", apuntan fuentes conocedoras de los detalles. Queda por pulir los \"mínimos\" que exige el partido de Abascal&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/17/6b244556fdddff0d728b45aa.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-18",
+      "title": "Interior se suma a la oleada de ciberataques y pone en jaque la seguridad de empresas y Administración",
+      "facts": "Una IA maliciosa se coló en la red que conecta a las administraciones y llegó hasta los correos de altos cargos del Ministerio&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/economia/2026/12/17/6b242c54fc6c832a218b45d0.html"
         }
       ]
     },
@@ -223,41 +267,27 @@
       "zone": "Espagne",
       "category": "Économie",
       "date": "2026-12-18",
-      "title": "Buxadé responde a la investigación: \"Todos los trabajadores contratados como asistentes locales trabajan para Vox en Europa\"",
-      "facts": "Agita la tesis de la \"persecución\" que expone su partido: \"Hay poderes europeos que no les gusta lo que hemos hecho, lo que decimos, lo que hacemos y lo que proponemos\"&nbsp; Leer",
+      "title": "Intocable Buxadé a la espera de Abascal: cierre de filas de Vox y sus socios europeos frente a la investigación judicial",
+      "facts": "Es uno de los perfiles llamados a tener voz en el rumbo del futuro gobierno&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/17/6b24432de85ece18258b45bb.html"
+          "url": "https://www.elmundo.es/espana/2026/12/17/6b24586bfdddff26688b45b3.html"
         }
       ]
     },
     {
       "zone": "Espagne",
-      "category": "Sports",
+      "category": "Économie",
       "date": "2026-12-18",
-      "title": "El BCE sube el precio del dinero al 2,75%, el máximo de los últimos dos años, para frenar el avance de la inflación",
-      "facts": "El temor del BCE es que el encarecimiento de la energía termine trasladándose al conjunto de la economía&nbsp; Leer",
+      "title": "María Jesús Lamas, nueva directora de la EMA: \"No es justo que el acceso a los medicamentos sea tan desigual en Europa\"",
+      "facts": "&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/economia/2026/12/17/6b23ddbf21efa0de548b457d.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-18",
-      "title": "En el regreso de la alta velocidad entre Madrid y Andalucía, 51 días después de la tragedia de Urda: \"Sé que no va a pasar nada pero como…",
-      "facts": "El primer AVE entre Madrid y Sevilla tras la reapertura de la línea se para en Adamuz por una incidencia técnica. La reapertura de la línea se ha fijado inicialmente al 60% de la capacidad operativa&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/economia/2026/12/17/6b2407a7fdddff26688b459e.html"
+          "url": "https://www.elmundo.es/salud/2026/12/18/6b243838e85ece36418b4581.html"
         }
       ]
     },
@@ -265,13 +295,27 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-18",
-      "title": "Óscar Freire, detenido por una presunta agresión a su ex mujer y a un acompañante",
-      "facts": "El ex ciclista acudió al domicilio de ella en Santillana del Mar (Cantabria) tras ver por las cámaras que estaba con un amigo. El hombre ha sido intervenido de un corte cerca de la yugular&nbsp; Leer",
+      "title": "¿Qué hacer con Mariano Rajoy?",
+      "facts": "\"Feijóo no es responsable del pasado del PP, pero sí del lugar que ese pasado ocupe en el futuro de su partido\"&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/deportes/ciclismo/2026/12/17/6b23a749e85ece07578b4571.html"
+          "url": "https://www.elmundo.es/espana/2026/12/17/6b2430ea21efa0e90c8b459d.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-18",
+      "title": "El dilema de un teniente ucraniano: adentrarse en la 'zona de la muerte' o ver morir a dos de sus hombres",
+      "facts": "Los drones han revolucionado el papel de los mandos militares en primera línea. Pero, en una guerra de robots, a veces la única intervención posible es la humana&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/17/6b23f89b21efa0d5278b45b3.html"
         }
       ]
     },
@@ -349,6 +393,48 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-18",
+      "title": "Le maire communiste de Noisy-le-Sec en garde à vue pour « apologie du terrorisme »",
+      "facts": "Olivier Sarrabeyrouse a été placé en garde à vue, jeudi 17 décembre, en raison de l’apposition d’une plaque temporaire en faveur du militant propalestinien Georges Ibrahim Abdallah, à l’occasion de la « Semaine des indépendances », en 2025. A sa sortie, l’élu…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/18/le-maire-communiste-de-noisy-le-sec-en-garde-a-vue-pour-apologie-du-terrorisme_6822722_823448.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-18",
+      "title": "Attentat antisémite de Sydney : un raté dans le port d’armes octroyé à l’un des auteurs, selon l’enquête",
+      "facts": "La commission royale fédérale appelle par ailleurs à renforcer la sécurité des institutions juives australiennes et alerte sur la menace persistante visant la population juive.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/attentat-antisemite-de-sydney-un-rate-dans-le-port-d-armes-octroye-a-l-un-des-auteurs-selon-l-enquete_6822690_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-18",
+      "title": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et offre jusqu’à 100 millions de dollars pour des chercheurs prêts…",
+      "facts": "La start-up californienne a présenté, jeudi, 270 « conjectures », et prévoit d’attribuer aux chercheurs qui souhaitent les tester à une bourse de 120 000 dollars en numéraire, assortie de 100 000 dollars en crédits d’utilisation de son intelligence…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-18",
       "title": "Le Conseil d’Etat contredit le tribunal administratif de Paris et rétablit, pour une journée, l’interdiction de rassemblement autour de…",
       "facts": "La décision de la Préfecture de police sera bien en vigueur vendredi, le ministère de l’intérieur ayant fait valoir la « radicalisation » du mouvement lycéen et la poursuite des blocages, constitutifs selon lui de « troubles à l’ordre public ».",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -398,10 +484,6 @@
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/economie/article/2026/12/17/sncf-la-greve-sur-la-ligne-l-en-banlieue-ouest-de-paris-reconduite-jusqu-a-lundi_6822623_3234.html"
-        },
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/17/paris-toulouse-des-degats-tres-importants-sur-200-kilometres-de-voies-sur-la-ligne-intercites-selon-la-sncf_6822617_3234.html"
         }
       ]
     },
@@ -416,24 +498,6 @@
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/international/article/2026/12/17/cuba-denonce-une-intensification-des-vols-de-reconnaissance-militaire-americains-en-2026_6822622_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-18",
-      "title": "Présidentielle 2027 : Raphaël Glucksmann en « activiste de la réindustrialisation » à Florange, avant un ralliement de Bernard Cazeneuve",
-      "facts": "En déplacement en Moselle, jeudi 17 décembre, dans un lieu hautement symbolique pour la gauche, le candidat du Parti socialiste et de Place publique a réaffirmé sa volonté de relancer l’industrie française. Avant de tenir, vendredi, une conférence de presse…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/17/presidentielle-2027-raphael-glucksmann-en-activiste-de-la-reindustrialisation-a-florange-avant-un-ralliement-de-bernard-cazeneuve_6822618_823448.html"
-        },
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-le-point-sur-l-actualite-politique-en-fin-de-journee_6821351_823448.html"
         }
       ]
     },
@@ -592,90 +656,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/video/2026/12/17/latest-news-bulletin-december-17th-2026-evening"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-18",
-      "title": "US commerce chief Lutnick says Alice Huang will be indicted 'very soon'",
-      "facts": "Lutnick, a close ally of US President Donald Trump, opened his remarks to the Senate Banking Committee with a fiery defence, saying “national security is personal for me.”",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/17/us-commerce-chief-lutnick-says-alice-huang-will-be-indicted-very-soon"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-18",
-      "title": "Gaza: Displaced families struggle to keep their belongings dry",
-      "facts": "Heavy rains continued to flood displacement camps on Thursday 17 December 2026, leaving families struggling to salvage their belongings. Damaged sanitation infrastructure is raising fears of infectious diseases.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/17/gaza-displaced-families-struggle-to-keep-their-belongings-dry"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-18",
-      "title": "Serbia: Residents return to devastated homes after deadly factory blasts",
-      "facts": "Five days after deadly factory explosions devastated Barič, residents returned on Thursday to find deserted streets, wrecked vehicles and badly damaged homes. Nearly 6,000 people were evacuated from the Serbian town and remain unable to return for good.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/17/serbia-residents-return-to-devastated-homes-after-deadly-factory-blasts"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-18",
-      "title": "EU's Gulf envoy foresees 'a new era' for strategic EU-Gulf alliance",
-      "facts": "As Qatar and the Gulf countries continue seeking intensified cooperation with Europe as one bloc in a joint effort to address global wars and geopolitical rivalries, the EU’s special envoy to the Gulf outlined to Euronews this year’s achievements and the 2027…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/17/eus-gulf-envoy-foresees-a-new-era-for-strategic-eu-gulf-alliance"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-18",
-      "title": "Zelenskyy has given up on Trump — and Ukraine’s allies are worried",
-      "facts": "European officials fear what comes next as relations between Kyiv and the White House hit a wall.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/zelenskyy-has-given-up-on-trump-and-ukraine-allies-are-worried/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-18",
-      "title": "Mobile spyware used to target 2 POLITICO journalists",
-      "facts": "The tactics were likely used by a nondemocratic state or wealthy figure to target individuals with knowledge of European political decision-making, according to Belgian intelligence officials.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/mobile-spyware-used-to-target-2-politico-journalists/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     }
