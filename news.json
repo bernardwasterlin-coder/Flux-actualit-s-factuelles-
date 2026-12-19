@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-19 12:23 UTC",
+  "updated_at": "2026-12-19 16:20 UTC",
   "items": [
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-19",
+      "title": "Hockey Pro League - Les Red Panthers battent à nouveau les Pays-Bas 1-0 et poursuivent leur sans-faute",
+      "facts": "Les Red Panthers ont aligné un 4e succès consécutif en s'imposant 1-0 sur les Pays-Bas (FIH 1) en Hockey Pro League féminine, samedi à Valence, en Espagne. La Belgique avait déjà pris la mesure des vice-championnes du monde lundi dernier sur le même score…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/hockey-pro-league-les-red-panthers-battent-a-nouveau-les-pays-bas-1-0-et-poursuivent-leur-sans-faute-FOSGX4BRXZAGJCRAVW7GKFUIWA/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Sports",
+      "date": "2026-12-19",
+      "title": "Coupe du monde de cyclocross - Mathieu Van der Poel s'impose pour son retour à la compétition à Anvers, Van Aert 3e",
+      "facts": "Mathieu Van der Poel a remporté samedi le cyclocross d'Anvers, 4e manche de Coupe du monde dans les labourés. Pour son retour à la compétition, le Néerlandais s'est imposé en solitaire devant son compatriote Tibor Del Grosso et Wout van Aert, qui participait…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/coupe-du-monde-de-cyclocross-mathieu-van-der-poel-simpose-pour-son-retour-a-la-competition-a-anvers-van-aert-3e-RSB2HHQAHVAJTLZEZRAJ3O4GG4/"
+        }
+      ]
+    },
     {
       "zone": "Belgique",
       "category": "Faits divers",
@@ -31,43 +59,15 @@
     },
     {
       "zone": "Belgique",
-      "category": "Économie",
-      "date": "2026-12-19",
-      "title": "Les budgets définitivement adoptés, les débats de fond renvoyés à la présidentielle",
-      "facts": "Les budgets définitivement adoptés, les débats de fond renvoyés à la présidentielle",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/18/budgets-lecornu-a-lheure-du-denouement-et-un-parlement-deja-en-campagne-W3SMCRWOCRFQNBVDZNGPMNT36E/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-19",
-      "title": "Mangione condamné à 35 ans de prison pour avoir planifié le meurtre d'un patron d'assurance",
-      "facts": "Mangione condamné à 35 ans de prison pour avoir planifié le meurtre d'un patron d'assurance",
+      "title": "L'épouse d'un soldat salvadorien tué à Haïti se souvient de lui comme d'un \"héros\"",
+      "facts": "L'épouse d'un soldat salvadorien tué à Haïti se souvient de lui comme d'un \"héros\"",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/18/meurtre-dun-patron-dassurance-luigi-mangione-va-etre-fixe-sur-sa-peine-RHTOWED4BBAA7PCVZV4UBL3F2U/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-19",
-      "title": "\"Dune 3\" : la première en Chine annulée après une référence au dalaï-lama",
-      "facts": "\"Dune 3\" : la première en Chine annulée après une référence au dalaï-lama",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/dune-3-la-premiere-en-chine-annulee-apres-une-reference-au-dalai-lama-DO4QI7UC6FESPLHF33BNTE46RM/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/lepouse-dun-soldat-salvadorien-tue-a-haiti-se-souvient-de-lui-comme-dun-heros-K56C3QQY2VFMJG23XNZLNIKRY4/"
         }
       ]
     },
@@ -103,13 +103,13 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-19",
-      "title": "Mobilisation sociale : une semaine avant Noël, la crainte d'un nouveau 17 octobre",
-      "facts": "Mobilisation sociale : une semaine avant Noël, la crainte d'un nouveau 17 octobre",
+      "title": "Ormuz : la version iranienne sur les mines contestée par des experts",
+      "facts": "Ormuz : la version iranienne sur les mines contestée par des experts",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/mobilisation-sociale-nunez-monte-un-dispositif-de-securite-extremement-dur-face-a-la-crainte-dun-nouveau-17-octobre-HOERUK7ZQJA5HPMRIDEWK4VMRQ/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/ormuz-la-version-iranienne-sur-les-mines-contestee-par-des-experts-POYOVP74HFHERLKZH2TOBZP4RI/"
         }
       ]
     },
@@ -131,13 +131,17 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-19",
-      "title": "Por el bien del Estado",
-      "facts": "Esta novela del comisario desganado y el conductor espía yo la he encontrado dispersa entre los centenares de páginas de la sentencia del llamado ‘caso Kitchen’",
+      "title": "GLS sufre un ciberataque que expone datos de destinatarios de paquetes en plena campaña de Navidad",
+      "facts": "La empresa de logística ha comunicado la brecha a Protección de Datos y pide a sus clientes que desconfíen de mensajes que soliciten dinero o datos personales",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/opinion/2026-12-19/por-el-bien-del-estado.html"
+          "url": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/economia/20261218/11712356/renfe-sufrio-ciberataque-pasado-viernes-confirma-robaron-datos-usuarios.html"
         }
       ]
     },
@@ -201,27 +205,45 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-19",
-      "title": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
-      "facts": "Los dos partidos han incluido en sus acuerdos medidas sobre inmigración, género, memoria y educación a los que cada uno atribuía un alcance distinto. Ahora discrepan sobre el significado de la “remigración” que Abascal exige a Feijóo",
+      "title": "Por el bien del Estado",
+      "facts": "Esta novela del comisario desganado y el conductor espía yo la he encontrado dispersa entre los centenares de páginas de la sentencia del llamado ‘caso Kitchen’",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-19/firmar-lo-mismo-contarlo-distinto-el-metodo-para-pactar-del-pp-y-vox-desde-hace-ocho-anos.html"
+          "url": "https://elpais.com/opinion/2026-12-19/por-el-bien-del-estado.html"
         }
       ]
     },
     {
       "zone": "Espagne",
-      "category": "Sports",
+      "category": "Faits divers",
       "date": "2026-12-19",
-      "title": "PP y Vox serán más inflexibles en el Congreso con la formación de grupos y el acatamiento de los diputados",
-      "facts": "Los populares defienden que no haya condicionantes al prometer la Constitución, pero el Tribunal de Garantías avaló las fórmulas de los independentistas por imperativo legal",
+      "title": "La izquierda contra el muro",
+      "facts": "Sería mejor para todos que, en vez de gobernar con Vox, el PP gobernara con la abstención del PSOE en el Congreso",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-19/pp-y-vox-seran-mas-inflexibles-en-el-congreso-con-la-formacion-de-grupos-y-el-acatamiento-de-los-diputados.html"
+          "url": "https://elpais.com/eps/2026-12-19/la-izquierda-contra-el-muro.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-19",
+      "title": "Illa ya amenaza a Feijóo: \"Si no respeta a Cataluña, actuaremos con firmeza para defender el autogobierno\"",
+      "facts": "El 'president' amaga con lanzar a la \"sociedad civil catalana\" contra el eventual Gobierno de PP y Vox&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/cataluna/2026/12/19/6b2681f2fc6c8387208b4573.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261219/11712812/illa-abre-colaborar-nuevo-gobierno-respeta-entiende-catalunya.html"
         }
       ]
     },
@@ -255,15 +277,15 @@
     },
     {
       "zone": "Espagne",
-      "category": "Économie",
+      "category": "Faits divers",
       "date": "2026-12-19",
-      "title": "El Congreso y el Parlamento Europeo blindan las actividades mercantiles de José María Sánchez ante el 'caso Buxadé'",
-      "facts": "Su labor de asesoría está autorizada por el Congreso y por la Eurocámara&nbsp; Leer",
+      "title": "Emoción en Campanar al volver a casa tres años después de verla arder: \"No sólo recordamos la tragedia, sino la capacidad para levantarnos\"",
+      "facts": "Los vecinos del edificio de Valencia devorado por el fuego en febrero de 2024 recuperan sus hogares. \"Es el mejor regalo de Navidad\", aseguran los vecinos como Óscar, que lleva 16 años viviendo en la finca&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/19/6b2580d8e85ece03788b45a2.html"
+          "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/19/6b2699d621efa00c2f8b458e.html"
         }
       ]
     },
@@ -271,7 +293,21 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-19",
-      "title": "La encrucijada de la democracia alemana: cómo ilegalizar a AfD sin pasar por las urnas",
+      "title": "El ciberataque masivo al sector público español continúa con una intrusión en Red.es",
+      "facts": "Es otro ataque al Ministerio de Óscar López, donde comenzó la infiltración de los últimos días&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/12/19/6b267a83fdddff30518b45a9.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-19",
+      "title": "La encrucijada de la democracia alemana: cómo ilegalizar a AfD, el 'primer partido' de Alemania",
       "facts": "Los 'Länder' piden estudiar la prohibición de la ultraderecha, que lidera los sondeos&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
@@ -283,43 +319,15 @@
     },
     {
       "zone": "Espagne",
-      "category": "Faits divers",
+      "category": "Sports",
       "date": "2026-12-19",
-      "title": "Marlaska, implicado por su número dos en el caos de Ceuta en pleno traspaso de poderes",
-      "facts": "Tardón deberá valorar citar al ministro tras decir Calvo que las decisiones se \"compartían\"&nbsp; Leer",
+      "title": "La jornada de \"insurrección\" en Francia deriva en manifestaciones dispersas y contenidas por la vigilancia policial: \"La consigna era…",
+      "facts": "Más de 500 manifestaciones sacuden Francia en una jornada de \"alto riesgo\" y bajo un gran diapositivo policial con 70.000 agentes desplegados para prevenir las protestas violentas&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/18/6b2580ffe85ece533e8b459f.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-19",
-      "title": "¿Quiénes protagonizarán el arranque de la legislatura? Gamarra, Montero, Espadas... en las quinielas de las Cortes",
-      "facts": "PP y Vox negocian el reparto de los cinco sillones que controlan la Mesa del Congreso, mientras la izquierda busca hacer piña para retener cuatro puestos&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/19/6b258af921efa0e52e8b457a.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-19",
-      "title": "La feminización de la derecha",
-      "facts": "No puede extrañar que el 29 de noviembre las formaciones de derecha obtuvieran un millón más de votos femeninos -de todas las edades, además- que el PSOE&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/19/6b2562b9e85ecebe6b8b458e.html"
+          "url": "https://www.elmundo.es/internacional/2026/12/19/6b26859621efa01e6d8b456e.html"
         }
       ]
     },
@@ -355,13 +363,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-19",
-      "title": "Renfe sufrió un ciberataque el pasado viernes y confirma que se robaron datos de usuarios",
-      "facts": "No consta que se hayan visto afectados datos de tarjetas bancarias ni números de documentos oficiales de identidad de los clientes",
+      "title": "La ola de ciberataques también golpea a la empresa de paquetería GLS",
+      "facts": "Se ha extraído información de proveedores y destinatarios",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/economia/20261218/11712356/renfe-sufrio-ciberataque-pasado-viernes-confirma-robaron-datos-usuarios.html"
+          "url": "https://www.lavanguardia.com/economia/20261219/11712806/ola-ciberataques-golpea-empresa-paqueteria-gls.html"
         }
       ]
     },
@@ -422,20 +430,76 @@
       ]
     },
     {
-      "zone": "Espagne",
-      "category": "Faits divers",
+      "zone": "France",
+      "category": "Économie",
       "date": "2026-12-19",
-      "title": "Junts, tras la renuncia de Puigdemont a ser diputado del Parlament: ¿Y ahora qué?",
-      "facts": "Sin el expresidente catalán, el grupo de Junts tiene libertad para nombrar al jefe de la oposición, pero de momento no lo hará",
+      "title": "EN DIRECT, guerre en Ukraine : Emmanuel Macron dénonce la poursuite de l’« escalade » russe en mer Noire après l’attaque de navires…",
+      "facts": "L’Union européenne a également « fermement » condamné, samedi, ces attaques à proximité des côtes roumaines. « Ces actions irresponsables constituent une grave menace pour la sécurité maritime et la liberté de navigation en mer Noire », a réagi Antonio Costa…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261219/11712457/junts-renuncia-puigdemont-diputado-que.html"
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-emmanuel-macron-denonce-la-poursuite-de-l-escalade-russe-en-mer-noire-apres-l-attaque-de-navires-marchands_6821338_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-19",
+      "title": "EN DIRECT, mobilisations du 19 décembre : de nombreuses interpellations place de la République à Paris ; situation tendue à Marseille, Lyon…",
+      "facts": "Le ministère de l’intérieur recensait 3 600 manifestants en France, dont 600 à Paris, peu avant 14 heures. Dans la capitale, un énorme dispositif est présent place de la République, où les gendarmes mobiles contrôlent systématiquement les jeunes de moins de…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-de-nombreuses-interpellations-place-de-la-republique-a-paris-des-corteges-sauvages-a-marseille_6823412_823448.html"
         },
         {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261219/11712456/puigdemont-da-paso-parlament-abre-puerta-repetir-candidato.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-19",
+      "title": "Toulouse est désormais la troisième ville la plus peuplée de France, devant Lyon",
+      "facts": "Avec 523 875 habitants au 1ᵉʳ janvier 2025, Toulouse monte sur le podium des villes les plus peuplées du pays, selon les chiffres de l’Insee publiés jeudi. Un dynamisme démographique lourd d’enjeux, dont celui du logement.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-19",
+      "title": "Au Liban, l’épreuve de force entre le Hezbollah et les autorités ravive les fractures de la société : « Pourquoi jouer la carte de la rue ?…",
+      "facts": "Le parti chiite multiplie manifestations et blocages des routes pour empêcher l’Etat de lui interdire ses activités militaires. La crise ravive les divisions confessionnelles et politiques dans une société ébranlée par la guerre.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-epreuve-de-force-entre-le-hezbollah-et-les-autorites-ravive-les-fractures-de-la-societe-pourquoi-jouer-la-carte-de-la-rue_6823423_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2026-12-19",
+      "title": "« Frontières », un organe d’influence à but très lucratif pour Erik Tegnér : « Je suis plus chef d’entreprise que journaliste »",
+      "facts": "« La machine “Frontières” » (2/2). Ventes d’actions au groupe Bolloré, dons défiscalisés, passage sur CNews facturés, diversification de ses activités commerciales : l’ambitieux multientrepreneur d’extrême droite sait mettre à profit ses sociétés pour…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/19/frontieres-un-organe-d-influence-a-but-lucratif-pour-erik-tegner-je-suis-plus-chef-d-entreprise-que-journaliste_6823418_823448.html"
         }
       ]
     },
@@ -443,27 +507,13 @@
       "zone": "France",
       "category": "Économie",
       "date": "2026-12-19",
-      "title": "A Lampedusa, deux nouveaux corps retrouvés après le naufrage d’un canot contre les rochers de l’île, portant le bilan à 17 morts",
+      "title": "A Lampedusa, deux nouveaux corps retrouvés après le naufrage d’un canot contre les rochers de l’île, portant le bilan à 19 morts",
       "facts": "Selon la Croix-Rouge italienne et les gardes-côtes, le canot pneumatique parti de Libye à bord duquel 49 migrants tentaient de rejoindre l’Europe a heurté des rochers de l’île italienne durant la nuit de jeudi à vendredi.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/international/article/2026/12/19/a-lampedusa-deux-nouveaux-corps-retrouves-apres-le-naufrage-d-un-canot-contre-les-rochers-de-l-ile-portant-le-bilan-a-17-morts_6823417_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-19",
-      "title": "EN DIRECT, guerre en Ukraine : les dernières informations",
-      "facts": "Dans la nuit de vendredi à samedi, la Russie a attaqué l’Ukraine avec trois missiles balistiques ainsi que 155 drones, a rapporté samedi matin l’armée de l’air ukrainienne dans son point quotidien.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-les-dernieres-informations_6821338_3210.html"
         }
       ]
     },
@@ -486,7 +536,7 @@
       "category": "Faits divers",
       "date": "2026-12-19",
       "title": "A Gaza, plusieurs membres d’une même famille tués par un bombardement israélien",
-      "facts": "Mohamed Adnan Abdoul Rahman, 46 ans, son épouse de 43 ans et leur fille de 14 ans ont été tués dans « une frappe israélienne ayant visé le camp de réfugiés d’Al-Maghazi », a annoncé, samedi, l’hôpital des Martyrs-d’Al-Aqsa de Deir Al-Balah. L’armée…",
+      "facts": "Mohamed Adnan Abdoul Rahman, son épouse et leur nièce de 14 ans ont été tués dans « une frappe israélienne ayant visé le camp de réfugiés d’Al-Maghazi », a annoncé, samedi, l’hôpital des Martyrs-d’Al-Aqsa de Deir Al-Balah. L’armée israélienne affirme avoir «…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -497,37 +547,29 @@
     },
     {
       "zone": "France",
-      "category": "Faits divers",
+      "category": "Politique",
       "date": "2026-12-19",
-      "title": "EN DIRECT, mobilisations du 19 décembre : suivez cette journée de manifestations, classée à « haut risque » par les autorités ; 70 000…",
-      "facts": "La coordination des « gilets jaunes », des organisations de jeunesse ou encore Solidaires et la CGT Paris appellent à manifester, notamment contre la vie chère. Evoquant des « appels inquiétants », à « tonalité insurrectionnelle », publiés sur les réseaux…",
+      "title": "La mauvaise surprise qui attend certains retraités en janvier 2027, deux ans après la revalorisation de leur pension",
+      "facts": "Le barème de la contribution sociale généralisée appliqué sur les pensions sera revalorisé de 0,9% en 2027. Malgré tout, certains seniors pourraient basculer dans la tranche supérieure, en raison du coup de pouce de 2,2% accordé aux retraites de base en 2025.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-suivez-cette-journee-de-manifestations-classee-a-haut-risque-par-les-autorites-70-000-policiers-et-gendarmes-mobilises-dans-tout-le-pays_6823412_823448.html"
-        },
-        {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/actualite-france/manifestations-du-19-decembre-la-france-sous-haute-surveillance-les-commercants-sur-le-qui-vive-20261218"
+          "url": "https://www.lefigaro.fr/social/la-mauvaise-surprise-qui-attend-certains-retraites-en-janvier-2027-deux-ans-apres-la-revalorisation-de-leur-pension-20261219"
         }
       ]
     },
     {
       "zone": "France",
-      "category": "Sports",
+      "category": "Faits divers",
       "date": "2026-12-19",
-      "title": "« Dès le début du mouvement, il y a eu des policiers en garde à vue » : le patron de l’IGPN défend la « police des polices » et prône la…",
-      "facts": "Le magistrat Stéphane Hardouin, qui se dit favorable à une généralisation des caméras-piétons, dresse le bilan inédit des procédures en cours dans un entretien au « Monde ». Depuis le début du mouvement lycéen, 457 enquêtes judiciaires ont été ouvertes, dont…",
+      "title": "Quelle est cette cellule de régularisation pour les «repentis fiscaux» qui ouvrira le 1er janvier ?",
+      "facts": "Ce guichet, dont les modalités ont été dévoilées vendredi par Bercy, s’adresse aux contribuables qui ne sont pas dans les clous, et qui souhaitent «mettre en conformité leur situation fiscale de façon encadrée».",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/19/des-le-debut-du-mouvement-social-il-y-a-eu-des-policiers-en-garde-a-vue-des-deferements-le-patron-de-l-igpn-defend-la-police-des-polices_6823250_3224.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/conjoncture/quelle-est-cette-cellule-de-regularisation-pour-les-repentis-fiscaux-qui-ouvrira-le-1er-janvier-20261219"
         }
       ]
     },
@@ -535,31 +577,13 @@
       "zone": "France",
       "category": "Économie",
       "date": "2026-12-19",
-      "title": "Ce que l’on sait de l’incendie qui a touché le site industriel de Safran classé Seveso à Molsheim",
-      "facts": "Le feu a été « maîtrisé », a fait savoir le maire de Molsheim, tandis que la préfecture assure que les mesures pratiquées sur place ne montrent « aucun risque de toxicité dans les fumées liées à cet événement ». Quatre personnes ont été légèrement blessées.",
+      "title": "« Un assommoir fiscal » : le marathon budgétaire se solde par de lourdes hausses d’impôts pour 2027",
+      "facts": "DÉCRYPTAGE - La loi de finances de l’État et celle de la Sécurité sociale se traduiront par des prélèvements obligatoires en progression dès le 1er janvier.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/19/un-incendie-en-cours-sur-le-site-industriel-de-safran-classe-seveso-a-molsheim-trois-blesses-legers-selon-la-prefecture_6823408_3224.html"
-        },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/societes/un-incendie-en-cours-sur-un-site-industriel-de-safran-en-alsace-classe-seveso-20261219"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-19",
-      "title": "Présidentielle 2027 : à la Martinique, la visite au pas de charge de Dominique de Villepin, en quête de parrainages",
-      "facts": "Durant son séjour de quarante-huit heures sur l’île, vendredi et samedi, l’ancien premier ministre multiplie les rencontres avec les élus locaux afin d’obtenir les 500 signatures dont il a besoin pour se qualifier pour la course à l’Elysée.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-en-martinique-la-visite-au-pas-de-charge-de-dominique-de-villepin-en-quete-de-parrainages_6823406_823448.html"
+          "url": "https://www.lefigaro.fr/conjoncture/un-assommoir-fiscal-le-marathon-budgetaire-se-solde-par-de-lourdes-hausses-d-impots-pour-2027-20261218"
         }
       ]
     },
@@ -586,20 +610,6 @@
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/conjoncture/face-a-lisnard-francois-hollande-veut-afficher-sur-la-declaration-d-impots-ce-que-les-francais-recoivent-de-la-securite-sociale-20261218"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-19",
-      "title": "Quelle est cette cellule de régularisation pour les «repentis fiscaux» qui ouvrira le 1er janvier ?",
-      "facts": "Ce guichet, dont les modalités ont été dévoilées vendredi par Bercy, s’adresse aux contribuables qui ne sont pas dans les clous, et qui souhaitent «mettre en conformité leur situation fiscale de façon encadrée».",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/conjoncture/quelle-est-cette-cellule-de-regularisation-pour-les-repentis-fiscaux-qui-ouvrira-le-1er-janvier-20261219"
         }
       ]
     },
@@ -642,20 +652,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Sports",
-      "date": "2026-12-19",
-      "title": "Trump to meet North Korean leader Kim Jong-un 'sometime next year'",
-      "facts": "Trump had predicted a meeting with Kim several times in 2026, but none have occurred. Their last face-to-face encounter came in 2019, during Trump's first term in the White House.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/19/trump-to-meet-north-korean-leader-kim-jong-un-sometime-next-year"
         }
       ]
     }
