@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-19 20:16 UTC",
+  "updated_at": "2026-12-19 20:17 UTC",
   "items": [
+    {
+      "zone": "Belgique",
+      "category": "Sports",
+      "date": "2026-12-19",
+      "title": "Les Belges à l'étranger - Leipzig et Vandevoordt viennent à bout de Dortmund et offrent la tête au Bayer Leverkusen",
+      "facts": "Leipzig s'est imposé 2-0 samedi à domicile lors de la réception de Dortmund dans le cadre de la 14e journée de Bundesliga. Dortmund (30 points) manque l'occasion de reprendre la tête du championnat allemand, ce qui profite au Bayer Leverkusen (31 points)…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/les-belges-a-letranger-leipzig-et-vandevoordt-viennent-a-bout-de-dortmund-et-offrent-la-tete-au-bayer-leverkusen-7A6367MOIVHMBJKBXPCFNJU2HM/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Sports",
+      "date": "2026-12-19",
+      "title": "Challenger de Limoges - Greet Minnen éliminée en demi-finales",
+      "facts": "Greet Minnen n'a pas réussi à se qualifier pour la finale du tournoi de tennis WTA 125 de Limoges, samedi, en France. Minnen, 186e joueuse mondiale, s'est inclinée 7-5, 7-5 face à la Taïwanaise Joanna Garland (WTA 137), tête de série N.8 de ce tournoi sur…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/challenger-de-limoges-greet-minnen-eliminee-en-demi-finales-YDACTO5GGBHQ7NTT3F5J7G7FAY/"
+        }
+      ]
+    },
     {
       "zone": "Belgique",
       "category": "Politique",
@@ -82,34 +110,6 @@
         {
           "name": "Lalibre.be - Dernières dépeches",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/le-numero-un-nord-coreen-preside-une-reunion-cle-sur-les-grandes-orientations-pour-2027-6PCMFF5AN5HCPG2M5RMWWVZT74/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-19",
-      "title": "Le groupe de K-pop BTS rend hommage au cuisinier chinois tué dans le métro de New York",
-      "facts": "Le groupe de K-pop BTS rend hommage au cuisinier chinois tué dans le métro de New York",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/le-groupe-de-k-pop-bts-rend-hommage-au-cuisinier-chinois-tue-dans-le-metro-de-new-york-MLF6MLREJFDRNCISJSUBNM5Y3I/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-19",
-      "title": "Ormuz : la version iranienne sur les mines contestée par des experts",
-      "facts": "Ormuz : la version iranienne sur les mines contestée par des experts",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/ormuz-la-version-iranienne-sur-les-mines-contestee-par-des-experts-POYOVP74HFHERLKZH2TOBZP4RI/"
         }
       ]
     },
