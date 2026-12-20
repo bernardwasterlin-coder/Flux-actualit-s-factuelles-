@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-20 16:42 UTC",
+  "updated_at": "2026-12-20 20:27 UTC",
   "items": [
+    {
+      "zone": "Belgique",
+      "category": "Sports",
+      "date": "2026-12-20",
+      "title": "Serie A - Lecce se sépare de son entraîneur Eusebio di Francesco",
+      "facts": "Lecce est devenu dimanche le septième club du Championnat d'Italie à se séparer cette saison de son entraîneur, avec le départ d'Eusebio di Francesco, qui était en poste depuis juin 2025. ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/serie-a-lecce-se-separe-de-son-entraineur-eusebio-di-francesco-MO4I3MJJ25AWLGQVVCW4GL24AE/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Politique",
+      "date": "2026-12-20",
+      "title": "Gouvernement irakien et Kurdes s'accordent sur une gestion commune des postes-frontières",
+      "facts": "Le gouvernement fédéral irakien, qui avait ordonné le placement sous son contrôle des postes-frontières tenus par les autorités du Kurdistan, a finalement annoncé dimanche avoir trouvé un accord pour une gestion conjointe après des semaines de tensions. ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/gouvernement-irakien-et-kurdes-saccordent-sur-une-gestion-commune-des-postes-frontieres-X2QMDB2XJREUVN6O7IL2IYZ5FQ/"
+        }
+      ]
+    },
     {
       "zone": "Belgique",
       "category": "Faits divers",
@@ -61,14 +89,10 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "RDC: le patron de l'OMS à l'épicentre de l'épidémie d'Ebola, sur les lieux d'une attaque",
-      "facts": "RDC: le patron de l'OMS à l'épicentre de l'épidémie d'Ebola, sur les lieux d'une attaque",
+      "title": "RDC : le patron de l'OMS à l'épicentre de l'épidémie d'Ebola, sur les lieux d'une attaque",
+      "facts": "RDC : le patron de l'OMS à l'épicentre de l'épidémie d'Ebola, sur les lieux d'une attaque",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/rdc-le-patron-de-loms-dans-lepicentre-debola-sur-les-lieux-dune-attaque-HTUDLSESONFC7NKOE5ZXUGNYOM/"
-        },
         {
           "name": "Lalibre.be - Dernières dépeches",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/rdc-le-patron-de-loms-a-lepicentre-de-lepidemie-debola-sur-les-lieux-dune-attaque-URDL6JXFDRBWBI677FR42UPYNQ/"
@@ -90,30 +114,28 @@
       ]
     },
     {
-      "zone": "Belgique",
-      "category": "Économie",
-      "date": "2026-12-20",
-      "title": "Le Sénat américain adopte des restrictions d'exportations de puces après le scandale Nvidia",
-      "facts": "Le Sénat américain adopte des restrictions d'exportations de puces après le scandale Nvidia",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/le-senat-americain-adopte-des-restrictions-dexportations-de-puces-apres-le-scandale-nvidia-IQHKQZLEUNCTZF2JBVEVTA3SSQ/"
-        }
-      ]
-    },
-    {
       "zone": "Espagne",
-      "category": "Sports",
+      "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Todo listo para el indulto al ex fiscal general: “No podemos no hacerlo”",
-      "facts": "El Gobierno tiene a punto los argumentos jurídicos para aplicar la medida a García Ortiz, a la espera de la decisión de Sánchez. El Consejo de Ministros del lunes prorrogará medidas sociales",
+      "title": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra un indulto al ex fiscal…",
+      "facts": "El Gobierno en funciones responde que han trasladado “exactamente” los documentos requeridos por sendos partidos y subraya que si han exigido información “que es de dominio público” no es su culpa",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html"
+        },
+        {
+          "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/20/6b27ff38e85ece6a588b4595.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261220/11713420/pp-vox-denuncian-falta-transparencia-gobierno-98-9-paginas-entregado-esta-internet.html"
         }
       ]
     },
@@ -175,15 +197,15 @@
     },
     {
       "zone": "Espagne",
-      "category": "Économie",
+      "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Del “Gran Reseteo” a la “Iberosfera”: así son las ideas y los socios internacionales de Vox",
-      "facts": "Abascal, que en plena negociación con el PP prodiga mensajes en clave europea, defiende una UE limitada y destaca incluso entre sus pares por su seguidismo a Trump. Vox ha logrado ser un nexo de la familia ultra entre Europa y América",
+      "title": "Deportivo - Real Madrid en directo | Mbappé adelanta al Madrid de penalti en A Coruña",
+      "facts": "Los de José Mourinho despiden el año ante el cuadro gallego con Vinicius en el banquillo. Un partido en el que están obligados a sumar tres puntos para seguir con opciones en Liga",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-20/del-gran-reseteo-a-la-iberosfera-asi-son-las-ideas-y-los-socios-internacionales-de-vox.html"
+          "url": "https://elpais.com/deportes/futbol/2026-12-20/deportivo-real-madrid-en-directo-el-partido-de-laliga-en-vivo.html"
         }
       ]
     },
@@ -191,41 +213,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Las investigaciones sobre la financiación de Vox y Alvise Pérez derriban el eje de su discurso populista: salvar al pueblo de las “élites…",
-      "facts": "Las contradicciones en el discurso de la extrema derecha afloran en plenas negociaciones para conformar el nuevo gobierno",
+      "title": "La defensa y sus defensas, Llorente y Hancko, marcan la diferencia en la victoria del Atlético en Balaídos",
+      "facts": "Los de Simeone se imponen al Celta con un partido gremial y sus zagueros suman ya 14 goles",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-20/las-investigaciones-sobre-la-financiacion-de-vox-y-alvise-perez-derriban-el-eje-de-su-discurso-populista-salvar-al-pueblo-de-las-elites-corruptas.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-20",
-      "title": "El PP y Vox ultiman su primer reparto de poder con el control de las Cortes",
-      "facts": "Los populares dan por hecho que cerrarán antes del miércoles el acuerdo para las mesas del Congreso y el Senado, mientras siguen abiertas las negociaciones en secreto sobre el programa y la composición del Gobierno",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Économie",
-      "date": "2026-12-20",
-      "title": "El PP blinda el diálogo con Vox tras los sobresaltos de 'Kitchen', el 'caso Buxadé' y el choque europeo: \"Ningún obstáculo va a…",
-      "facts": "Las conversaciones para un pacto de Gobierno están resultando más accidentadas de lo previsto&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/19/6b26cd45fdddff29138b456e.html"
+          "url": "https://elpais.com/deportes/futbol/2026-12-20/la-defensa-y-sus-defensas-llorente-y-hancko-marcan-la-diferencia-en-la-victoria-del-atletico-en-balaidos.html"
         }
       ]
     },
@@ -247,20 +241,6 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Page: \"Los barones no debemos pintar nada en decidir quién es el nuevo líder\"",
-      "facts": "Advierte a los que quieren interferir en el proceso que \"la decisión debe ser de los militantes\" y aboga por no precipitar el relevo para poder hacer la \"digestión\" de lo sucedido estos años&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/19/6b2431a921efa09c398b45b3.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-20",
       "title": "La nueva vida del 'rey del mar' fuera del Atlántico",
       "facts": "El auge de la acuicultura ha permitido abaratar el pescado que llega a las mesas de Navidad. El 99% del rodaballo que produce España proviene de piscifactorías&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -273,15 +253,15 @@
     },
     {
       "zone": "Espagne",
-      "category": "Économie",
+      "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "La burla de la regla de gasto: el Ministerio de Hacienda confirma tras el 29-N que no la cumple ni él",
-      "facts": "El Ministerio ha terminado este mes, más tarde que nunca, su análisis sobre cómo se cumple en el Estado la norma clave del euro y no la respetan ni Hacienda, ni CCAA ni CCLL.&nbsp; Leer",
+      "title": "Page: \"Los barones no debemos pintar nada en decidir quién es el nuevo líder\"",
+      "facts": "Advierte a los que quieren interferir en el proceso que \"la decisión debe ser de los militantes\" y aboga por no precipitar el relevo para poder hacer la \"digestión\" de lo sucedido estos años&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/20/6b24204221efa07c518b4598.html"
+          "url": "https://www.elmundo.es/espana/2026/12/19/6b2431a921efa09c398b45b3.html"
         }
       ]
     },
@@ -303,13 +283,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Viaje al cerebro de los primeros españoles que consiguen ralentizar el alzhéimer con tratamientos que no financia el Gobierno",
-      "facts": "Por primera vez, algunos enfermos de alzhéimer pueden ralentizar el avance de una enfermedad que hasta ahora parecía imparable. Dos medicamentos, donanemab y lecanemab, consiguen eliminar las placas tóxicas que se acumulan en el cerebro y retrasar el…",
+      "title": "El Atlético se va con una sonrisa al parón a costa de un Celta que ya mira al descenso",
+      "facts": "Los rojiblancos toman Balaídos con tantos de Llorente y Hancko en un partido con pocas ocasiones y mucho duelo y los vigueses podrían bajar a las últimas posiciones si ganan Elche y Getafe o Levante&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/cronica/2026/12/19/6b25435621efa07a528b45ba.html"
+          "url": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/20/6b27ed85fdddffd8368b456f.html"
         }
       ]
     },
@@ -331,13 +311,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "La fecha del relevo de Sánchez eleva la tensión en las federaciones del PSOE",
-      "facts": "La búsqueda del consenso entre las federaciones demora la propuesta de Armengol",
+      "title": "Un muerto y un desaparecido tras volcar una planeadora en Burela (Lugo) que huía de la Guardia Civil",
+      "facts": "La planeadora había salido del muelle de mercantes de Alcoa, en San Cibrao&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261220/11712924/fecha-relevo-sanchez-eleva-tension-territorios-psoe.html"
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/galicia/2026/12/20/6b27df33e4d4d813368b458b.html"
         }
       ]
     },
@@ -352,10 +332,6 @@
         {
           "name": "Portada",
           "url": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261220/11713119/netanyahu-lleva-calles-campana-nuevo-gobierno-eisenkot.html"
         }
       ]
     },
@@ -363,13 +339,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Presión sobre las negociaciones PP-Vox",
-      "facts": "Presión sobre las negociaciones PP-Vox",
+      "title": "Kitchen y Leire, dos varas de medir",
+      "facts": "Nadie planteó investigar a Rajoy en el caso Kitchen, pero sí se ha hecho con Sánchez en el caso Leire",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/economia/20261220/11712953/presion-sobre-negociaciones-pp-vox.html"
+          "url": "https://www.lavanguardia.com/politica/20261220/11712921/kitchen-leire-dos-varas-medir.html"
         }
       ]
     },
@@ -391,6 +367,20 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-20",
+      "title": "Presión sobre las negociaciones PP-Vox",
+      "facts": "Presión sobre las negociaciones PP-Vox",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/economia/20261220/11712953/presion-sobre-negociaciones-pp-vox.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-20",
       "title": "Illa tiende la mano a Feijóo",
       "facts": "Illa tiende la mano a Feijóo",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -405,13 +395,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "La costa iraní del estrecho de Ormuz teme más al daño económico que a los misiles",
-      "facts": "Bandar Abas sobrevive al bloqueo estadounidense con el puerto parado y los alimentos un 148% más caros que hace un año",
+      "title": "Ucrania dice que ha cortado “por completo” el puente de Crimea con su último ataque",
+      "facts": "Rusia contabiliza más de 200 drones y misiles en la segunda ofensiva en una semana y dice que los técnicos están inspeccionando esta simbólica infraestructura, inaugurada por Putin en 2018",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261220/11712894/costa-irani-estrecho-ormuz-teme-mas-dano-economico-misiles.html"
+          "url": "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html"
         }
       ]
     },
@@ -419,13 +409,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Los árabes palestinos en Israel: un caso de ceguera ideológica ‘woke’",
-      "facts": "Los árabes palestinos en Israel: un caso de ceguera ideológica ‘woke’",
+      "title": "“Si el enemigo no se rinde, lo destruimos”: cómo los drones terrestres ganan peso en Ucrania",
+      "facts": "El ejército ucraniano desarrolla robots para que asuman misiones de combate, evacuación y logística",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261220/11712956/arabes-palestinos-israel-caso-ceguera-ideologica-woke.html"
+          "url": "https://www.lavanguardia.com/internacional/20261220/11712886/enemigo-rinde-destruimos-como-drones-terrestres-ganan-peso-guerra-ucrania.html"
         }
       ]
     },
@@ -433,13 +423,13 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Tempête Diane en Espagne : un disparu au Pays basque et un blessé devant la Sagrada Familia, à Barcelone",
-      "facts": "Le phénomène météorologique a provoqué, samedi, dans certaines régions du nord de l’Espagne, des vents de plus de 100 km/h et des vagues de plusieurs mètres.",
+      "title": "Les meilleures séries de 2026 selon les critiques du « Monde »",
+      "facts": "L’année a été marquée par des productions de haut niveau, qu’il s’agisse de nouvelles saisons à l’efficacité calibrée ou de créations plus auteuristes, qui vont puiser leur souffle du côté du cinéma.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/20/tempete-diane-en-espagne-un-disparu-au-pays-basque-et-un-blesse-devant-la-sagrada-familia-a-barcelone_6823766_3210.html"
+          "url": "https://www.lemonde.fr/culture/article/2026/12/20/les-meilleures-series-de-2026-selon-les-critiques-du-monde_6823689_3246.html"
         }
       ]
     },
@@ -447,119 +437,13 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-20",
-      "title": "A la librairie parisienne Le Phénix, Pékin se prend les pieds dans la censure",
-      "facts": "Rachetée fin 2014 par le géant de l’édition d’Etat en Chine, la plus ancienne librairie sinophile de France avait jusqu’ici gardé son indépendance. Mi-novembre, elle a subi un nettoyage confus, alors que Pékin opère actuellement un resserrement politique.",
+      "title": "EN DIRECT, guerre en Ukraine : Kiev visée par des frappes russes ; le pont de Kerch de nouveau endommagé par des bombardements ukrainiens",
+      "facts": "Des attaques russes, dimanche, contre la capitale ukrainienne ont blessé deux personnes, a fait savoir le maire de la ville, Vitali Klitschko, sur Telegram. L’armée ukrainienne a revendiqué une « attaque massive par drones ukrainiens » du pont de Kertch, en…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/livres/article/2026/12/20/a-la-librairie-parisienne-le-phenix-pekin-se-prend-les-pieds-dans-la-censure_6823763_3260.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-20",
-      "title": "Au Soudan, des attaques de drones font des dizaines de morts, dont des enfants, dans un camp de déplacés du Darfour",
-      "facts": "Ces derniers mois, l’armée et les Forces de soutien rapide ont intensifié le recours aux drones afin d’atteindre des cibles éloignées sans exposer leurs combattants. Selon l’ONU, près de 75 % des civils tués cette année du fait de la guerre – soit plus de 1…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/20/au-soudan-des-attaques-de-drones-font-des-dizaines-de-morts-dont-des-enfants-dans-un-camp-de-deplaces-du-darfour_6823762_3212.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-20",
-      "title": "« David Lisnard surjoue l’écolophobie en sacrifiant aux mises en scène caractéristiques des droites extrêmes »",
-      "facts": "Les postures sur la question environnementale adoptées par le candidat Nouvelle Energie sont le fruit de vingt ans d’un lent basculement à droite, observe dans sa chronique Stéphane Foucart, journaliste au « Monde ».",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-20",
-      "title": "En Israël, le chef de la diplomatie française, Jean-Noël Barrot, et Yaïr Lapid, son homologue, amorcent le rapprochement des deux pays",
-      "facts": "Les ministres ont conjointement pris la parole après s’être entretenus à Jérusalem, dimanche après-midi, exposant les nouveaux points d’entente de la France et d’Israël, comme leurs désaccords persistants.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-le-chef-de-la-diplomatie-francaise-jean-noel-barrot-et-yair-lapid-son-homologue-amorcent-le-rapprochement-des-deux-pays_6823759_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-20",
-      "title": "L’Iran fermera ses administrations mardi afin d’« économiser l’énergie », en raison des pénuries de gaz",
-      "facts": "Des mesures similaires avaient déjà été prises les hivers précédents. Mais la crise s’est accentuée avec le conflit régional déclenché fin février par Israël et les Etats-Unis, après des bombardements contre des infrastructures énergétiques du pays, notamment…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/20/l-iran-fermera-ses-administrations-mardi-afin-d-economiser-l-energie-en-raison-des-penuries-de-gaz_6823755_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-20",
-      "title": "Le Bangladesh déploie des forces de sécurité après des violences meurtrières qui ont fait huit morts",
-      "facts": "La tension monte au Bangladesh depuis l’été, lorsque l’ancienne première ministre destituée, Sheikh Hasina, a annoncé qu’elle rentrerait au pays en décembre, malgré sa condamnation à mort par contumace.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/20/le-bangladesh-deploie-des-forces-de-securite-apres-des-violences-meurtrieres-qui-ont-fait-huit-morts_6823754_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-20",
-      "title": "Présidentielle 2027 : la décision sur les dates du scrutin « sera prise dans les jours qui viennent », selon Laurent Nuñez",
-      "facts": "Le ministre de l’intérieur a reçu les formations politiques, mardi, pour discuter du calendrier de l’élection présidentielle de 2027. Plusieurs candidats souhaitent avancer les dates du scrutin aux 11 et 25 avril, pour éviter un deuxième tour au lendemain du…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-la-decision-sur-les-dates-du-scrutin-sera-prise-dans-les-jours-qui-viennent-selon-laurent-nunez_6823751_823448.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-melenchon-et-lisnard-au-coude-a-coude-pour-la-deuxieme-place-derriere-le-pen-selon-un-nouveau-sondage-20261220"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-20",
-      "title": "«Never Vance» : les ambitions présidentielles de JD Vance mises à l’épreuve après des huées lors d’un discours en Arizona",
-      "facts": "Pressenti pour être candidat à la présidentielle de 2028, JD Vance est confronté à la colère d’une partie de la jeunesse conservatrice après la défaite des républicains aux élections de mi-mandat.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/never-vance-les-ambitions-presidentielles-de-jd-vance-mises-a-l-epreuve-apres-des-huees-lors-d-un-discours-en-arizona-20261220"
+          "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-kiev-visee-par-des-frappes-russes-le-pont-de-kerch-de-nouveau-endommage-par-des-bombardements-ukrainiens_6823647_3210.html"
         }
       ]
     },
@@ -567,41 +451,17 @@
       "zone": "France",
       "category": "Sports",
       "date": "2026-12-20",
-      "title": "Mahomet escamoté chez Beaumarchais, Carmen sauvée de la mort… Au théâtre et à l’opéra, jusqu’où ira la réécriture des classiques ?",
-      "facts": "RÉCIT - L’air du temps conduit de plus en plus de metteurs en scène et d’institutions à questionner les textes et les livrets des classiques. Coupes scélérates ou évolution légitime ? État des lieux.",
+      "title": "France-Allemagne : Laura Glauser, gardienne infranchissable, porte les Bleues jusqu’à un deuxième titre européen",
+      "facts": "L’équipe de France féminine de handball a remporté, dimanche à Katowice (Pologne), la finale de l’Euro en survolant l’Allemagne (28-18). Un deuxième titre continental après celui de 2018 pour les Bleues, bien aidées par les 16 arrêts de leur gardienne.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/culture/pieces-de-theatre-deprogrammees-tirades-modifiees-nos-classiques-a-l-epreuve-des-temps-20261219"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-20",
-      "title": "Deux jeunes hommes de 17 et 18 ans mis en examen pour un projet «terroriste» ciblant des personnalités politiques, des médias et le siège…",
-      "facts": "Selon le ministre de l’Intérieur, Laurent Nuñez, ils ciblaient des «médias proches de l’extrême droite, des personnalités de La France insoumise et de tout autre bord politique».",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/20/france-allemagne-portees-par-une-laura-glauser-infranchissable-les-bleues-s-adjugent-un-deuxieme-titre-europeen_6823783_3242.html"
+        },
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/actualite-france/deux-jeunes-hommes-de-17-et-18-ans-mis-en-examen-pour-un-projet-terroriste-ciblant-des-personnalites-politiques-des-medias-siege-lfi-20261220"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-20",
-      "title": "« L’extrémisme violent nihiliste », ce néoterrorisme qui inquiète les autorités",
-      "facts": "DÉCRYPTAGE - Les deux jeunes hommes mis en examen pour un projet terroriste ciblant des personnalités politiques, des médias et le siège de LFI, feraient partie de cette mouvance selon le ministre de l’Intérieur Laurent Nuñez.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/actualite-france/culte-de-l-ultraviolence-sevices-sexuels-tueries-de-masse-ce-neo-terrorisme-qui-inquiete-les-autorites-20261013"
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/sport/live/2026/12/20/en-direct-france-allemagne-suivez-la-finale-de-l-euro-feminin-de-handball_6823756_3242.html"
         }
       ]
     },
@@ -609,13 +469,27 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "En Seine-Saint-Denis, l’État frappe les Frères musulmans au portefeuille",
-      "facts": "INFO LE FIGARO - Trois structures de financement liées à la mouvance frériste ont été dissoutes sur décision judiciaire entre 2024 et 2026. Une quatrième procédure est en cours.",
+      "title": "Les universités avancent sans cap stratégique, déplore la Cour des comptes",
+      "facts": "Les magistrats financiers appellent, dans une note publiée dimanche 20 décembre, à fixer une stratégie pour l’enseignement supérieur, à l’heure où tout est bouleversé par l’IA. Cela supposerait, selon eux, de redéfinir le rôle du baccalauréat et de préparer…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/actualite-france/en-seine-saint-denis-l-etat-frappe-les-freres-musulmans-au-portefeuille-20261220"
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/campus/article/2026/12/20/les-universites-avancent-sans-cap-strategique-deplore-la-cour-des-comptes_6823782_4401467.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2026-12-20",
+      "title": "En Iran, l’audace d’une jeune fille qui a osé pénétrer sur un terrain de football saluée par la Prix Nobel de la paix Narges Mohammadi",
+      "facts": "Le geste d’Arefeh Azimi relance le débat sur la place des femmes dans les stades iraniens, six ans après le drame de « Blue Girl », une supportrice arrêtée pour avoir voulu entrer dans un stade et qui s’était immolée.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/20/en-iran-l-audace-d-une-jeune-fille-qui-a-ose-penetrer-sur-un-terrain-de-football-saluee-par-la-prix-nobel-de-la-paix-narges-mohammadi_6823780_3210.html"
         }
       ]
     },
@@ -623,13 +497,155 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-20",
-      "title": "Succession : pour Hélène et Frédéric, la solution la plus avantageuse fiscalement n’était pas la meilleure pour leurs cinq enfants",
-      "facts": "OPTIMISER SA TRANSMISSION - Un grand domaine viticole, cinq enfants… plusieurs possibilités. À l’approche de la retraite, ce couple d’exploitants prévoyants a su réagir rapidement pour réorienter le schéma successoral initial et mieux garantir l’avenir de ses…",
+      "title": "A Beyrouth, les partisans du Hezbollah défient les autorités libanaises : « Nous n’avons plus confiance en l’Etat »",
+      "facts": "Des dizaines de milliers de partisans du mouvement chiite ont manifesté dans la capitale libanaise, dimanche, pour exiger le retrait de deux décisions gouvernementales visant ses activités militaires. Deux personnes ont été tuées par des tirs en marge du…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/20/nous-n-avons-plus-confiance-en-l-etat-a-beyrouth-les-partisans-du-hezbollah-defient-les-autorites-libanaises_6823779_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2026-12-20",
+      "title": "Battu par Sochaux, pensionnaire de Ligue 2, l’ambitieux Paris FC tombe de haut en Coupe de France",
+      "facts": "Actuel troisième de Ligue 1, le club de la famille Arnault, qui avait fait de la compétition un objectif cette saison, a été éliminé dimanche, à domicile, par les Lionceaux, en 32ᵉˢ de finale (2-3).",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/20/battu-par-sochaux-pensionnaire-de-ligue-2-l-ambitieux-paris-fc-tombe-de-haut-en-coupe-de-france_6823778_3242.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-20",
+      "title": "Immigration, audiovisuel public, aide à l’Ukraine : après le «choc» de l’élection d’Ulrich Siegmund en Saxe-Anhalt, l’AfD à l’épreuve du…",
+      "facts": "RÉCIT - Le «nouveau chapitre» promis par le jeune ministre-président d’extrême droite se concrétise peu à peu, confirmant les craintes de la classe politique.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/argent/succession-pour-helene-et-frederic-la-meilleure-solution-fiscale-n-etait-pas-la-meilleure-pour-leurs-cinq-enfants-20261220"
+          "url": "https://www.lefigaro.fr/international/immigration-audiovisuel-public-aide-a-l-ukraine-apres-le-choc-de-l-election-d-ulrich-siegmund-en-saxe-anhalt-l-afd-a-l-epreuve-du-pouvoir-20261219"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-20",
+      "title": "Présidentielle 2027 : hostile à la « radicalité » du maire de Cannes, Jean-Philippe Tanguy « ne veut pas revivre un deuxième Macron »",
+      "facts": "Invité dimanche du « Grand Oral 2027 BFMTV-Le Figaro », le « M. Économie » du Rassemblement national a dit ne pas craindre le candidat Nouvelle Énergie, donné à égalité avec Marine Le Pen au second tour dans un sondage.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-hostile-a-la-radicalite-du-maire-de-cannes-jean-philippe-tanguy-ne-veut-pas-revivre-un-deuxieme-macron-20261220"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-melenchon-et-lisnard-au-coude-a-coude-pour-la-deuxieme-place-derriere-le-pen-selon-un-nouveau-sondage-20261220"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/je-ne-cherche-pas-la-lumiere-matthieu-pigasse-renonce-a-sa-candidature-et-appelle-a-une-coalition-derriere-melenchon-20261220"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-20",
+      "title": "Transformer une start-up en machine de guerre électorale : les défis de David Lisnard",
+      "facts": "Face à la croissance rapide de son mouvement Nouvelle Énergie, le maire de Cannes est contraint d’adapter les moyens de sa campagne aux exigences d’une nouvelle bataille semée d’embûches où sa candidature sera de plus en plus exposée.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/transformer-une-start-up-en-machine-de-guerre-electorale-les-defis-de-david-lisnard-20261220"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/etes-vous-favorable-a-un-rapprochement-rapide-entre-david-lisnard-et-bruno-retailleau-20261220"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/vox/politique/l-editorial-d-yves-threard-david-lisnard-victime-du-reflexe-de-caste-20261220"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-20",
+      "title": "Guillaume Tabard : « Avec Bayrou, tirs à balles réelles, effets mortels »",
+      "facts": "CONTREPOINT - La sommation de Lisnard à Bayrou de « partir » montre que le maire de Cannes veut écarter tous ceux qui ont été liés à Emmanuel Macron.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-avec-bayrou-tirs-a-balles-reelles-effets-mortels-20261220"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
+      "facts": "At least two people died, and five were injured in a shooting after around 200,000 Hezbollah supporters gathered in Beirut to oppose government plans to disarm the group.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz",
+      "facts": "Crude oil pumping in Basra was temporarily suspended after a drone struck a tanker in Iraqi waters, with debris hitting a second vessel. Separately, Iran’s Revolutionary Guards reported explosions and fires on two other tankers in the Strait of Hormuz.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-20",
+      "title": "Latest news bulletin | December 20th, 2026 – Evening",
+      "facts": "Catch up with the most important stories from around Europe and beyond this December 20th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-evening"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "Thailand finds more than 120 migrants on island as human trafficking probe widens",
+      "facts": "The discovery of 122 people from Bangladesh and Myanmar comes after authorities uncovered a makeshift camp where migrants said they had been held against their will.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens"
         }
       ]
     },
