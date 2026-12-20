@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-20 00:18 UTC",
+  "updated_at": "2026-12-20 04:27 UTC",
   "items": [
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "Un jeune homme de 19 ans interpellé après une explosion à Hoboken",
+      "facts": "Un engin explosif a endommagé la porte d'une maison, vers 2h du matin dimanche, à Hoboken (Anvers). La police a pu interpeller un jeune homme de 19 ans juste après les faits. Personne n'a été blessé, a indiqué la police d'Anvers. ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/un-jeune-homme-de-19-ans-interpelle-apres-une-explosion-a-hoboken-NLXPFXHJJBHDXHJQABKHUX42QI/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "Le ministère australien de l'Intérieur touché par une cyberattaque",
+      "facts": "Une cyberattaque a visé le ministère australien de l'Intérieur, en charge notamment de la cybersécurité dans le pays. Le ministère a mis hors ligne dimanche plusieurs formulaires et sites internet, par mesure de précaution, rapporte l'agence de presse…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/le-ministere-australien-de-linterieur-touche-par-une-cyberattaque-YF2G4DHBXFCU3LYMKEWM3DJFOU/"
+        }
+      ]
+    },
     {
       "zone": "Belgique",
       "category": "Faits divers",
@@ -82,34 +110,6 @@
         {
           "name": "Lalibre.be - Dernières dépeches",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/dune-3-la-premiere-en-chine-annulee-apres-une-reference-au-dalai-lama-DO4QI7UC6FESPLHF33BNTE46RM/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-20",
-      "title": "Explosion dans une mine en Inde : chances \"minimes\" de retrouver des survivants, selon les autorités",
-      "facts": "Explosion dans une mine en Inde : chances \"minimes\" de retrouver des survivants, selon les autorités",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/explosion-dans-une-mine-en-inde-chances-minimes-de-retrouver-des-survivants-selon-les-autorites-BWSKEDE4CVH4LCFDI4LEQSJDQM/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-20",
-      "title": "Mobilisation sociale : quelques tensions et une mobilisation limitée",
-      "facts": "Mobilisation sociale : quelques tensions et une mobilisation limitée",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/mobilisation-sociale-nunez-monte-un-dispositif-de-securite-extremement-dur-face-a-la-crainte-dun-nouveau-17-octobre-HOERUK7ZQJA5HPMRIDEWK4VMRQ/"
         }
       ]
     },
@@ -431,6 +431,20 @@
     },
     {
       "zone": "France",
+      "category": "Sports",
+      "date": "2026-12-20",
+      "title": "Plus de 30 000 spectateurs au stade Chaban-Delmas pour un match de sixième division : les Girondins de Bordeaux établissent un nouveau…",
+      "facts": "Dans une immense ferveur teintée de nostalgie, les Bordelais ont célébré leur retour pour un soir dans leur stade historique, samedi, par une victoire (3-0) face aux Croisés de Bayonne. Deuxième du classement, le club racheté cette saison par un groupe…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/20/plus-de-30-000-spectateurs-au-stade-chaban-delmas-pour-un-match-de-sixieme-division-les-girondins-de-bordeaux-etablissent-un-nouveau-record_6823579_3242.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
       "category": "Politique",
       "date": "2026-12-20",
       "title": "Le projet de loi « casseurs-payeurs », déjà voté au Sénat, sera débattu à l’Assemblée nationale en février",
@@ -440,6 +454,10 @@
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/politique/article/2026/12/20/le-projet-de-loi-casseurs-payeurs-deja-vote-au-senat-sera-debattu-a-l-assemblee-nationale-en-fevrier_6823513_823448.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/politique/le-projet-de-loi-casseurs-payeurs-en-fevrier-a-l-assemblee-annonce-lecornu-20261220"
         }
       ]
     },
@@ -448,7 +466,7 @@
       "category": "Faits divers",
       "date": "2026-12-20",
       "title": "Cuba met en garde contre une intervention américaine, promettant « l’enfer sur terre pour tout envahisseur »",
-      "facts": "Alors que Donald Trump a prédit des événements « spectaculaires » à Cuba dans les deux prochaines années, son homologue cubain dénonce une « guerre multidimensionnelle » menée par Washington, mêlant sanctions, désinformation et menaces militaires.",
+      "facts": "Alors que Donald Trump a prédit des événements « spectaculaires » à Cuba dans les deux prochaines années, La Havane dénonce une « guerre multidimensionnelle » menée par Washington, mêlant sanctions, désinformation et menaces militaires.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -461,8 +479,8 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-20",
-      "title": "Israël : violents heurts entre manifestants et policiers à Tel-Aviv lors d’une mobilisation lancée par Nétanyahou contre le gouvernement…",
-      "facts": "Des manifestants ont bloqué, samedi soir, l’un des principaux axes routiers de la métropole de Tel-Aviv. La police a annoncé l’interpellation de plus de 20 personnes et un bilan de 29 policiers blessés.",
+      "title": "Israël : violents heurts entre manifestants et policiers à Tel-Aviv lors d’une mobilisation lancée par Benyamin Nétanyahou contre le…",
+      "facts": "Des manifestants ont bloqué, samedi soir, l’un des principaux axes routiers de la métropole. La police a annoncé l’interpellation de plus de vingt personnes et un bilan de vingt-neuf policiers blessés.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -535,20 +553,6 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "François Walthéry, auteur de bande dessinée et père de « Natacha », est mort",
-      "facts": "Surtout connu pour son personnage d’hôtesse de l’air, qui a été repris par de nombreux scénaristes, le dessinateur s’est éteint le samedi 19 décembre, à Liège, à l’âge de 80 ans.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/19/francois-walthery-auteur-de-bande-dessinee-et-pere-de-natacha-est-mort_6823441_3382.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-20",
       "title": "Manifestations du 19 décembre : le recul de la mobilisation et l’imposant dispositif policier ont permis d’éviter un «17 octobre bis»",
       "facts": "RÉCIT - 73.000 manifestants ont poursuivi ce samedi leur mobilisation contre la vie chère, à l’appel des gilets jaunes ou de syndicats étudiants. Les incidents et provocations survenus dans de nombreux centres-villes ont été vite maîtrisés par la présence…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -586,10 +590,6 @@
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/politique/votre-projet-n-est-pas-liberal-francois-bayrou-repond-a-david-lisnard-et-denonce-des-injonctions-meprisantes-20261219"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/il-faut-partir-maintenant-david-lisnard-repond-a-francois-bayrou-qui-lui-reproche-d-ouvrir-la-porte-a-une-entente-avec-l-extreme-droite-20261219"
         }
       ]
     },
