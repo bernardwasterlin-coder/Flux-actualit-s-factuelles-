@@ -1,73 +1,17 @@
 {
-  "updated_at": "2026-12-20 04:27 UTC",
+  "updated_at": "2026-12-20 08:29 UTC",
   "items": [
     {
       "zone": "Belgique",
-      "category": "Faits divers",
+      "category": "Politique",
       "date": "2026-12-20",
-      "title": "Un jeune homme de 19 ans interpellé après une explosion à Hoboken",
-      "facts": "Un engin explosif a endommagé la porte d'une maison, vers 2h du matin dimanche, à Hoboken (Anvers). La police a pu interpeller un jeune homme de 19 ans juste après les faits. Personne n'a été blessé, a indiqué la police d'Anvers. ...",
+      "title": "Guerre au Moyen-Orient - Attaque houthie sur un site gazier à Jeddah, en Arabie saoudite",
+      "facts": "La coalition dirigée par l'Arabie saoudite qui combat les Houthis au Yémen a annoncé dimanche que ces combattants pro-iraniens avaient frappé un site gazier de Jeddah, sur la mer Rouge, et promis d'y répondre. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/un-jeune-homme-de-19-ans-interpelle-apres-une-explosion-a-hoboken-NLXPFXHJJBHDXHJQABKHUX42QI/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-20",
-      "title": "Le ministère australien de l'Intérieur touché par une cyberattaque",
-      "facts": "Une cyberattaque a visé le ministère australien de l'Intérieur, en charge notamment de la cybersécurité dans le pays. Le ministère a mis hors ligne dimanche plusieurs formulaires et sites internet, par mesure de précaution, rapporte l'agence de presse…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/le-ministere-australien-de-linterieur-touche-par-une-cyberattaque-YF2G4DHBXFCU3LYMKEWM3DJFOU/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-20",
-      "title": "\"No photo, no video\" : en concert moins de téléphones pour vivre l'\"instant présent\"",
-      "facts": "\"No photo, no video\" : en concert moins de téléphones pour vivre l'\"instant présent\"",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/no-photo-no-video-en-concert-moins-de-telephones-pour-vivre-linstant-present-DGJF7ZANO5CIVD2WNF72357A2E/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-20",
-      "title": "L'épouse d'un soldat salvadorien tué à Haïti se souvient de lui comme d'un \"héros\"",
-      "facts": "L'épouse d'un soldat salvadorien tué à Haïti se souvient de lui comme d'un \"héros\"",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/lepouse-dun-soldat-salvadorien-tue-a-haiti-se-souvient-de-lui-comme-dun-heros-K56C3QQY2VFMJG23XNZLNIKRY4/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-20",
-      "title": "Le numéro un nord-coréen préside une réunion clé sur les grandes orientations pour 2027",
-      "facts": "Le numéro un nord-coréen préside une réunion clé sur les grandes orientations pour 2027",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/le-numero-un-nord-coreen-preside-une-reunion-cle-sur-les-grandes-orientations-pour-2027-6PCMFF5AN5HCPG2M5RMWWVZT74/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/guerre-au-moyen-orient-attaque-houthie-sur-un-site-gazier-a-jeddah-en-arabie-saoudite-T6HUHY6YYRAYFNFIZZB6QLEEYM/"
         }
       ]
     },
@@ -114,52 +58,58 @@
       ]
     },
     {
-      "zone": "Espagne",
+      "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Luis Argüello, presidente de los obispos: “¿Remigración? ¿Cómo se le va a decir a alguien que se vaya? A veces ni siquiera se sabe de dónde…",
-      "facts": "El líder de la Conferencia Episcopal Española dice, en una entrevista con EL PAÍS, que le gustaría que la sociedad considerara los 105.000 abortos que se llevan a cabo cada año “un drama insoportable”",
+      "title": "Explosion dans une mine en Inde : chances \"minimes\" de retrouver des survivants, selon les autorités",
+      "facts": "Explosion dans une mine en Inde : chances \"minimes\" de retrouver des survivants, selon les autorités",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/sociedad/2026-12-19/luis-arguello-presidente-de-los-obispos-remigracion-como-se-le-va-a-decir-a-alguien-que-se-vaya-a-veces-ni-siquiera-se-sabe-de-donde-han-llegado.html"
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/explosion-dans-une-mine-en-inde-chances-minimes-de-retrouver-des-survivants-selon-les-autorites-BWSKEDE4CVH4LCFDI4LEQSJDQM/"
         }
       ]
     },
     {
-      "zone": "Espagne",
+      "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Netanyahu promete manifestaciones hasta tumbar el Gobierno de Eisenkot: “Nuestra existencia está en peligro”",
-      "facts": "El ex primer ministro llama “fascista” a Yair Golán, el ministro que ha sucedido a Ben Gvir, en una protesta que deja 11 arrestados y 10 policías heridos",
+      "title": "Mobilisation sociale : quelques tensions et une mobilisation limitée",
+      "facts": "Mobilisation sociale : quelques tensions et une mobilisation limitée",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/internacional/2026-12-19/netanyahu-promete-manifestaciones-hasta-tumbar-el-gobierno-de-eisenkot-nuestra-existencia-esta-en-peligro.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261220/11713119/netanyahu-lleva-calles-campana-nuevo-gobierno-eisenkot.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261219/11712812/illa-abre-colaborar-nuevo-gobierno-respeta-entiende-catalunya.html"
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/mobilisation-sociale-nunez-monte-un-dispositif-de-securite-extremement-dur-face-a-la-crainte-dun-nouveau-17-octobre-HOERUK7ZQJA5HPMRIDEWK4VMRQ/"
         }
       ]
     },
     {
-      "zone": "Espagne",
+      "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "GLS sufre un ciberataque que expone datos de destinatarios de paquetes en plena campaña de Navidad",
-      "facts": "La empresa de logística ha comunicado la brecha a Protección de Datos y pide a sus clientes que desconfíen de mensajes que soliciten dinero o datos personales",
+      "title": "Onze tués à Gaza, le Hamas dénonce un \"mépris\" du cessez-le-feu",
+      "facts": "Onze tués à Gaza, le Hamas dénonce un \"mépris\" du cessez-le-feu",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html"
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/gaza-le-hamas-denonce-un-mepris-flagrant-du-cessez-le-feu-apres-les-propos-deisenkot-X2J36R5K6FBVDIFB4B3TSQQAYE/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Sports",
+      "date": "2026-12-20",
+      "title": "Coupe de France: pas de mauvaise surprise pour les clubs de L1, le PSG en balade",
+      "facts": "Coupe de France: pas de mauvaise surprise pour les clubs de L1, le PSG en balade",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/coupe-de-france-pas-de-mauvaise-surprise-pour-les-clubs-de-l1-le-psg-en-balade-RYDJ2TLFT5CJNAD2H4NWPPETGM/"
         }
       ]
     },
@@ -167,13 +117,17 @@
       "zone": "Espagne",
       "category": "Sports",
       "date": "2026-12-20",
-      "title": "¿Con quién pasamos nuestra vida? Así cambia la gente que nos rodea según la edad",
-      "facts": "Primero la familia, luego los amigos, la pareja y los hijos, y al final, la soledad: los diarios del INE muestran con quién pasamos las horas que estamos despiertos en cada etapa de nuestra vida. Y cómo influye tener hijos, ser hombre o mujer, ser más rico o…",
+      "title": "Todo listo para el indulto al ex fiscal general: “No podemos no hacerlo”",
+      "facts": "El Gobierno tiene a punto los argumentos jurídicos para aplicar la medida a García Ortiz, a la espera de la decisión de Sánchez. El Consejo de Ministros del lunes prorrogará medidas sociales",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/sociedad/2026-12-19/con-quien-pasamos-nuestra-vida-asi-cambia-la-gente-que-nos-rodea-segun-la-edad.html"
+          "url": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/economia/empresas/2026/12/19/6b24297c21efa034438b458a.html"
         }
       ]
     },
@@ -181,13 +135,27 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "El acantilado de cristal: la trampa de poner a una mujer al cargo cuando todo se hunde",
-      "facts": "Las que acceden a puestos de poder en momentos de crisis se encuentran con un caramelo envenenado. Liderar una compañía en llamas no es una oportunidad, sino una zancadilla",
+      "title": "Orillar las emociones",
+      "facts": "En el caso del ex fiscal general del Estado los efectos prácticos de la medida de gracia son relativamente escasos y cuentan solo para una más rápida cancelación de antecedentes penales",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/estilo-de-vida/2026-12-19/el-acantilado-de-cristal-la-trampa-de-poner-a-una-mujer-al-cargo-cuando-todo-se-hunde.html"
+          "url": "https://elpais.com/espana/2026-12-20/orillar-las-emociones.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Économie",
+      "date": "2026-12-20",
+      "title": "Del “Gran Reseteo” a la “Iberosfera”: así son las ideas y los socios internacionales de Vox",
+      "facts": "Abascal, que en plena negociación con el PP prodiga mensajes en clave europea, defiende una UE limitada y destaca incluso entre sus pares por su seguidismo a Trump. Vox ha logrado ser un nexo de la familia ultra entre Europa y América",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-20/del-gran-reseteo-a-la-iberosfera-asi-son-las-ideas-y-los-socios-internacionales-de-vox.html"
         }
       ]
     },
@@ -195,13 +163,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "¿Me puedo retirar si me toca el Gordo de la Lotería de Navidad?",
-      "facts": "Los participantes no sueñan con dejar de trabajar, sino con una casa propia. La vivienda se ha encarecido un 80% en la última década, mientras que el mayor premio de la lotería se ha mantenido igual desde 2011",
+      "title": "Las investigaciones sobre la financiación de Vox y Alvise Pérez derriban el eje de su discurso populista: salvar al pueblo de las “élites…",
+      "facts": "Las contradicciones en el discurso de la extrema derecha afloran en plenas negociaciones para conformar el nuevo gobierno",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/loteria-de-navidad/2026-12-19/me-puedo-retirar-si-me-toca-el-gordo-de-la-loteria-de-navidad.html"
+          "url": "https://elpais.com/espana/2026-12-20/las-investigaciones-sobre-la-financiacion-de-vox-y-alvise-perez-derriban-el-eje-de-su-discurso-populista-salvar-al-pueblo-de-las-elites-corruptas.html"
         }
       ]
     },
@@ -209,13 +177,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
-      "facts": "El Ejecutivo en funciones prepara un gran paquete que aúna las prórrogas de los escudos antiquiebra y antiopa, y que tendrá que convalidar el nuevo Congreso con mayoría de PP y Vox",
+      "title": "El PP y Vox ultiman su primer reparto de poder con el control de las Cortes",
+      "facts": "Los populares dan por hecho que cerrarán antes del miércoles el acuerdo para las mesas del Congreso y el Senado, mientras siguen abiertas las negociaciones en secreto sobre el programa y la composición del Gobierno",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html"
+          "url": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html"
         }
       ]
     },
@@ -223,13 +191,41 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
-      "facts": "Los dos partidos han incluido en sus acuerdos medidas sobre inmigración, género, memoria y educación a los que cada uno atribuía un alcance distinto. Ahora discrepan sobre el significado de la “remigración” que Abascal exige a Feijóo",
+      "title": "Marta Varela, la joven periodista que cubría a Feijóo y que ahora “habla en nombre del presidente”",
+      "facts": "La jefa de gabinete del líder del PP ha mantenido un perfil discreto durante dos décadas. De familia humilde, es periodista y adquiere un papel político de primer nivel con el traspaso de poderes tras una legislatura como diputada de perfil bajo",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-19/firmar-lo-mismo-contarlo-distinto-el-metodo-para-pactar-del-pp-y-vox-desde-hace-ocho-anos.html"
+          "url": "https://elpais.com/espana/2026-12-20/marta-varela-la-joven-periodista-que-cubria-a-feijoo-y-que-ahora-habla-en-nombre-del-presidente.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "Montse Lluis, la “monja alférez” que negocia en nombre de Abascal",
+      "facts": "Kiko Méndez-Monasterio, asesor y empresario, fichó para Vox a esta exdirectiva de la COPE",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-20/montse-lluis-la-monja-alferez-que-negocia-en-nombre-de-abascal.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "Los 68 días de huelga madrileña, símbolo de una educación pública al límite: “Estoy tirando de ahorros desde hace semanas”",
+      "facts": "EL PAÍS acompaña a un profesor en las movilizaciones que forman parte del paro docente más largo de la historia en la región: “Exigimos que el dinero público vaya a la pública”",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/educacion/2026-12-20/los-68-dias-de-huelga-madrilena-simbolo-de-una-educacion-publica-al-limite-estoy-tirando-de-ahorros-desde-hace-semanas.html"
         }
       ]
     },
@@ -307,20 +303,6 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Ignacio 'Guli' Moreno: \"En España faltan aún agallas para construir con ambición global, pero no podemos perder el tren del 'software' y la…",
-      "facts": "Fundador de Capchase, impulsa con Exponential el gran foro de excelencia para el crecimiento acelerado del talento tecnológico en España.&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/economia/empresas/2026/12/19/6b24297c21efa034438b458a.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-20",
       "title": "El general Zaluzhny: el rival de Zelenski lanza un órdago al dimitir sin permiso como embajador",
       "facts": "El héroe militar cesado por el presidente en 2024 es su gran competidor según los sondeos&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -349,13 +331,17 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Rumanía acusa a Rusia de un ataque con drones a tres buques en aguas de un país de la OTAN",
-      "facts": "El Gobierno rumano anunció haber derribado otro dron que habría violado su espacio aéreo&nbsp;",
+      "title": "El nuevo gobierno hereda un desvío presupuestario de 20.000 millones",
+      "facts": "Bruselas ya avisó de un posible expediente a España por el aumento del gasto público",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261219/11712865/rumania-senala-rusia-ataque-drones-tres-buques-mar-negro.html"
+          "url": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20261220/11713119/netanyahu-lleva-calles-campana-nuevo-gobierno-eisenkot.html"
         }
       ]
     },
@@ -363,13 +349,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Un jubilado ruso fue el autor material del atentado contra oficiales ucranianos en Kyiv",
-      "facts": "Como consecuencia de la explosión murieron cuatro personas&nbsp;el pasado día 11, tres militares y el conductor de vehículo en el que viajaban&nbsp;",
+      "title": "Envejecimiento, defensa e intereses amenazan con elevar el déficit al 3%",
+      "facts": "El déficit público es otro de los retos que tendrá que abordar el futuro gobierno",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261219/11712902/jubilado-ruso-autor-material-atentado-oficiales-ucranianos-kyiv.html"
+          "url": "https://www.lavanguardia.com/economia/20261220/11712890/envejecimiento-defensa-e-intereses-amenazan-elevar-deficit-3.html"
         }
       ]
     },
@@ -377,13 +363,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "EE.UU. culpa a Rusia de las explosiones en la fábrica de municiones serbia, según el ‘New York Times’",
-      "facts": "Funcionarios estadounidenses concluyen que detrás del incidente está el GRU, la agencia de espionaje militar rusa",
+      "title": "Presión sobre las negociaciones PP-Vox",
+      "facts": "Presión sobre las negociaciones PP-Vox",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261219/11712915/ee-uu-culpa-rusia-explosiones-fabrica-municiones-serbia-new-york-times.html"
+          "url": "https://www.lavanguardia.com/economia/20261220/11712953/presion-sobre-negociaciones-pp-vox.html"
         }
       ]
     },
@@ -391,13 +377,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Nuevos disturbios perturban la magia navideña en las ciudades francesas",
-      "facts": "Los antidisturbios reprimen protestas espontáneas de grupos radicales en París, Marsella, Toulouse, Lyon y Burdeos",
+      "title": "La guerra castiga la vida en Ormuz: debacle económica en la zona rica de Irán",
+      "facts": "Bandar Abas sobrevive al bloqueo estadounidense con el puerto parado y los alimentos un 148% más caros que hace un año",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261219/11712851/incidentes-grandes-ciudades-francesas-pese-masivo-despliegue-judicial.html"
+          "url": "https://www.lavanguardia.com/internacional/20261220/11712894/costa-irani-estrecho-ormuz-teme-mas-dano-economico-misiles.html"
         }
       ]
     },
@@ -405,13 +391,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Un herido leve al caer por el viento parte de un escenario en la Sagrada Familia",
-      "facts": "El temporal obligó a suspender el espectáculo navideño de luz y música del templo",
+      "title": "Los árabes palestinos en Israel: un caso de ceguera ideológica ‘woke’",
+      "facts": "Los árabes palestinos en Israel: un caso de ceguera ideológica ‘woke’",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/sucesos/20261219/11712922/herido-leve-barcelona-caer-viento-parte-escenario-sagrada-familia.html"
+          "url": "https://www.lavanguardia.com/internacional/20261220/11712956/arabes-palestinos-israel-caso-ceguera-ideologica-woke.html"
         }
       ]
     },
@@ -430,11 +416,67 @@
       ]
     },
     {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "La fecha del relevo de Sánchez eleva la tensión en las federaciones del PSOE",
+      "facts": "La búsqueda del consenso entre las federaciones demora la propuesta de Armengol",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261220/11712924/fecha-relevo-sanchez-eleva-tension-territorios-psoe.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "En France, un samedi de manifestations empêchées et éclatées en cortèges spontanés et volatils",
+      "facts": "Alors que les autorités avaient alerté sur le risque d’un nouveau 17 octobre, la journée s’est déroulée dans l’ensemble sans incident majeur, samedi, à Paris, Lyon ou Marseille. Dans la capitale, l’injonction à une manifestation statique cour de Vincennes a…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-20",
+      "title": "La Jordanie exécute neuf condamnés à mort pour terrorisme",
+      "facts": "Parmi les personnes mises à mort par pendaison figurent trois hommes condamnés pour l’attaque d’une église grecque orthodoxe, en octobre, dans le sud du pays. Il s’agit de la plus importante vague d’exécutions dans le royaume depuis près de dix ans.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/20/la-jordanie-execute-neuf-condamnes-a-mort-pour-terrorisme_6823714_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "EN DIRECT, guerre en Ukraine : le pont de Crimée de nouveau attaqué par l’armée ukrainienne, selon les autorités russes",
+      "facts": "L’Ukraine a lancé « plus de 200 drones et missiles » sur le pont de Kertch, a rapporté dimanche matin, sans précisions sur d’éventuels dégâts, Sergueï Aksionov, responsable nommé par Moscou pour diriger la péninsule de la mer Noire, annexée en 2014. Vendredi…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-les-attaques-de-drones-contre-trois-navires-marchands-en-mer-noire-attribuees-a-la-russie-continue-de-susciter-des-reactions_6823647_3210.html"
+        }
+      ]
+    },
+    {
       "zone": "France",
       "category": "Sports",
       "date": "2026-12-20",
-      "title": "Plus de 30 000 spectateurs au stade Chaban-Delmas pour un match de sixième division : les Girondins de Bordeaux établissent un nouveau…",
-      "facts": "Dans une immense ferveur teintée de nostalgie, les Bordelais ont célébré leur retour pour un soir dans leur stade historique, samedi, par une victoire (3-0) face aux Croisés de Bayonne. Deuxième du classement, le club racheté cette saison par un groupe…",
+      "title": "Plus de 30 000 spectateurs pour un match de sixième division : les Girondins de Bordeaux établissent un nouveau record",
+      "facts": "Dans une immense ferveur teintée de nostalgie, les Bordelais ont célébré leur retour pour un soir dans leur historique stade Chaban-Delmas, samedi, par une victoire (3-0) face aux Croisés de Bayonne. Deuxième du classement, le club racheté cette saison par un…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -486,10 +528,6 @@
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219"
         }
       ]
     },
@@ -504,62 +542,6 @@
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-20",
-      "title": "« Sois jeune et tais-toi ! » Pourquoi la voix des jeunes est trop souvent disqualifiée dans le débat politique",
-      "facts": "La Convention internationale des droits de l’enfant inscrit comme un droit fondamental la participation des mineurs aux décisions qui les concernent, mais la France reste un pays où la hiérarchie des âges conduit à minimiser, voire à dévaloriser la parole des…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/19/sois-jeune-et-tais-toi-pourquoi-l-expression-democratique-des-jeunes-est-trop-souvent-disqualifiee-dans-le-debat-politique_6823382_3232.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-20",
-      "title": "EN DIRECT, mobilisations du 19 décembre : Laurent Nunez estime que les forces de sécurité ont « rempli » leur mission, et maintient la…",
-      "facts": "Cela a été « extrêmement compliqué » mais « on a évité les débordements, les pillages, les exactions », s’est félicité le ministre de l’intérieur, lors d’une conférence de presse en début de soirée. Au total, 662 interpellations ont eu lieu dans toute la…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-laurent-nunez-estime-que-les-forces-de-securite-ont-rempli-leur-mission-et-maintient-la-vigilance-toute-la-soiree-et-la-nuit_6823412_823448.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-20",
-      "title": "EN DIRECT, guerre en Ukraine : après l’attaque de navires marchands en mer Noire, l’UE prépare un « protocole d’urgence »",
-      "facts": "« Nous élaborons actuellement un protocole d’urgence de l’UE visant à coordonner les interventions afin d’apporter un soutien rapide aux Etats membres confrontés à des actes hostiles ne constituant pas pour autant une attaque armée. Nous allons également…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-20",
-      "title": "Manifestations du 19 décembre : le recul de la mobilisation et l’imposant dispositif policier ont permis d’éviter un «17 octobre bis»",
-      "facts": "RÉCIT - 73.000 manifestants ont poursuivi ce samedi leur mobilisation contre la vie chère, à l’appel des gilets jaunes ou de syndicats étudiants. Les incidents et provocations survenus dans de nombreux centres-villes ont été vite maîtrisés par la présence…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/actualite-france/manifestations-du-19-decembre-le-recul-de-la-mobilisation-et-l-imposant-dispositif-policier-ont-permis-d-eviter-un-17-octobre-bis-20261219"
         }
       ]
     },
@@ -585,11 +567,63 @@
         },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/conjoncture/face-a-lisnard-francois-hollande-veut-afficher-sur-la-declaration-d-impots-ce-que-les-francais-recoivent-de-la-securite-sociale-20261218"
-        },
+          "url": "https://www.lefigaro.fr/politique/votre-projet-n-est-pas-liberal-francois-bayrou-repond-a-david-lisnard-et-denonce-des-injonctions-meprisantes-20261219"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "Manifestations du 19 décembre : le recul de la mobilisation et l’imposant dispositif policier ont permis d’éviter un «17 octobre bis»",
+      "facts": "73.000 manifestants ont poursuivi ce samedi leur mobilisation contre la vie chère, à l’appel des gilets jaunes ou de syndicats étudiants. Les incidents et provocations survenus dans de nombreux centres-villes ont été vite maîtrisés par la présence massive des…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/politique/votre-projet-n-est-pas-liberal-francois-bayrou-repond-a-david-lisnard-et-denonce-des-injonctions-meprisantes-20261219"
+          "url": "https://www.lefigaro.fr/actualite-france/manifestations-du-19-decembre-le-recul-de-la-mobilisation-et-l-imposant-dispositif-policier-ont-permis-d-eviter-un-17-octobre-bis-20261219"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "« Je n’oublie pas ses yeux menaçants et, en même temps, séduisants » : le diable existe-t-il vraiment ?",
+      "facts": "La publication posthume du « Journal spirituel du pape François » et ses récits sur Lucifer ont suscité des réactions passionnées, certains mettant en cause la réalité du phénomène qu’il décrit.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/actualite-france/je-n-oublie-pas-ses-yeux-menacants-et-en-meme-temps-seduisants-le-diable-existe-t-il-vraiment-20261220"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "Jérôme Fourquet : « Du berceau à la tombe, bienvenue dans l’Occident post-chrétien »",
+      "facts": "EXCLUSIF - Baptême, prénoms, mariage, rapport au corps et aux morts… En quelques décennies, le socle anthropologique façonné par des siècles de christianisme s’est effondré dans l’ensemble de l’Occident, analyse le directeur du département opinion et…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/vox/societe/jerome-fourquet-du-berceau-a-la-tombe-bienvenue-dans-l-occident-post-chretien-20261218"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "At least 29 police officers injured as Israeli anti-government protests turn violent",
+      "facts": "Former prime minister Benjamin Netanyahu had earlier told his supporters he would fight against Gadi Eisenkot's new government \"in the streets and everywhere.\"",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent"
         }
       ]
     },
@@ -597,17 +631,17 @@
       "zone": "Union européenne",
       "category": "Économie",
       "date": "2026-12-20",
-      "title": "Latest news bulletin | December 19th, 2026 – Evening",
-      "facts": "Catch up with the most important stories from around Europe and beyond this December 19th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "title": "Latest news bulletin | December 20th, 2026 – Morning",
+      "facts": "Catch up with the most important stories from around Europe and beyond this December 20th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-evening"
+          "url": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-morning"
         },
         {
           "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-midday"
+          "url": "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-evening"
         }
       ]
     },
@@ -622,48 +656,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-20",
-      "title": "Trump administration advances nearly $7 billion in arms sales to Israel",
-      "facts": "US Senator Jeanne Shaheen, a Democrat from New Hampshire, has condemned the sales, saying that despite being optimistic for Israel's new leadership, she was concerned the delivery of \"tens of thousands of pounds of offensive bombs is premature.\"",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Sports",
-      "date": "2026-12-20",
-      "title": "Trump to meet North Korean leader Kim Jong-un 'sometime next year'",
-      "facts": "Trump had predicted a meeting with Kim several times in 2026, but none have occurred. Their last face-to-face encounter came in 2019, during Trump's first term in the White House.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/19/trump-to-meet-north-korean-leader-kim-jong-un-sometime-next-year"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Sports",
-      "date": "2026-12-20",
-      "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
-      "facts": "On 4 December 2024, surveillance footage captured a masked gunman approaching UnitedHealthcare CEO Brian Thompson from behind in Midtown Manhattan and firing multiple times before fleeing the scene. Police arrested Mangione five days later in Pennsylvania.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive"
         }
       ]
     }
