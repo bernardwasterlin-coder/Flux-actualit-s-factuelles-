@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-20 08:29 UTC",
+  "updated_at": "2026-12-20 12:22 UTC",
   "items": [
     {
       "zone": "Belgique",
       "category": "Politique",
       "date": "2026-12-20",
-      "title": "Guerre au Moyen-Orient - Attaque houthie sur un site gazier à Jeddah, en Arabie saoudite",
-      "facts": "La coalition dirigée par l'Arabie saoudite qui combat les Houthis au Yémen a annoncé dimanche que ces combattants pro-iraniens avaient frappé un site gazier de Jeddah, sur la mer Rouge, et promis d'y répondre. ...",
+      "title": "Liban: plus de 75.000 manifestants du Hezbollah dans le centre de Beyrouth",
+      "facts": "Plus de 75.000 manifestants sont massés dimanche à l'appel du Hezbollah pro-iranien dans le centre de Beyrouth, aux abords du siège du gouvernement, pour protester contre les autorités libanaises déterminées à désarmer le groupe, a indiqué une source…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/guerre-au-moyen-orient-attaque-houthie-sur-un-site-gazier-a-jeddah-en-arabie-saoudite-T6HUHY6YYRAYFNFIZZB6QLEEYM/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/liban-plus-de-75000-manifestants-du-hezbollah-dans-le-centre-de-beyrouth-YEQOOTC5KBA3JM5EPEHBX67RKI/"
         }
       ]
     },
@@ -19,13 +19,13 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Le groupe de K-pop BTS rend hommage au cuisinier chinois tué dans le métro de New York",
-      "facts": "Le groupe de K-pop BTS rend hommage au cuisinier chinois tué dans le métro de New York",
+      "title": "Météo - Le temps restera variable dimanche et lundi avec des averses locales",
+      "facts": "Les éclaircies s'élargiront, mais quelques averses ou un peu de pluie resteront possibles dimanche après-midi, selon l'Institut royal météorologique (IRM). Les maxima s'échelonneront de 5 degrés dans les Hautes Fagnes à 9 degrés en plusieurs endroits de Basse…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/le-groupe-de-k-pop-bts-rend-hommage-au-cuisinier-chinois-tue-dans-le-metro-de-new-york-MLF6MLREJFDRNCISJSUBNM5Y3I/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/meteo-le-temps-restera-variable-dimanche-et-lundi-avec-des-averses-locales-A7QLL6BWIFGR5MPRSDRAGYS76Y/"
         }
       ]
     },
@@ -33,69 +33,13 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Ormuz : la version iranienne sur les mines contestée par des experts",
-      "facts": "Ormuz : la version iranienne sur les mines contestée par des experts",
+      "title": "Nouvelle explosion à Anvers, un suspect interpellé",
+      "facts": "La police a interpellé un suspect dimanche matin après qu'une explosion s'est produite sur la Turnhoutsebaan à Anvers, a confirmé un porte-parole de la police locale. \"Son implication fait actuellement l'objet d'une enquête approfondie.\" Il s'agit de la…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/ormuz-la-version-iranienne-sur-les-mines-contestee-par-des-experts-POYOVP74HFHERLKZH2TOBZP4RI/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-20",
-      "title": "\"Dune 3\" : la première en Chine annulée après une référence au dalaï-lama",
-      "facts": "\"Dune 3\" : la première en Chine annulée après une référence au dalaï-lama",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/dune-3-la-premiere-en-chine-annulee-apres-une-reference-au-dalai-lama-DO4QI7UC6FESPLHF33BNTE46RM/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-20",
-      "title": "Explosion dans une mine en Inde : chances \"minimes\" de retrouver des survivants, selon les autorités",
-      "facts": "Explosion dans une mine en Inde : chances \"minimes\" de retrouver des survivants, selon les autorités",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/explosion-dans-une-mine-en-inde-chances-minimes-de-retrouver-des-survivants-selon-les-autorites-BWSKEDE4CVH4LCFDI4LEQSJDQM/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-20",
-      "title": "Mobilisation sociale : quelques tensions et une mobilisation limitée",
-      "facts": "Mobilisation sociale : quelques tensions et une mobilisation limitée",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/mobilisation-sociale-nunez-monte-un-dispositif-de-securite-extremement-dur-face-a-la-crainte-dun-nouveau-17-octobre-HOERUK7ZQJA5HPMRIDEWK4VMRQ/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-20",
-      "title": "Onze tués à Gaza, le Hamas dénonce un \"mépris\" du cessez-le-feu",
-      "facts": "Onze tués à Gaza, le Hamas dénonce un \"mépris\" du cessez-le-feu",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/gaza-le-hamas-denonce-un-mepris-flagrant-du-cessez-le-feu-apres-les-propos-deisenkot-X2J36R5K6FBVDIFB4B3TSQQAYE/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/nouvelle-explosion-a-anvers-un-suspect-interpelle-4A66BKQGHJD7XKAUXVDRSOEOGQ/"
         }
       ]
     },
@@ -103,13 +47,69 @@
       "zone": "Belgique",
       "category": "Sports",
       "date": "2026-12-20",
-      "title": "Coupe de France: pas de mauvaise surprise pour les clubs de L1, le PSG en balade",
-      "facts": "Coupe de France: pas de mauvaise surprise pour les clubs de L1, le PSG en balade",
+      "title": "Coupe du monde de ski alpin - Sam Maes se qualifie pour la deuxième manche du géant d'Alta Badia avec le 9e chrono",
+      "facts": "Sam Maes s'est qualifié dimanche pour la seconde manche du slalom géant d'Alta Badia, organisé dans le cadre de la Coupe du monde de ski alpin. Maes (28 ans) a signé le 9e chrono lors de son premier 'run' sur la piste de la Gran Risa en 53.92, à 86 centièmes…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/coupe-de-france-pas-de-mauvaise-surprise-pour-les-clubs-de-l1-le-psg-en-balade-RYDJ2TLFT5CJNAD2H4NWPPETGM/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/coupe-du-monde-de-ski-alpin-sam-maes-se-qualifie-pour-la-deuxieme-manche-du-geant-dalta-badia-avec-le-9e-chrono-AG4IFYHRWNBAVG7PW6DX533KM4/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Économie",
+      "date": "2026-12-20",
+      "title": "L'UE déplore les exécutions en Jordanie et réclame un moratoire",
+      "facts": "L'Union européenne a déploré dimanche l'exécution de neuf personnes condamnées à mort pour \"terrorisme\" en Jordanie, en appelant le pays à rétablir un moratoire sur la peine capitale. ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/lue-deplore-les-executions-en-jordanie-et-reclame-un-moratoire-KEYDRQKGNJED7ARQVZSJXC5PUQ/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "Aux Émirats, l'extraordinaire collection d'un cheikh passionné de voitures",
+      "facts": "Aux Émirats, l'extraordinaire collection d'un cheikh passionné de voitures",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/aux-emirats-lextraordinaire-collection-dun-cheikh-passionne-de-voitures-MFS2Z47T7NE7NLJMRJQHXIYDAQ/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "Le Laos mise sur ses mines de potasse, avec l'aide de la Chine",
+      "facts": "Le Laos mise sur ses mines de potasse, avec l'aide de la Chine",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/le-laos-mise-sur-ses-mines-de-potasse-avec-laide-de-la-chine-CKZECIO54BCBXC3743Q5LWGKVE/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "En Indonésie, l'ambiance de Noël masque des inquiétudes sur la liberté religieuse",
+      "facts": "En Indonésie, l'ambiance de Noël masque des inquiétudes sur la liberté religieuse",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/en-indonesie-lambiance-de-noel-masque-des-inquietudes-sur-la-liberte-religieuse-GGXBYPCPOZFGFL2KKOK3LVAFWU/"
         }
       ]
     },
@@ -124,10 +124,62 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html"
-        },
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "Marta Varela, la joven periodista que cubría a Feijóo y que ahora “habla en nombre del presidente”",
+      "facts": "La jefa de gabinete del líder del PP ha mantenido un perfil discreto durante dos décadas. De familia humilde, es periodista y adquiere un papel político de primer nivel con el traspaso de poderes tras una legislatura como diputada de perfil bajo",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/economia/empresas/2026/12/19/6b24297c21efa034438b458a.html"
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-20/marta-varela-la-joven-periodista-que-cubria-a-feijoo-y-que-ahora-habla-en-nombre-del-presidente.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "Montse Lluis, la “monja alférez” que negocia en nombre de Abascal",
+      "facts": "Kiko Méndez-Monasterio, asesor y empresario, fichó para Vox a esta exdirectiva de la COPE",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-20/montse-lluis-la-monja-alferez-que-negocia-en-nombre-de-abascal.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "Anatomía del gran agobio: el ‘no me da la vida’ que nos consume día a día",
+      "facts": "Una cuarta parte de las mujeres se declara estresada en España ante la cantidad de tareas, según una encuesta del INE que también retrata un país con más tiempo libre. Los expertos explican esta paradoja apuntando a las altas expectativas autoimpuestas y la…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/salud-y-bienestar/2026-12-20/anatomia-del-gran-agobio-el-no-me-da-la-vida-que-nos-consume-dia-a-dia.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "El año terrible de los cubanos: “Tengo 80 años y nunca vi nada parecido”",
+      "facts": "Los alimentos se han encarecido, muchas familias sobreviven con la ayuda de la diáspora, el sector privado prospera y la isla es más dependiente de Estados Unidos",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/america/2026-12-20/el-ano-terrible-de-los-cubanos-entre-el-cerco-de-trump-y-la-incertidumbre-tengo-80-anos-y-nunca-vi-nada-parecido.html"
         }
       ]
     },
@@ -170,62 +222,6 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-20",
-      "title": "Marta Varela, la joven periodista que cubría a Feijóo y que ahora “habla en nombre del presidente”",
-      "facts": "La jefa de gabinete del líder del PP ha mantenido un perfil discreto durante dos décadas. De familia humilde, es periodista y adquiere un papel político de primer nivel con el traspaso de poderes tras una legislatura como diputada de perfil bajo",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-20/marta-varela-la-joven-periodista-que-cubria-a-feijoo-y-que-ahora-habla-en-nombre-del-presidente.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-20",
-      "title": "Montse Lluis, la “monja alférez” que negocia en nombre de Abascal",
-      "facts": "Kiko Méndez-Monasterio, asesor y empresario, fichó para Vox a esta exdirectiva de la COPE",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-20/montse-lluis-la-monja-alferez-que-negocia-en-nombre-de-abascal.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-20",
-      "title": "Los 68 días de huelga madrileña, símbolo de una educación pública al límite: “Estoy tirando de ahorros desde hace semanas”",
-      "facts": "EL PAÍS acompaña a un profesor en las movilizaciones que forman parte del paro docente más largo de la historia en la región: “Exigimos que el dinero público vaya a la pública”",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/educacion/2026-12-20/los-68-dias-de-huelga-madrilena-simbolo-de-una-educacion-publica-al-limite-estoy-tirando-de-ahorros-desde-hace-semanas.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Économie",
-      "date": "2026-12-20",
-      "title": "Judíos jasídicos en la diáspora: entre el sionismo y el rechazo a la existencia del Estado de Israel",
-      "facts": "Nos adentramos en el hermético universo de esta rama de los judíos ultraortodoxos, desde Madrid hasta Stamford Hill, en Londres, donde vive la mayor comunidad jasídica de Europa. Sufren las actuaciones de Israel a través del creciente antisemitismo, incluso…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/eps/2026-12-20/judios-jasidicos-en-la-diaspora-entre-el-sionismo-y-el-rechazo-a-la-existencia-del-estado-de-israel.html"
         }
       ]
     },
@@ -301,15 +297,15 @@
     },
     {
       "zone": "Espagne",
-      "category": "Faits divers",
+      "category": "Sports",
       "date": "2026-12-20",
-      "title": "El general Zaluzhny: el rival de Zelenski lanza un órdago al dimitir sin permiso como embajador",
-      "facts": "El héroe militar cesado por el presidente en 2024 es su gran competidor según los sondeos&nbsp; Leer",
+      "title": "El 'monstruo' de Liverpool que se escondió en Torrevieja abusó de sus dos hijastras y una amiga durante 10 años",
+      "facts": "Las agresiones se habrían producido entre 1981 y 1991 y el hombre se había refugiado en una urbanización de lujo de la localidad&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/20/6b26b12ce4d4d8ee688b4578.html"
+          "url": "https://www.elmundo.es/espana/2026/12/19/6b26caaee9cf4a43548b459d.html"
         }
       ]
     },
@@ -317,13 +313,27 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "¿Por qué se vuelve a hablar de la Tercera Guerra Mundial?",
-      "facts": "&nbsp; Leer",
+      "title": "OpenAI anuncia la prueba de otro de los grandes enigmas matemáticos de la historia: la conjetura de Birch y Swinnerton-Dye",
+      "facts": "En el último trimestre, la IA habría resuelto ya tres de los Problemas del Milenio, transformando para siempre esta disciplina. En caso de verificarse este logro tendría un impacto profundo en la teoría de números y en aplicaciones tecnológicas como la…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/20/6b265648e9cf4a3f108b45a8.html"
+          "url": "https://www.elmundo.es/ciencia/2026/12/20/6b279158e85ece6a088b457f.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-20",
+      "title": "El general Zaluzhny, rival de Zelenski, lanza un órdago al dimitir sin permiso como embajador",
+      "facts": "El héroe militar cesado por el presidente en 2024 es su gran competidor según los sondeos&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/20/6b26b12ce4d4d8ee688b4578.html"
         }
       ]
     },
@@ -433,13 +443,13 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "En France, un samedi de manifestations empêchées et éclatées en cortèges spontanés et volatils",
-      "facts": "Alors que les autorités avaient alerté sur le risque d’un nouveau 17 octobre, la journée s’est déroulée dans l’ensemble sans incident majeur, samedi, à Paris, Lyon ou Marseille. Dans la capitale, l’injonction à une manifestation statique cour de Vincennes a…",
+      "title": "Deux adolescents écroués pour avoir élaboré un projet d’attaque terroriste visant notamment le siège de La France insoumise",
+      "facts": "Selon les informations du « Monde », les deux suspects ont été mis en examen le 21 novembre pour « association de malfaiteurs terroriste criminelle ». Originaires des Yvelines et des Bouches-du-Rhône, ils sont soupçonnés d’avoir planifié une action violente…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html"
+          "url": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html"
         }
       ]
     },
@@ -447,13 +457,27 @@
       "zone": "France",
       "category": "Économie",
       "date": "2026-12-20",
-      "title": "La Jordanie exécute neuf condamnés à mort pour terrorisme",
+      "title": "L’UE déplore les exécutions par la Jordanie de neuf condamnés à mort pour terrorisme et réclame un moratoire",
       "facts": "Parmi les personnes mises à mort par pendaison figurent trois hommes condamnés pour l’attaque d’une église grecque orthodoxe, en octobre, dans le sud du pays. Il s’agit de la plus importante vague d’exécutions dans le royaume depuis près de dix ans.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/20/la-jordanie-execute-neuf-condamnes-a-mort-pour-terrorisme_6823714_3210.html"
+          "url": "https://www.lemonde.fr/international/article/2026/12/20/l-ue-deplore-les-executions-par-la-jordanie-de-neuf-condamnes-a-mort-pour-terrorisme-et-reclame-un-moratoire_6823714_3211.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-20",
+      "title": "Liban : le Hezbollah organise un « grand rassemblement populaire » près du siège du gouvernement à Beyrouth",
+      "facts": "Le Hezbollah, seul groupe non étatique à détenir des armes au Liban, mène, depuis le 1ᵉʳ décembre, un mouvement de contestation contre les autorités, qui cherchent à désarmer la formation pro-iranienne.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/20/liban-le-hezbollah-organise-un-grand-rassemblement-populaire-pres-du-siege-du-gouvernement-a-beyrouth_6823734_3210.html"
         }
       ]
     },
@@ -461,27 +485,13 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "EN DIRECT, guerre en Ukraine : le pont de Crimée de nouveau attaqué par l’armée ukrainienne, selon les autorités russes",
-      "facts": "L’Ukraine a lancé « plus de 200 drones et missiles » sur le pont de Kertch, a rapporté dimanche matin, sans précisions sur d’éventuels dégâts, Sergueï Aksionov, responsable nommé par Moscou pour diriger la péninsule de la mer Noire, annexée en 2014. Vendredi…",
+      "title": "Thaïlande : plus de 120 personnes originaires du Bangladesh et de Birmanie découvertes sur une île ; une enquête pour traite d’êtres…",
+      "facts": "Le groupe de migrants a été pris en charge par les autorités et fait l’objet d’examens médicaux et d’entretiens visant à déterminer si ses membres ont été victimes de traite d’êtres humains, a fait savoir la police des frontières.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-les-attaques-de-drones-contre-trois-navires-marchands-en-mer-noire-attribuees-a-la-russie-continue-de-susciter-des-reactions_6823647_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-20",
-      "title": "Plus de 30 000 spectateurs pour un match de sixième division : les Girondins de Bordeaux établissent un nouveau record",
-      "facts": "Dans une immense ferveur teintée de nostalgie, les Bordelais ont célébré leur retour pour un soir dans leur historique stade Chaban-Delmas, samedi, par une victoire (3-0) face aux Croisés de Bayonne. Deuxième du classement, le club racheté cette saison par un…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/sport/article/2026/12/20/plus-de-30-000-spectateurs-au-stade-chaban-delmas-pour-un-match-de-sixieme-division-les-girondins-de-bordeaux-etablissent-un-nouveau-record_6823579_3242.html"
+          "url": "https://www.lemonde.fr/international/article/2026/12/20/thailande-plus-de-120-personnes-originaires-du-bangladesh-et-de-birmanie-decouvertes-sur-une-ile-une-enquete-pour-traite-d-etres-humains-ouverte_6823733_3210.html"
         }
       ]
     },
@@ -489,17 +499,49 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-20",
-      "title": "Le projet de loi « casseurs-payeurs », déjà voté au Sénat, sera débattu à l’Assemblée nationale en février",
-      "facts": "Le texte initial, concentré sur les mécanismes de responsabilité solidaire des fauteurs de troubles et la saisie de leurs prestations sociales, avait été nettement élargi et durci par les sénateurs pour intégrer diverses mesures de maintien de l’ordre.",
+      "title": "L’exercice du pouvoir, selon Emmanuel Macron : le documentaire du « Monde » dans les coulisses de l’Elysée",
+      "facts": "Depuis son élection en 2017, le président de la République, qui promettait une ascension de la société civile au pouvoir, a surtout incarné une verticalisation du rapport entre l’Elysée et le reste du pays. Dans ce documentaire inédit, nos journalistes…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/20/le-projet-de-loi-casseurs-payeurs-deja-vote-au-senat-sera-debattu-a-l-assemblee-nationale-en-fevrier_6823513_823448.html"
+          "url": "https://www.lemonde.fr/politique/video/2026/12/20/l-exercice-du-pouvoir-selon-emmanuel-macron-le-documentaire-du-monde-dans-les-coulisses-de-l-elysee_6823683_823448.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-20",
+      "title": "Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et prône une « coalition » autour de Jean-Luc Mélenchon",
+      "facts": "Le banquier d’affaires, qui prône l’union de la gauche, a déclaré ne pas vouloir ajouter « une candidature à des candidatures », mais a proposé d’être un « trait d’union » entre la gauche et « les milieux économiques ».",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-autour-de-jean-luc-melenchon_6823731_823448.html"
+        },
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-face-a-la-percee-de-david-lisnard-edouard-philippe-continue-de-faire-le-pari-du-serieux_6823729_823448.html"
         },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/politique/le-projet-de-loi-casseurs-payeurs-en-fevrier-a-l-assemblee-annonce-lecornu-20261220"
+          "url": "https://www.lefigaro.fr/elections/presidentielles/je-ne-cherche-pas-la-lumiere-matthieu-pigasse-renonce-a-sa-candidature-et-appelle-a-une-coalition-derriere-melenchon-20261220"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-20",
+      "title": "EN DIRECT, guerre en Ukraine : la ville de Zaporijia « est soumise à des bombardements constants et brutaux de la part de la Russie »…",
+      "facts": "Au total, au cours des dernières vingt-quatre heures, quatre personnes ont été tuées dans l’oblast et 65 ont été blessées, précise le président ukrainien sur Telegram. Plus tôt dans la matinée, les autorités russes ont confirmé une nouvelle attaque contre le…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-la-ville-de-zaporijia-est-soumise-a-des-bombardements-constants-et-brutaux-de-la-part-de-la-russie-deplore-volodymyr-zelensky_6823647_3210.html"
         }
       ]
     },
@@ -507,67 +549,27 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Cuba met en garde contre une intervention américaine, promettant « l’enfer sur terre pour tout envahisseur »",
-      "facts": "Alors que Donald Trump a prédit des événements « spectaculaires » à Cuba dans les deux prochaines années, La Havane dénonce une « guerre multidimensionnelle » menée par Washington, mêlant sanctions, désinformation et menaces militaires.",
+      "title": "«Journée morte», ventes en chute de 40%… Le désarroi des commerçants après les manifestations de samedi",
+      "facts": "Les manifestations contre la vie chère de ce samedi 19 décembre ont rassemblé 73.000 personnes en France, dont 5500 à Paris.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/19/cuba-met-en-garde-contre-une-intervention-americaine-promettant-l-enfer-sur-terre-pour-tout-envahisseur_6823448_3210.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/conjoncture/une-journee-morte-le-desarroi-des-commercants-apres-un-dernier-samedi-avant-noel-gache-par-les-manifestations-20261220"
         }
       ]
     },
     {
       "zone": "France",
-      "category": "Politique",
+      "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Israël : violents heurts entre manifestants et policiers à Tel-Aviv lors d’une mobilisation lancée par Benyamin Nétanyahou contre le…",
-      "facts": "Des manifestants ont bloqué, samedi soir, l’un des principaux axes routiers de la métropole. La police a annoncé l’interpellation de plus de vingt personnes et un bilan de vingt-neuf policiers blessés.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-20",
-      "title": "Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York…",
-      "facts": "Le président serbe par intérim, Aleksandar Cupic, a annoncé, samedi, à l’issue d’une réunion des plus hauts responsables gouvernementaux et des services de sécurité du pays, que Belgrade allait solliciter une assistance internationale, a rapporté Associated…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-20",
-      "title": "Présidentielle 2027 : la victoire de David Lisnard satisferait de plus en plus de Français, selon un sondage",
-      "facts": "Seuls les élus du Rassemblement national Marine Le Pen et Jordan Bardella font mieux. Raphaël Glucksmann progresse également.",
+      "title": "Appels aux pillages et à la violence : la CRS 8 déployée à Paris ce dimanche",
+      "facts": "Cette unité spécialisée de la police nationale est formée pour faire face aux violences urbaines et aux troubles graves à l’ordre public.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-la-victoire-de-david-lisnard-satisferait-de-plus-en-plus-de-francais-selon-un-sondage-20261219"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/david-lisnard-et-bruno-retailleau-apres-la-treve-de-noel-les-enjeux-d-un-rapprochement-attendu-a-droite-20261219"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-dans-le-nord-edouard-philippe-poursuit-sa-campagne-sans-renverser-la-table-20261219"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/politique/votre-projet-n-est-pas-liberal-francois-bayrou-repond-a-david-lisnard-et-denonce-des-injonctions-meprisantes-20261219"
+          "url": "https://www.lefigaro.fr/faits-divers/appels-aux-pillages-et-a-la-violence-la-crs8-deployee-a-paris-ce-dimanche-20261220"
         }
       ]
     },
@@ -587,15 +589,15 @@
     },
     {
       "zone": "France",
-      "category": "Faits divers",
+      "category": "Politique",
       "date": "2026-12-20",
-      "title": "« Je n’oublie pas ses yeux menaçants et, en même temps, séduisants » : le diable existe-t-il vraiment ?",
-      "facts": "La publication posthume du « Journal spirituel du pape François » et ses récits sur Lucifer ont suscité des réactions passionnées, certains mettant en cause la réalité du phénomène qu’il décrit.",
+      "title": "Le projet de loi «casseurs-payeurs» en février à l'Assemblée, annonce Sébastien Lecornu",
+      "facts": "Le projet de loi «casseurs-payeurs» a été adopté fin octobre au Sénat, quelques jours après une journée du 17 octobre marquée par des pillages à grande échelle à travers le pays.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/actualite-france/je-n-oublie-pas-ses-yeux-menacants-et-en-meme-temps-seduisants-le-diable-existe-t-il-vraiment-20261220"
+          "url": "https://www.lefigaro.fr/politique/le-projet-de-loi-casseurs-payeurs-en-fevrier-a-l-assemblee-annonce-lecornu-20261220"
         }
       ]
     },
@@ -603,59 +605,41 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-20",
-      "title": "Jérôme Fourquet : « Du berceau à la tombe, bienvenue dans l’Occident post-chrétien »",
-      "facts": "EXCLUSIF - Baptême, prénoms, mariage, rapport au corps et aux morts… En quelques décennies, le socle anthropologique façonné par des siècles de christianisme s’est effondré dans l’ensemble de l’Occident, analyse le directeur du département opinion et…",
+      "title": "En Seine-Saint-Denis, l’État frappe les Frères musulmans au portefeuille",
+      "facts": "INFO LE FIGARO - Trois structures de financement liées à la mouvance frériste ont été dissoutes sur décision judiciaire entre 2024 et 2026. Une quatrième procédure est en cours.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/vox/societe/jerome-fourquet-du-berceau-a-la-tombe-bienvenue-dans-l-occident-post-chretien-20261218"
+          "url": "https://www.lefigaro.fr/actualite-france/en-seine-saint-denis-l-etat-frappe-les-freres-musulmans-au-portefeuille-20261220"
         }
       ]
     },
     {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-20",
-      "title": "At least 29 police officers injured as Israeli anti-government protests turn violent",
-      "facts": "Former prime minister Benjamin Netanyahu had earlier told his supporters he would fight against Gadi Eisenkot's new government \"in the streets and everywhere.\"",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
+      "zone": "France",
       "category": "Économie",
       "date": "2026-12-20",
-      "title": "Latest news bulletin | December 20th, 2026 – Morning",
-      "facts": "Catch up with the most important stories from around Europe and beyond this December 20th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "title": "Incendie de Crans-Montana : qui va payer le coût « vertigineux » du drame ?",
+      "facts": "ENQUÊTE - Près d’un an après l’incendie du Constellation, l’indemnisation des victimes s’annonce longue et incertaine. Des avocats évaluent la facture entre 500 millions et 1 milliard de francs suisses (540 millions et 1,08 milliard d’euros), bien au-delà des…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-morning"
-        },
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-evening"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/actualite-france/incendie-de-crans-montana-qui-va-payer-le-cout-vertigineux-du-drame-20261220"
         }
       ]
     },
     {
-      "zone": "Union européenne",
-      "category": "Faits divers",
+      "zone": "France",
+      "category": "Économie",
       "date": "2026-12-20",
-      "title": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
-      "facts": "South Korean officials played down the possibility of an imminent withdrawal after the US and South Korean presidents agreed to continue talks on trade and security, including nuclear-powered submarines.",
+      "title": "«À la fois génial, excitant et carrément effrayant» : à 20 ans, il reconstitue grâce à l’IA des documents déchiquetés de l’affaire Epstein",
+      "facts": "Thijs Simonian, étudiant américain, a utilisé le tout nouveau modèle de l’entreprise OpenAI, présenté le 11 décembre dernier.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/a-la-fois-genial-excitant-et-carrement-effrayant-a-20-ans-il-reconstitue-grace-a-l-ia-des-documents-dechiquetes-de-l-affaire-epstein-20261220"
         }
       ]
     }
