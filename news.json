@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 16:32 UTC",
+  "updated_at": "2026-12-21 20:27 UTC",
   "items": [
     {
       "zone": "Belgique",
@@ -31,20 +31,6 @@
     },
     {
       "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-21",
-      "title": "La circulation des trains rétablie sur le pont de Crimée après une attaque ukrainienne",
-      "facts": "La circulation des trains rétablie sur le pont de Crimée après une attaque ukrainienne",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/le-pont-de-crimee-de-nouveau-attaque-par-lukraine-MXXIFNB3J5AY5JM2VIXWV6M2H4/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
       "category": "Économie",
       "date": "2026-12-21",
       "title": "Euro de hand : les Bleues couvertes d'or",
@@ -54,6 +40,20 @@
         {
           "name": "Lalibre.be - Dernières dépeches",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/euro-de-hand-les-bleues-couvertes-dor-GDCAU3JU4JB3PEUVILGCGP7SWM/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-21",
+      "title": "Inde : des corps rendus aux familles, des mineurs toujours portés disparus après l'explosion",
+      "facts": "Inde : des corps rendus aux familles, des mineurs toujours portés disparus après l'explosion",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/21/inde-les-familles-reclament-des-reponses-apres-une-explosion-meurtriere-dans-une-mine-YM55RUJNMVEHPBKJPU4TUP6FXY/"
         }
       ]
     },
@@ -89,8 +89,8 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-21",
-      "title": "Macron au Liban, en pleine tension, pour fêter Noël avec les Casques bleus français",
-      "facts": "Macron au Liban, en pleine tension, pour fêter Noël avec les Casques bleus français",
+      "title": "Au Liban, Macron fête Noël avec les Casques bleus et prépare leur succession",
+      "facts": "Au Liban, Macron fête Noël avec les Casques bleus et prépare leur succession",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -101,10 +101,10 @@
     },
     {
       "zone": "Belgique",
-      "category": "Faits divers",
+      "category": "Économie",
       "date": "2026-12-21",
-      "title": "Affaire Nvidia : Pékin promet une réponse \"vigoureuse\" aux restrictions américaines",
-      "facts": "Affaire Nvidia : Pékin promet une réponse \"vigoureuse\" aux restrictions américaines",
+      "title": "Le Congrès américain examine des restrictions à l'exportation de puces avec Pékin dans le viseur",
+      "facts": "Le Congrès américain examine des restrictions à l'exportation de puces avec Pékin dans le viseur",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -124,6 +124,10 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html"
+        },
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html"
         },
         {
           "name": "Portada // elmundo",
@@ -157,26 +161,30 @@
         },
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-21/feijoo-considera-que-el-indulto-al-ex-fiscal-general-abunda-en-el-desprecio-profundo-del-gobierno-a-la-justicia.html"
-        },
-        {
-          "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/espana/2026-12-21/alberto-gonzalez-amador-recurrira-el-indulto-al-ex-fiscal-general-del-estado.html"
         },
         {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-21/los-cuatro-indultados-por-el-gobierno-de-garcia-ortiz-a-un-exalcalde-condenado-por-adjudicar-a-dedo-la-compra-de-sidra-en-las-fiestas-locales.html"
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/21/6b2816a2fc6c830b138b457e.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html"
         }
       ]
     },
     {
       "zone": "Espagne",
-      "category": "Économie",
+      "category": "Faits divers",
       "date": "2026-12-21",
-      "title": "Un juez, un banquero, un cantaor: medio millar de indultos concedidos en tiempo de descuento",
-      "facts": "Todos los gobiernos en funciones han firmado medidas de gracia, salvo el último de Rajoy y los de Sánchez",
+      "title": "Indulto en el tiempo de descuento",
+      "facts": "El perdón al exfiscal general tiene efectos más simbólicos que prácticos, y no debe convertirse en nuevo pretexto de pelea partidista",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/opinion/2026-12-21/indulto-en-el-tiempo-de-descuento.html"
+        },
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/espana/2026-12-21/un-juez-un-banquero-un-cantaor-medio-millar-de-indultos-concedidos-en-tiempo-de-descuento.html"
@@ -187,13 +195,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-21",
-      "title": "El Gobierno comienza a trasladar a la Península a los primeros inmigrantes adultos llegados a Ceuta hace cinco meses",
-      "facts": "El Ministerio de Migraciones dice que se trata de perfiles muy vulnerables de personas que ya tienen reconocido el estatuto del refugiado&nbsp; Leer",
+      "title": "Caos en un AVE Madrid-Málaga durante el primer fin de semana operativo: \"Nos bajaron del tren de madrugada y sin explicaciones\"",
+      "facts": "El convoy, en el que viajaban unas 200 personas dirección Málaga, terminó su recorrido en Antequera porque el maquinista había alcanzado su límite de horas en conducción&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/21/6b290b9de4d4d828608b4588.html"
+          "url": "https://www.elmundo.es/economia/empresas/2026/12/21/6b290f31e4d4d8194f8b457e.html"
         }
       ]
     },
@@ -201,27 +209,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-21",
-      "title": "Roca Rey dice adiós a los ruedos por tiempo indefinido entre un problema cardiaco y las derrotas con Morante en los despachos",
-      "facts": "El astro peruano, fuera de las ferias de San Isidro, Valencia y Sevilla, comunica que el pasado 10 de diciembre fue intervenido de un problema en el corazón: \"Tras los últimos acontecimientos y después de una profunda reflexión, Andrés ha decidido acatar las…",
+      "title": "Se entrega el joven al que buscaba la Policía por agredir a Mazón: un veinteañero que le atacó por sorpresa y salió huyendo",
+      "facts": "Testigos de la agresión al ex presidente aportan imágenes sobre el presunto autor de los golpes en pleno centro de Alicante&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/cultura/toros/2026/12/21/6b26ba51e9cf4a9b4d8b4588.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-21",
-      "title": "Un juzgado imputa al Barça, a la directiva de Bartomeu y al hermano de Messi por delito fiscal",
-      "facts": "La instructora cita a los investigados el próximo 22 de febrero tras la querella de la Fiscalía por una presunta trama de defraudación fiscal en las comisiones por fichajes y renovaciones de futbolistas.&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/deportes/futbol/2026/12/21/6b293ac5e4d4d8a7188b4599.html"
+          "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/21/6b29612021efa06b248b4576.html"
         }
       ]
     },
@@ -255,10 +249,24 @@
     },
     {
       "zone": "Espagne",
+      "category": "Sports",
+      "date": "2026-12-21",
+      "title": "El Gobierno da por superada la crisis de Ceuta tras el retorno de 20.000 migrantes a Marruecos",
+      "facts": "El Ejecutivo, que asegura que las fronteras terrestres y marítimas “están bajo control”, no prorrogará el mando único cuando quedan unos 4.000 menores no acompañados tutelados por la ciudad autónoma",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261221/11714270/gobierno-da-superada-crisis-ceuta-retorno-20-000-migrantes-marruecos.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-21",
       "title": "Agreden al expresidente valenciano Carlos Mazón en el centro de Alicante",
-      "facts": "El exjefe del Consell ha sido trasladado a un centro hospitalario para comprobar su estado de salud y ha presentado denuncia en ante la Policía Nacional&nbsp;",
+      "facts": "El exjefe del Consell ha sido trasladado a un centro hospitalario para comprobar su estado de salud y ha presentado denuncia en ante la Policía Nacional. Ya ha sido dado de alta",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -269,15 +277,43 @@
     },
     {
       "zone": "France",
-      "category": "Sports",
+      "category": "Politique",
       "date": "2026-12-21",
-      "title": "EN DIRECT, guerre en Ukraine : la Russie souhaite couper en deux Zaporijia, selon l’administration militaire régionale",
-      "facts": "Le chef de l’administration militaire de l’oblast de Zaporijia, Mykhaïlo Semikine, a annoncé, alors que les frappes russes se multiplient sur la ville, que l’armée russe souhaite « couper les deux rives » de leurs liens.",
+      "title": "Au Liban, Emmanuel Macron appelle au déploiement d’une « nouvelle mission multinationale » après la Finul",
+      "facts": "Le chef de l’Etat français appelle au respect de la souveraineté du territoire libanais, au départ des troupes israéliennes du sud du pays, et au désarmement du Hezbollah pour établir la paix.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/21/en-direct-guerre-en-ukraine-la-russie-souhaite-couper-en-deux-zaporijia-selon-l-administration-militaire-regionale_6823647_3210.html"
+          "url": "https://www.lemonde.fr/international/article/2026/12/21/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_6824134_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-21",
+      "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky annonce avoir approuvé de nouvelles opérations en territoire russe",
+      "facts": "Le président ukrainien a réuni, lundi, les responsables militaires pour faire le point sur ce qu’il appelle les « sanctions à longue portée » de l’Ukraine contre la Russie, à savoir les frappes menées en profondeur sur le territoire russe.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/21/en-direct-guerre-en-ukraine-volodymyr-zelensky-annonce-avoir-approuve-de-nouvelles-operations-en-territoire-russe_6823647_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2026-12-21",
+      "title": "L’IA a-t-elle une influence sur les campagnes électorales ? Ce que nous apprennent les élections passées",
+      "facts": "La démocratisation de l’intelligence artificielle générative laissait craindre un flot de contenus trompeurs à même de déstabiliser les élections. Les précédents scrutins, en France et à l’étranger, montrent que cette menace est pour l’heure à relativiser et…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/21/l-ia-a-t-elle-une-influence-sur-les-campagnes-electorales-ce-que-nous-apprennent-les-elections-passees_6824129_4408996.html"
         }
       ]
     },
@@ -285,13 +321,53 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-21",
-      "title": "Geneviève Bujold, légende du cinéma canadien, est morte à l’âge de 84 ans",
-      "facts": "Elle est devenue une vedette internationale pour son interprétation d’Anne Boleyn dans « Anne des mille jours », de Charles Jarrott (1969), rôle qui lui vaut le Golden Globe de la meilleure actrice. Elle s’est éteinte vendredi 18 décembre à Los Angeles.",
+      "title": "Morbihan : l’enfant placé de la communauté des gens du voyage va être confié à des membres de sa famille",
+      "facts": "Denzel, 9 ans, a été placé la semaine dernière après avoir dénoncé des violences physiques et agressions sexuelles dans sa famille. Tous les soirs depuis jeudi, des membres de la communauté des gens du voyage ont bloqué des routes pour protester contre le…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/21/genevieve-bujold-legende-du-cinema-canadien-est-morte-a-l-age-de-84-ans_6824100_3382.html"
+          "url": "https://www.lemonde.fr/societe/article/2026/12/21/morbihan-l-enfant-place-de-la-communaute-des-gens-du-voyage-va-etre-confie-a-des-membres-de-sa-famille_6824130_3224.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/actualite-france/a-pontivy-l-explosion-de-colere-de-la-communaute-des-gens-du-voyage-apres-le-placement-en-urgence-d-un-enfant-20261221"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-21",
+      "title": "Les soldes d’hiver seront prolongés d’une semaine, en soutien aux commerçants touchés par les dégradations cet automne",
+      "facts": "Cet arrêté complétera « deux circulaires prises à l’automne (…) pour favoriser les ouvertures dominicales et mettre en œuvre un accompagnement renforcé des commerçants touchés par les troubles urbains », a annoncé Sébastien Lecornu.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/21/les-soldes-d-hiver-seront-prolonges-d-une-semaine-en-soutien-aux-commercants-touches-par-les-degradations-cet-automne_6824126_3234.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-21",
+      "title": "Cyberattaque contre la Commission de la carte de presse : les informations personnelles de milliers de journalistes divulguées",
+      "facts": "Un hackeur a revendiqué lundi le piratage de l’organisme qui délivre chaque année plus de 35 000 cartes de presse. Nom, prénom, numéro de téléphone, mais aussi photographie, adresse postale et pseudonyme utilisé sont concernés. Le parquet de Paris a ouvert…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/21/cyberattaque-contre-la-commission-de-la-carte-de-presse-les-informations-personnelles-de-milliers-de-journalistes-divulguees_6824125_4408996.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/medias/la-commission-de-la-carte-de-presse-visee-a-son-tour-par-une-cyberattaque-20261221"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/ikea-une-cyberattaque-expose-les-donnees-personnelles-de-clients-de-plusieurs-pays-20261221"
         }
       ]
     },
@@ -299,13 +375,27 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-21",
-      "title": "En Espagne, accord entre la droite, arrivée en tête des législatives, et l’extrême droite pour diriger le Parlement",
-      "facts": "Les discussions se poursuivent entre le Parti populaire et Vox autour d’un accord de gouvernement pour que les deux partis puissent prendre la place de la précédente coalition socialiste menée par Pedro Sanchez.",
+      "title": "Budget 2027 : neuf recours constitutionnels déposés pour vérifier que l’Etat ne renie pas sa parole",
+      "facts": "Les deux budgets de l’Etat et de la Sécurité sociale font l’objet de neuf saisines, venant de l’opposition, mais aussi des macronistes et même du premier ministre, Sébastien Lecornu. Au cœur des débats, le caractère rétroactif de plusieurs mesures.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/21/en-espagne-accord-entre-la-droite-arrivee-en-tete-des-legislatives-et-l-extreme-droite-pour-diriger-le-parlement_6824098_3210.html"
+          "url": "https://www.lemonde.fr/politique/article/2026/12/21/budget-2027-neuf-recours-constitutionnels-deposes-pour-verifier-que-l-etat-ne-renie-pas-sa-parole_6824124_823448.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-21",
+      "title": "Intercités Paris-Toulouse : reprise du trafic prévue pour le 24 décembre",
+      "facts": "Après le déraillement d’une rame test le 10 décembre, les travaux sont allés plus vite que prévu et le trafic reprendra jeudi, veille de Noël.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/21/intercites-paris-toulouse-reprise-du-trafic-prevue-pour-le-24-decembre_6824120_3234.html"
         }
       ]
     },
@@ -313,78 +403,8 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-21",
-      "title": "Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann",
-      "facts": "L’élu écologiste marseillais, connu pour son combat contre les ravages du trafic de drogue, était très critique envers l’accord conclu entre La France insoumise et Les Ecologistes.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-21",
-      "title": "Projet d’attentat : LFI accuse Laurent Nuñez de « minimiser » les menaces ; « des personnalités du RN » également visées, selon Marine Le…",
-      "facts": "Des membres de La France insoumise, dont le député Eric Coquerel, regrettent de ne pas avoir été prévenus par les autorités et d’avoir découvert le projet d’attentat dans la presse.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-des-personnalites-du-rn-egalement-visees-selon-marine-le-pen_6824066_823449.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-21",
-      "title": "Explosion dans le port de Beyrouth : la justice entame une procédure contre l’ancien président Michel Aoun ; plusieurs ex-responsables sous…",
-      "facts": "Le juge chargé de l’enquête a demandé au Parlement de décider si l’ex-président est responsable de la catastrophe et s’il doit être jugé devant une juridiction spéciale. Le juge a déjà délivré des mandats d’arrêt par contumace contre un ancien stre et trois…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/21/explosion-dans-le-port-de-beyrouth-la-justice-entame-une-procedure-contre-l-ancien-president-michel-aoun-plusieurs-ex-responsables-sous-mandats-d-arret_6824057_3211.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-21",
-      "title": "Automobile : les pays de l’UE échouent à se mettre d’accord sur une définition du « made in Europe »",
-      "facts": "Les discussions sur l’avenir de l’industrie automobile européenne se heurtent à des désaccords persistants, repoussant toute décision majeure à 2027.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/21/automobile-les-pays-de-l-ue-echouent-a-se-mettre-d-accord-sur-une-definition-du-made-in-europe_6824093_3234.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-21",
-      "title": "Benyamin Nétanyahou assure que Gadi Eisenkot a annulé une frappe contre l’Iran, lui dément",
-      "facts": "L’ancien premier ministre israélien « répand des mensonges et des contrevérités aussi naturellement qu’il respire », a répondu Yashar, le parti de son successeur.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/21/benyamin-netanyahou-assure-que-gadi-eisenkot-a-annule-une-frappe-contre-l-iran-lui-dement_6824092_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-21",
-      "title": "Vitraux de Notre-Dame : « au traumatisme de la tragédie, vous ajoutez celui de la discorde », lance l’arrière-arrière-arrière-petite-fille…",
-      "facts": "INFO LE FIGARO - Dans une lettre envoyée au président de la République, Julie Marquons demande que les vitraux conçus au XIXe siècle par son aïeul soient remis en place.",
+      "title": "Vitraux de Notre-Dame : « Au traumatisme de la tragédie, vous ajoutez celui de la discorde », lance la descendante de Viollet-le-Duc à…",
+      "facts": "INFO LE FIGARO - Dans une lettre envoyée au président de la République, Julie Marcombes demande que les vitraux conçus au XIXe siècle par son aïeul soient remis en place.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -413,20 +433,6 @@
     },
     {
       "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-21",
-      "title": "Le secteur financier plus que jamais exposé au risque de cyberattaques, alertent Bercy et la Banque de France",
-      "facts": "La multiplication des incidents au cours des dernières semaines appelle à une «vigilance accrue» de la part de l’ensemble des acteurs du système financier, estime le Haut Conseil de stabilité financière.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/conjoncture/le-secteur-financier-plus-que-jamais-expose-au-risque-de-cyberattaques-alertent-bercy-et-la-banque-de-france-20261221"
-        }
-      ]
-    },
-    {
-      "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-21",
       "title": "Fnac Darty visé par une cyberattaque, des coordonnées de clients susceptibles d'être compromises",
@@ -436,10 +442,6 @@
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/secteur/high-tech/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-de-clients-susceptibles-d-etre-compromises-20261221"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/ikea-une-cyberattaque-expose-les-donnees-personnelles-de-clients-de-plusieurs-pays-20261221"
         }
       ]
     },
@@ -447,27 +449,55 @@
       "zone": "France",
       "category": "Économie",
       "date": "2026-12-21",
-      "title": "Impôts, comptes bancaires… Pourquoi l’État peine-t-il à protéger les données des Français ?",
-      "facts": "INFOGRAPHIE – Entre 2024 et 2026, près d’une cyberattaque sur trois recensée en France visait l’administration publique, une proportion supérieure à celles observées en Allemagne et au Royaume-Uni.",
+      "title": "Banques, multinationales, gouvernements : le monde submergé par une déferlante de cyberattaques à l’approche de Noël",
+      "facts": "RÉCIT - D’Ikea à Cdiscount en passant par la poste belge, le secteur bancaire et la grande distribution française, les victimes de cyberattaques se multiplient ces derniers jours. Avec une responsable toute désignée : l’IA.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/impots-comptes-bancaires-pourquoi-l-etat-peine-t-il-a-proteger-les-donnees-des-francais-20261208"
+          "url": "https://www.lefigaro.fr/secteur/high-tech/banques-multinationales-gouvernements-le-monde-submerge-par-une-deferlante-de-cyberattaques-a-l-approche-de-noel-20261221"
         }
       ]
     },
     {
-      "zone": "France",
+      "zone": "Union européenne",
       "category": "Faits divers",
       "date": "2026-12-21",
-      "title": "Allemagne : plusieurs blessés lors d’une attaque dans une école de Thuringe",
-      "facts": "Un adolescent de 17 ans a blessé trois personnes à l’école Forstberg de Mühlhausen lundi après-midi.",
+      "title": "Iraq car attack kills Kata'ib Hezbollah commander: report",
+      "facts": "\"The nature of the incident is not yet known, and it has not been established that it was an airstrike,\" the state-run Iraqi News Agency, said, citing a local official.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/allemagne-plusieurs-blesses-lors-d-une-attaque-dans-une-ecole-de-thuringe-20261221"
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/21/iraq-car-attack-kills-kataib-hezbollah-commander-report"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-21",
+      "title": "The end of days: Carthage Film Festival closes with wins for Syria's 'Yunan' and Algeria's 'Al-Arabi'",
+      "facts": "The 37th edition coincided with the 60th anniversary of the founding of the Carthage Film Days in 1966 by Tunisian director and critic Taher Cheriaa, whose name is linked to a festival that's become one of the world's largest showcases for African and Arab…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/21/the-end-of-days-carthage-film-festival-closes-with-wins-for-syrias-yunan-and-algerias-al-a"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-21",
+      "title": "Latest news bulletin | December 21st, 2026 – Evening",
+      "facts": "Catch up with the most important stories from around Europe and beyond this December 21st, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/21/latest-news-bulletin-december-21st-2026-evening"
         }
       ]
     },
@@ -543,29 +573,15 @@
     },
     {
       "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-21",
-      "title": "Canoeists battle powerful rapids on China's Nujiang River",
-      "facts": "Canoeists from 26 countries braved powerful rapids on China’s Nujiang River in the Tiger Leaping Challenge, closing the 2026 wildwater open.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/21/canoeists-battle-powerful-rapids-on-chinas-nujiang-river"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
       "category": "Sports",
       "date": "2026-12-21",
-      "title": "The world is failing to protect children in conflict zones, warns education expert",
-      "facts": "Speaking to Euronews at the Doha Forum, Professor Maleiha Malik of the Education Above All Foundation argued that education should be treated as a “humanitarian need” alongside emergency food and healthcare.",
+      "title": "German carolers won’t sing for new far-right leader",
+      "facts": "Joy to the world! (But not the AfD)",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/21/the-world-is-failing-to-protect-children-in-conflict-zones-warns-education-expert"
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/german-carol-singers-wont-sing-for-new-far-right-leader/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     },
@@ -573,13 +589,27 @@
       "zone": "Union européenne",
       "category": "Faits divers",
       "date": "2026-12-21",
-      "title": "Iran accuses UAE of 'interference' after ex-commander's strike claims",
-      "facts": "Foreign Ministry spokesman Ismail Baghaei said Khaled Mazrouei's account of Emirati air strikes on Iran increases the UAE's \"international responsibility\". The UAE has not commented on the claims, which have remained unverified, and the podcast interview in…",
+      "title": "Belgium puts US fighter jet purchase on ice after government collapse",
+      "facts": "Washington's envoy to Belgium warned that a delay would lead to cost increases and risk the country's NATO commitments.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/21/iran-accuses-uae-of-interference-after-ex-commanders-strike-claims"
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/belgium-puts-us-fighter-jet-purchase-on-ice-after-government-collapse/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-21",
+      "title": "Czech government fires cyber chief following interior ministry hack",
+      "facts": "“We are not satisfied with how the agency has managed to adapt to rapidly changing threats,” said Prime Minister Andrej Babiš.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/czech-government-fires-cyber-chief-following-interior-ministry-hack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     },
@@ -650,20 +680,6 @@
         {
           "name": "POLITICO",
           "url": "https://www.politico.eu/article/more-eu-countries-in-talks-to-join-uk-defense-procurement-scheme/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-21",
-      "title": "EU countries fail again to agree on ‘Made in Europe’ industrial rules",
-      "facts": "The Lithuanian presidency will take over leading negotiations in January.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/eu-countries-fail-again-to-agree-on-industrial-accelerator-act-and-car-package/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     }
