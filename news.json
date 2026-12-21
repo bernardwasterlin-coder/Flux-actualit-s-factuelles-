@@ -1,20 +1,6 @@
 {
-  "updated_at": "2026-12-21 00:37 UTC",
+  "updated_at": "2026-12-21 04:47 UTC",
   "items": [
-    {
-      "zone": "Belgique",
-      "category": "Économie",
-      "date": "2026-12-21",
-      "title": "Londres développe un système d'IA sécurisé pour stocker et partager les données militaires",
-      "facts": "Le Royaume-Uni collabore avec une entreprise d'intelligence artificielle (IA) pour mettre au point un \"système sécurisé\" pour stocker et partager des informations militaires sensibles, dont des données issues des champs de bataille en Ukraine, a annoncé le…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/21/londres-developpe-un-systeme-dia-securise-pour-stocker-et-partager-les-donnees-militaires-WFVSVVQUJRB2PM5YI6L63QYEIU/"
-        }
-      ]
-    },
     {
       "zone": "Belgique",
       "category": "Politique",
@@ -47,8 +33,8 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-21",
-      "title": "Le pont de Crimée de nouveau attaqué par l'Ukraine",
-      "facts": "Le pont de Crimée de nouveau attaqué par l'Ukraine",
+      "title": "Le pont de Crimée de nouveau attaqué par l'Ukraine avant la trêve de Noël",
+      "facts": "Le pont de Crimée de nouveau attaqué par l'Ukraine avant la trêve de Noël",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -110,6 +96,20 @@
         {
           "name": "Lalibre.be - Dernières dépeches",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/le-chef-de-la-diplomatie-francaise-en-israel-dans-une-perspective-de-relance-des-relations-bilaterales-BE6BLRX76VE4BLIDWIEPD6USLY/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-21",
+      "title": "Deux adolescents écroués pour un projet \"terroriste\", le siège de LFI parmi les cibles envisagées",
+      "facts": "Deux adolescents écroués pour un projet \"terroriste\", le siège de LFI parmi les cibles envisagées",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/20/deux-adolescents-ecroues-pour-un-projet-terroriste-le-siege-de-lfi-parmi-les-cibles-envisagees-N4XNLJFQTZDV5H7NM5J46HUJQE/"
         }
       ]
     },
@@ -359,6 +359,38 @@
     },
     {
       "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-21",
+      "title": "Emmanuel Macron et le Liban, des ambitions aux désillusions : « Quelque chose s’est brisé »",
+      "facts": "Attendu, lundi, auprès du contingent français de la Force intérimaire des Nations unies au Liban, qui prépare son retrait, le président de la République s’est beaucoup investi dans le pays. Mais depuis sa visite triomphale d’août 2020, deux jours après…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/21/emmanuel-macron-et-le-liban-des-ambitions-aux-desillusions-quelque-chose-s-est-brise_6823943_3210.html"
+        },
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/20/emmanuel-macron-attendu-lundi-au-liban-pour-le-traditionnel-noel-des-troupes-aupres-du-contingent-francais-de-la-finul_6823786_823448.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-21",
+      "title": "Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »",
+      "facts": "Le piratage des systèmes informatiques, le vol et les opérations de blanchiment ont été commis entre le 1ᵉʳ juillet et le 15 décembre, selon le parquet de Paris. Cinq des neuf suspects ont été placés en détention provisoire.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-21",
       "title": "Dans le Morbihan, les tensions persistent après le placement d’un enfant de la communauté des gens du voyage",
@@ -368,20 +400,6 @@
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/societe/article/2026/12/21/dans-le-morbihan-les-tensions-persistent-apres-le-placement-d-un-enfant-de-la-communaute-des-gens-du-voyage_6823810_3224.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-21",
-      "title": "Emmanuel Macron attendu lundi au Liban pour le traditionnel Noël des troupes, auprès du contingent français de la Finul",
-      "facts": "Alors que la mission de la Force intérimaire des Nations unies au Liban (Finul), s’apprête à réduire sa présence au Liban, Paris défend un maintien temporaire des Casques bleus dans une région sous haute tension.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/20/emmanuel-macron-attendu-lundi-au-liban-pour-le-traditionnel-noel-des-troupes-aupres-du-contingent-francais-de-la-finul_6823786_823448.html"
         }
       ]
     },
@@ -403,8 +421,8 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-21",
-      "title": "EN DIRECT, guerre en Ukraine : Kiev visée par des frappes russes ; le pont de Kerch de nouveau endommagé par des bombardements ukrainiens",
-      "facts": "Des attaques russes, dimanche, contre la capitale ukrainienne ont blessé deux personnes, a fait savoir le maire de la ville, Vitali Klitschko, sur Telegram. L’armée ukrainienne a revendiqué une « attaque massive par drones ukrainiens » du pont de Kertch, en…",
+      "title": "EN DIRECT, guerre en Ukraine : en Crimée, la circulation toujours suspendue sur le pont de Kertch, visé par des bombardements ukrainiens",
+      "facts": "Seuls les trains circulaient encore depuis les précédentes attaques de novembre contre ce pont inauguré en 2018 par le président russe, Vladimir Poutine, et que l’armée ukrainienne veut voir finir « au fond de la mer Noire ».",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -424,10 +442,6 @@
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/sport/article/2026/12/20/france-allemagne-portees-par-une-laura-glauser-infranchissable-les-bleues-s-adjugent-un-deuxieme-titre-europeen_6823783_3242.html"
-        },
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/sport/live/2026/12/20/en-direct-france-allemagne-suivez-la-finale-de-l-euro-feminin-de-handball_6823756_3242.html"
         }
       ]
     },
@@ -447,15 +461,19 @@
     },
     {
       "zone": "France",
-      "category": "Sports",
+      "category": "Économie",
       "date": "2026-12-21",
-      "title": "En Iran, l’audace d’une jeune fille qui a osé pénétrer sur un terrain de football saluée par la Prix Nobel de la paix Narges Mohammadi",
-      "facts": "Le geste d’Arefeh Azimi relance le débat sur la place des femmes dans les stades iraniens, six ans après le drame de « Blue Girl », une supportrice arrêtée pour avoir voulu entrer dans un stade et qui s’était immolée.",
+      "title": "Présidentielle 2027 : Mélenchon et Lisnard au coude-à-coude pour la deuxième place derrière Le Pen, selon un nouveau sondage",
+      "facts": "Les candidats de La France insoumise et de Nouvelle Énergie affichent une dynamique favorable quand la leader nationaliste se tasse légèrement, révèle une enquête Toluna Harris Interactive pour M6, RTL et L’Express.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/20/en-iran-l-audace-d-une-jeune-fille-qui-a-ose-penetrer-sur-un-terrain-de-football-saluee-par-la-prix-nobel-de-la-paix-narges-mohammadi_6823780_3210.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-melenchon-et-lisnard-au-coude-a-coude-pour-la-deuxieme-place-derriere-le-pen-selon-un-nouveau-sondage-20261220"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-hostile-a-la-radicalite-du-maire-de-cannes-jean-philippe-tanguy-ne-veut-pas-revivre-un-deuxieme-macron-20261220"
         }
       ]
     },
@@ -478,24 +496,6 @@
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/elections/presidentielles/etes-vous-favorable-a-un-rapprochement-rapide-entre-david-lisnard-et-bruno-retailleau-20261220"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-21",
-      "title": "Présidentielle 2027 : Mélenchon et Lisnard au coude-à-coude pour la deuxième place derrière Le Pen, selon un nouveau sondage",
-      "facts": "Les candidats de La France insoumise et de Nouvelle Énergie affichent une dynamique favorable quand la leader nationaliste se tasse légèrement, révèle une enquête Toluna Harris Interactive pour M6, RTL et L’Express.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-melenchon-et-lisnard-au-coude-a-coude-pour-la-deuxieme-place-derriere-le-pen-selon-un-nouveau-sondage-20261220"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-hostile-a-la-radicalite-du-maire-de-cannes-jean-philippe-tanguy-ne-veut-pas-revivre-un-deuxieme-macron-20261220"
         }
       ]
     },
@@ -538,6 +538,20 @@
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/actualite-france/culte-de-l-ultraviolence-sevices-sexuels-tueries-de-masse-ce-neo-terrorisme-qui-inquiete-les-autorites-20261013"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-21",
+      "title": "Israel's newly-appointed Prime Minister Eisenkot condemns anti-government demonstrations that turned violent",
+      "facts": "Eisenkot, who ousted Netanyahu – Israel’s longest serving premier – indirectly accused his predecessor of inciting violence and chaos to achieve political gains, while other ministers in his cabinet openly slammed Netanyahu over organising the violent riots.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/21/israels-newly-appointed-prime-minister-eisenkot-condemns-anti-government-demonstrations-th"
         }
       ]
     },
@@ -641,29 +655,15 @@
     },
     {
       "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-21",
-      "title": "Jordan executes nine people convicted of terrorism offences",
-      "facts": "The European Union has condemned the hangings, calling it a \"deeply regrettable step\" and urging Jordan to \"reinstate its moratorium on executions.\"",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/20/jordan-executes-nine-people-convicted-of-terrorism-offences"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
       "category": "Faits divers",
       "date": "2026-12-21",
-      "title": "French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ",
-      "facts": "\"I thank the FBI and French intelligence, who made it possible to arrest people who wanted to kill us,\" said the leader of the far-left France Unbowed movement.",
+      "title": "Was für ein Jahr! Rückblick mit dem POLITICO-Team",
+      "facts": "Das POLITICO-Team blickt in dieser Weihnachts-Sonderfolge gemeinsam auf 2026 zurück. Kaum etwas hat das Jahr so geprägt wie der Iran-Krieg, der seit dem 28. Februar die Energiepreise nach oben trieb, die Debatten in der Koalition bestimmte und bis heute die…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "POLITICO",
-          "url": "https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+          "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/was-fur-ein-jahr-ruckblick-mit-dem-politico-team/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     }
