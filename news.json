@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-21 12:38 UTC",
+  "updated_at": "2026-12-21 12:39 UTC",
   "items": [
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-21",
+      "title": "TC Malines - Un homme et une femme condamnés pour \"vols au câlin\"",
+      "facts": "Le tribunal correctionnel de Malines a condamné lundi un homme et une femme pour plusieurs \"vols au câlin\". Les deux prévenus enlaçaient leurs victimes pour leur dérober discrètement des bijoux de valeur. Ils ont écopé de peines allant jusqu'à 37 mois de…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/21/tc-malines-un-homme-et-une-femme-condamnes-pour-vols-au-calin-JJMHOZBODRERZB35RFCMHHXBZE/"
+        }
+      ]
+    },
     {
       "zone": "Belgique",
       "category": "Faits divers",
@@ -100,34 +114,20 @@
       ]
     },
     {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-21",
-      "title": "Équateur : 19 morts à San Vicente après des inondations qui ont même emporté le cimetière",
-      "facts": "Équateur : 19 morts à San Vicente après des inondations qui ont même emporté le cimetière",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/21/equateur-19-morts-a-san-vicente-apres-des-inondations-qui-ont-meme-emporte-le-cimetiere-AQX3YFI6BBH65EHKVUPBDHNHXE/"
-        }
-      ]
-    },
-    {
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-21",
-      "title": "El Gobierno concede por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
-      "facts": "El Ejecutivo en funciones argumenta que la finalidad de la conducta sancionada era “preservar el prestigio” de la Fiscalía y que “la respuesta penal, aun siendo técnicamente correcta, podría resultar materialmente desproporcionada”",
+      "title": "El ex fiscal general: “Entiendo el indulto aprobado hoy por el Gobierno como una reparación simbólica a un fallo profundamente injusto”",
+      "facts": "García Ortiz agradece a Pedro Sánchez y a Félix Bolaños la decisión e insiste en que ejerció su responsabilidad “defendiendo al Estado de derecho”",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html"
+          "url": "https://elpais.com/espana/2026-12-21/el-ex-fiscal-general-entiendo-el-indulto-aprobado-hoy-por-el-gobierno-como-una-reparacion-simbolica-a-un-fallo-profundamente-injusto.html"
         },
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-21/el-ex-fiscal-general-entiendo-el-indulto-aprobado-hoy-por-el-gobierno-como-una-reparacion-simbolica-a-un-fallo-profundamente-injusto.html"
+          "url": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html"
         },
         {
           "name": "EL PAÍS: el periódico global",
@@ -221,13 +221,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-21",
-      "title": "Vox pide asiento en la Mesa del Congreso y confirma que es uno de los puntos en negociación con el PP: \"No está cerrado\"",
-      "facts": "\"La posición concreta es algo de lo que ahora mismo se está hablando\", señala la portavoz de Abascal, que no aclara si su partido aspira a alguna Presidencia&nbsp; Leer",
+      "title": "El Gobierno comienza a trasladar a la Península a los primeros inmigrantes adultos llegados a Ceuta hace cinco meses",
+      "facts": "El Ministerio de Migraciones dice que se trata de perfiles muy vulnerables de personas que ya tienen reconocido el estatuto del refugiado&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/21/6b290915e4d4d827728b4584.html"
+          "url": "https://www.elmundo.es/espana/2026/12/21/6b290b9de4d4d828608b4588.html"
         }
       ]
     },
