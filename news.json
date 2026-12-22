@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-22 16:35 UTC",
+  "updated_at": "2026-12-22 20:29 UTC",
   "items": [
     {
       "zone": "Belgique",
-      "category": "Politique",
+      "category": "Faits divers",
       "date": "2026-12-22",
-      "title": "Le SNPC dénonce le projet de gel de l'indexation des loyers des passoires énergétiques",
-      "facts": "Le Syndicat national des propriétaires et copropriétaires (SNPC) s'oppose au projet du gouvernement bruxellois de geler l'indexation des loyers des logements présentant un certificat de performance énergétique (PEB) de classe F ou G. La mesure concernerait…",
+      "title": "Cyberattaque chez Bpost - Bpost confirme le vol de données de carte d'identité pendant la cyberattaque",
+      "facts": "A la suite de la cyberattaque détectée entre vendredi et samedi sur ses systèmes, Bpost confirme mardi soir que des données à caractère personnel ont été volées. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/le-snpc-denonce-le-projet-de-gel-de-lindexation-des-loyers-des-passoires-energetiques-TZ35TPHZ3JDF3C45MK62DDZ25E/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/cyberattaque-chez-bpost-bpost-confirme-le-vol-de-donnees-de-carte-didentite-pendant-la-cyberattaque-66VAU4ECABGBJH755HYQ5UWDF4/"
         }
       ]
     },
@@ -19,41 +19,13 @@
       "zone": "Belgique",
       "category": "Sports",
       "date": "2026-12-22",
-      "title": "Décès de Diego Maradona - Dix, neuf et huit ans de prison pour les trois principaux accusés de l'équipe soignante",
-      "facts": "Des peines de dix ans, neuf ans et huit ans de prison ont été prononcées mardi contre trois professionnels de santé, principaux accusés du procès de la mort en 2020 de Diego Maradona, a annoncé mardi le tribunal de San Isidro, au terme de six mois de procès…",
+      "title": "Les Belges à l'étranger - Avec un but de Romelu Lukaku, Fenerbahce se qualifie facilement en Coupe de Turquie",
+      "facts": "Fenerbahce s'est qualifié sans encombre pour les huitièmes de finale de la Coupe de Turquie mardi avec une victoire 6-1 contre Erzincanspor, pensionnaire de troisième division. Titulaire, Romelu Lukaku a joué 72 minutes et inscrit le sixième but de siens. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/deces-de-diego-maradona-dix-neuf-et-huit-ans-de-prison-pour-les-trois-principaux-accuses-de-lequipe-soignante-ZJC3N7IXPJFCZGEFHOVMPW2IAQ/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "Espagne : la ville d'Aranda de Duero remporte le jackpot à la loterie de Noël El Gordo",
-      "facts": "Le cava va couler à flots à Aranda de Duero. Cette ville de 34.000 habitants, située dans la province espagnole de Burgos, est devenue mardi la grande gagnante de la traditionnelle loterie de Noël El Gordo, rapportent les médias locaux. ...",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/espagne-la-ville-daranda-de-duero-remporte-le-jackpot-a-la-loterie-de-noel-el-gordo-GVCWJGZ2IVCORNTG4DU3JQ33NQ/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "Procès Maradona : la justice rend son verdict sur les responsabilités dans la mort de \"Dieu\"",
-      "facts": "Procès Maradona : la justice rend son verdict sur les responsabilités dans la mort de \"Dieu\"",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/proces-maradona-la-justice-rend-son-verdict-sur-les-responsabilites-dans-la-mort-de-dieu-52S3XGQRYZHBHJSNLQLSRR6YGA/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/les-belges-a-letranger-avec-un-but-de-romelu-lukaku-fenerbahce-se-qualifie-facilement-en-coupe-de-turquie-HBWFHET74VBDJKJERNLZZSQFPM/"
         }
       ]
     },
@@ -89,27 +61,55 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-22",
-      "title": "Restrictions sur les puces américaines : Pékin menace de prendre des \"contre-mesures\"",
-      "facts": "Restrictions sur les puces américaines : Pékin menace de prendre des \"contre-mesures\"",
+      "title": "Le Chili porte plainte contre des dirigeants d'Anglo American pour la pollution d'une rivière",
+      "facts": "Le Chili porte plainte contre des dirigeants d'Anglo American pour la pollution d'une rivière",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/21/affaire-nvidia-singapour-elargit-lenquete-pekin-reagit-aux-restrictions-americaines-NHHCNF22ZNBYFEAA2KJPPO35OE/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/le-chili-porte-plainte-contre-des-dirigeants-danglo-american-pour-la-pollution-dune-riviere-ZMYTTBPMEBA7HMNLFH5K7OF76E/"
         }
       ]
     },
     {
       "zone": "Belgique",
-      "category": "Politique",
+      "category": "Faits divers",
       "date": "2026-12-22",
-      "title": "Le nouveau Premier ministre israélien va rencontrer Trump aux États-Unis",
-      "facts": "Le nouveau Premier ministre israélien va rencontrer Trump aux États-Unis",
+      "title": "Les États-Unis mènent des exercices militaires près de Cuba sur fond de tensions accrues",
+      "facts": "Les États-Unis mènent des exercices militaires près de Cuba sur fond de tensions accrues",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/le-nouveau-premier-ministre-israelien-va-rencontrer-trump-aux-etats-unis-Z67ZZXRQRFDFJLEKFIBGZYXULY/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/les-etats-unis-menent-des-exercices-militaires-pres-de-cuba-sur-fond-de-tensions-accrues-T5ZJX4VUFVBKBE5W3CYILKBLH4/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-22",
+      "title": "Macron fait ses adieux au Liban, sans \"regret\"",
+      "facts": "Macron fait ses adieux au Liban, sans \"regret\"",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/macron-attendu-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-2LM375AKFNAR7IX744Q4XOVI2Q/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-22",
+      "title": "Catherine Pollard, une solution interne pour diriger l'ONU par intérim",
+      "facts": "Catherine Pollard, une solution interne pour diriger l'ONU par intérim",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/21/catherine-pollard-recommandee-par-le-conseil-de-securite-pour-diriger-lonu-par-interim-K662UC35JFCANER7PQW7GBLJKU/"
         }
       ]
     },
@@ -142,10 +142,6 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/22/6b2a6903fc6c83bb198b45c6.html"
         }
       ]
     },
@@ -181,13 +177,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-22",
-      "title": "La Justicia argentina condena a penas de hasta 10 años al equipo médico de Maradona por homicidio",
-      "facts": "Los seis acusados reciben penas de entre tres y diez años, aunque ninguno entrará en prisión ahora",
+      "title": "Un terremoto de 4,7 con epicentro en oeste granadino se deja sentir en buena parte de Andalucía oriental",
+      "facts": "A las 17.33 horas, un temblor del que no se han reportado daños ha recordado a los granadinos el episodio de este verano y ha obligado a la Junta andaluza a activar el plan de preemergencia",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/argentina/2026-12-22/la-justicia-argentina-condena-a-penas-de-hasta-10-anos-al-equipo-medico-de-maradona-por-homicidio.html"
+          "url": "https://elpais.com/sociedad/2026-12-22/un-terremoto-de-45-sacude-gran-parte-de-la-provincia-de-granada.html"
         }
       ]
     },
@@ -207,40 +203,6 @@
     },
     {
       "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "Sorteo de Lotería de Navidad 2026, en directo | 11076, el Gordo de la Lotería de Navidad",
-      "facts": "41078, segundo premio | 65539, el tercero | 83256 y el 63042, los cuartos | 46081, 80438, 94529, 91256, 09445 y 54028, 68127 y 42599, los ocho quintos premios",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b227c6b21efa0c6388b45a2.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b227ffbe9cf4a63178b457c.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a6fb6e4d4d8352d8b458f.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a68ebe85eceee378b458e.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a831afc6c83032b8b458b.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
       "category": "Économie",
       "date": "2026-12-22",
       "title": "Aranda de Duero y Benavente, los pueblos agraciados por la suerte de la Navidad con 900 millones de euros: “Objetivo cumplido”",
@@ -250,20 +212,54 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/loteria-de-navidad/2026-12-22/aranda-de-duero-y-benavente-los-pueblos-agraciados-por-la-suerte-de-la-navidad-con-casi-900-millones-de-euros-objetivo-cumplido.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b227c6b21efa0c6388b45a2.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2ab59b21efa0da568b457c.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a9f46fc6c83a11b8b458a.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a6fb6e4d4d8352d8b458f.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a68ebe85eceee378b458e.html"
         }
       ]
     },
     {
       "zone": "Espagne",
-      "category": "Économie",
+      "category": "Faits divers",
       "date": "2026-12-22",
-      "title": "El calvo de la suerte de Michelin: \"Yo no he hecho nada, el destino ha querido que tocara aquí\"",
-      "facts": "Alberto Lobo, operario de la factoría del fabricante de neumáticos en Aranda de Duero, ha repartido 580 millones de euros en la ciudad burgalesa. Había cambiado este año el número al que jugaba su sindicato por el del Gordo&nbsp; Leer",
+      "title": "Sorteo de Lotería de Navidad 2026, en directo | 11076, el Gordo de la Lotería de Navidad",
+      "facts": "41078, segundo premio | 65539, el tercero | 83256 y el 63042, los cuartos | 46081, 80438, 94529, 91256, 09445 y 54028, 68127 y 42599, los ocho quintos premios",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-22",
+      "title": "Voluntad en guante de terciopelo",
+      "facts": "\"Cayetana es una de esas personas a las que Lázaro Carreter definía como cultas; esto es, que saben cambiar de registro idiomático\"&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a9f46fc6c83a11b8b458a.html"
+          "url": "https://www.elmundo.es/espana/2026/12/22/6b2abde2e4d4d8ab0d8b4589.html"
         }
       ]
     },
@@ -283,15 +279,127 @@
     },
     {
       "zone": "France",
-      "category": "Économie",
+      "category": "Politique",
       "date": "2026-12-22",
-      "title": "A Stellantis, l’usine Citroën de Rennes sera encore arrêtée pendant un mois en février 2027",
-      "facts": "Le site breton enchaîne les périodes de chômage depuis le mois d’octobre alors que les commandes reculent. Stellantis négocie en parallèle avec le constructeur chinois Dongfeng, qui produira ses voitures à Rennes dès 2028.",
+      "title": "Flavio Bolsonaro visé par une opération de police contre le blanchiment, au Brésil",
+      "facts": "Après sa défaite face à Lula, le 25 octobre, lors de l’élection présidentielle, Flavio Bolsonaro avait fui aux Etats-Unis, où il se trouve toujours.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/22/a-stellantis-l-usine-citroen-de-rennes-sera-encore-arretee-pendant-un-mois-en-fevrier-2027_6824538_3234.html"
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/flavio-bolsonaro-vise-par-une-operation-de-police-contre-le-blanchiment-au-bresil_6824565_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-22",
+      "title": "En Slovénie, l’adoption d’une loi visant les financements étrangers des ONG ravive les craintes d’une dérive autoritaire",
+      "facts": "Le texte vise à interdire la participation des organisations de la société civile aux campagnes des élections ou des référendums en cas de financements extérieurs à la Slovénie. L’« autoritarisme » du premier ministre slovène, Janez Jansa, est dénoncé depuis…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/en-slovenie-l-adoption-d-une-loi-visant-les-financements-etrangers-des-ong-ravive-les-craintes-d-une-derive-autoritaire_6824563_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-22",
+      "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky estime que la Chine pourrait « arrêter cette guerre »",
+      "facts": "« A ce jour, la Chine se tient à l’écart du processus de négociation. Dans tous les cas, c’est mieux que de se ranger du côté de la Russie », a déclaré Volodymyr Zelensky lors de la réunion annuelle des ambassadeurs ukrainiens. « Souhaiterions-nous que la…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-volodymyr-zelensky-estime-que-la-chine-pourrait-arreter-cette-guerre_6823647_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-22",
+      "title": "Victime d’une cyberattaque, la Commission de la carte de presse reconnaît une fuite de données et appelle les journalistes à la vigilance",
+      "facts": "La Commission de la carte d’identité des journalistes professionnels a confirmé, mardi 22 décembre, avoir subi une intrusion. Le parquet de Paris a ouvert une enquête pour « atteintes à un système de traitement automatisé de données ».",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/22/victime-d-une-cyberattaque-la-commission-de-la-carte-de-presse-reconnait-une-fuite-de-donnees-et-appelle-les-journalistes-a-la-vigilance_6824562_4408996.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-22",
+      "title": "Marine Le Pen réfléchit au retrait de son pourvoi en cassation, synonyme de condamnation définitive, pour éviter l’inéligibilité",
+      "facts": "La candidate du RN à l’élection présidentielle attend un signe de la Cour de cassation, qui la rassurerait sur les conséquences d’une cassation de l’arrêt de la cour d’appel qui l’a condamnée dans l’affaire des assistants parlementaires européens du Front…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/22/marine-le-pen-confrontee-au-risque-d-ineligibilite-reflechit-au-retrait-de-son-pourvoi-synonyme-de-condamnation-definitive_6824560_823448.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-22",
+      "title": "Donald Trump veut intégrer à la Maison Blanche un bâtiment hébergeant le siège de la Croix-Rouge américaine",
+      "facts": "Cette vente, annoncée par le « Washington Post » lundi et dénoncée par la Croix-Rouge et des parlementaires démocrates, donnerait au milliardaire une implantation durable au cœur de la capitale, à quelques centaines de mètres de la Maison Blanche.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-veut-integrer-a-la-maison-blanche-un-batiment-hebergeant-le-siege-de-la-croix-rouge-americaine_6824559_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-22",
+      "title": "Le retour contrarié de Meghan et Harry en Grande-Bretagne, chronique d’une famille royale divisée",
+      "facts": "Six mois après la réinstallation du couple au Royaume-Uni, au retour de six ans passés aux Etats-Unis, la presse britannique relate leurs moindres faits et gestes, soulignant les rancœurs au sein d’une famille royale toujours appréciée par plus de la moitié…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/le-retour-contrarie-de-meghan-et-harry-en-grande-bretagne-chronique-d-une-famille-royale-divisee_6824557_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-22",
+      "title": "Affaire Joanne Young : huit ans de prison pour un sixième accusé, dans un procès rappelant l’affaire Pelicot",
+      "facts": "Philip Young, âgé de 50 ans, a été condamné lundi à la prison à vie pour avoir violé et drogué sa femme pendant des années et l’avoir livrée à des inconnus. Quatre autres hommes ont été condamnés le même jour à des peines allant de neuf à quatorze ans de…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/affaire-joanne-young-huit-ans-de-prison-pour-un-sixieme-accuse-dans-un-proces-rappelant-l-affaire-pelicot_6824556_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-22",
+      "title": "Meurtres, enlèvements, incendies, menaces… Les villes du Nord gangrenées par la violence du trafic de drogue",
+      "facts": "RÉCIT - Après les deux fusillades qui ont eu lieu le week-end dernier, en moins de 24 heures, à Lille et Roubaix, faisant trois morts, la piste de règlements de comptes est privilégiée. Une nouvelle démonstration de la brutalité sur fond de narcotrafic qui…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/actualite-france/meurtres-enlevements-incendies-menaces-les-villes-du-nord-gangrenees-par-la-violence-du-trafic-de-drogue-20261222"
         }
       ]
     },
@@ -299,13 +407,27 @@
       "zone": "France",
       "category": "Économie",
       "date": "2026-12-22",
-      "title": "Budget 2027 : les ministres priés de reporter les « engagements structurants » après la présidentielle",
-      "facts": "Dans une circulaire publiée mardi 22 décembre, Bercy gèle d’emblée 6,5 % des crédits, soit 10,9 milliards d’euros, afin de laisser les coudées franches au futur exécutif.",
+      "title": "« C’est une crise inédite » : les saisies de cocaïne ont atteint des records en 2025 selon l’Ofast",
+      "facts": "DÉCRYPTAGE - Les saisies de cocaïne ont bondi de 263 % entre 2023 et 2025, atteignant un niveau sans précédent en France. Derrière ces volumes, une poignée de réseaux, majoritairement français, pilotent l’essentiel des importations.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/22/budget-2027-les-ministres-pries-de-reporter-les-engagements-structurants-apres-la-presidentielle_6824536_823448.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/actualite-france/c-est-une-crise-inedite-les-saisies-de-cocaine-ont-atteint-des-records-en-2025-selon-l-ofast-20261222"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-22",
+      "title": "Vitraux de Notre-Dame : la polémique rebondit et se focalise sur l’entêtement d’Emmanuel Macron",
+      "facts": "RÉCIT - Vilipendé depuis sa décision de remplacer les verrières de Viollet-le-Duc, le chef de l’État est de nouveau au centre des critiques. Une descendante de l’architecte déplore que sa famille n’ait pas été consultée et Stéphane Bern martèle que le geste…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/culture/patrimoine/vitraux-de-notre-dame-la-polemique-rebondit-et-se-focalise-sur-l-entetement-d-emmanuel-macron-20261222"
         },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
@@ -315,71 +437,15 @@
     },
     {
       "zone": "France",
-      "category": "Faits divers",
+      "category": "Économie",
       "date": "2026-12-22",
-      "title": "Après la disparition en Allemagne de Luka, Français de 21 ans, sa famille tente de mobiliser",
-      "facts": "Parallèlement à l’enquête ouverte des deux côtés de la frontière, famille et bénévoles participent aux recherches pour retrouver l’étudiant, disparu le 12 décembre, après avoir été expulsé d’une boîte de nuit de Kehl, près de Strasbourg.",
+      "title": "« Un doigt d’honneur aux alliés des États-Unis » : le coup de force américain contre l’Europe sur le marché des puces électroniques",
+      "facts": "DÉCRYPTAGE - La loi adoptée lundi par le Congrès vise à imposer au groupe néerlandais ASML la politique des États-Unis vis-à-vis de la Chine. Les Pays-Bas et l’Union européenne dénoncent cette offensive extraterritoriale, mais restent muets sur leur riposte.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/22/apres-la-disparition-en-allemagne-de-luka-francais-de-21-ans-sa-famille-tente-de-mobiliser_6824535_3224.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-22",
-      "title": "En Corée du Sud, un professeur crée la polémique en évoquant les dates de naissance d’anciens dirigeants nord-coréens",
-      "facts": "Une loi sur l’éducation à la réunification permet de parler de l’histoire de la Corée du Nord, à condition de « protéger les fondements de la démocratie libérale ». Une autre interdit tout éloge du régime de Pyongyang ou de ses dirigeants.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/22/en-coree-du-sud-un-professeur-cree-la-polemique-en-evoquant-les-dates-de-naissance-d-anciens-dirigeants-nord-coreens_6824533_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-22",
-      "title": "Mort de Diego Maradona : des peines de dix, neuf et huit ans de prison pour les trois principaux accusés de l’équipe soignante",
-      "facts": "L’ancien footballeur est mort à l’âge de 60 ans le 25 novembre 2020, après avoir été pris en charge pour un arrêt cardiorespiratoire et un œdème pulmonaire.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/22/proces-de-la-mort-de-diego-maradona-des-peines-de-dix-neuf-et-huit-ans-de-prison-pour-les-trois-principaux-accuses-de-l-equipe-soignante_6824532_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-22",
-      "title": "Gadi Eisenkot, le premier ministre israélien, va rencontrer Donald Trump aux Etats-Unis",
-      "facts": "Le nouveau chef du gouvernement israélien, qui a succédé le 10 décembre à Benyamin Nétanyahou, effectue son premier voyage chez son allié américain, espérant faire perdurer leur lien.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/22/gadi-eisenkot-le-premier-ministre-israelien-va-rencontrer-donald-trump-aux-etats-unis_6824531_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-22",
-      "title": "La prolongation des soldes d’hiver par le gouvernement divise les professionnels du commerce",
-      "facts": "La mesure prise par le premier ministre, Sébastien Lecornu, lundi, vise à soutenir les commerçants pénalisés ces dernières semaines par les dégradations et les fermetures temporaires en marge des mobilisations sociales.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/22/la-prolongation-des-soldes-d-hiver-par-le-gouvernement-divise-les-professionnels-du-commerce_6824530_3234.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/economie/un-doigt-d-honneur-aux-allies-des-etats-unis-le-coup-de-force-americain-contre-l-europe-sur-le-marche-des-puces-electroniques-20261222"
         }
       ]
     },
@@ -387,59 +453,13 @@
       "zone": "France",
       "category": "Économie",
       "date": "2026-12-22",
-      "title": "Chaleur renouvelable : les dépôts de demandes pour le fonds chaleur reprendront « d’ici fin janvier »",
-      "facts": "Le 3 novembre, le gouvernement avait annoncé une suspension du dispositif, en raison du « nombre important de projets déposés en 2026 ». Le nouveau budget de l’Etat prévoit une baisse de l’enveloppe, passant de 800 millions d’euros cette année à 500 millions…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/planete/article/2026/12/22/chaleur-renouvelable-les-depots-de-nouvelles-demandes-pour-le-fonds-chaleur-reprendront-d-ici-fin-janvier_6824528_3244.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "«Je n’ai pas dit que nous allions arrêter l’intégralité de l’aide» : que veut vraiment Marine Le Pen sur le dossier ukrainien ?",
-      "facts": "DÉCRYPTAGE - La candidate du RN a défendu dimanche sur LCP son refus de tout nouvel engagement financier à destination de Kiev, mais confirmé qu’elle continuerait à livrer des armes, distribuer de l’aide humanitaire et former des soldats.",
+      "title": "SpaceX réalise une prouesse scientifique en parvenant à rattraper le deuxième étage de sa mégafusée Starship",
+      "facts": "Le second étage de la fusée, le vaisseau, a été récupéré avec succès autour de 20h45, heure française, sur le pas de tir de Starbase. La veille, l’entreprise d’Elon Musk était parvenue à réceptionner le propulseur.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/je-n-ai-pas-dit-que-nous-allions-arreter-l-integralite-de-l-aide-que-veut-vraiment-marine-le-pen-sur-le-dossier-ukrainien-20261222"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "La Russie sonde l’opinion publique sur un éventuel recours à l’arme nucléaire en Ukraine",
-      "facts": "Alors que la guerre en Ukraine se poursuit, l’institut de sondage russe VTsIOM a intégré une question sur le recours à l’arme nucléaire dans l’une de ses enquêtes. Une démarche qui suscite des interrogations sur les intentions du Kremlin.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/la-russie-sonde-l-opinion-publique-sur-un-eventuel-recours-a-l-arme-nucleaire-en-ukraine-20261222"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "Guerre en Ukraine : Zelensky assure avoir discuté avec Trump avant les trêves de fin d'année",
-      "facts": "Russes et Ukrainiens sont convenus d’observer trois courts cessez-le-feu au moment des fêtes. Volodymyr Zelensky a aussi indiqué avoir évoqué avec Donald Trump la prochaine étape des échanges de prisonniers.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-zelensky-assure-avoir-discute-avec-trump-avant-les-treves-de-fin-d-annee-20261222"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-la-ville-de-zaporijjia-est-confrontee-a-une-situation-extremement-difficile-affirme-volodymyr-zelensky-20261222"
+          "url": "https://www.lefigaro.fr/secteur/high-tech/spacex-realise-une-prouesse-scientifique-en-parvenant-a-rattraper-le-deuxieme-etage-de-sa-megafusee-starship-20261222"
         }
       ]
     },
@@ -447,27 +467,13 @@
       "zone": "France",
       "category": "Économie",
       "date": "2026-12-22",
-      "title": "La France contrainte d’emprunter 340 milliards d’euros en 2027, un record",
-      "facts": "Alors que la dette continue sa course folle (119,6% du PIB), le pays va devoir se financer plus que jamais sur les marchés, dans un contexte de taux élevés.",
+      "title": "« À Milan, après toutes les factures, il ne me restait rien » : ces Italiens qui quittent le nord du pays face à la flambée du coût de la…",
+      "facts": "DÉCRYPTAGE - Enseignants, policiers, infirmiers, employés des postes… De plus en plus de fonctionnaires fuient les métropoles et la région autour du lac de Côme, devenues hors de prix.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/conjoncture/la-france-contrainte-d-emprunter-340-milliards-d-euros-en-2027-un-record-20261222"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "«Ce hacking me met en danger» : après la cyberattaque de la Commission de la carte de presse, des milliers de journalistes français exposés",
-      "facts": "RÉCIT - Alors que le secteur des médias accuse le coup après le piratage des données de l’organisme chargé de délivrer les cartes de presse, les zones d’ombre restent nombreuses au lendemain de l’attaque.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/ce-hacking-me-met-en-danger-apres-la-cyberattaque-de-la-commission-de-la-carte-de-presse-des-milliers-de-journalistes-francais-exposes-20261222"
+          "url": "https://www.lefigaro.fr/conjoncture/a-milan-apres-toutes-les-factures-il-ne-me-restait-rien-ces-italiens-qui-quittent-le-nord-du-pays-face-a-la-flambee-du-cout-de-la-vie-20261222"
         }
       ]
     },
@@ -482,6 +488,62 @@
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/elections/presidentielles/ni-extremes-ni-ultra-anti-lisnard-assume-francois-bayrou-a-la-recherche-de-candidats-nouveaux-20261222"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-22",
+      "title": "US holds military drills near Cuba as Trump continues to heap pressure on Havana",
+      "facts": "Trump recently said he believed \"something very dramatic and positive will happen with Cuba\" in the next two years.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-22",
+      "title": "Trump eyes historic Red Cross headquarters for White House expansion",
+      "facts": "Democratic congressional leaders have pledged to block the deal, describing it as an abuse of presidential power.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/22/trump-eyes-historic-red-cross-headquarters-for-white-house-expansion"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Sports",
+      "date": "2026-12-22",
+      "title": "Aerial footage shows Ecuadorian town buried in mud after deadly slides",
+      "facts": "Mudslides in San Vicente, Ecuador killed 19, left homes buried in debris and one person missing, as residents and rescuers struggle in a state of emergency.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/22/aerial-footage-shows-ecuadorian-town-buried-in-mud-after-deadly-slides"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-22",
+      "title": "Latest news bulletin | December 22nd, 2026 – Evening",
+      "facts": "Catch up with the most important stories from around Europe and beyond this December 22nd, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-evening"
         }
       ]
     },
@@ -533,15 +595,29 @@
     },
     {
       "zone": "Union européenne",
-      "category": "Économie",
+      "category": "Faits divers",
       "date": "2026-12-22",
-      "title": "Latest news bulletin | December 22nd, 2026 – Midday",
-      "facts": "Catch up with the most important stories from around Europe and beyond this December 22nd, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "title": "CDC outlines its plan to fix America’s measles problem",
+      "facts": "The plan to win back the nation's measles-eliminations status includes improving immunization coverage.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-midday"
+          "name": "POLITICO",
+          "url": "https://www.politico.com/news/2026/12/22/cdc-outlines-its-plan-to-fix-americas-measles-problem-01224274?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-22",
+      "title": "Resignation calls hound Mitsotakis as Greek spyware case heats up",
+      "facts": "Greece's prime minister is under growing pressure over the \"Predator\" scandal, which has dogged his government for years.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/greek-prime-minister-mitsotakis-faces-new-calls-to-resign-as-spyware-case-heats-up/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     },
@@ -549,13 +625,13 @@
       "zone": "Union européenne",
       "category": "Économie",
       "date": "2026-12-22",
-      "title": "Kremlin-linked sites seed chatbots with false stories, researcher says",
-      "facts": "A fabricated Macron-Burnham call spread via pro-Kremlin media and the Pravda Network into AI chatbots, Dosimeter researcher Pavel Gurov told Euronews. His team found Kremlin narratives in up to 23% of AI answers about Spain from fake local news sites…",
+      "title": "EU runs short of options to fend off US chip export curbs",
+      "facts": "Brussels plans no immediate retaliation — and still hopes dialogue can prevail.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/22/kremlin-linked-sites-seed-chatbots-with-false-stories-researcher-says"
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/eu-seeks-talks-with-us-over-chip-curbs-holds-fire-on-retaliation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     },
@@ -563,27 +639,13 @@
       "zone": "Union européenne",
       "category": "Sports",
       "date": "2026-12-22",
-      "title": "Germany 'a bit out of training' but no case for restructuring, says economy minister",
-      "facts": "Industrial AI, defence start-ups and nuclear rethink: Katherina Reiche explains to Euronews how Germany can regain economic strength and why the EU should ease off regulation.",
+      "title": "Cybersécurité : les autorités alertent sur un Noël à risque",
+      "facts": "Les attaques informatiques se multiplient en raison des progrès de l’intelligence artificielle. Certains organismes publics n’hésitent plus à couper préventivement des applications pour ménager leurs équipes pendant la trêve.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "UK and Azerbaijan sign the 'largest' defence cooperation plan for 2027",
-      "facts": "In a significant geopolitical move, Azerbaijan and the UK sign a joint 2027 defence plan covering military training, cybersecurity and capability development.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/22/uk-and-azerbaijan-sign-the-largest-defence-cooperation-plan-for-2027"
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/cybersecurite-les-autorites-alertent-sur-un-noel-a-risque/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     },
@@ -591,83 +653,13 @@
       "zone": "Union européenne",
       "category": "Économie",
       "date": "2026-12-22",
-      "title": "Commerce, IA, Ukraine… Les députés européens veulent amadouer leurs homologues américains",
-      "facts": "Des parlementaires européens vont se rendre à Washington en début d’année prochaine pour échanger avec les démocrates, désormais majoritaires au Congrès. Mais ils ne savent pas quel accueil leur sera réservé.",
+      "title": "Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’",
+      "facts": "Sharp criticism greets a suggestion from Donald Trump's envoy that American security guarantees for Ukraine depend on a wider deal with Vladimir Putin.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "POLITICO",
-          "url": "https://www.politico.eu/article/commerce-ia-ukraine-les-deputes-europeens-veulent-amadouer-leurs-homologues-americains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-22",
-      "title": "Brussels completes €45B payout to cash-strapped Ukraine",
-      "facts": "EU leaders are preparing another multibillion-euro loan to help Kyiv finance its war effort in 2027.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/brussels-completes-e45b-payout-to-cash-strapped-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "Poland’s president invokes Orwell’s 1984 to block bill targeting Russian disinformation",
-      "facts": "In his latest clash with Donald Tusk’s government, Karol Nawrocki said the law was \"dangerous for citizens.\"",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/poland-president-invokes-orwell-1984-block-bill-targeting-russia-disinformation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-22",
-      "title": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
-      "facts": "The use of the FP-7 is a positive sign for Europe's Freyja missile shield program, which relies on the Ukrainian-made interceptor.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-22",
-      "title": "Preventing the preventable: Tackling Catheter-Associated UTIs",
-      "facts": "The European CAUTI-On Alliance, launched at the European Parliament, calls for coordinated action to prevent catheter-associated urinary tract infections, strengthen patient safety and tackle antimicrobial resistance.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/sponsored-content/preventing-the-preventable-tackling-catheter-associated-utis/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-22",
-      "title": "Trump, Putin und Europa: Wie sicher wird 2027? Mit Wolfgang Ischinger",
-      "facts": "In der zweiten Weihnachts-Sonderedition des Berlin Playbooks blickt Wolfgang Ischinger, langjähriger Vorsitzender der Münchner Sicherheitskonferenz, auf ein außenpolitisch bedrückendes Jahr und auf das, was 2027 bringt. Seine Bilanz fällt nüchtern aus: Es…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/trump-putin-und-europa-wie-sicher-wird-2027-mit-wolfgang-ischinger/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+          "url": "https://www.politico.eu/article/world-leaders-decry-kushners-panicky-ultimatums-on-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     }
