@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-22 00:28 UTC",
+  "updated_at": "2026-12-22 04:37 UTC",
   "items": [
     {
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-22",
-      "title": "Au Royaume-Uni, la guerre des sapins oppose minimalistes et maximalistes",
-      "facts": "Au Royaume-Uni, la guerre des sapins oppose minimalistes et maximalistes",
+      "title": "Douzaines d'arrestations lors de tensions près d'un squat emblématique évacué à Berlin",
+      "facts": "La police allemande a interpellé 27 personnes près de bâtiments notoirement utilisés comme squat par des sympathisants de la mouvance de gauche dans le quartier de Friedrichshain, à Berlin. Quatre policiers ont été blessés, a communiqué la police de la…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/21/au-royaume-uni-la-guerre-des-sapins-oppose-minimalistes-et-maximalistes-YE7T3HLNL5HIZFMIVIVJWINDGU/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/douzaines-darrestations-lors-de-tensions-pres-dun-squat-emblematique-evacue-a-berlin-XUGAOQT2VNEKZA6A76IQAX5L4U/"
         }
       ]
     },
@@ -19,13 +19,13 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-22",
-      "title": "La ville ukrainienne de Zaporijjia s'apprête à passer Noël sous des filets antidrones",
-      "facts": "La ville ukrainienne de Zaporijjia s'apprête à passer Noël sous des filets antidrones",
+      "title": "Cyberattaques en Australie : des criminels \"opportunistes\" en cause",
+      "facts": "Des criminels opportunistes, et non des acteurs étatiques, sont à l'origine d'une vague de cyberattaques contre l'Australie, ont déclaré mardi des responsables des services de renseignement. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/21/la-ville-ukrainienne-de-zaporijjia-sapprete-a-passer-noel-sous-des-filets-antidrones-AXR3NLLVARA7RB7QJF274T6Z7A/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/cyberattaques-en-australie-des-criminels-opportunistes-en-cause-UGL7PK5RLFGDJMGWKCPRSBXSIU/"
         }
       ]
     },
@@ -363,6 +363,52 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-22",
+      "title": "Course à la Maison Blanche : Marco Rubio laisse planer le doute sur sa candidature à l’investiture républicaine",
+      "facts": "Le chef de la diplomatie des Etats-Unis, désormais à égalité dans les sondages avec le vice-président, J. D. Vance, aurait, selon ces enquêtes, de meilleures chances face à un adversaire démocrate. Mais cet ancien faucon conservateur risque d’être renvoyé au…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/course-a-la-maison-blanche-marco-rubio-laisse-planer-le-doute-sur-sa-candidature-a-l-investiture-republicaine-pour-2028_6824338_3210.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/john-mcentee-le-trublion-maga-que-l-extreme-droite-americaine-reve-d-avoir-a-la-maison-blanche-20261222"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-22",
+      "title": "La nomination de Laurent Ulrich comme cardinal contestée par des victimes de violences sexuelles qui mettent en cause sa gestion à Lille",
+      "facts": "Un collectif reproche à l’archevêque de Paris, qui doit être nommé cardinal par Léon XIV en février, d’avoir maintenu dans l’Eglise, pendant son mandat à Lille, Jacques Delfosse, un prêtre condamné pour viols sur mineures. Mgr Ulrich affirme, de son côté, lui…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/22/la-nomination-de-laurent-ulrich-comme-cardinal-contestee-par-des-victimes-de-violences-sexuelles-qui-mettent-en-cause-sa-gestion-a-lille_6824206_3224.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-22",
+      "title": "Au Pérou, les recherches s’achèvent après la coulée de boue qui a fait 25 morts dans un village de montagne",
+      "facts": "Les autorités ont annoncé avoir retrouvé, lundi, les deux derniers corps des personnes portées disparues, un homme de 28 ans et un adolescent de 15 ans. Elles attribuent la catastrophe à de fortes pluies.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-les-recherches-s-achevent-apres-la-coulee-de-boue-qui-a-fait-25-morts-dans-un-village-de-montagne_6824173_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-22",
       "title": "EN DIRECT, guerre en Ukraine : la Russie prépare de nouvelles frappes de missiles contre le territoire ukrainien, selon Volodymyr Zelensky",
       "facts": "Le président ukrainien a appelé, lundi soir, la population à ne pas négliger les alertes aériennes et a insisté sur la nécessité d’accélérer les livraisons de systèmes de défense antiaérienne à son pays.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -420,7 +466,7 @@
       "category": "Politique",
       "date": "2026-12-22",
       "title": "Au Liban, Emmanuel Macron appelle au déploiement d’une « nouvelle mission multinationale » après la Finul",
-      "facts": "Le chef de l’Etat français appelle au respect de la souveraineté du territoire libanais, au départ des troupes israéliennes du sud du pays, et au désarmement du Hezbollah pour établir la paix.",
+      "facts": "En déplacement au pays du Cèdre, lundi, le président français a demandé que la souveraineté du territoire libanais soit respectée, insistant sur le départ des troupes israéliennes et le désarmement du Hezbollah pour pouvoir établir la paix.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -434,48 +480,6 @@
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/international/veste-treillis-revue-militaire-reunion-de-mission-les-images-de-la-visite-d-emmanuel-macron-aupres-des-casques-bleus-francais-au-liban-20261221"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-22",
-      "title": "L’IA a-t-elle une influence sur les campagnes électorales ? Ce que nous apprennent les élections passées",
-      "facts": "La démocratisation de l’intelligence artificielle générative laissait craindre un flot de contenus trompeurs à même de déstabiliser les élections. Les précédents scrutins, en France et à l’étranger, montrent que cette menace est pour l’heure à relativiser et…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/21/l-ia-a-t-elle-une-influence-sur-les-campagnes-electorales-ce-que-nous-apprennent-les-elections-passees_6824129_4408996.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "Morbihan : l’enfant placé de la communauté des gens du voyage va être confié à des membres de sa famille",
-      "facts": "Denzel, 9 ans, a été placé la semaine dernière après avoir dénoncé des violences physiques et agressions sexuelles dans sa famille. Tous les soirs depuis jeudi, des membres de la communauté des gens du voyage ont bloqué des routes pour protester contre le…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/21/morbihan-l-enfant-place-de-la-communaute-des-gens-du-voyage-va-etre-confie-a-des-membres-de-sa-famille_6824130_3224.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "Les soldes d’hiver seront prolongés d’une semaine, en soutien aux commerçants touchés par les dégradations cet automne",
-      "facts": "Cet arrêté complétera « deux circulaires prises à l’automne (…) pour favoriser les ouvertures dominicales et mettre en œuvre un accompagnement renforcé des commerçants touchés par les troubles urbains », a annoncé Sébastien Lecornu.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/21/les-soldes-d-hiver-seront-prolonges-d-une-semaine-en-soutien-aux-commercants-touches-par-les-degradations-cet-automne_6824126_3234.html"
         }
       ]
     },
@@ -546,20 +550,6 @@
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/politique/guillaume-tabard-pour-macron-la-corse-en-guise-de-conclusion-20261221"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-22",
-      "title": "Cyberattaques bancaires : la BCE conseille aux Européens d’avoir une petite réserve d’argent liquide chez eux",
-      "facts": "«Les gens n’ont pas à craindre que leur argent disparaisse», mais doivent «se préparer à davantage de retards et de perturbations», a déclaré Anneli Tuominen, membre du conseil de surveillance de la BCE.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-bancaires-la-bce-conseille-aux-europeens-d-avoir-une-petite-reserve-d-argent-liquide-chez-eux-20261221"
         }
       ]
     },
@@ -672,6 +662,20 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/21/judge-overturns-memphis-mans-murder-conviction-after-nearly-two-decades"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-22",
+      "title": "Trump, Putin und Europa: Wie sicher wird 2027? Mit Wolfgang Ischinger",
+      "facts": "In der zweiten Weihnachts-Sonderedition des Berlin Playbooks blickt Wolfgang Ischinger, langjähriger Vorsitzender der Münchner Sicherheitskonferenz, auf ein außenpolitisch bedrückendes Jahr und auf das, was 2027 bringt. Seine Bilanz fällt nüchtern aus: Es…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/trump-putin-und-europa-wie-sicher-wird-2027-mit-wolfgang-ischinger/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     }
