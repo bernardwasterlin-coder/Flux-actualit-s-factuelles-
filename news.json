@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-23 16:35 UTC",
+  "updated_at": "2026-12-23 20:25 UTC",
   "items": [
     {
       "zone": "Belgique",
-      "category": "Faits divers",
+      "category": "Politique",
       "date": "2026-12-23",
-      "title": "La rénovation du Casino-Kursaal de Knokke-Heist débutera après les vacances d'hiver",
-      "facts": "La rénovation du Casino-Kursaal de Knokke-Heist débutera dès la fin des vacances d'hiver (Noël), a annoncé mercredi la station balnéaire. Le chantier durera près de sept ans, avec une réouverture prévue en 2033. ...",
+      "title": "Paris-Roubaix - Prévu le même jour que les présidentielles, Paris-Roubaix s'interroge sur son calendrier",
+      "facts": "Les organisateurs de Paris-Roubaix ont indiqué vouloir \"trouver la meilleure solution possible\", après que le nouveau calendrier électoral, annoncé mercredi par l'Élysée, a fait coïncider le premier tour de la présidentielle et la prestigieuse course…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/23/la-renovation-du-casino-kursaal-de-knokke-heist-debutera-apres-les-vacances-dhiver-6HCKQWFVBZAJPB2DDTJ6YYQM44/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/23/paris-roubaix-prevu-le-meme-jour-que-les-presidentielles-paris-roubaix-sinterroge-sur-son-calendrier-FTRPVMCSKFFJLEIRHUT4QSJHCM/"
         }
       ]
     },
@@ -126,6 +126,14 @@
           "url": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html"
         },
         {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html"
+        },
+        {
           "name": "Portada // elmundo",
           "url": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html"
         },
@@ -136,14 +144,6 @@
         {
           "name": "Portada // elmundo",
           "url": "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/22/6b2aaf5dfc6c8351068b458f.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261223/11715763/cayetana-alvarez-toledo-promete-regeneracion-reforma-reglamento-congreso.html"
         }
       ]
     },
@@ -183,13 +183,27 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-23",
-      "title": "Última hora de la actualidad política, en directo | La Mesa del Congreso cesa al letrado mayor y PP y Vox proponen reducir a la mitad la…",
-      "facts": "El Rey recibe esta tarde a los presidentes del Congreso y Senado | Cayetana Álvarez de Toledo anuncia una “ambiciosa” reforma del reglamento de la Cámara | Pepa Millán anticipa que “habrá una reforma del reglamento” para terminar con “el sainete” del uso de…",
+      "title": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
+      "facts": "La nueva mayoría de PP y Vox en el órgano de gobierno de la Cámara acuerda también suprimir la figura del coordinador del Grupo Mixto",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html"
+          "url": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "El PSOE y las izquierdas cargan contra la prohibición de las lenguas cooficiales en el Congreso: “Mal vamos”",
+      "facts": "Las fuerzas progresistas exhiben unidad y se coordinan para la votación de los miembros de la Mesa",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-23/el-psoe-y-las-izquierdas-cargan-contra-la-prohibicion-de-las-lenguas-cooficiales-en-el-congreso-mal-vamos.html"
         }
       ]
     },
@@ -209,15 +223,15 @@
     },
     {
       "zone": "Espagne",
-      "category": "Faits divers",
+      "category": "Économie",
       "date": "2026-12-23",
-      "title": "Pepa Millán, vicepresidenta primera del Congreso de los Diputados",
-      "facts": "La que fuera portavoz de Vox en la anterior legislatura ha recibido el apoyo de 128 diputados",
+      "title": "PP y Vox plantean recortar a la mitad la subvención fija a los grupos y la oposición denuncia un intento de \"asfixiar\" a las minorías",
+      "facts": "La propuesta perjudica las cuentas de los grupos medianos y pequeños, pues pasarían de unos 30.000 a 15.000 euros al mes&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html"
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0851e4d4d8f5718b456f.html"
         }
       ]
     },
@@ -225,13 +239,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-23",
-      "title": "21 años, un escaño de Vox por Granada y estudiante de doble grado: así es la diputada más joven de la democracia",
-      "facts": "Elisa Gómez-Caminero, que llegó al partido a través de Vox Jóvenes, compaginará la actividad parlamentaria con los exámenes de Derecho y Relaciones Internacionales",
+      "title": "Guerra abierta entre la Fiscalía Anticorrupción y el juez Calama: el Ministerio Público solicita que éste deje de instruir el 'caso…",
+      "facts": "EL MUNDO ha venido informando de los continuos choques mantenidos entre el fiscal y el instructor.&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-23/21-anos-un-escano-de-vox-por-granada-y-estudiante-de-doble-grado-asi-es-la-diputada-mas-joven-de-la-democracia.html"
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/23/6b2bb4f8e9cf4a507c8b4575.html"
         }
       ]
     },
@@ -239,35 +253,27 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-23",
-      "title": "Congreso, día uno",
-      "facts": "Aquello que ha hecho de Cayetana una figura incómoda en su partido puede hacer de ella una buena presidenta del Congreso&nbsp; Leer",
+      "title": "Ucrania llega a Nochebuena con una tregua que expira la noche de Navidad tras otra sangrienta jornada con al menos 15 muertos en ataques…",
+      "facts": "El primero de los tres altos el fuego pactados con Rusia debe comenzar esta noche a las 22.01 horas de Madrid&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/23/6b2bba9cfc6c83126d8b45cd.html"
+          "url": "https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html"
         }
       ]
     },
     {
       "zone": "Espagne",
-      "category": "Faits divers",
+      "category": "Sports",
       "date": "2026-12-23",
-      "title": "Muere a los 96 años Clint Eastwood, el último gran clásico del cine americano",
-      "facts": "Dirigió más de 40 películas con clásicos irrefutables como Sin perdón o Los puentes de Madison, fue icono del western y del cine de acción con personajes como el Hombre sin Nombre y Harry el Sucio, y su filmografía a lo largo de más de seis décadas refleja…",
+      "title": "Un vocal del CGPJ denuncia injerencias políticas en el sector progresista para bloquear los nombramientos del Supremo: \"Ningún ministro…",
+      "facts": "José Antonio Montero, miembro del sector conservador, envía una dura carta a los miembros de la Asociación Profesional de la Magistratura.&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b2b4ffc6c83125a8b4582.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/cultura/2026/12/23/6b2beecbe85ece930c8b45ac.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b759ce4d4d8994c8b457e.html"
+          "url": "https://www.elmundo.es/espana/2026/12/23/6b2ba5cee4d4d8403b8b456d.html"
         }
       ]
     },
@@ -286,30 +292,16 @@
       ]
     },
     {
-      "zone": "Espagne",
-      "category": "Sports",
-      "date": "2026-12-23",
-      "title": "Del “bajo la mirada de Isabel y Fernando” a una camiseta independentista en la sesión constitutiva",
-      "facts": "Alberto Asarta, de Vox, incide en la unidad de España como “principio irrenunciable” y Àlex Ramon, de ERC, acude a la Cámara con una prenda antifascista con una estelada y reivindicativa de los Països Catalans&nbsp;&nbsp;",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261223/11715543/mirada-isabel-fernando-presidente-mesa-edad-camiseta-indepe-secretario-segundo.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
+      "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-23",
-      "title": "¿Se pueden eliminar los pinganillos del Congreso?",
-      "facts": "PP y Vox se han comprometido a reformar el reglamento de la Cámara para revertir el de Armengol que permitió el uso de lenguas oficiales y que los debates sean solo en español",
+      "title": "EN DIRECT, guerre en Ukraine : le premier cessez-le-feu devrait commencer mercredi à 23 heures",
+      "facts": "La courte trêve attendue du 24 au 26 décembre sera la première à entrer en vigueur parmi les trois qui ont été convenues entre Moscou, Kiev et Washington pour les fêtes de fin d’année. « L’Ukraine est prête à assurer de son côté tout ce qui est nécessaire…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261223/11715442/eliminar-pinganillos-congreso.html"
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-cessez-le-feu-devrait-commencer-mercredi-a-23-heures_6823647_3210.html"
         }
       ]
     },
@@ -317,13 +309,141 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-23",
-      "title": "Piratage de la Commission de la carte de presse : un jeune homme de 19 ans interpellé à Tours",
-      "facts": "Il est soupçonné d’être à l’origine de la fuite de données dont a été victime, lundi, l’instance qui délivre chaque année leur carte aux journalistes professionnels.",
+      "title": "Appels aux SAMU, passages aux urgences : les hôpitaux franciliens sous tension avant les fêtes",
+      "facts": "Alors que les épidémies de grippe, de Covid et de bronchiolite progressent encore dans l’Hexagone, l’activité se tend dans les établissements d’Ile-de-France, l’une des premières régions passée en phase épidémique pour la grippe. Des « records d’appels » au…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/23/piratage-de-la-commission-de-la-carte-de-presse-un-jeune-homme-de-19-ans-interpelle-a-tours_6824898_4408996.html"
+          "url": "https://www.lemonde.fr/societe/article/2026/12/23/appels-aux-samu-passages-aux-urgences-les-hopitaux-franciliens-sous-tension-avant-les-fetes_6824921_3224.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "Darren Star, réalisateur et scénariste : « Avec “Emily in Paris”, je voulais imaginer une vie ici pour un personnage, mais aussi pour…",
+      "facts": "« La France dans les yeux de… Darren Star. » Saisi par la beauté de Paris à ses 19 ans, le réalisateur et scénariste américain a créé une série entière en son honneur quarante ans plus tard. Dans un entretien au « Monde », il assume sa version fantasmée de la…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/23/darren-star-realisateur-et-scenariste-avec-emily-in-paris-je-voulais-imaginer-une-vie-ici-pour-un-personnage-mais-aussi-pour-moi-meme_6824905_4500055.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/sports/cyclisme/presidentielle-2027-avancee-prevue-le-meme-jour-paris-roubaix-cherche-la-meilleure-solution-possible-20261223"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "Depuis la sortie de « GTA VI », le duo français Justice se place en pole position de l’électro internationale",
+      "facts": "Xavier de Rosnay et Gaspard Augé, qui ont composé « Grand Theft Auto VI : Original Score », la bande originale du très populaire jeu vidéo, se sont hissé en tête des écoutes des plateformes de musique streaming grâce au single « Flower in a Hurricane ».",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/23/depuis-la-sortie-de-gta-vi-le-duo-francais-justice-se-place-en-pole-position-de-l-electro-internationale_6824919_3246.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "En Tanzanie, au moins huit morts et onze disparus dans des crues provoquées par le phénomène El Niño",
+      "facts": "Des précipitations particulièrement intenses touchent le pays d’Afrique de l’Est depuis plusieurs semaines, et avaient déjà causé la mort de sept personnes à Dar es-Salaam.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/23/en-tanzanie-au-moins-huit-morts-et-onze-disparus-dans-des-crues-provoquees-par-le-phenomene-el-nino_6824917_3210.html"
+        },
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/23/au-perou-au-moins-54-morts-et-60-disparus-selon-le-dernier-bilan-de-la-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824909_3211.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-23",
+      "title": "En Espagne, le nouveau Parlement dominé par la droite et l’extrême droite fait sa rentrée",
+      "facts": "Alors que les conservateurs du Parti populaire et le parti d’extrême droite Vox ont pris le contrôle des Cortes, les deux formations poursuivent dans la plus grande discrétion leurs négociations sur les conditions de leur coalition. La droite espère une…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/23/en-espagne-le-nouveau-parlement-domine-par-la-droite-et-l-extreme-droite-fait-sa-rentree_6824914_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-23",
+      "title": "Au Bangladesh, Sheikh Hasina, ex-première ministre condamnée à mort par contumace, prévoit de faire son retour samedi",
+      "facts": "La « bégum de fer », qui avait été jugée coupable de crimes contre l’humanité, s’était réfugiée en Inde. La perspective de son retour nourrit des violences meurtrières depuis novembre.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/23/bangladesh-sheikh-hasina-ex-premiere-ministre-condamnee-a-mort-par-contumace-prevoit-de-faire-son-retour-samedi-dans-le-pays-en-proie-a-des-violentes-tensions_6824913_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-23",
+      "title": "« Ce n’est plus aussi rédhibitoire et disqualifiant qu’avant » : du RN à LFI, un socle électoral qui résiste aux accusations d’antisémitisme",
+      "facts": "RÉCIT - Si Marine Le Pen et Jean-Luc Mélenchon restent solidement installés en tête des intentions de vote au premier tour de la présidentielle, les polémiques qui visent leur parti depuis la rentrée pourraient toutefois les handicaper au second tour.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/ce-n-est-plus-aussi-redhibitoire-et-disqualifiant-qu-avant-du-rn-a-lfi-un-socle-electoral-qui-resiste-aux-accusations-d-antisemitisme-20261223"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-23",
+      "title": "EN DIRECT - Présidentielle 2027 : Jean-Luc Mélenchon fustige «une situation insupportable» après le changement des dates de l’élection",
+      "facts": "L’Élysée a annoncé mercredi que l’élection présidentielle aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, pour éviter un second tour au lendemain des défilés très politiques du 1er mai.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-fustige-ceux-qui-perdent-leur-temps-a-emettre-des-reserves-sur-son-projet-20261223"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-parrainages-candidatures-campagne-temps-de-parole-tout-ce-qui-evolue-avec-le-changement-de-date-20261223"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-l-election-avancee-d-une-semaine-aux-11-et-25-avril-prochains-20261223"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-23",
+      "title": "Voter par procuration : la démarche pas à pas",
+      "facts": "Les Français seront appelés aux urnes pour élire le prochain président de la République, les dimanches 11 avril et 25 avril 2027. Absent lors d’un scrutin (ou les deux), vous pouvez donner procuration à quelqu’un. Comment en faire la demande ? Quels sont les…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/voter-par-procuration-la-demarche-pas-a-pas-20261214"
         }
       ]
     },
@@ -331,139 +451,73 @@
       "zone": "France",
       "category": "Économie",
       "date": "2026-12-23",
-      "title": "EN DIRECT, guerre en Ukraine : « Le monde entier observera la manière dont la Russie respectera la trêve de Noël », prévient l’UE",
-      "facts": "« La brutalité du Kremlin s’affiche au grand jour, même à la veille de Noël », a dénoncé la cheffe de la diplomatie de l’Union européenne, Kaja Kallas, sur X, alors que l’Ukraine a encore été la cible de frappes russes meurtrières ces dernières heures.",
+      "title": "Bouillons, « crousti poulet », menu à 5 euros : la restauration s’en sort grâce aux petits prix",
+      "facts": "DÉCRYPTAGE - Tout type d’enseignes confondues, le chiffre d’affaires de la restauration se maintient à 122 milliards d’euros en 2026. Mais depuis les émeutes de mi-octobre, la situation s’est dégradée.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-monde-entier-observera-la-maniere-dont-la-russie-respectera-la-treve-de-noel-previent-l-ue_6823647_3210.html"
-        },
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/23/birmanie-le-dirigeant-birman-proclame-une-treve-de-noel-de-trente-six-heures-dans-sa-guerre-contre-les-minorites-ethniques_6824896_3210.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/conso/bouillons-crousti-poulet-menu-a-5-euros-la-restauration-s-en-sort-grace-aux-petits-prix-20261223"
         }
       ]
     },
     {
       "zone": "France",
-      "category": "Politique",
+      "category": "Faits divers",
       "date": "2026-12-23",
-      "title": "L’affaire du docteur V., chirurgien orthopédiste soupçonné d’être responsable de la mort de plusieurs patients, devant le conseil de…",
-      "facts": "Deux médecins sont traduits devant la chambre disciplinaire de l’ordre après le dépôt d’une plainte, en 2025, d’ex-patients d’un chirurgien orthopédiste grenoblois mis en examen depuis 2020 pour « homicides et blessures involontaires ».",
+      "title": "Pantin : un homme défenestre les jumelles de 3 mois de son ex-compagne, leur pronostic vital engagé",
+      "facts": "Les bébés, entre la vie et la mort, ont été pris en charge par les sapeurs-pompiers, tandis que l’homme a été passé à tabac par des témoins.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/23/l-affaire-du-docteur-v-chirurgien-orthopediste-soupconne-d-etre-responsable-de-la-mort-de-plusieurs-patients-devant-le-conseil-de-l-ordre-des-medecins_6824894_3224.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/faits-divers/pantin-un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-leur-pronostic-vital-engage-20261223"
         }
       ]
     },
     {
-      "zone": "France",
-      "category": "Sports",
+      "zone": "Union européenne",
+      "category": "Économie",
       "date": "2026-12-23",
-      "title": "« Les Etats-Unis et la Chine ne sont pas aussi puissants qu’ils en ont l’air, et les puissances moyennes, comme le Canada, ne sont pas…",
-      "facts": "Sir Robin Niblett, membre émérite du think tank londonien Chatham House, explique, dans un entretien au « Monde », que plusieurs pays ont la capacité d’influencer l’ordre international dans un environnement incertain.",
+      "title": "Hezbollah plans further escalation amid Israeli warnings, sources tell Euronews",
+      "facts": "Sources close to Hezbollah told Euronews that the group launched its mobilisation against the Lebanese authorities on 1 December after receiving assurances from Iran that Tehran would not stand idly by in the event of Israeli military intervention.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-ne-sont-pas-aussi-puissants-qu-ils-en-ont-l-air-et-les-puissances-moyennes-comme-le-canada-ne-sont-pas-aussi-desarmees-qu-elles-le-paraissent_6824893_3210.html"
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/23/hezbollah-plans-further-escalation-amid-israeli-warnings-sources-tell-euronews"
         }
       ]
     },
     {
-      "zone": "France",
-      "category": "Politique",
+      "zone": "Union européenne",
+      "category": "Faits divers",
       "date": "2026-12-23",
-      "title": "En Israël, le ministre de la défense, Avigdor Lieberman, maintient le cap militaire de Benyamin Nétanyahou",
-      "facts": "Le nouveau responsable entend renforcer les capacités d’une armée éprouvée par trois années de guerre sur plusieurs fronts. La conscription des ultraorthodoxes, devenue un impératif militaire, pourrait toutefois fragiliser la nouvelle coalition.",
+      "title": "At least two killed in explosion at chemical plant in northern China according to state media",
+      "facts": "The blast sparked a major fire and shattered windows in nearby buildings, with residents reporting tremors dozens of kilometres away.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/23/en-israel-le-ministre-de-la-defense-avigdor-lieberman-maintient-le-cap-militaire-de-benyamin-netanyahou_6824892_3210.html"
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/23/at-least-two-killed-in-explosion-at-chemical-plant-in-northern-china-according-to-state-me"
         }
       ]
     },
     {
-      "zone": "France",
-      "category": "Politique",
+      "zone": "Union européenne",
+      "category": "Économie",
       "date": "2026-12-23",
-      "title": "La Finlande a abattu un engin volant dans le centre du pays",
-      "facts": "Au cours des dernières semaines, de multiples incidents se sont produits en mer Baltique non loin du pays nordique, qui se méfie de la menace russe.",
+      "title": "Latest news bulletin | December 23rd, 2026 – Evening",
+      "facts": "Catch up with the most important stories from around Europe and beyond this December 23rd, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/23/la-finlande-a-abattu-un-engin-volant-dans-le-centre-du-pays_6824889_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-23",
-      "title": "Présidentielle 2027 : le premier tour de l’élection avancé au 11 avril et le second tour au 25 avril",
-      "facts": "Ces nouvelles dates chevauchent les vacances scolaires des trois zones qui s’étalent du 3 avril au 2 mai. Mais une grande majorité des partis politiques avaient contesté le choix initial de convocation des électeurs le 18 avril et le 2 mai.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html"
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-evening"
         },
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-fustige-ceux-qui-perdent-leur-temps-a-emettre-des-reserves-sur-son-projet-20261223"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-l-election-avancee-d-une-semaine-aux-11-et-25-avril-prochains-20261223"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-parrainages-candidatures-campagne-temps-de-parole-tout-ce-qui-evolue-avec-le-changement-de-date-20261223"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-23",
-      "title": "David Lisnard réplique à Bruno Le Maire : «Que ceux dont je combats la politique ne perdent pas leur temps à émettre des réserves sur mon…",
-      "facts": "Dans un entretien au Figaro, l’ancien ministre de l’Économie avait fait part d’«interrogations profondes» sur les priorités du maire de Cannes et candidat à l’élection présidentielle.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-denonce-ceux-qui-desormais-regardent-vers-moi-et-perdent-leur-temps-a-emettre-des-reserves-20261223"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/actu-tele/ce-n-est-pas-un-coup-monte-david-pujadas-s-explique-sur-la-presence-d-une-elue-de-gauche-face-a-bruno-retailleau-dans-devine-qui-vient-diner-20261223"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-23",
-      "title": "Clint Eastwood, portrait d’un cinéaste populaire à rebours de l’époque : «Tout le monde est secrètement fatigué du politiquement correct»",
-      "facts": "L’acteur et réalisateur est mort mardi à 96 ans. Une analyse binaire de son œuvre voudrait classer le réalisateur comme un homme de droite qui aurait peu à peu viré à gauche. C'est faire l'impasse sur le caractère populiste de son cinéma. L’analyse…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/culture/clint-eastwood-est-il-facho-portrait-d-un-cineaste-populiste-20241109"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/cinema/clint-eastwood-geant-de-hollywood-est-mort-a-l-age-de-96-ans-20261223"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/culture/mort-de-clint-eastwood-la-presse-mondiale-salue-le-regne-de-plus-d-un-demi-siecle-d-une-legende-hollywoodienne-20261223"
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-midday"
         }
       ]
     },
@@ -492,10 +546,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
-        },
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/23/trump-says-israel-will-no-longer-need-us-military-aid-after-2028"
         }
       ]
     },
@@ -515,20 +565,6 @@
     },
     {
       "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-23",
-      "title": "Latest news bulletin | December 23rd, 2026 – Midday",
-      "facts": "Catch up with the most important stories from around Europe and beyond this December 23rd, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-midday"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
       "category": "Sports",
       "date": "2026-12-23",
       "title": "'He can now rest in peace': Maradona's daughters and fans react to verdict",
@@ -542,58 +578,16 @@
       ]
     },
     {
-      "zone": "Union européenne",
+      "zone": "États-Unis",
       "category": "Économie",
       "date": "2026-12-23",
-      "title": "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume",
-      "facts": "The proposed sale comes as renewed fighting between Saudi Arabia and Yemen’s Houthis threatens energy infrastructure and shipping routes linking Asia and Europe.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-23",
-      "title": "Lebanon's PM criticises Hezbollah supporters for blocking Beirut roads as protests against disarmament grow",
-      "facts": "The protests began on 1 December after a government decision to refer the seizure of half a tonne of Hezbollah explosives to Lebanon's top exceptional criminal court, which handles national security crimes.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/23/lebanons-pm-criticises-hezbollah-supporters-for-blocking-beirut-roads-as-protests-against-"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Politique",
-      "date": "2026-12-23",
-      "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
-      "facts": "One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands.",
+      "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
+      "facts": "U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-23",
-      "title": "Here’s How the United States Is Ruling Venezuela",
-      "facts": "Nearly a year after a U.S. raid that captured Venezuela’s president, the Trump administration is in charge of major decisions and much of the country’s oil revenue.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/article/venezuela-government-us-trump.html"
+          "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html"
         }
       ]
     },
@@ -615,50 +609,8 @@
       "zone": "États-Unis",
       "category": "Faits divers",
       "date": "2026-12-23",
-      "title": "The Subtle Choreography of the Vigilant Subway Rider",
-      "facts": "The fatal beating of Liang Jiecai on a New York subway platform has prompted some commuters to take new precautions in order to feel safe.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-after-jacky-liang-killing.html"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-23",
-      "title": "How Safe Is the Subway? Here’s What the Data Shows.",
-      "facts": "Murders and felony assaults in the New York subway system are up this year and continue to unsettle riders. Overall, major crimes on the subway have been trending down since 2018.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-crime-safety-data.html"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Sports",
-      "date": "2026-12-23",
-      "title": "Price Increases Kept Pressure on U.S. Consumers in November",
-      "facts": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-23",
       "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
-      "facts": "Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the country braces for heightened scrutiny from Congress next year.",
+      "facts": "Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress next year.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -671,13 +623,13 @@
       "zone": "États-Unis",
       "category": "Faits divers",
       "date": "2026-12-23",
-      "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-      "facts": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
+      "title": "Trump Will Sign Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+      "facts": "To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive order aimed at rooting out fraud.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html"
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
         }
       ]
     },
@@ -685,13 +637,41 @@
       "zone": "États-Unis",
       "category": "Faits divers",
       "date": "2026-12-23",
-      "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
-      "facts": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
+      "title": "The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.",
+      "facts": "With Democrats taking power on Jan. 3, it will be difficult for the president’s picks for top administration posts and the judiciary to win approval in his final two years.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "NPR Topics: News",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation"
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Économie",
+      "date": "2026-12-23",
+      "title": "U.S. Firms Fear Renewed Restrictions on Rare Earths From China",
+      "facts": "Manufacturers are bracing for stricter curbs from China on critical minerals, in retaliation for legislation to restrict exports of U.S. chips to China.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
+      "facts": "It will probably be a damp holiday for many, especially on the East Coast, forecasters said.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html"
         }
       ]
     }
