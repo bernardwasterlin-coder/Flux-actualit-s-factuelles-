@@ -1,45 +1,17 @@
 {
-  "updated_at": "2026-12-23 00:26 UTC",
+  "updated_at": "2026-12-23 04:38 UTC",
   "items": [
     {
       "zone": "Belgique",
-      "category": "Politique",
-      "date": "2026-12-23",
-      "title": "Climat - Des crues liées à El Niño font six morts et piègent 35 personnes dans une mine en Bolivie",
-      "facts": "Trente-cinq mineurs sont restés piégés dans une mine d'or au nord de La Paz après des inondations soudaines liées au phénomène climatique El Niño, qui ont déjà fait six morts dans cette région, a annoncé mardi le gouvernement bolivien. ...",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/23/climat-des-crues-liees-a-el-nino-font-six-morts-et-piegent-35-personnes-dans-une-mine-en-bolivie-HNCS5EAGTFCSNOZ3T43O2XAHNU/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-23",
-      "title": "La France traverse \"une crise\" de la cocaïne avec une nouvelle année record de saisies",
-      "facts": "La France traverse \"une crise\" de la cocaïne avec une nouvelle année record de saisies",
+      "title": "Japon: rare déraillement d'un train à Tokyo, 5 blessés",
+      "facts": "Un train a déraillé mercredi à Tokyo faisant cinq blessés, ont annoncé les autorités nippones, dans un pays réputé pour la fiabilité de son réseau ferroviaire. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/la-france-traverse-une-crise-de-la-cocaine-avec-une-nouvelle-annee-record-de-saisies-6PQHLFNDJBEOLG6PR6WJMK2BYY/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-23",
-      "title": "Les États-Unis mènent des exercices militaires près de Cuba sur fond de tensions accrues",
-      "facts": "Les États-Unis mènent des exercices militaires près de Cuba sur fond de tensions accrues",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/les-etats-unis-menent-des-exercices-militaires-pres-de-cuba-sur-fond-de-tensions-accrues-T5ZJX4VUFVBKBE5W3CYILKBLH4/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/23/japon-rare-deraillement-dun-train-a-tokyo-5-blesses-JU5FZLS3PJACJEO6KDGF36QOJI/"
         }
       ]
     },
@@ -114,6 +86,34 @@
       ]
     },
     {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "Mort de Maradona : les soignants tous reconnus coupables, jusqu'à dix ans de prison prononcés",
+      "facts": "Mort de Maradona : les soignants tous reconnus coupables, jusqu'à dix ans de prison prononcés",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/proces-maradona-la-justice-rend-son-verdict-sur-les-responsabilites-dans-la-mort-de-dieu-UOO5UY6RENER3FDOZGTED6GTEY/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "Restrictions sur les puces américaines : Pékin menace de prendre des \"contre-mesures\"",
+      "facts": "Restrictions sur les puces américaines : Pékin menace de prendre des \"contre-mesures\"",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/21/affaire-nvidia-singapour-elargit-lenquete-pekin-reagit-aux-restrictions-americaines-NHHCNF22ZNBYFEAA2KJPPO35OE/"
+        }
+      ]
+    },
+    {
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-23",
@@ -127,7 +127,11 @@
         },
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html"
+          "url": "https://www.elmundo.es/espana/2026/12/22/6b2ac915e85ece011a8b4580.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/23/6b2ae02ee4d4d8c2738b459d.html"
         }
       ]
     },
@@ -198,6 +202,28 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/us/2026-12-22/el-ultimo-pelotazo-de-donald-trump-compra-la-sede-de-la-cruz-roja-al-gobierno-que-preside-para-su-fundacion-personal.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/22/6b2ac963e85ece63208b456f.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "Muere Clint Eastwood, tipo duro y héroe del cine de Hollywood, a los 96 años",
+      "facts": "El actor y director, protagonista de películas como ‘Harry el sucio’, ha fallecido en su hogar en California por causas naturales",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b2b4ffc6c83125a8b4582.html"
         }
       ]
     },
@@ -214,38 +240,24 @@
           "url": "https://elpais.com/loteria-de-navidad/2026-12-22/aranda-de-duero-y-benavente-los-pueblos-agraciados-por-la-suerte-de-la-navidad-con-casi-900-millones-de-euros-objetivo-cumplido.html"
         },
         {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b227c6b21efa0c6388b45a2.html"
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/local/castilla-leon/20261222/11715254/aranda-duero-reparte-802-millones-gordo-navidad.html"
         },
         {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2ab59b21efa0da568b457c.html"
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/loterias/20261222/11714918/pedro-barrios-hombre-llevo-gordo-navidad-aranda-duero-padre-futbolista-internacional-claudia-barrios.html"
         },
         {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a9f46fc6c83a11b8b458a.html"
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/loterias/20261222/11710865/11076-gordo-loteria-navidad-2026.html"
         },
         {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a6fb6e4d4d8352d8b458f.html"
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/loterias/20261222/11714901/arandino-reparte-12-millones-gordo-amigos-familiares-cuenca.html"
         },
         {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a68ebe85eceee378b458e.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Économie",
-      "date": "2026-12-23",
-      "title": "Los quintos premios viajan de España a Suiza: “Tuvieron que emigrar, se lo merecen”",
-      "facts": "Los números que reciben 6.000 euros al décimo son el 46081, el 80438, el 94529, el 91256, el 09445, el 54028, el 68127 y el 42599",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/loteria-de-navidad/2026-12-22/los-quintos-premios-viajan-de-espana-a-suiza-tuvieron-que-emigrar-se-lo-merecen.html"
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/loterias/20261222/11714880/doble-premio-aranda-duero-gordo-coged-11076-mi-cumpleanos.html"
         }
       ]
     },
@@ -253,13 +265,73 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-23",
-      "title": "Voluntad en guante de terciopelo",
-      "facts": "\"Cayetana es una de esas personas a las que Lázaro Carreter definía como cultas; esto es, que saben cambiar de registro idiomático\"&nbsp; Leer",
+      "title": "La mano dura, con acento de seda, que llega con Cayetana: adiós a los pinganillos y límites a los 'juramentos imaginativos'",
+      "facts": "Álvarez de Toledo desembarca en el Congreso tras proponer acabar con el uso de lenguas cooficiales&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/22/6b2abde2e4d4d8ab0d8b4589.html"
+          "url": "https://www.elmundo.es/espana/2026/12/22/6b2ac936e85ececc678b458f.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "Anatomía del nuevo Congreso: de la paridad milimétrica del PP a los dos oros olímpicos que ahora se sientan en la Cámara",
+      "facts": "&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/22/6b2aaf5dfc6c8351068b458f.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "Los barones que apuestan por una \"reconstrucción\" del PSOE se revuelven contra las presiones Rufián y Otegi: \"No nos condiciona nadie\"",
+      "facts": "Rufián los insta a no escuchar a \"los García-Page de la vida\" y Otegi afirma que hay una operación de Estado para devolver al partido \"al régimen del 78\"&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/23/6b2a6dfffc6c83a11b8b456e.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "La rivalidad entre las grandes potencias llega al Polo Sur",
+      "facts": "China amplía su red de estaciones de investigación en la Antártida, lo que suscita alarma entre los gobiernos occidentales&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/22/6b2ab80921efa035018b4593.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "El número del tercer premio de la Lotería de Navidad ganó el Sueldazo de la ONCE en agosto",
+      "facts": "Solo 135 días después, los mismos dígitos, aunque en distinto sorteo, vuelven a conseguir recompensa",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/loterias/20261222/11714928/numero-tercer-premio-loteria-navidad-gano-sueldazo-once-agosto.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/loterias/20261222/11710916/83256-primer-cuarto-premio-loteria-navidad-2026.html"
         }
       ]
     },
@@ -281,8 +353,120 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-23",
-      "title": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; Kiev visée par une attaque de missiles balistiques",
-      "facts": "Quatorze personnes ont été blessées dans les frappes sur la capitale ukrainienne, a rapporté, en soirée, le maire Vitali Klitschko. Et selon le Service d’Etat pour les situations d’urgence (DSNS) ukrainien, Zaporijia a subi des frappes russes pendant « près…",
+      "title": "Entre Gadi Eisenkot, le nouveau premier ministre israélien, et Donald Trump, un premier terrain d’entente",
+      "facts": "Le chef du gouvernement de l’Etat hébreu a été reçu par le président américain, mardi, en Floride, alors que la relation entre les deux pays n’a jamais paru aussi fragilisée. Au menu de leur rencontre, l’Iran, la bande de Gaza et la Syrie, notamment.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/23/entre-gadi-eisenkot-le-nouveau-premier-ministre-israelien-et-donald-trump-un-premier-terrain-d-entente_6824834_3210.html"
+        },
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/23/a-eilat-sur-les-traces-de-gadi-eisenkot-l-enfant-des-peripheries-d-israel-devenu-premier-ministre_6824806_3210.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/en-floride-trump-mise-sur-eisenkot-pour-relancer-sa-diplomatie-au-moyen-orient-20261223"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "Noël et Nouvel An : anticiper ses virements pour éviter les mauvaises surprises",
+      "facts": "Les virements classiques vont être suspendus durant plusieurs jours pendant les fêtes. Mais d’autres solutions existent pour transférer de l’argent.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/argent/article/2026/12/23/noel-et-nouvel-an-anticiper-ses-virements-pour-eviter-les-mauvaises-surprises_6824833_1657007.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-23",
+      "title": "Soupçonné de fraude massive à l’Assurance-maladie, le cofondateur d’un réseau d’ophtalmologie a été extradé d’Israël vers la France",
+      "facts": "Le réseau Alliance Vision aurait facturé des actes médicaux jamais réalisés ou aurait effectué des actes par des personnes non qualifiées. L’extradition de Yahir Haddad, soupçonné avec des complices d’une fraude estimée à plus de 21,5 millions d’euros, a été…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/23/soupconne-de-fraude-massive-a-l-assurance-maladie-le-cofondateur-d-un-reseau-d-ophtalmologie-a-ete-extrade-d-israel-vers-la-france_6824767_3224.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-23",
+      "title": "La Corée du Nord menace le Japon en raison du renforcement « imprudent » de ses capacités militaires",
+      "facts": "Tokyo a remanié, vendredi, sa stratégie de sécurité nationale, augmentant notamment fortement son budget de défense, dans un contexte de tensions croissantes avec d’autres Etats de la région.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/23/la-coree-du-nord-menace-le-japon-en-raison-du-renforcement-imprudent-de-ses-capacites-militaires_6824737_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "Clint Eastwood, acteur et réalisateur à la carrière hors norme, est mort",
+      "facts": "Le géant du septième art, mort mardi 22 décembre à l’âge de 96 ans, laisse l’une des œuvres les plus marquantes de l’histoire du cinéma américain.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-acteur-et-realisateur-a-la-carriere-hors-norme-est-mort_6824734_3382.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/cinema/clint-eastwood-geant-de-hollywood-est-mort-a-l-age-de-96-ans-20261223"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/cinema/michel-de-jaeghere-clint-eastwood-la-raison-du-plus-fort-20241029"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/cinema/en-direct-mort-de-clint-eastwood-le-monde-du-cinema-rend-hommage-au-geant-d-hollywood-20261223"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/cinema/clint-eastwood-ou-l-eloge-de-l-anti-heros-20261223"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/mort-de-clint-eastwood-onze-films-pour-raconter-une-legende-du-cinema-devant-et-derriere-la-camera-20261223"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "Un adolescent tué et des dizaines de Palestiniens arrêtés lors de raids israéliens en Cisjordanie occupée",
+      "facts": "Les soldats israéliens ont notamment pénétré dans le camp de réfugiés de Balata, près de Naplouse, dans le nord du territoire palestinien, avant de procéder à l’arrestation de « dizaines d’habitants », selon un responsable local.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/23/un-adolescent-tue-et-des-dizaines-de-palestiniens-arretes-lors-de-raids-israeliens-en-cisjordanie-occupee_6824668_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-23",
+      "title": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; un mort à Kiev visée par une attaque de missiles",
+      "facts": "Quatorze personnes ont aussi été blessées dans la capitale ukrainienne, a rapporté en soirée le maire, Vitali Klitschko. Et selon le service d’Etat pour les situations d’urgence ukrainien, Zaporijia a subi des frappes russes pendant « près de trois heures »…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -293,161 +477,29 @@
     },
     {
       "zone": "France",
-      "category": "Politique",
+      "category": "Économie",
       "date": "2026-12-23",
-      "title": "Reçu à l’Élysée, Hamza « la douane » repart sans stage au palais, la présidence invoquant un manque d’exemplarité",
-      "facts": "Le dossier de l’adolescent de 14 ans, qui avait affirmé que le président lui avait proposé une possible immersion dans les cuisines du palais, sera « transmis à des structures spécialisées pour son profil et son âge », a précisé l’Elysée.",
+      "title": "« Un doigt d’honneur aux alliés des États-Unis » : le coup de force américain contre l’Europe sur le marché des puces électroniques",
+      "facts": "DÉCRYPTAGE - La loi adoptée lundi par le Congrès vise à imposer au groupe néerlandais ASML la politique des États-Unis vis-à-vis de la Chine. Les Pays-Bas et l’Union européenne dénoncent cette offensive extraterritoriale, mais restent muets sur leur riposte.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/23/recu-a-l-elysee-hamza-la-douane-repart-sans-stage-au-palais-la-presidence-invoquant-un-manque-d-exemplarite_6824636_823448.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/politique/demande-de-stage-a-l-elysee-recale-faute-d-exemplarite-hamza-la-douane-dit-avoir-trouve-ailleurs-20261222"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-23",
-      "title": "Les Etats-Unis ont découvert des puces Nvidia dans des drones iraniens visant leurs forces au Moyen-Orient, selon le « New York Times »",
-      "facts": "Les autorités américaines ont pu déterminer que ces produits, sous embargo, avaient été acheminés en Iran via l’Asie du Sud-Est et la Chine grâce à des intermédiaires.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-ont-decouvert-des-puces-nvidia-dans-des-drones-iraniens-visant-leurs-forces-au-moyen-orient-selon-le-new-york-times_6824635_3210.html"
-        },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/economie/un-doigt-d-honneur-aux-allies-des-etats-unis-le-coup-de-force-americain-contre-l-europe-sur-le-marche-des-puces-electroniques-20261222"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/des-puces-nvidia-retrouvees-dans-des-drones-iraniens-20261222"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223"
         }
       ]
     },
     {
-      "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-23",
-      "title": "Donald Trump nomme un nouveau directeur de la communication de la Maison Blanche",
-      "facts": "Jarrod Agen, spécialiste des questions énergétiques, devra imposer sa marque à la communication présidentielle alors que la Maison Blanche renouvelle aussi son porte-parolat début janvier.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-nomme-un-nouveau-directeur-de-la-communication-de-la-maison-blanche_6824571_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
+      "zone": "Union européenne",
       "category": "Faits divers",
       "date": "2026-12-23",
-      "title": "Au Pérou, au moins 23 morts dans une nouvelle coulée de boue provoquée par des pluies liées à El Niño",
-      "facts": "La catastrophe s’est déroulée lundi soir à San Gaban, dans le département de Puno, à 1 400 kilomètres au sud-est de Lima, à la suite de pluies torrentielles que les autorités attribuent au phénomène climatique El Niño.",
+      "title": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
+      "facts": "After meeting new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago, the US president said there are no immediate plans for a joint offensive in Iran. The pair also discussed disarming Hamas and potential Israeli troop withdrawals from Syria.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-au-moins-23-morts-dans-une-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824569_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-23",
-      "title": "SpaceX réussit à récupérer les deux étages de sa mégafusée Starship, une étape majeure vers des fusées entièrement réutilisables",
-      "facts": "Cette double récupération pourrait permettre à l’entreprise d’Elon Musk de réduire les coûts de ses lancements et d’en augmenter la fréquence, à condition que les deux étages puissent être remis en état et réutilisés rapidement.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/spacex-realise-une-prouesse-scientifique-en-parvenant-a-rattraper-le-deuxieme-etage-de-sa-megafusee-starship-20261222"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-23",
-      "title": "Présidentielle 2027 : Bruno Le Maire flatte David Lisnard, mais se garde de le soutenir",
-      "facts": "L’ancien ministre de l’économie, qui a renoncé à se présenter, estime que seul un projet « radical » peut l’emporter en 2027 et se félicite de la montée en puissance du maire de Cannes. Néanmoins, il formule un certain nombre de critiques quant à ses…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-bruno-le-maire-flatte-david-lisnard-mais-se-garde-de-le-soutenir_6824567_823448.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-23",
-      "title": "Grand Paris Express : la mise en service de la ligne 18 désormais espérée au premier trimestre de l’année 2027",
-      "facts": "Après de multiples reports, fin novembre, la présidente de la région Ile-de-France, Valérie Pécresse, avait mis en cause Alstom et son logiciel d’automatisation. L’autorité des transports publics déclare poursuivre les essais, mais vise un démarrage en début…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/22/grand-paris-express-la-mise-en-service-de-la-ligne-18-desormais-esperee-au-premier-trimestre-de-l-annee-2027_6824566_3234.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-23",
-      "title": "Stellantis, les raisons d’un krach boursier",
-      "facts": "DÉCRYPTAGE - Passée sous la barre des 3 euros, l’action est au plus bas. Les ventes du constructeur sont en berne, des usines sont à l’arrêt. Le modèle économique du groupe suscite désormais des interrogations.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/economie/stellantis-les-raisons-d-un-krach-boursier-20261222"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-23",
-      "title": "Meurtres, enlèvements, incendies, menaces… Les villes du Nord gangrenées par la violence du trafic de drogue",
-      "facts": "RÉCIT - Après les deux fusillades qui ont eu lieu le week-end dernier, en moins de 24 heures, à Lille et Roubaix, faisant trois morts, la piste de règlements de comptes est privilégiée. Une nouvelle démonstration de la brutalité sur fond de narcotrafic qui…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/actualite-france/meurtres-enlevements-incendies-menaces-les-villes-du-nord-gangrenees-par-la-violence-du-trafic-de-drogue-20261222"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-23",
-      "title": "« C’est une crise inédite » : les saisies de cocaïne ont atteint des records en 2025 selon l’Ofast",
-      "facts": "DÉCRYPTAGE - Les saisies de cocaïne ont bondi de 263 % entre 2023 et 2025, atteignant un niveau sans précédent en France. Derrière ces volumes, une poignée de réseaux, majoritairement français, pilotent l’essentiel des importations.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/actualite-france/c-est-une-crise-inedite-les-saisies-de-cocaine-ont-atteint-des-records-en-2025-selon-l-ofast-20261222"
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot"
         }
       ]
     },
@@ -551,15 +603,57 @@
     },
     {
       "zone": "Union européenne",
-      "category": "Faits divers",
+      "category": "Économie",
       "date": "2026-12-23",
-      "title": "Drone strike in Iraq kills at least four as Iran hits Kuwait base",
-      "facts": "Baghdad condemned the Dhi Qar strike as a violation of sovereignty without naming a culprit, while Kataib Hezbollah militia blamed the US and Israel. Meanwhile, the IRGC said it hit a Patriot system in Kuwait in response to a US attack on Iran.",
+      "title": "Wie kommt die deutsche Wirtschaft aus der Krise?",
+      "facts": "Ein drohender „China-Schock 2.0“ und unfaire Wettbewerbsbedingungen setzen die deutsche Industrie massiv unter Druck. Während Europa nach einer gemeinsamen Antwort auf Pekings Marktmacht sucht, offenbart sich in der Bundesregierung eine bemerkenswerte…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/22/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base"
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/wie-kommt-die-deutsche-wirtschaft-aus-der-krise/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "Wie macht man eine Brennpunktschule zum Vorzeigeprojekt? Mit dem Schulleiter des Jahres Dr. Björn Nießen",
+      "facts": "Marode Gebäude, sinkende Leistungen und Gewalt auf dem Schulhof prägen oft das Bild des deutschen Bildungssystems. Doch an einer Thüringer Gemeinschaftsschule gelingt ein bemerkenswerter Turnaround: Aus einer ehemaligen Brennpunktschule wird in Rekordzeit ein…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/wie-macht-man-eine-brennpunktschule-zum-vorzeigeprojekt-mit-dem-schulleiter-des-jahres-dr-bjorn-niesen/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "Italy reopens a murky Cold War cold case: The murder of filmmaker Pasolini",
+      "facts": "The director's friends and supporters have long suspected a political dimension to his brutal slaying in 1975.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/italy-cold-war-cold-case-pier-paolo-pasolini-murder/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "Laura Kuenssberg spills Westminster’s secrets",
+      "facts": "Laura Kuenssberg spills Westminster’s secrets",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/podcast/westminster-insider/laura-kuenssberg-spills-westminsters-secrets/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     },
@@ -602,76 +696,6 @@
         {
           "name": "POLITICO",
           "url": "https://www.politico.eu/article/eu-seeks-talks-with-us-over-chip-curbs-holds-fire-on-retaliation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Sports",
-      "date": "2026-12-23",
-      "title": "Cybersécurité : les autorités alertent sur un Noël à risque",
-      "facts": "Les attaques informatiques se multiplient en raison des progrès de l’intelligence artificielle. Certains organismes publics n’hésitent plus à couper préventivement des applications pour ménager leurs équipes pendant la trêve.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/cybersecurite-les-autorites-alertent-sur-un-noel-a-risque/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-23",
-      "title": "Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’",
-      "facts": "Sharp criticism greets a suggestion from Donald Trump's envoy that American security guarantees for Ukraine depend on a wider deal with Vladimir Putin.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/world-leaders-decry-kushners-panicky-ultimatums-on-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-23",
-      "title": "Zelenskyy picks new ambassadors to US and UK",
-      "facts": "The appointments come days after Valerii Zaluzhnyi resigned as ambassador to the U.K.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/ukraine-volodymyr-zelenskyy-new-candidates-top-ambassador-us-uk/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-23",
-      "title": "Commerce, IA, Ukraine… Les députés européens veulent amadouer leurs homologues américains",
-      "facts": "Des parlementaires européens vont se rendre à Washington en début d’année prochaine pour échanger avec les démocrates, désormais majoritaires au Congrès. Mais ils ne savent pas quel accueil leur sera réservé.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/commerce-ia-ukraine-les-deputes-europeens-veulent-amadouer-leurs-homologues-americains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-23",
-      "title": "Brussels completes €45B payout to cash-strapped Ukraine",
-      "facts": "EU leaders are preparing another multibillion-euro loan to help Kyiv finance its war effort in 2027.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "POLITICO",
-          "url": "https://www.politico.eu/article/brussels-completes-e45b-payout-to-cash-strapped-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     }
