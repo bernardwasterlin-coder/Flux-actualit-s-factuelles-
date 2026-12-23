@@ -1,80 +1,38 @@
 {
-  "updated_at": "2026-12-22 20:29 UTC",
+  "updated_at": "2026-12-23 00:24 UTC",
   "items": [
     {
       "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "Cyberattaque chez Bpost - Bpost confirme le vol de données de carte d'identité pendant la cyberattaque",
-      "facts": "A la suite de la cyberattaque détectée entre vendredi et samedi sur ses systèmes, Bpost confirme mardi soir que des données à caractère personnel ont été volées. ...",
+      "category": "Politique",
+      "date": "2026-12-23",
+      "title": "Climat - Des crues liées à El Niño font six morts et piègent 35 personnes dans une mine en Bolivie",
+      "facts": "Trente-cinq mineurs sont restés piégés dans une mine d'or au nord de La Paz après des inondations soudaines liées au phénomène climatique El Niño, qui ont déjà fait six morts dans cette région, a annoncé mardi le gouvernement bolivien. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/cyberattaque-chez-bpost-bpost-confirme-le-vol-de-donnees-de-carte-didentite-pendant-la-cyberattaque-66VAU4ECABGBJH755HYQ5UWDF4/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Sports",
-      "date": "2026-12-22",
-      "title": "Les Belges à l'étranger - Avec un but de Romelu Lukaku, Fenerbahce se qualifie facilement en Coupe de Turquie",
-      "facts": "Fenerbahce s'est qualifié sans encombre pour les huitièmes de finale de la Coupe de Turquie mardi avec une victoire 6-1 contre Erzincanspor, pensionnaire de troisième division. Titulaire, Romelu Lukaku a joué 72 minutes et inscrit le sixième but de siens. ...",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/les-belges-a-letranger-avec-un-but-de-romelu-lukaku-fenerbahce-se-qualifie-facilement-en-coupe-de-turquie-HBWFHET74VBDJKJERNLZZSQFPM/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/23/climat-des-crues-liees-a-el-nino-font-six-morts-et-piegent-35-personnes-dans-une-mine-en-bolivie-HNCS5EAGTFCSNOZ3T43O2XAHNU/"
         }
       ]
     },
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "En Centrafrique, le \"mauvais film\" vécu par les Latino-Américains expulsés par Trump",
-      "facts": "En Centrafrique, le \"mauvais film\" vécu par les Latino-Américains expulsés par Trump",
+      "date": "2026-12-23",
+      "title": "La France traverse \"une crise\" de la cocaïne avec une nouvelle année record de saisies",
+      "facts": "La France traverse \"une crise\" de la cocaïne avec une nouvelle année record de saisies",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/en-centrafrique-le-mauvais-film-vecu-par-les-latino-americains-expulses-par-trump-7SVDWCS3AJF3DK6FK75JMEGKEA/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/la-france-traverse-une-crise-de-la-cocaine-avec-une-nouvelle-annee-record-de-saisies-6PQHLFNDJBEOLG6PR6WJMK2BYY/"
         }
       ]
     },
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "El Niño : l'essentiel de la semaine",
-      "facts": "El Niño : l'essentiel de la semaine",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/el-nino-lessentiel-de-la-semaine-U3B5W4XW5RFNHBXMX7IKBINHDQ/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "Le Chili porte plainte contre des dirigeants d'Anglo American pour la pollution d'une rivière",
-      "facts": "Le Chili porte plainte contre des dirigeants d'Anglo American pour la pollution d'une rivière",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/le-chili-porte-plainte-contre-des-dirigeants-danglo-american-pour-la-pollution-dune-riviere-ZMYTTBPMEBA7HMNLFH5K7OF76E/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "Les États-Unis mènent des exercices militaires près de Cuba sur fond de tensions accrues",
       "facts": "Les États-Unis mènent des exercices militaires près de Cuba sur fond de tensions accrues",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -88,7 +46,7 @@
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "Macron fait ses adieux au Liban, sans \"regret\"",
       "facts": "Macron fait ses adieux au Liban, sans \"regret\"",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -102,21 +60,63 @@
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "Catherine Pollard, une solution interne pour diriger l'ONU par intérim",
-      "facts": "Catherine Pollard, une solution interne pour diriger l'ONU par intérim",
+      "date": "2026-12-23",
+      "title": "SpaceX franchit une étape majeure vers des fusées entièrement réutilisables",
+      "facts": "SpaceX franchit une étape majeure vers des fusées entièrement réutilisables",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/21/catherine-pollard-recommandee-par-le-conseil-de-securite-pour-diriger-lonu-par-interim-K662UC35JFCANER7PQW7GBLJKU/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/spacex-franchit-une-etape-majeure-vers-des-fusees-entierement-reutilisables-P4ZP5KGDNZDUBLE5C6YYVSFTQM/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "Amine Kessaci (ex-Les Écologistes) annonce son soutien à Raphaël Glucksmann",
+      "facts": "Amine Kessaci (ex-Les Écologistes) annonce son soutien à Raphaël Glucksmann",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/amine-kessaci-ex-les-ecologistes-annonce-son-soutien-a-raphael-glucksmann-ZKUVL2BRKFCDNIO4BH75VIDEGU/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "Explosions en Serbie : le bilan passe à 20 morts, la Russie nie toute implication",
+      "facts": "Explosions en Serbie : le bilan passe à 20 morts, la Russie nie toute implication",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/explosions-en-serbie-le-bilan-passe-a-20-morts-la-russie-nie-toute-implication-2656SQU3UNEMLCVH4F2DSLCYDU/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "Ukraine : tirs de missiles balistiques russes sur Kiev, frappes meurtrières sur Zaporijjia",
+      "facts": "Ukraine : tirs de missiles balistiques russes sur Kiev, frappes meurtrières sur Zaporijjia",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/ukraine-tirs-de-missiles-balistiques-russes-sur-kiev-frappes-meurtrieres-sur-zaporijjia-Q3VU25KDDREU7FGAKXULUNZBZI/"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
       "facts": "El actual presidente del Senado, Pedro Rollán, continuará al frente de la Cámara alta",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -134,7 +134,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
       "facts": "El líder de Vox mantiene la incógnita sobre la entrada de la formación ultra en el futuro Gobierno",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -148,7 +148,7 @@
     {
       "zone": "Espagne",
       "category": "Sports",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "El Gobierno en funciones concede a Marlaska la máxima distinción de Justicia",
       "facts": "El ministerio de Bolaños argumenta que el reconocimiento se le ha dado a todos los exvocales del anterior CGPJ, incluido el ministro",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -162,7 +162,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "El Supremo confirma la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso",
       "facts": "“Una mujer no está obligada a soportar que, por el solo hecho de sentirse contentos, cuantos mantienen con ella un trato cordial la besen en la boca sin su consentimiento”, señala el alto tribunal",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -176,8 +176,8 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "Un terremoto de 4,7 con epicentro en oeste granadino se deja sentir en buena parte de Andalucía oriental",
+      "date": "2026-12-23",
+      "title": "Un terremoto de 4,7 con epicentro en el oeste granadino se deja sentir en buena parte de Andalucía oriental",
       "facts": "A las 17.33 horas, un temblor del que no se han reportado daños ha recordado a los granadinos el episodio de este verano y ha obligado a la Junta andaluza a activar el plan de preemergencia",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
@@ -190,7 +190,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "El último pelotazo de Donald Trump: compra la sede de la Cruz Roja al Gobierno que preside para su fundación personal",
       "facts": "La organización internacional pide una reunión en la Casa Blanca tras enterarse por los medios de la venta del histórico inmueble por un cuarto de su valor",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -204,7 +204,7 @@
     {
       "zone": "Espagne",
       "category": "Économie",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "Aranda de Duero y Benavente, los pueblos agraciados por la suerte de la Navidad con 900 millones de euros: “Objetivo cumplido”",
       "facts": "Casi todas las series de El Gordo y el Tercer premio se vendieron en los dos municipios de Castilla y León, mientras el resto de premios llevaron alegría por toda España",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -237,22 +237,22 @@
     },
     {
       "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "Sorteo de Lotería de Navidad 2026, en directo | 11076, el Gordo de la Lotería de Navidad",
-      "facts": "41078, segundo premio | 65539, el tercero | 83256 y el 63042, los cuartos | 46081, 80438, 94529, 91256, 09445 y 54028, 68127 y 42599, los ocho quintos premios",
+      "category": "Économie",
+      "date": "2026-12-23",
+      "title": "Los quintos premios viajan de España a Suiza: “Tuvieron que emigrar, se lo merecen”",
+      "facts": "Los números que reciben 6.000 euros al décimo son el 46081, el 80438, el 94529, el 91256, el 09445, el 54028, el 68127 y el 42599",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html"
+          "url": "https://elpais.com/loteria-de-navidad/2026-12-22/los-quintos-premios-viajan-de-espana-a-suiza-tuvieron-que-emigrar-se-lo-merecen.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "Voluntad en guante de terciopelo",
       "facts": "\"Cayetana es una de esas personas a las que Lázaro Carreter definía como cultas; esto es, que saben cambiar de registro idiomático\"&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -266,7 +266,7 @@
     {
       "zone": "Espagne",
       "category": "Économie",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "De repartir paquetes a repartir suerte en Salt",
       "facts": "Los hermanos Marc y David Navas vendieron diez números del 41078; 125.000 euros por décimo",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -280,119 +280,153 @@
     {
       "zone": "France",
       "category": "Politique",
-      "date": "2026-12-22",
-      "title": "Flavio Bolsonaro visé par une opération de police contre le blanchiment, au Brésil",
-      "facts": "Après sa défaite face à Lula, le 25 octobre, lors de l’élection présidentielle, Flavio Bolsonaro avait fui aux Etats-Unis, où il se trouve toujours.",
+      "date": "2026-12-23",
+      "title": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; Kiev visée par une attaque de missiles balistiques",
+      "facts": "Quatorze personnes ont été blessées dans les frappes sur la capitale ukrainienne, a rapporté, en soirée, le maire Vitali Klitschko. Et selon le Service d’Etat pour les situations d’urgence (DSNS) ukrainien, Zaporijia a subi des frappes russes pendant « près…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/22/flavio-bolsonaro-vise-par-une-operation-de-police-contre-le-blanchiment-au-bresil_6824565_3210.html"
+          "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-six-personnes-tuees-lors-de-frappes-russes-sur-zaporijia-kiev-visee-par-une-attaque-de-missiles-balistiques_6823647_3210.html"
         }
       ]
     },
     {
       "zone": "France",
       "category": "Politique",
-      "date": "2026-12-22",
-      "title": "En Slovénie, l’adoption d’une loi visant les financements étrangers des ONG ravive les craintes d’une dérive autoritaire",
-      "facts": "Le texte vise à interdire la participation des organisations de la société civile aux campagnes des élections ou des référendums en cas de financements extérieurs à la Slovénie. L’« autoritarisme » du premier ministre slovène, Janez Jansa, est dénoncé depuis…",
+      "date": "2026-12-23",
+      "title": "Reçu à l’Élysée, Hamza « la douane » repart sans stage au palais, la présidence invoquant un manque d’exemplarité",
+      "facts": "Le dossier de l’adolescent de 14 ans, qui avait affirmé que le président lui avait proposé une possible immersion dans les cuisines du palais, sera « transmis à des structures spécialisées pour son profil et son âge », a précisé l’Elysée.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/22/en-slovenie-l-adoption-d-une-loi-visant-les-financements-etrangers-des-ong-ravive-les-craintes-d-une-derive-autoritaire_6824563_3210.html"
+          "url": "https://www.lemonde.fr/politique/article/2026/12/23/recu-a-l-elysee-hamza-la-douane-repart-sans-stage-au-palais-la-presidence-invoquant-un-manque-d-exemplarite_6824636_823448.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/politique/demande-de-stage-a-l-elysee-recale-faute-d-exemplarite-hamza-la-douane-dit-avoir-trouve-ailleurs-20261222"
         }
       ]
     },
     {
       "zone": "France",
       "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky estime que la Chine pourrait « arrêter cette guerre »",
-      "facts": "« A ce jour, la Chine se tient à l’écart du processus de négociation. Dans tous les cas, c’est mieux que de se ranger du côté de la Russie », a déclaré Volodymyr Zelensky lors de la réunion annuelle des ambassadeurs ukrainiens. « Souhaiterions-nous que la…",
+      "date": "2026-12-23",
+      "title": "Les Etats-Unis ont découvert des puces Nvidia dans des drones iraniens visant leurs forces au Moyen-Orient, selon le « New York Times »",
+      "facts": "Les autorités américaines ont pu déterminer que ces produits, sous embargo, avaient été acheminés en Iran via l’Asie du Sud-Est et la Chine grâce à des intermédiaires.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-volodymyr-zelensky-estime-que-la-chine-pourrait-arreter-cette-guerre_6823647_3210.html"
+          "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-ont-decouvert-des-puces-nvidia-dans-des-drones-iraniens-visant-leurs-forces-au-moyen-orient-selon-le-new-york-times_6824635_3210.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/economie/un-doigt-d-honneur-aux-allies-des-etats-unis-le-coup-de-force-americain-contre-l-europe-sur-le-marche-des-puces-electroniques-20261222"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/des-puces-nvidia-retrouvees-dans-des-drones-iraniens-20261222"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2026-12-23",
+      "title": "Donald Trump nomme un nouveau directeur de la communication de la Maison Blanche",
+      "facts": "Jarrod Agen, spécialiste des questions énergétiques, devra imposer sa marque à la communication présidentielle alors que la Maison Blanche renouvelle aussi son porte-parolat début janvier.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-nomme-un-nouveau-directeur-de-la-communication-de-la-maison-blanche_6824571_3210.html"
         }
       ]
     },
     {
       "zone": "France",
       "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "Victime d’une cyberattaque, la Commission de la carte de presse reconnaît une fuite de données et appelle les journalistes à la vigilance",
-      "facts": "La Commission de la carte d’identité des journalistes professionnels a confirmé, mardi 22 décembre, avoir subi une intrusion. Le parquet de Paris a ouvert une enquête pour « atteintes à un système de traitement automatisé de données ».",
+      "date": "2026-12-23",
+      "title": "Au Pérou, au moins 23 morts dans une nouvelle coulée de boue provoquée par des pluies liées à El Niño",
+      "facts": "La catastrophe s’est déroulée lundi soir à San Gaban, dans le département de Puno, à 1 400 kilomètres au sud-est de Lima, à la suite de pluies torrentielles que les autorités attribuent au phénomène climatique El Niño.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/22/victime-d-une-cyberattaque-la-commission-de-la-carte-de-presse-reconnait-une-fuite-de-donnees-et-appelle-les-journalistes-a-la-vigilance_6824562_4408996.html"
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-au-moins-23-morts-dans-une-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824569_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-23",
+      "title": "SpaceX réussit à récupérer les deux étages de sa mégafusée Starship, une étape majeure vers des fusées entièrement réutilisables",
+      "facts": "Cette double récupération pourrait permettre à l’entreprise d’Elon Musk de réduire les coûts de ses lancements et d’en augmenter la fréquence, à condition que les deux étages puissent être remis en état et réutilisés rapidement.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/spacex-realise-une-prouesse-scientifique-en-parvenant-a-rattraper-le-deuxieme-etage-de-sa-megafusee-starship-20261222"
         }
       ]
     },
     {
       "zone": "France",
       "category": "Politique",
-      "date": "2026-12-22",
-      "title": "Marine Le Pen réfléchit au retrait de son pourvoi en cassation, synonyme de condamnation définitive, pour éviter l’inéligibilité",
-      "facts": "La candidate du RN à l’élection présidentielle attend un signe de la Cour de cassation, qui la rassurerait sur les conséquences d’une cassation de l’arrêt de la cour d’appel qui l’a condamnée dans l’affaire des assistants parlementaires européens du Front…",
+      "date": "2026-12-23",
+      "title": "Présidentielle 2027 : Bruno Le Maire flatte David Lisnard, mais se garde de le soutenir",
+      "facts": "L’ancien ministre de l’économie, qui a renoncé à se présenter, estime que seul un projet « radical » peut l’emporter en 2027 et se félicite de la montée en puissance du maire de Cannes. Néanmoins, il formule un certain nombre de critiques quant à ses…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/22/marine-le-pen-confrontee-au-risque-d-ineligibilite-reflechit-au-retrait-de-son-pourvoi-synonyme-de-condamnation-definitive_6824560_823448.html"
+          "url": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-bruno-le-maire-flatte-david-lisnard-mais-se-garde-de-le-soutenir_6824567_823448.html"
         }
       ]
     },
     {
       "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-22",
-      "title": "Donald Trump veut intégrer à la Maison Blanche un bâtiment hébergeant le siège de la Croix-Rouge américaine",
-      "facts": "Cette vente, annoncée par le « Washington Post » lundi et dénoncée par la Croix-Rouge et des parlementaires démocrates, donnerait au milliardaire une implantation durable au cœur de la capitale, à quelques centaines de mètres de la Maison Blanche.",
+      "category": "Sports",
+      "date": "2026-12-23",
+      "title": "Grand Paris Express : la mise en service de la ligne 18 désormais espérée au premier trimestre de l’année 2027",
+      "facts": "Après de multiples reports, fin novembre, la présidente de la région Ile-de-France, Valérie Pécresse, avait mis en cause Alstom et son logiciel d’automatisation. L’autorité des transports publics déclare poursuivre les essais, mais vise un démarrage en début…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-veut-integrer-a-la-maison-blanche-un-batiment-hebergeant-le-siege-de-la-croix-rouge-americaine_6824559_3210.html"
+          "url": "https://www.lemonde.fr/economie/article/2026/12/22/grand-paris-express-la-mise-en-service-de-la-ligne-18-desormais-esperee-au-premier-trimestre-de-l-annee-2027_6824566_3234.html"
         }
       ]
     },
     {
       "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "Le retour contrarié de Meghan et Harry en Grande-Bretagne, chronique d’une famille royale divisée",
-      "facts": "Six mois après la réinstallation du couple au Royaume-Uni, au retour de six ans passés aux Etats-Unis, la presse britannique relate leurs moindres faits et gestes, soulignant les rancœurs au sein d’une famille royale toujours appréciée par plus de la moitié…",
+      "category": "Économie",
+      "date": "2026-12-23",
+      "title": "Stellantis, les raisons d’un krach boursier",
+      "facts": "DÉCRYPTAGE - Passée sous la barre des 3 euros, l’action est au plus bas. Les ventes du constructeur sont en berne, des usines sont à l’arrêt. Le modèle économique du groupe suscite désormais des interrogations.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/22/le-retour-contrarie-de-meghan-et-harry-en-grande-bretagne-chronique-d-une-famille-royale-divisee_6824557_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "Affaire Joanne Young : huit ans de prison pour un sixième accusé, dans un procès rappelant l’affaire Pelicot",
-      "facts": "Philip Young, âgé de 50 ans, a été condamné lundi à la prison à vie pour avoir violé et drogué sa femme pendant des années et l’avoir livrée à des inconnus. Quatre autres hommes ont été condamnés le même jour à des peines allant de neuf à quatorze ans de…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/22/affaire-joanne-young-huit-ans-de-prison-pour-un-sixieme-accuse-dans-un-proces-rappelant-l-affaire-pelicot_6824556_3210.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/economie/stellantis-les-raisons-d-un-krach-boursier-20261222"
         }
       ]
     },
     {
       "zone": "France",
       "category": "Faits divers",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "Meurtres, enlèvements, incendies, menaces… Les villes du Nord gangrenées par la violence du trafic de drogue",
       "facts": "RÉCIT - Après les deux fusillades qui ont eu lieu le week-end dernier, en moins de 24 heures, à Lille et Roubaix, faisant trois morts, la piste de règlements de comptes est privilégiée. Une nouvelle démonstration de la brutalité sur fond de narcotrafic qui…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -406,7 +440,7 @@
     {
       "zone": "France",
       "category": "Économie",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "« C’est une crise inédite » : les saisies de cocaïne ont atteint des records en 2025 selon l’Ofast",
       "facts": "DÉCRYPTAGE - Les saisies de cocaïne ont bondi de 263 % entre 2023 et 2025, atteignant un niveau sans précédent en France. Derrière ces volumes, une poignée de réseaux, majoritairement français, pilotent l’essentiel des importations.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -418,83 +452,37 @@
       ]
     },
     {
-      "zone": "France",
+      "zone": "Union européenne",
       "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "Vitraux de Notre-Dame : la polémique rebondit et se focalise sur l’entêtement d’Emmanuel Macron",
-      "facts": "RÉCIT - Vilipendé depuis sa décision de remplacer les verrières de Viollet-le-Duc, le chef de l’État est de nouveau au centre des critiques. Une descendante de l’architecte déplore que sa famille n’ait pas été consultée et Stéphane Bern martèle que le geste…",
+      "date": "2026-12-23",
+      "title": "US warns hostilities with Iran may “escalate rapidly” as Iranian attacks and Hormuz clashes intensify",
+      "facts": "A sudden increase in the cycle of violence between the US and Iran, together with new attacks in Hormuz, bring renewed volatility to the Gulf, while the UN is citing a rare \"progress\" in talks to secure humanitarian vessels passage through the key waterway.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/culture/patrimoine/vitraux-de-notre-dame-la-polemique-rebondit-et-se-focalise-sur-l-entetement-d-emmanuel-macron-20261222"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-edouard-philippe-sondage-david-lisnard-raphael-glucksmann-amine-kessaci-20261222"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-22",
-      "title": "« Un doigt d’honneur aux alliés des États-Unis » : le coup de force américain contre l’Europe sur le marché des puces électroniques",
-      "facts": "DÉCRYPTAGE - La loi adoptée lundi par le Congrès vise à imposer au groupe néerlandais ASML la politique des États-Unis vis-à-vis de la Chine. Les Pays-Bas et l’Union européenne dénoncent cette offensive extraterritoriale, mais restent muets sur leur riposte.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/economie/un-doigt-d-honneur-aux-allies-des-etats-unis-le-coup-de-force-americain-contre-l-europe-sur-le-marche-des-puces-electroniques-20261222"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-22",
-      "title": "SpaceX réalise une prouesse scientifique en parvenant à rattraper le deuxième étage de sa mégafusée Starship",
-      "facts": "Le second étage de la fusée, le vaisseau, a été récupéré avec succès autour de 20h45, heure française, sur le pas de tir de Starbase. La veille, l’entreprise d’Elon Musk était parvenue à réceptionner le propulseur.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/spacex-realise-une-prouesse-scientifique-en-parvenant-a-rattraper-le-deuxieme-etage-de-sa-megafusee-starship-20261222"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-22",
-      "title": "« À Milan, après toutes les factures, il ne me restait rien » : ces Italiens qui quittent le nord du pays face à la flambée du coût de la…",
-      "facts": "DÉCRYPTAGE - Enseignants, policiers, infirmiers, employés des postes… De plus en plus de fonctionnaires fuient les métropoles et la région autour du lac de Côme, devenues hors de prix.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/conjoncture/a-milan-apres-toutes-les-factures-il-ne-me-restait-rien-ces-italiens-qui-quittent-le-nord-du-pays-face-a-la-flambee-du-cout-de-la-vie-20261222"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-22",
-      "title": "« Ni extrêmes ni ultra » : anti-Lisnard assumé, François Bayrou à la recherche de « candidats nouveaux »",
-      "facts": "DÉCRYPTAGE - Près de dix ans après son alliance victorieuse avec Emmanuel Macron, le président du MoDem se voit toujours en « faiseur de roi » de la présidentielle malgré sa perte d’influence.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/ni-extremes-ni-ultra-anti-lisnard-assume-francois-bayrou-a-la-recherche-de-candidats-nouveaux-20261222"
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-"
         }
       ]
     },
     {
       "zone": "Union européenne",
       "category": "Faits divers",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
+      "title": "New Peru mudslide linked to El Niño leaves at least 23 dead",
+      "facts": "The incident comes just days after another mudslide killed 25 people in the city of Huancavelica in central Peru.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-23",
       "title": "US holds military drills near Cuba as Trump continues to heap pressure on Havana",
       "facts": "Trump recently said he believed \"something very dramatic and positive will happen with Cuba\" in the next two years.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -508,7 +496,7 @@
     {
       "zone": "Union européenne",
       "category": "Faits divers",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "Trump eyes historic Red Cross headquarters for White House expansion",
       "facts": "Democratic congressional leaders have pledged to block the deal, describing it as an abuse of presidential power.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -522,7 +510,7 @@
     {
       "zone": "Union européenne",
       "category": "Sports",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "Aerial footage shows Ecuadorian town buried in mud after deadly slides",
       "facts": "Mudslides in San Vicente, Ecuador killed 19, left homes buried in debris and one person missing, as residents and rescuers struggle in a state of emergency.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -536,7 +524,7 @@
     {
       "zone": "Union européenne",
       "category": "Économie",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "Latest news bulletin | December 22nd, 2026 – Evening",
       "facts": "Catch up with the most important stories from around Europe and beyond this December 22nd, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -550,7 +538,7 @@
     {
       "zone": "Union européenne",
       "category": "Faits divers",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "Underwater Santa spreads Christmas cheer at Kuala Lumpur aquarium",
       "facts": "Underwater Santa in a Kuala Lumpur aquarium fed fish and rays, charmed children through the glass and gave visitors a unique festive marine experience.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -558,17 +546,13 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/video/2026/12/22/underwater-santa-spreads-christmas-cheer-at-kuala-lumpur-aquarium"
-        },
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/22/santa-claus-brings-christmas-joy-to-remote-riverside-children-in-brazil"
         }
       ]
     },
     {
       "zone": "Union européenne",
       "category": "Faits divers",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "Drone strike in Iraq kills at least four as Iran hits Kuwait base",
       "facts": "Baghdad condemned the Dhi Qar strike as a violation of sovereignty without naming a culprit, while Kataib Hezbollah militia blamed the US and Israel. Meanwhile, the IRGC said it hit a Patriot system in Kuwait in response to a US attack on Iran.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -582,21 +566,7 @@
     {
       "zone": "Union européenne",
       "category": "Faits divers",
-      "date": "2026-12-22",
-      "title": "Sculptors build giant 'Lost Tomb' snow world on China's Changbai Mountain",
-      "facts": "At Changbai Mountain’s Cloud Top Heavenly Palace, workers unwind by sliding down snow slopes while shaping a vast ‘The Lost Tomb’ ice world for a 2026 festival.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/22/sculptors-build-giant-lost-tomb-snow-world-on-chinas-changbai-mountain"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "CDC outlines its plan to fix America’s measles problem",
       "facts": "The plan to win back the nation's measles-eliminations status includes improving immunization coverage.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -610,7 +580,7 @@
     {
       "zone": "Union européenne",
       "category": "Faits divers",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "Resignation calls hound Mitsotakis as Greek spyware case heats up",
       "facts": "Greece's prime minister is under growing pressure over the \"Predator\" scandal, which has dogged his government for years.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -624,7 +594,7 @@
     {
       "zone": "Union européenne",
       "category": "Économie",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "EU runs short of options to fend off US chip export curbs",
       "facts": "Brussels plans no immediate retaliation — and still hopes dialogue can prevail.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -638,7 +608,7 @@
     {
       "zone": "Union européenne",
       "category": "Sports",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "Cybersécurité : les autorités alertent sur un Noël à risque",
       "facts": "Les attaques informatiques se multiplient en raison des progrès de l’intelligence artificielle. Certains organismes publics n’hésitent plus à couper préventivement des applications pour ménager leurs équipes pendant la trêve.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -652,7 +622,7 @@
     {
       "zone": "Union européenne",
       "category": "Économie",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’",
       "facts": "Sharp criticism greets a suggestion from Donald Trump's envoy that American security guarantees for Ukraine depend on a wider deal with Vladimir Putin.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -660,6 +630,48 @@
         {
           "name": "POLITICO",
           "url": "https://www.politico.eu/article/world-leaders-decry-kushners-panicky-ultimatums-on-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "Zelenskyy picks new ambassadors to US and UK",
+      "facts": "The appointments come days after Valerii Zaluzhnyi resigned as ambassador to the U.K.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/ukraine-volodymyr-zelenskyy-new-candidates-top-ambassador-us-uk/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-23",
+      "title": "Commerce, IA, Ukraine… Les députés européens veulent amadouer leurs homologues américains",
+      "facts": "Des parlementaires européens vont se rendre à Washington en début d’année prochaine pour échanger avec les démocrates, désormais majoritaires au Congrès. Mais ils ne savent pas quel accueil leur sera réservé.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/commerce-ia-ukraine-les-deputes-europeens-veulent-amadouer-leurs-homologues-americains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-23",
+      "title": "Brussels completes €45B payout to cash-strapped Ukraine",
+      "facts": "EU leaders are preparing another multibillion-euro loan to help Kyiv finance its war effort in 2027.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "POLITICO",
+          "url": "https://www.politico.eu/article/brussels-completes-e45b-payout-to-cash-strapped-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
         }
       ]
     }
