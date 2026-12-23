@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 12:33 UTC",
+  "updated_at": "2026-12-23 12:35 UTC",
   "items": [
     {
       "zone": "Belgique",
@@ -209,15 +209,19 @@
     },
     {
       "zone": "Espagne",
-      "category": "Économie",
+      "category": "Faits divers",
       "date": "2026-12-23",
-      "title": "La Fiscalía Europea pide al Supremo investigar al diputado de Vox salpicado por el presunto fraude en la contratación de asesores",
-      "facts": "Es la primera vez que los investigadores comunitarios reclaman la intervención de la Sala Penal",
+      "title": "Santiago Abascal descarta quedarse fuera del Gobierno si entra su partido",
+      "facts": "“Donde esté Vox, estaré yo”, asegura el líder de la formación ultra",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-23/la-fiscalia-europea-pide-al-supremo-investigar-al-diputado-de-vox-salpicado-por-el-presunto-fraude-en-la-contratacion-de-asesores.html"
+          "url": "https://elpais.com/espana/2026-12-23/santiago-abascal-descarta-quedarse-fuera-del-gobierno-si-entra-su-partido.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/23/6b2b9c0be85ece8b1a8b456e.html"
         }
       ]
     },
@@ -283,20 +287,6 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-23",
-      "title": "Abascal aleja la idea de que su partido entre en el Gobierno sin él si hay coalición: \"Donde esté Vox, estaré yo\"",
-      "facts": "Los dos partidos de la derecha llegan a la primera fecha clave de la legislatura sin el pacto sellado y con Vox sin despejar la incógnita de si gobernará&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/23/6b2b9c0be85ece8b1a8b456e.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-23",
       "title": "Sesión constitutiva de las Cortes: los diputados juran o prometen su cargo",
       "facts": "Sigue las novedades más destacadas sobre la formación de las nuevas Cortes Generales y la mesa del Congreso tras las elecciones del 29 de noviembre",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -336,6 +326,20 @@
         {
           "name": "Portada",
           "url": "https://www.lavanguardia.com/politica/20261223/11715216/ayuso-quiere-vox.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "Au Liban, l’armée israélienne dit avoir bombardé un site militaire du Hezbollah dans la plaine de la Bekaa",
+      "facts": "Le Liban et Israël ont entamé au printemps des pourparlers directs, qui ont abouti à la conclusion d’un accord-cadre, prévoyant le désarmement du Hezbollah et le retrait de l’armée israélienne de la bande territoriale dont elle s’est emparée dans le sud.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/23/au-liban-l-armee-israelienne-dit-avoir-bombarde-un-site-militaire-du-hezbollah-dans-la-plaine-de-la-bekaa_6824872_6325529.html"
         }
       ]
     },
@@ -434,20 +438,6 @@
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/sciences/video/2026/12/23/les-images-de-spacex-qui-a-reussi-a-recuperer-les-deux-etages-de-sa-megafusee_6824859_1650684.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-23",
-      "title": "Elections syndicales dans la fonction publique : la CGT reste en tête, FO et la CFDT à égalité",
-      "facts": "Le taux de participation des 5,3 millions d’agents est de 45,8 %, légèrement en hausse comparé aux chiffres de 2022.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/23/elections-dans-la-fonction-publique-la-cgt-reste-en-tete-fo-et-la-cfdt-a-egalite_6824858_3234.html"
         }
       ]
     },
@@ -696,6 +686,20 @@
         {
           "name": "NYT > Top Stories",
           "url": "https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-after-jacky-liang-killing.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2026-12-23",
+      "title": "How Safe Is the Subway? Here’s What the Data Shows.",
+      "facts": "Murders and felony assaults in the New York subway system are up this year and continue to unsettle riders. Overall, major crimes on the subway have been trending down since 2018.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-crime-safety-data.html"
         }
       ]
     }
