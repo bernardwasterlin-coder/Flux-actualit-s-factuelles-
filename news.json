@@ -1,17 +1,31 @@
 {
-  "updated_at": "2026-12-24 04:40 UTC",
+  "updated_at": "2026-12-24 08:43 UTC",
   "items": [
+    {
+      "zone": "Belgique",
+      "category": "Sports",
+      "date": "2026-12-24",
+      "title": "NBA - Portland et Camara battus en prolongation par Boston, qui signe un 10e succès de suite",
+      "facts": "Portland s'est incliné 107-104 après prolongation à Boston, mercredi, dans la ligue nord-américaine de basket. Toumani Camara a inscrit 25 points, pris 7 rebonds et donné 2 passes en 40:39 de jeu. ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/24/nba-portland-et-camara-battus-en-prolongation-par-boston-qui-signe-un-10e-succes-de-suite-ZIJ2F3FJRVCF7KWYFJOIUVLEAE/"
+        }
+      ]
+    },
     {
       "zone": "Belgique",
       "category": "Économie",
       "date": "2026-12-24",
-      "title": "Chine : cinq disparus après une explosion dans une usine chimique",
-      "facts": "Au moins cinq personnes sont portées disparues jeudi après une explosion dans une usine chimique dans le nord de la Chine qui a provoqué un \"important incendie\", a indiqué un média d'État, révisant un bilan précédent faisant état de deux morts. ...",
+      "title": "Près de 200 kilos de feux d'artifice saisis à la frontière belgo-néerlandaise",
+      "facts": "Près de 200 kilogrammes de feux d'artifice ont été saisis lors d'un important contrôle de police mené à la frontière belgo-néerlandaise, entre Breda et Tilburg, a indiqué la police néerlandaise mercredi soir dans un communiqué. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/24/chine-cinq-disparus-apres-une-explosion-dans-une-usine-chimique-3M6KHFYB3ZHY7BN5M5S25HNZ4I/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/24/pres-de-200-kilos-de-feux-dartifice-saisis-a-la-frontiere-belgo-neerlandaise-TKXMQRP4KBAJRG5FWHUZCGS5ZU/"
         }
       ]
     },
@@ -19,13 +33,13 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-24",
-      "title": "Bolivie : au moins 25 mineurs secourus dans une mine d'or inondée",
-      "facts": "L'armée a secouru mercredi au moins 25 ouvriers d'une mine d'or à Mapiri, dans l'est de la Bolivie où ils étaient pris au piège après une crue éclair provoquée par des pluies torrentielles, a annoncé le ministère bolivien de la Défense. ...",
+      "title": "Nvidia - La société Megaspeed en passe d'être inculpée à Singapour",
+      "facts": "La firme technologique Megaspeed, au centre d'allégations selon lesquelles des puces avancées d'intelligence artificielle de Nvidia auraient été détournées vers la Chine, sera inculpée lundi par un tribunal de Singapour, selon des documents judiciaires…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/24/bolivie-au-moins-25-mineurs-secourus-dans-une-mine-dor-inondee-OVYH5RQQYJCNFAFUJLUSVDMECI/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/24/nvidia-la-societe-megaspeed-en-passe-detre-inculpee-a-singapour-IHMOUFS5V5B57GWTKAYFUCBTDA/"
         }
       ]
     },
@@ -33,13 +47,27 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-24",
-      "title": "Stellantis suspend la production dans deux usines françaises en février, inquiétude des syndicats",
-      "facts": "Stellantis suspend la production dans deux usines françaises en février, inquiétude des syndicats",
+      "title": "Au moins 10 morts dans une explosion dans le nord-ouest du Pakistan",
+      "facts": "Une explosion jeudi pendant des funérailles dans la province de Khyber Pakhtunkhwa, dans le nord-ouest du Pakistan, a fait au moins 10 morts et 19 blessés, ont indiqué à l'AFP les services de secours. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/23/stellantis-suspend-la-production-dans-deux-usines-francaises-en-fevrier-inquietude-des-syndicats-MSENE6XEHZCRNDJVKAHFPKJP7E/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/24/au-moins-10-morts-dans-une-explosion-dans-le-nord-ouest-du-pakistan-X4XYBQ4QNBAN3GYHO6NHAU3APQ/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Politique",
+      "date": "2026-12-24",
+      "title": "Les États-Unis restreignent les visas de 20 personnalités politiques du Guatemala",
+      "facts": "Les États-Unis ont annoncé mercredi avoir révoqué ou refusé des visas à 20 personnalités politiques guatémaltèques, dont quatre candidats à la présidentielle de 2027, invoquant la lutte contre le trafic de drogue et la corruption. ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/24/les-etats-unis-restreignent-les-visas-de-20-personnalites-politiques-du-guatemala-BRPDDXQGV5HJZF6PIWENWUK67A/"
         }
       ]
     },
@@ -86,30 +114,16 @@
       ]
     },
     {
-      "zone": "Belgique",
+      "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-24",
-      "title": "Hommages en cascade pour Clint Eastwood, mort à 96 ans",
-      "facts": "Hommages en cascade pour Clint Eastwood, mort à 96 ans",
+      "title": "PP y Vox abren su primer frente en el Congreso: el uso de las lenguas cooficiales",
+      "facts": "La sesión constitutiva de las Cortes exhibe la sintonía entre ambas formaciones y el cambio de Feijóo, que en 2022 presumía del “bilingüismo cordial” para diferenciarse de la extrema derecha",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/23/clint-eastwood-geant-de-hollywood-est-mort-a-96-ans-EDNCEQ4LUJAYLM57EAKXS3IQJE/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "Eisenkot met en garde l'Iran, Trump écarte une reprise de la guerre",
-      "facts": "Eisenkot met en garde l'Iran, Trump écarte une reprise de la guerre",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/23/eisenkot-met-en-garde-liran-trump-ecarte-une-reprise-de-la-guerre-KE3GARSV2JHTDM23MVRDGHCRO4/"
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-24/pp-y-vox-abren-su-primer-frente-en-el-congreso-el-uso-de-las-lenguas-cooficiales.html"
         }
       ]
     },
@@ -117,33 +131,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-24",
-      "title": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
-      "facts": "La diputada popular, que había manifestado su deseo de ser ministra, avanza una iniciativa de la que Feijóo no habló a sus parlamentarios y enfría el uso de lenguas cooficiales: “El español no es una imposición”",
+      "title": "El 75% de los países del mundo permite que se hable más de una lengua oficial en el Parlamento",
+      "facts": "En la Cámara baja de la India se traducen simultáneamente 22 idiomas y en Nueva Zelanda se utilizan el inglés y el maorí",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html"
-        },
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/23/6b2c109ae85eceee758b45be.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0d6621efa0b8098b45a3.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261223/11715763/cayetana-alvarez-toledo-promete-regeneracion-reforma-reglamento-congreso.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261223/11715834/alvarez-toledo-cine-tc-diputados-toman-posesion-lenguas-proclamas.html"
+          "url": "https://elpais.com/internacional/2026-12-24/el-75-de-los-paises-en-mundo-permite-que-se-hable-mas-de-una-lengua-oficial-en-el-parlamento.html"
         }
       ]
     },
@@ -165,49 +159,21 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-24",
-      "title": "El PSOE y las izquierdas cargan contra la prohibición de las lenguas cooficiales en el Congreso: “Mal vamos”",
-      "facts": "Las fuerzas progresistas exhiben unidad y se coordinan para la votación de los miembros de la Mesa",
+      "title": "Cuando Feijóo criticaba a Álvarez de Toledo por “perder los papeles” y ella le afeaba sus “gallegadas”",
+      "facts": "El líder del PP arrastra una relación tensa con la nueva presidenta del Congreso, cargada de duras declaraciones cruzadas",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-23/el-psoe-y-las-izquierdas-cargan-contra-la-prohibicion-de-las-lenguas-cooficiales-en-el-congreso-mal-vamos.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "Echa a aplaudir la legislatura",
-      "facts": "Será apasionante averiguar cuántas cosas que escandalizaban al PP van a terminar aburriéndolos de tanto escucharlas y, finalmente, de pronunciarlas ellos mismos",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-23/echa-a-aplaudir-la-legislatura.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "¡Viva España, viva la belleza y viva el amor!",
-      "facts": "Cayetana Álvarez de Toledo fue la novia civil de una ceremonia que olió a cambio de ciclo desde los primeros minutos, cuando la bancada de Vox tronó en un unísono patriótico que, sin embargo, no sonaba a convivencia",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-23/viva-espana-viva-la-belleza-y-viva-el-amor.html"
-        },
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-23/asarta-el-general-en-cuya-espana-no-caben-los-independentistas.html"
+          "url": "https://elpais.com/espana/2026-12-24/cuando-feijoo-criticaba-a-alvarez-de-toledo-por-perder-los-papeles-y-ella-le-afeaba-sus-gallegadas.html"
         },
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261224/11716087/viva-espana-muera-ruido.html"
+          "url": "https://www.lavanguardia.com/politica/20261223/11715763/cayetana-alvarez-toledo-promete-regeneracion-reforma-reglamento-congreso.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261223/11715991/cayetana-alvarez-toledo-anticipo-viene.html"
         }
       ]
     },
@@ -215,13 +181,55 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-24",
-      "title": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
-      "facts": "La nueva mayoría de PP y Vox en el órgano de gobierno de la Cámara acuerda también suprimir la figura del coordinador del Grupo Mixto",
+      "title": "¿Entrar o no entrar en el Gobierno con el PP?",
+      "facts": "Vox tiene de decidir en las próximas semanas el grado de compromiso que adquiere con el Partido Popular de Feijóo y su oferta de ser parte de un ejecutivo en el que tendrán que pactar un programa político",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html"
+          "url": "https://elpais.com/videos/2026-12-24/entrar-o-no-entrar-en-el-gobierno-con-el-pp.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Sports",
+      "date": "2026-12-24",
+      "title": "Hacienda espera recaudar unos 160.000 millones por IRPF, casi el doble que cuando Sánchez llegó al Gobierno",
+      "facts": "El crecimiento del empleo y los salarios, junto al efecto de la inflación, impulsa los ingresos por el impuesto de la renta hasta un nuevo máximo histórico",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/economia/2026-12-24/hacienda-espera-recaudar-unos-160000-millones-por-irpf-casi-el-doble-que-cuando-sanchez-llego-al-gobierno.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "La vieja historia de la saturación navideña de las urgencias en Madrid se cuela en ‘prime time’: “Lo excepcional es que lo cuente un famoso”",
+      "facts": "El relato de Juan del Val sobre su mala experiencia en el Hospital Gregorio Marañón pone el foco sobre un problema que se repite cada invierno",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/madrid/2026-12-24/la-vieja-historia-de-la-saturacion-navidena-de-las-urgencias-en-madrid-se-cuela-en-prime-time-lo-excepcional-es-que-lo-cuente-un-famoso.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Économie",
+      "date": "2026-12-24",
+      "title": "Las navidades más desastrosas: vino peleón, canapés de saldo y un brownie ‘con sorpresa’",
+      "facts": "Saltarse las normas no escritas de las cenas y comidas festivas es divertido, pero también arriesgado. Recogemos algunos testimonios de banquetes catastróficos",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/gastronomia/el-comidista/2026-12-24/las-navidades-mas-desastrosas-vino-peleon-canapes-de-saldo-y-un-brownie-con-sorpresa.html"
         }
       ]
     },
@@ -257,6 +265,20 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-24",
+      "title": "Sara Sieira, el relevo del 'martillo' de Armengol como letrada mayor del Congreso",
+      "facts": "Hasta ahora secretaria general del Senado, regresa a la Cámara Baja para sustituir a Fernando Galindo&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/23/6b2c109ae85eceee758b45be.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-24",
       "title": "Negra Navidad tras el peor incendio de la historia de España: \"Los caminos ya no echan humo, pero esto es como el día del Juicio Final\"",
       "facts": "Cinco meses después del fuego que arrasó las montañas de Ávila, Madrid y Toledo, recorremos las cenizas de un desastre medioambiental que ha dañado también el agua, el turismo, la ganadería y la vida cotidiana en una treintena de municipios: \"Ahora sólo nos…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -264,6 +286,20 @@
         {
           "name": "Portada // elmundo",
           "url": "https://www.elmundo.es/papel/historias/2026/12/23/6b253c6ffdddff8a038b459e.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "El PSOE se entrega a tres 'sabelotodo' del Congreso para sobrevivir al 'rodillo' de una alianza PP-Vox",
+      "facts": "Eligen como miembros de la Mesa a Armengol, ex presidenta de la Cámara, Simancas y Zaragoza, dos de los diputados más experimentados&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0d6621efa0b8098b45a3.html"
         }
       ]
     },
@@ -313,13 +349,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-24",
-      "title": "La derecha estrena con la constitución de las Cortes una nueva etapa de poder en España",
-      "facts": "La elección, fruto del acuerdo entre PP y Vox, abre una legislatura que marca el final de ocho años y medio de gobiernos progresistas y el comienzo de una nueva etapa política en España",
+      "title": "Las negociaciones PP y Vox: posible investidura la semana del 11 de enero",
+      "facts": "Abascal confirma su intención de formar parte del Gobierno si entra su partido",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261223/11715518/cayetana-alvarez-toledo-elegida-nueva-presidenta-congreso.html"
+          "url": "https://www.lavanguardia.com/politica/20261224/11716025/negociaciones-pp-vox-novedades-reyes-posible-investidura-semana-11-enero.html"
         }
       ]
     },
@@ -338,6 +374,136 @@
       ]
     },
     {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "Viva España, muera el ruido",
+      "facts": "Los tres mandamientos de la presidenta del Congreso: verdad, belleza y buena fe",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261224/11716087/viva-espana-muera-ruido.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "El huevo y la castaña",
+      "facts": "El huevo y la castaña",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261224/11716003/huevo-castana.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "Una Navidad elegida: la familia que va más allá de la sangre",
+      "facts": "El 80% de los españoles de entre 18 y 75 años asocia esta festividad a una fuerte imagen familiar, según la V Encuesta Funcas de Navidad 2026",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/vivo/20261224/11714033/navidad-elegida-familia-mas-sangre.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "Las elecciones estarán en la mesa de Navidad: “Será un problema en muchas familias”",
+      "facts": "Con los comicios tan recientes, la alta polarización y el nuevo Gobierno aún por constituir, se avecinan unas comidas familiares movidas",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/vida/20261206/11700822/elecciones-estaran-mesa-navidad-sera-problema-muchas-familias.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-24",
+      "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky appelle à prolonger la trêve de Noël et à ne pas reprendre les combats",
+      "facts": "« L’Ukraine est prête à mettre fin à la guerre, et il faut que la Russie le soit aussi », a écrit le président ukrainien sur Telegram. Le court cessez-le-feu prévu du 24 au 26 décembre est le premier à entrer en vigueur parmi les trois qui ont été convenus…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-a-prolonger-la-treve-de-noel-et-a-ne-pas-reprendre-les-combats_6823647_3210.html"
+        },
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/en-ukraine-sous-couvert-de-treve-de-noel-la-russie-intensifie-son-pilonnage-de-zaporijia_6825036_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-24",
+      "title": "Singapour : la société Megaspeed bientôt inculpée pour détournement de puces Nvidia vers la Chine",
+      "facts": "Une enquête porte sur de possibles détournements de puces liées à l’intelligence artificielle, en violation des contrôles américains à l’exportation de semi-conducteurs « avancés ».",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/singapour-la-societe-megaspeed-bientot-inculpee-pour-detournement-de-puces-nvidia-vers-la-chine_6825054_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-24",
+      "title": "En Belgique, la décision de reporter l’achat de F-35 exaspère l’ambassadeur américain",
+      "facts": "Coutumier des polémiques, Bill White, l’ambassadeur des Etats-Unis en Belgique, a laissé éclater sa colère après qu’une commande d’avions de chasse américains a été retardée pour cause de démission du gouvernement belge.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/en-belgique-la-decision-de-reporter-l-achat-de-f-35-exaspere-l-ambassadeur-americain_6825053_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "Les dérapages des modèles d’IA de pointe d’Anthropic de plus en plus difficiles à détecter",
+      "facts": "Un institut de recherche en évaluation de l’IA a pu, grâce aux accès donnés par le géant américain, créer des groupes d’agents pour observer leurs actions et identifier d’éventuelles sorties de route.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/24/les-derapages-des-modeles-d-ia-de-pointe-d-anthropic-de-plus-en-plus-difficiles-a-detecter_6825032_4408997.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-24",
+      "title": "Les bonnes affaires de la famille Trump sous surveillance à la veille de Noël",
+      "facts": "Plusieurs enquêtes de la presse américaine racontent chacune à leur façon comment la confusion qui règne entre la figure du président et celle du magnat des affaires est savamment entretenue, à son bénéfice et à celui de ses proches.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/24/melange-des-genres-conflit-d-interets-enrichissement-personnel-les-bonnes-affaires-de-la-famille-trump-sous-surveillance-a-la-veille-de-noel_6825043_3234.html"
+        }
+      ]
+    },
+    {
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-24",
@@ -348,24 +514,6 @@
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/presidentielle-2027-a-quatre-mois-de-l-election-les-moderes-cherchent-toujours-leur-candidat_6825038_6205049.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-fustige-ceux-qui-perdent-leur-temps-a-emettre-des-reserves-sur-son-projet-20261223"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "IA : un audit évoque des dérapages de plus en plus difficiles à détecter des modèles de pointe d’Anthropic",
-      "facts": "Dans le cadre de leurs travaux, les évaluateurs ont pu, grâce aux accès donnés par le géant américain, créer des groupes d’agents pour observer leurs actions et identifier d’éventuelles sorties de route.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/24/ia-un-audit-evoque-des-derapages-de-plus-en-plus-difficiles-a-detecter-des-modeles-de-pointe-d-anthropic_6825032_4408996.html"
         }
       ]
     },
@@ -380,50 +528,6 @@
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-un-juge-donne-un-repit-aux-refugies-somaliens-en-suspendant-leur-expulsion-voulue-par-l-administration-trump_6824965_3210.html"
-        },
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-donald-trump-dit-s-attendre-a-ce-que-kiev-et-moscou-respectent-pleinement-la-treve-de-noel-20261224"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-spacex-reconnait-avoir-limite-certaines-connexions-militaires-20261223"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-24",
-      "title": "EN DIRECT, guerre en Ukraine : début de la trêve de Noël entre Moscou et Kiev",
-      "facts": "Le court cessez-le-feu attendu du 24 au 26 décembre est le premier à entrer en vigueur parmi les trois qui ont été convenus entre Moscou, Kiev et Washington pour les fêtes de fin d’année. « L’Ukraine est prête à assurer de son côté tout ce qui est nécessaire…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-debut-de-la-treve-de-noel-entre-moscou-et-kiev_6823647_3210.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/attaques-meurtrieres-infrastructures-detruites-plusieurs-villes-touchees-en-ukraine-pluie-de-missiles-avant-la-treve-de-noel-20261223"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "RER B : le trafic restera partiellement interrompu jusqu’à la fin de la semaine après l’incendie à Massy-Palaiseau",
-      "facts": "En raison de réparations complexes, la circulation entre les gares d’Antony et du Guichet reste suspendue. Sur le reste de la ligne, environ deux trains sur trois sont prévus sur le tronçon central, et trois trains sur quatre, au nord, entre Gare du Nord et…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/24/rer-b-le-trafic-restera-partiellement-interrompu-jusqu-a-la-fin-de-la-semaine-apres-l-incendie-a-massy-palaiseau_6824932_3234.html"
         }
       ]
     },
@@ -431,55 +535,13 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-24",
-      "title": "ONU : la diplomate guyanienne Catherine Pollard nommée secrétaire générale par intérim",
-      "facts": "Ne parvenant pas à désigner un nouveau secrétaire général permanent, l’Assemblée générale a confirmé le choix par le Conseil de sécurité de cette haute responsable chargée de la gestion de l’organisation.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-24",
-      "title": "Afrique du Sud : six morts et 11 blessés frappés par la foudre lors d’un match de football",
-      "facts": "La tragédie s’est produite à un moment où l’Afrique du Sud connaît un temps estival instable, avec de fortes chaleurs dans certaines régions tandis que d’autres sont touchées par des pluies intenses et des orages.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/23/afrique-du-sud-six-morts-et-11-blesses-frappes-par-la-foudre-lors-d-un-match-de-football_6824923_3212.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "« Ici, j’ai trouvé un cadre et des camarades » : en Ukraine, le 225e régiment tente de remettre les déserteurs dans le droit chemin",
-      "facts": "REPORTAGE - Éclaboussée par un scandale de maltraitances et d’abus de commandement, cette unité d’assaut, dans son centre d’entraînement, doit composer avec les recrues d’une mobilisation qui s’essouffle.",
+      "title": "EN DIRECT - Présidentielle 2027 : le RN taxe David Lisnard de «macroniste», LFI s’insurge contre le changement de dates",
+      "facts": "Le député RN du Gard et directeur adjoint de la campagne présidentielle de Marine Le Pen, Yoann Gillet, accuse David Lisnard d’être «un macroniste, soutenu par des macronistes et qui veut appliquer une politique macroniste (...) cette politique du ’en même…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/ici-j-ai-trouve-un-cadre-et-des-camarades-en-ukraine-le-225e-regiment-tente-de-remettre-les-deserteurs-dans-le-droit-chemin-20261223"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-24",
-      "title": "Cyberattaques : ces bons réflexes à adopter si vous êtes concerné par une fuite de données personnelles",
-      "facts": "Ces dernières semaines, les cyberattaques se multiplient en France, n’épargnant aucun secteur, du commerce en ligne aux banques en passant par les médias. À défaut de pouvoir se prémunir totalement contre ces piratages, il existe quelques façons d’éviter…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-ces-bons-reflexes-a-adopter-si-vous-etes-concerne-par-une-fuite-de-donnees-personnelles-20261223"
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-les-dates-avancees-d-une-semaine-une-decision-saluee-par-la-plupart-des-partis-sauf-lfi-et-les-ecologistes-20261224"
         }
       ]
     },
@@ -487,13 +549,83 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-24",
-      "title": "Un suspect interpellé à Tours pour la cyberattaque de la Commission de la carte de presse",
-      "facts": "Identités, coordonnées et photographies de journalistes en activité ou retraités figurent parmi les informations dérobées lors de cette cyberattaque.",
+      "title": "« Une variable qu’on n’étudie pas assez » : le poids sous-estimé de la religion dans le vote à la présidentielle",
+      "facts": "DÉCRYPTAGE - À quelques mois du scrutin, la confession des électeurs pèse lourdement sur leur choix dans l’isoloir, au point de prendre souvent le pas sur les déterminants socio-économiques classiques.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/faits-divers/un-suspect-interpelle-pour-la-cyberattaque-de-la-commission-de-la-carte-de-presse-20261223"
+          "url": "https://www.lefigaro.fr/elections/presidentielles/une-variable-qu-on-n-etudie-pas-assez-le-poids-sous-estime-de-la-religion-dans-le-vote-a-la-presidentielle-20261224"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "Bébés défenestrés à Pantin : un des deux nourrissons est décédé, sa sœur toujours en soins intensifs",
+      "facts": "Une enquête est en cours pour homicide volontaire sur mineur de moins de 15 ans et tentative d’homicide aggravé. Le suspect doit être auditionné dans la matinée.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/faits-divers/bebes-defenestres-a-pantin-un-des-deux-nourrissons-est-decede-20261224"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "Cibles d’attaques et marginalisés, les chrétiens syriens célèbrent Noël dans la peur",
+      "facts": "Les violences contre la communauté chrétienne se multiplient ces dernières semaines en Syrie, deux ans après l’arrivée au pouvoir du groupe islamiste HTC.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/cibles-d-attaques-et-marginalises-les-chretiens-syriens-celebrent-noel-dans-la-peur-20261224"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "Pourquoi l’identité catholique resurgit-elle en France ?",
+      "facts": "RÉCIT - Le nouvel attrait pour l’Église relance le débat sur la place du catholicisme dans la société. La foi et les valeurs chrétiennes rassurent en temps de crise.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/actualite-france/pourquoi-l-identite-catholique-resurgit-en-france-20261223"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "Olivier Bonnassies : « Si Jésus est vraiment ressuscité, alors tout change, absolument tout »",
+      "facts": "ENTRETIEN - Ancien élève de Polytechnique, l’essayiste vient de publier un ouvrage, 1 000 raisons de croire en Jésus, aux Éditions Guy Trédaniel, après son best-seller Dieu, la science, les preuves, écrit avec Michel-Yves Bolloré.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/actualite-france/olivier-bonnassies-si-jesus-est-vraiment-ressuscite-alors-tout-change-absolument-tout-20261223"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "Cathédrales, abbayes ou chapelles : le palmarès des 80 églises françaises à voir une fois dans sa vie, selon les experts du patrimoine sacré",
+      "facts": "EXCLUSIF - Célèbres ou inconnus, modestes ou spectaculaires, ils constituent le célèbre «blanc manteau d’églises» couvrant notre pays depuis un millénaire et plus. Nous avons demandé à 40 fins connaisseurs du patrimoine sacré quels sont les édifices…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/culture/patrimoine/cathedrales-abbayes-ou-chapelles-le-palmares-des-80-eglises-francaises-a-voir-une-fois-dans-sa-vie-selon-les-experts-du-patrimoine-sacre-20261224"
         }
       ]
     },
@@ -501,181 +633,13 @@
       "zone": "France",
       "category": "Économie",
       "date": "2026-12-24",
-      "title": "«En cas de problème, c’est le moyen de paiement le plus fiable» : qui sont ces Français qui conservent encore de l’argent liquide ?",
-      "facts": "Face à la multiplication des cyberattaques visant notamment le secteur bancaire, une responsable de la Banque centrale européenne (BCE) a récemment incité les consommateurs à garder une petite réserve de cash chez eux pour faire face à d’éventuelles…",
+      "title": "«Divorce du siècle» : en Corée du Sud, le patron de SK définitivement condamné à verser 661 millions d’euros à son ex-épouse",
+      "facts": "La Cour suprême sud-coréenne a confirmé jeudi le montant que Chey Tae-won, patron du conglomérat SK, devra verser à son ex-épouse, fille d’un ancien président du pays. Cette décision met fin à neuf ans de bataille judiciaire.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/conjoncture/en-cas-de-probleme-c-est-le-moyen-de-paiement-le-plus-fiable-qui-sont-ces-francais-qui-conservent-encore-de-l-argent-liquide-20261223"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "Finland: Final Christmas preparations are underway at Santa's Arctic home",
-      "facts": "Santa Claus is making his final preparations for his traditional Christmas Eve journey around the world. In the snow-covered landscapes of Rovaniemi, in Finnish Lapland, Father Christmas is feeding his reindeer and taking sleigh rides ahead of the big night.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/23/finland-final-christmas-preparations-are-underway-at-santas-arctic-home"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
-      "facts": "Russian strikes killed at least 17 people across Ukraine and left more than 330,000 without power in Kyiv on Wednesday, hours before a US-brokered Christmas ceasefire. A Russian drone also struck the Red Cross offices in the capital, sparking a fire and…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "UN appoints Catherine Pollard as interim secretary-general",
-      "facts": "The last time the UN was unable to agree on a new secretary-general was in 1961, following the death of Swedish diplomat Dag Hammarskjold in a plane crash.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-24",
-      "title": "Hezbollah plans further escalation amid Israeli warnings, sources tell Euronews",
-      "facts": "Sources close to Hezbollah told Euronews that the group launched its mobilisation against the Lebanese authorities on 1 December after receiving assurances from Iran that Tehran would not stand idly by in the event of Israeli military intervention.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/23/hezbollah-plans-further-escalation-amid-israeli-warnings-sources-tell-euronews"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "At least two killed in explosion at chemical plant in northern China according to state media",
-      "facts": "The blast sparked a major fire and shattered windows in nearby buildings, with residents reporting tremors dozens of kilometres away.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/23/at-least-two-killed-in-explosion-at-chemical-plant-in-northern-china-according-to-state-me"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-24",
-      "title": "Latest news bulletin | December 23rd, 2026 – Evening",
-      "facts": "Catch up with the most important stories from around Europe and beyond this December 23rd, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-evening"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Sports",
-      "date": "2026-12-24",
-      "title": "Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead",
-      "facts": "The latest strikes deepen tensions between the two neighbours following a deadly attack on a major mining project in Pakistan, with both sides offering conflicting accounts of the casualties.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/23/afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamabad-reports-19-milit"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "IRGC says three tankers exploded after hitting mines in Hormuz",
-      "facts": "The IRGC said the tankers used \"fake and illegal routes\" despite US air cover. CENTCOM and UKMTO have not commented. CENTCOM said it struck the Ken G on Tuesday after it tried to leave Bandar Abbas, and that it had disabled eight ships since July.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
-      "facts": "To pass the spending measure, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president also signed an executive order aimed at rooting out fraud.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.",
-      "facts": "With Democrats taking power on Jan. 3, it will be difficult for the president’s picks for top administration posts and the judiciary to win approval in his final two years.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Économie",
-      "date": "2026-12-24",
-      "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
-      "facts": "U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "Clint Eastwood’s Complicated Legacy Culminated in ‘Unforgiven’",
-      "facts": "In one of his finest films as a director, the actor shifts between emotional opacity and transparency as he plays that most American type: the killer.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/23/movies/clint-eastwood-unforgiven.html"
+          "url": "https://www.lefigaro.fr/international/divorce-du-siecle-en-coree-du-sud-le-patron-de-sk-definitivement-condamne-a-verser-661-millions-d-euros-a-son-ex-epouse-20261224"
         }
       ]
     }
