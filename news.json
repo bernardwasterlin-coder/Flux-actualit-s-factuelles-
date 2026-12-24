@@ -1,34 +1,6 @@
 {
-  "updated_at": "2026-12-24 16:33 UTC",
+  "updated_at": "2026-12-24 20:26 UTC",
   "items": [
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "Les principaux disparus dans le monde en 2026",
-      "facts": "Les principaux disparus dans le monde en 2026",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/17/les-principaux-disparus-dans-le-monde-en-2026-D6BPJCALGVCZ7PVFAHO26Q5AO4/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "Dans la ville californienne de Clint Eastwood, des fleurs et le souvenir d'un homme discret",
-      "facts": "Dans la ville californienne de Clint Eastwood, des fleurs et le souvenir d'un homme discret",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/24/dans-la-ville-californienne-de-clint-eastwood-des-fleurs-et-le-souvenir-dun-homme-discret-6PFXUXB5TNAVBK5KKQ4DKIODKM/"
-        }
-      ]
-    },
     {
       "zone": "Belgique",
       "category": "Faits divers",
@@ -47,13 +19,13 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-24",
-      "title": "Grippe aviaire : plus aucun foyer en France mais le risque reste \"élevé\"",
-      "facts": "Grippe aviaire : plus aucun foyer en France mais le risque reste \"élevé\"",
+      "title": "Le BHV fermera définitivement ses portes le 27 décembre au soir, annonce la direction",
+      "facts": "Le BHV fermera définitivement ses portes le 27 décembre au soir, annonce la direction",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/24/grippe-aviaire-plus-aucun-foyer-en-france-mais-le-risque-reste-eleve-D5PUOOQRDBEIDPINU5B5P65SEI/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/24/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-annonce-la-direction-CDCMH34HXNFJDMQ7MPKMIEU7GA/"
         }
       ]
     },
@@ -114,6 +86,56 @@
       ]
     },
     {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "Bébés défenestrés : à Pantin près de Paris, un quartier sous le choc",
+      "facts": "Bébés défenestrés : à Pantin près de Paris, un quartier sous le choc",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/24/bebes-defenestres-a-pantin-lune-des-jumelles-est-decedee-lhomme-en-garde-a-vue-D3QWYZGPD5CBXAF2AIBCMHWLOM/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "Chine-Etats-Unis : la trêve prolongée, mais Pékin menace sur les puces",
+      "facts": "Chine-Etats-Unis : la trêve prolongée, mais Pékin menace sur les puces",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/23/malgre-les-tensions-pekin-et-washington-prolongent-leur-treve-commerciale-2RVFCNMLOJDV7G575YVNOQDIYU/"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
+      "facts": "Felipe VI pide un debate migratorio “con profundidad y sosiego” y “respeto y concordia” en la legislatura que acaba de arrancar",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html"
+        },
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-24/el-mensaje-de-navidad-del-rey-felipe-vi.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/24/6b2d2f8be85ece4c508b4595.html"
+        }
+      ]
+    },
+    {
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-24",
@@ -124,6 +146,14 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/economia/2026/12/24/6b2d66a7e9cf4a4e218b4594.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20261224/11716739/trump-enfria-opcion-militar-cuba-falta-petroleo-isla.html"
         }
       ]
     },
@@ -142,18 +172,6 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0d4721efa05c4b8b459a.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0d6621efa0b8098b45a3.html"
         },
         {
           "name": "Portada",
@@ -183,48 +201,6 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-24",
-      "title": "La vieja historia de la saturación navideña de las urgencias en Madrid se cuela en ‘prime time’: “Lo excepcional es que lo cuente un famoso”",
-      "facts": "El relato de Juan del Val sobre su mala experiencia en el Hospital Gregorio Marañón pone el foco sobre un problema que se repite cada invierno",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/madrid/2026-12-24/la-vieja-historia-de-la-saturacion-navidena-de-las-urgencias-en-madrid-se-cuela-en-prime-time-lo-excepcional-es-que-lo-cuente-un-famoso.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Économie",
-      "date": "2026-12-24",
-      "title": "Las navidades más desastrosas: vino peleón, canapés de saldo y un brownie ‘con sorpresa’",
-      "facts": "Saltarse las normas no escritas de las cenas y comidas festivas es divertido, pero también arriesgado. Recogemos algunos testimonios de banquetes catastróficos",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/gastronomia/el-comidista/2026-12-24/las-navidades-mas-desastrosas-vino-peleon-canapes-de-saldo-y-un-brownie-con-sorpresa.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "10 buenos augurios para 2027",
-      "facts": "Avances en la lucha contra el cáncer, más mujeres en las cúpulas creativas de las grandes casas de moda, el fin del color beis y otras tendencias por las que animarse",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/eps/2026-12-24/10-buenas-noticias-para-2027.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-24",
       "title": "Miguel Calleja: “Los agentes del CNI fueron asesinados por temor a que encontrasen a Sadam Husein”",
       "facts": "El coordinador de los espías abatidos en 2003 en Irak rememora la mayor tragedia del servicio secreto español",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -239,13 +215,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-24",
-      "title": "Vox coloca a todos sus alfiles en posiciones destacadas y crece la incertidumbre sobre su futuro en el Gobierno",
-      "facts": "Sitúa a Millán, Quero y Figaredo en puestos clave del Congreso, un movimiento que agita las dudas sobre su hipotética irrupción en La Moncloa junto al PP&nbsp; Leer",
+      "title": "“Vomitivo y asqueroso”, o sea, ‘En boca de todos’",
+      "facts": "No puede sorprendernos que en un programa que pone alfombra roja a los que llaman a “cazar inmigrantes” un individuo cuente ufano que ha intentado asesinar a uno de esos inmigrantes",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/23/6b2c1e56e85ecebe1e8b4575.html"
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/television/2026-12-24/vomitivo-y-asqueroso-o-sea-en-boca-de-todos.html"
         }
       ]
     },
@@ -253,27 +229,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-24",
-      "title": "Sara Sieira, el relevo del 'martillo' de Armengol como letrada mayor del Congreso",
-      "facts": "Hasta ahora secretaria general del Senado, regresa a la Cámara Baja para sustituir a Fernando Galindo&nbsp; Leer",
+      "title": "El Rey, un Pepito Grillo cargado de sensatez",
+      "facts": "Ni sobra la invitación del Rey al \"abrazo\" entre españoles y a bajar el diapasón entre tanta crispación en la nueva legislatura, ni podía no mojarse ante espantajos como la remigración&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/23/6b2c109ae85eceee758b45be.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Sports",
-      "date": "2026-12-24",
-      "title": "La Casa Real se reserva ya el 12 y el 13 de enero para la toma de posesión de Feijóo",
-      "facts": "El jefe de Protocolo de Zarzuela llama al Constitucional, al Supremo y al CGPJ para bloquear esas dos fechas para el presidente del Gobierno, y el día 14 para los ministros&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0d2521efa0756e8b4599.html"
+          "url": "https://www.elmundo.es/espana/2026/12/24/6b2d389b21efa05c4b8b45b2.html"
         }
       ]
     },
@@ -281,27 +243,69 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-24",
-      "title": "Los entresijos del traspaso que inspira a Feijóo: un helicóptero en tierra por la prima de riesgo, facturas en los cajones, el Valle de los…",
-      "facts": "La experiencia de 2011 está guiando al futuro presidente. Ha preguntado al equipo de Soraya Sáenz de Santamaría, que se encontró con tres puntos más de déficit. El exministro de la Presidencia socialista, Ramón Jáuregui, recuerda aquel cambio de gobierno como…",
+      "title": "Dentro de la mayor cárcel de Japón, que se está convirtiendo en una residencia de ancianos",
+      "facts": "EL MUNDO entra en la prisión de Fuchu, donde cientos de ancianos cumplen condena. Hay internos con demencia y enfermos terminales. La crisis demográfica de Japón, el país más envejecido del mundo, ha obligado a adaptar las celdas y formar a los reclusos…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/cronica/2026/12/23/6b2563dd21efa07a528b45ca.html"
+          "url": "https://www.elmundo.es/internacional/2026/12/24/6af2f183fdddff4c0a8b459c.html"
         }
       ]
     },
     {
       "zone": "Espagne",
-      "category": "Sports",
+      "category": "Faits divers",
       "date": "2026-12-24",
-      "title": "Pasar la Nochebuena a 32 grados bajo cero en un trineo impulsado por el viento, la expedición española en la Antártida: \"Es como estar en…",
-      "facts": "Ramón Larramendi y sus tres compañeros cuentan a EL MUNDO cómo sobreviven y conviven en una tienda de apenas seis metros cuadrados mientras recorren 3.400 kilómetros por el continente helado para desarrollar 16 proyectos científicos&nbsp; Leer",
+      "title": "Conmoción en Francia después de que un hombre lanzara desde un tercer piso a las dos bebés de tres meses hijas de su ex pareja: una de…",
+      "facts": "El hombre fue agredido en el lugar de los hechos por varios testigos y tuvo que ser hospitalizado&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/deportes/nieve/2026/12/23/6b2a8a29e9cf4a803c8b4578.html"
+          "url": "https://www.elmundo.es/internacional/2026/12/24/6b2d6ce3e9cf4a320a8b458b.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "Alcaldes de Junts recelan de Puigdemont para combatir a Aliança y piden a Mas en campaña: \"Resta más que suma\"",
+      "facts": "\"Volviendo al procés y al 1-O no movilizaremos a nuestro electorado. Orriols ha pasado página y nosotros también tenemos que pasarla\", defienden. \"Se construye más desde el centro\", añaden&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/cataluna/2026/12/24/6b2d3844e4d4d80f348b45b6.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "La doble okupación a M., ex funcionario de Hacienda de 75 años, en el centro de Madrid: \"Toda la vida trabajando para el Estado y ahora me…",
+      "facts": "El propietario adquirió un inmueble en 2022 para alquilarlo y complementar su pensión: \"Mi única esperanza es que Feijóo sea fiel a su promesa electoral de articular leyes de desalojos\"&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/madrid/2026/12/24/6b2cf7cefc6c83a37b8b4576.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "Todo lo que subirá en 2027: alimentos, logística, hipotecas, SMI, telefonía...",
+      "facts": "En el próximo año arrastra el 'shock' de los precios energéticos y el resto de costes seguirán en aumento, aunque a un menor ritmo&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/24/6a706817fdddff7f5a8b45a5.html"
         }
       ]
     },
@@ -323,20 +327,6 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-24",
-      "title": "Sánchez se despide de las tropas españolas en el exterior: “Ha sido un inmenso honor”",
-      "facts": "El presidente del Gobierno en funciones ha pronosticado que a España le tocará “redoblar su compromiso en defensa de la democracia, el derecho internacional y los derechos humanos",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261224/11716363/sanchez-despide-tropas-espanolas-exterior-sido-inmenso-honor.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-24",
       "title": "Viva España, muera el ruido",
       "facts": "Los tres mandamientos de la presidenta del Congreso: verdad, belleza y buena fe",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -351,13 +341,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-24",
-      "title": "El huevo y la castaña",
-      "facts": "El huevo y la castaña",
+      "title": "Sánchez se despide de las tropas españolas en el exterior: “Ha sido un honor”",
+      "facts": "El presidente del Gobierno en funciones ha pronosticado que a España le tocará “redoblar su compromiso en defensa de la democracia, el derecho internacional y los derechos humanos",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261224/11716003/huevo-castana.html"
+          "url": "https://www.lavanguardia.com/politica/20261224/11716363/sanchez-despide-tropas-espanolas-exterior-sido-inmenso-honor.html"
         }
       ]
     },
@@ -376,72 +366,34 @@
       ]
     },
     {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-24",
-      "title": "Au Maroc, le mariage des mineures persiste, tandis que la réforme du code de la famille se fait attendre",
-      "facts": "Près de 10 000 mariages de mineures ont été autorisés dans le pays en 2025, d’après le dernier rapport du Conseil supérieur du pouvoir judiciaire. Même s’il doit être réformé, le code de la famille devrait conserver une exception judiciaire qui abaisse l’âge…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/24/au-maroc-le-mariage-des-mineures-persiste-tandis-que-la-reforme-du-code-de-la-famille-se-fait-attendre_6825111_3212.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
+      "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-24",
-      "title": "Deux astronautes sortent de l’ISS pour y effectuer des réparations",
-      "facts": "« Tout ce qu’on veut pour Noël, c’est un nouveau module de pompe », a plaisanté l’un de leurs collègues avant leur sortie dans le vide spatial, jeudi. La NASA juge que la panne, qui touche un système essentiel, ne remet pas en cause la sécurité des sept…",
+      "title": "SpaceX admite que limitó Starlink en Ucrania y debilitó sus defensas aéreas ante ataques rusos",
+      "facts": "La compañía de Elon Musk alega un uso no autorizado de sus conexiones por satélite para operaciones con drones, mientras Kyiv denuncia que las restricciones han costado vidas civiles",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/sciences/article/2026/12/24/deux-astronautes-sortent-de-l-iss-pour-y-effectuer-des-reparations_6825110_1650684.html"
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html"
         }
       ]
     },
     {
       "zone": "France",
-      "category": "Faits divers",
+      "category": "Sports",
       "date": "2026-12-24",
-      "title": "Sainte-Soline : la préfecture autorise le remplissage de la mégabassine contre des mesures de « compensation »",
-      "facts": "Les autorités de l’Etat prévoient notamment la création de prairies, pour pallier la dérogation de protection d’un oiseau menacé. Les opposants à la retenue, qui avaient à nouveau manifesté en novembre, dénoncent un « passage en force ».",
+      "title": "Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir",
+      "facts": "Le grand magasin parisien, qui a connu de nombreux revers ces derniers mois, avait été placé en redressement judiciaire début novembre. Il s’apprête à être placé en liquidation judiciaire.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/planete/article/2026/12/24/sainte-soline-la-prefecture-autorise-le-remplissage-de-la-megabassine-contre-des-mesures-de-compensation_6825109_3244.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-24",
-      "title": "Aux Etats-Unis, les fêtes de Noël perturbées par de fortes pluies, de la neige et du blizzard",
-      "facts": "Le pays était coupé en deux, jeudi, avec de fortes chutes de neige dans le Nord-Ouest et le Midwest, tandis que l’Est recevait des pluies intenses. Dans la matinée, plus de 226 000 foyers et entreprises étaient privés d’électricité.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html"
+        },
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-les-fetes-de-noel-perturbees-par-de-fortes-pluies-de-la-neige-et-du-blizzard_6825103_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "La dette française désormais détenue à 60 % par des investisseurs étrangers",
-      "facts": "Depuis cinq ans, la part de la dette publique aux mains de détenteurs dits « non résidents » ne cesse de grimper. Elle a retrouvé au troisième trimestre son niveau de 2016, et se rapproche de son sommet de 2010, selon les données diffusées le 23 décembre par…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/societes/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-20261224"
         }
       ]
     },
@@ -449,43 +401,17 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-24",
-      "title": "Autorisation de survol, stationnement gratuit des traîneaux… Des maires prennent des arrêtés humoristiques pour réglementer la tournée du…",
-      "facts": "La nuit de Noël, les contrôles de vitesse des traîneaux seront « suspendus » pour faciliter la tournée, a par exemple expliqué la mairie de Ploërmel, en Bretagne.",
+      "title": "Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba",
+      "facts": "Interrogé vendredi sur la possibilité de renverser les dirigeants de La Havane, le président américain avait déclaré que « quelque chose de très spectaculaire et de positif » se produirait à Cuba au cours des deux prochaines années, ou peut-être « plus vite ».",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/24/autorisation-de-survol-stationnement-gratuit-des-traineaux-des-maires-prennent-des-arretes-humoristiques-pour-reglementer-la-tournee-du-pere-noel_6825099_3224.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-24",
-      "title": "Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France",
-      "facts": "Paris avait attribué à une unité relevant des gardiens de la révolution la responsabilité de la cyberattaque ayant ciblé, dans la nuit du 11 au 12 octobre, des contrôleurs de réfrigération de supermarchés.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html"
+        },
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://sante.lefigaro.fr/cancer-du-pancreas-le-gouvernement-accentue-sa-pression-sur-le-laboratoire-du-rasonque-pour-un-acces-precoce-a-son-traitement-20261224"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/emmanuel-macron-affirme-avoir-demande-au-president-iranien-massoud-pezeshkian-de-cesser-les-actions-hostiles-contre-la-france-20261224"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/politique/on-a-fait-nos-petits-exercices-la-et-on-repart-depuis-le-liban-emmanuel-macron-a-appele-le-youtubeur-tibo-inshape-20261224"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/culture/patrimoine/vitraux-de-notre-dame-la-polemique-rebondit-et-se-focalise-sur-l-entetement-d-emmanuel-macron-20261222"
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html"
         }
       ]
     },
@@ -493,27 +419,41 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-24",
-      "title": "Au Royaume-Uni, plusieurs étudiants et professeurs de Cambridge demandent la démission des deux principaux dirigeants de la prestigieuse…",
-      "facts": "L’ancien ministre travailliste Chris Smith, devenu chancelier de l’université britannique en 2025, est accusé par plusieurs étudiants de « contacts physiques non désirés », qu’il nie. La direction l’a sommé de se mettre en retrait.",
+      "title": "Alain Cabantous, historien : « Des impératifs religieux d’hier aux injonctions sociétales aujourd’hui, Noël n’a jamais été une fête apaisée…",
+      "facts": "Loin d’être une célébration immuable, la manière de fêter Noël a beaucoup changé tout au long des siècles. Chrétienne mais volontiers folklorique, sujette à débordements, elle a longtemps puisé dans divers imaginaires régionaux et nationaux, explique…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/24/au-royaume-uni-plusieurs-etudiants-et-professeurs-de-cambridge-demandent-la-demission-des-deux-principaux-dirigeants-de-la-prestigieuse-universite_6825097_3210.html"
+          "url": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/24/alain-cabantous-historien-des-imperatifs-religieux-d-hier-aux-injonctions-societales-aujourd-hui-noel-n-a-jamais-ete-une-fete-apaisee_6825121_6038514.html"
         }
       ]
     },
     {
       "zone": "France",
-      "category": "Économie",
+      "category": "Sports",
       "date": "2026-12-24",
-      "title": "Daniel Kretinsky s’apprête à prendre le contrôle quasi intégral de Plesio (ex-Casino), qui devrait quitter la Bourse en 2027",
-      "facts": "DÉCRYPTAGE - À l’issue d’un bras de fer avec ses créanciers, l’homme d’affaires tchèque devient le seul maître à bord de Casino, rebaptisé Plesio. Il entend lui redonner les moyens de se développer.",
+      "title": "Le ministère de l’intérieur visé par deux piratages, dont un effectué « dans le but de servir les intérêts d’une puissance étrangère »",
+      "facts": "La direction générale de la sécurité intérieure (DGSI) a été saisie par la section cyber du parquet de Paris afin d’enquêter sur les connexions malveillantes au système d’information de gestion des téléphones mobiles professionnels des agents administratifs…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/societes/daniel-kretinsky-s-apprete-a-prendre-le-controle-quasi-integral-de-casino-qui-devrait-quitter-la-bourse-en-2027-20261224"
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-24",
+      "title": "EN DIRECT, guerre en Ukraine : la Russie ne pourra pas « voler » Noël aux Ukrainiens, affirme Volodymyr Zelensky",
+      "facts": "Le président ukrainien a fait état d’une situation globalement « calme » à l’occasion du cessez-le-feu de Noël entre Moscou et Kiev, tout en évoquant des « violations » de la Russie. Vladimir Poutine a pour sa part déclaré que la trêve était « respectée par…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-la-russie-ne-pourra-pas-voler-noel-aux-ukrainiens-affirme-volodymyr-zelensky_6823647_3210.html"
         }
       ]
     },
@@ -521,13 +461,45 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-24",
-      "title": "Dans les secrets des nouveaux vitraux de Notre-Dame qui provoquent la polémique",
-      "facts": "&lt;strong&gt;EXCLUSIF&lt;/strong&gt; - Les six vitraux contemporains, qui représentent chacun un verset de la Bible consacré à la Pentecôte et doivent incarner la «renaissance» de la cathédrale, sont commentés et analysés par celles et ceux qui ont contribué…",
+      "title": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
+      "facts": "Un rapport sur les modèles d’intelligence artificielle du laboratoire d’Anthropic ainsi que la démission d’un cadre de Google DeepMind ravivent les débats sur les risques liés à cette technologie, qui auront marqué l’année 2026.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-24",
+      "title": "Au Yémen, les houthistes s’emparent du mont Al-Arous, surplombant la ville-clé de Taëz",
+      "facts": "Depuis octobre, les combattants pro-iraniens, qui contrôlent depuis des années de larges pans du Yémen, ont renforcé leur siège de Taëz, troisième ville la plus peuplée du pays, l’isolant d’Aden (Sud), siège du gouvernement depuis 2014.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-24",
+      "title": "Guides de survie pour Noël : comment parler en famille des enjeux de la présidentielle sans s’étriper avant la bûche",
+      "facts": "Le Figaro a lu avec attention deux ouvrages adressés aux Français qui ont la chance de pouvoir parler d’écologie ou des origines de l’écriture inclusive quand ils se retrouvent à douze autour d’une table bruyante.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/fig-data/dans-les-secrets-des-nouveaux-vitraux-de-notre-dame-qui-provoquent-la-polemique-20261224/"
+          "url": "https://www.lefigaro.fr/actualite-france/guides-de-survie-pour-noel-comment-parler-en-famille-des-enjeux-de-la-presidentielle-sans-s-etriper-avant-la-buche-20261223"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/actualite-france/noel-en-famille-les-electeurs-de-melenchon-six-fois-plus-enclins-que-ceux-de-le-pen-a-tenter-de-faire-changer-l-opinion-de-leurs-proches-20261223"
         }
       ]
     },
@@ -535,13 +507,13 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-24",
-      "title": "Cathédrales, abbayes ou chapelles : le palmarès des 80 églises françaises à voir une fois dans sa vie, selon les experts du patrimoine sacré",
-      "facts": "EXCLUSIF - Célèbres ou inconnus, modestes ou spectaculaires, ils constituent le célèbre «blanc manteau d’églises» couvrant notre pays depuis un millénaire et plus. Nous avons demandé à 40 fins connaisseurs du patrimoine sacré quels sont les édifices…",
+      "title": "La magnifique hymne de Noël de François Cheng, envoyée par surprise aux lecteurs du Figaro",
+      "facts": "L’écrivain tant aimé des Français a composé une hymne de célébration de la Nativité qu’il nous a fait parvenir.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/culture/patrimoine/cathedrales-abbayes-ou-chapelles-le-palmares-des-80-eglises-francaises-a-voir-une-fois-dans-sa-vie-selon-les-experts-du-patrimoine-sacre-20261224"
+          "url": "https://www.lefigaro.fr/culture/la-magnifique-hymne-de-noel-de-francois-cheng-envoyee-par-surprise-aux-lecteurs-du-figaro-20261224"
         }
       ]
     },
@@ -549,13 +521,83 @@
       "zone": "France",
       "category": "Économie",
       "date": "2026-12-24",
-      "title": "Aux Pays-Bas, la justice interdit la vente des lunettes connectées de Meta",
-      "facts": "C’est la décision la plus stricte jamais prononcée en Europe pour stopper l’expansion de ces lunettes équipées de caméra, utilisées par certains pour filmer des personnes à leur insu.",
+      "title": "Cadeaux de Noël : 40% des Français attendent le dernier moment pour finaliser leurs achats",
+      "facts": "Publiée ce mercredi, une étude de la place de marché Ankorstore indique que cette pratique est «bien ancrée chez de nombreux consommateurs».",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/aux-pays-bas-la-justice-interdit-la-vente-des-lunettes-connectees-de-meta-20261224"
+          "url": "https://www.lefigaro.fr/conso/cadeaux-de-noel-40-des-francais-attendent-le-dernier-moment-pour-finaliser-leurs-achats-20261224"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "À Noël, ces mets et boissons qui mettent votre foie à rude épreuve",
+      "facts": "Le Pr Gabriel Perlemuter, hépato-gastroentérologue et chef de service à l’hôpital Antoine-Béclère de Clamart, passe en revue les victuailles de la table de Noël qui sollicitent particulièrement le foie.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://madame.lefigaro.fr/bien-etre/nutrition/a-noel-ces-mets-et-boissons-qui-mettent-votre-foie-a-rude-epreuve-20261224"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-24",
+      "title": "«Macron, viens m’aider s’il te plaît» : recalé par l’Élysée, Hamza F., dit «la Douane», à nouveau arrêté par la police",
+      "facts": "Déjà interpellé à onze reprises depuis juin 2025, l’adolescent de 14 ans a encore été arrêté par la police, quelques heures seulement après avoir été recalé par l’Élysée pour un stage dans les cuisines du palais présidentiel.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/faits-divers/macron-viens-m-aider-s-il-te-plait-recale-par-l-elysee-hamza-f-dit-la-douane-a-nouveau-arrete-par-la-police-20261224"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2026-12-24",
+      "title": "«Je ne suis pas votre élève» : à Saint-Denis, Bally Bagayoko chahuté par Révolution Permanente et le PS en conseil municipal",
+      "facts": "Elsa Marcel, élue de Révolution Permanente, demandait, avec insistance, à l’équipe municipale LFI de réintégrer un agent municipal, suspendu «injustement» sous la précédente mandature PS.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/flash-actu/je-ne-suis-pas-votre-eleve-a-saint-denis-bally-bagayoko-chahute-par-revolution-permanente-et-le-ps-en-conseil-municipal-20261224"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "Azerbaijan targets 40% green electricity rise by 2030, pursuing 'giant project'",
+      "facts": "Azerbaijan targets a 40% green electricity rise by 2030, expanding EU, US and regional links.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/24/azerbaijan-targets-40-green-electricity-rise-by-2030-pursuing-giant-project"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-24",
+      "title": "Latest news bulletin | December 24th, 2026 – Evening",
+      "facts": "Catch up with the most important stories from around Europe and beyond this December 24th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/24/latest-news-bulletin-december-24th-2026-evening"
         }
       ]
     },
@@ -626,48 +668,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
-      "facts": "Mourners had gathered for funeral prayers for a mediator at a local peace committee when a suicide bomber detonated his explosive vest among mourners.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-24",
-      "title": "Milei pretends to cry at opposition after budget win in Congress",
-      "facts": "Argentina's president appeared on a balcony in Congress and mocked protesting opposition lawmakers after the 2027 budget was approved.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/24/milei-pretends-to-cry-at-opposition-after-budget-win-in-congress"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-24",
-      "title": "US pressure will not force Iran to surrender, Foreign Minister Araghchi tells Euronews",
-      "facts": "Answering Euronews’ question in Tashkent, Iranian Foreign Minister Abbas Araghchi said Washington had failed to achieve its military objectives. He insisted Iran could overcome the US naval blockade as Tehran seeks closer ties with Central Asia.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/24/us-pressure-will-not-force-iran-to-surrender-foreign-minister-araghchi-tells-euronews"
         }
       ]
     }
