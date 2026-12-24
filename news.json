@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 08:43 UTC",
+  "updated_at": "2026-12-24 08:44 UTC",
   "items": [
     {
       "zone": "Belgique",
@@ -533,6 +533,20 @@
     },
     {
       "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-24",
+      "title": "Bébés défenestrés à Pantin : un des deux nourrissons est décédé, sa sœur toujours en soins intensifs",
+      "facts": "Une enquête est en cours pour homicide volontaire sur mineur de moins de 15 ans et tentative d’homicide aggravé. Le suspect doit être auditionné dans la matinée.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/faits-divers/bebes-defenestres-a-pantin-un-des-deux-nourrissons-est-decede-20261224"
+        }
+      ]
+    },
+    {
+      "zone": "France",
       "category": "Politique",
       "date": "2026-12-24",
       "title": "EN DIRECT - Présidentielle 2027 : le RN taxe David Lisnard de «macroniste», LFI s’insurge contre le changement de dates",
@@ -556,20 +570,6 @@
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/elections/presidentielles/une-variable-qu-on-n-etudie-pas-assez-le-poids-sous-estime-de-la-religion-dans-le-vote-a-la-presidentielle-20261224"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "Bébés défenestrés à Pantin : un des deux nourrissons est décédé, sa sœur toujours en soins intensifs",
-      "facts": "Une enquête est en cours pour homicide volontaire sur mineur de moins de 15 ans et tentative d’homicide aggravé. Le suspect doit être auditionné dans la matinée.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/faits-divers/bebes-defenestres-a-pantin-un-des-deux-nourrissons-est-decede-20261224"
         }
       ]
     },
