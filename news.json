@@ -1,48 +1,6 @@
 {
-  "updated_at": "2026-12-25 00:29 UTC",
+  "updated_at": "2026-12-25 04:41 UTC",
   "items": [
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-25",
-      "title": "Le pape espère que \"la paix de Noël\" se répandra dans le monde entier",
-      "facts": "Le pape Léon XIV a prié pour que \"la paix de Noël\" se répande sur la planète, jeudi lors de la messe du réveillon de Noël, pendant que des fidèles célébraient la fête chrétienne à Bethléem dans l'espoir de jours meilleurs après plusieurs années de guerre au…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/25/le-pape-espere-que-la-paix-de-noel-se-repandra-dans-le-monde-entier-O4FIODZ73RGOLAN4F6GG3EOO2U/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-25",
-      "title": "Pour sa messe de minuit, Mgr Terlinden appelle à prendre le parti des plus vulnérables",
-      "facts": "L'archevêque de Malines-Bruxelles, Luc Terlinden, a invité chacun \"à adopter le regard des petits, des pauvres et des victimes innocentes de toute forme de violence et de toute atteinte à la vie humaine\" lors de sa traditionnelle messe de minuit en la…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/25/pour-sa-messe-de-minuit-mgr-terlinden-appelle-a-prendre-le-parti-des-plus-vulnerables-2DYWU2NGWJHUHBZ7Z2DJASS7PY/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-25",
-      "title": "Le BHV fermera définitivement ses portes le 27 décembre au soir, annonce la direction",
-      "facts": "Le BHV fermera définitivement ses portes le 27 décembre au soir, annonce la direction",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/24/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-annonce-la-direction-CDCMH34HXNFJDMQ7MPKMIEU7GA/"
-        }
-      ]
-    },
     {
       "zone": "Belgique",
       "category": "Faits divers",
@@ -110,6 +68,48 @@
         {
           "name": "Lalibre.be - Dernières dépeches",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/12/24/bebes-defenestres-a-pantin-lune-des-jumelles-est-decedee-lhomme-en-garde-a-vue-D3QWYZGPD5CBXAF2AIBCMHWLOM/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-25",
+      "title": "Chine-Etats-Unis : la trêve prolongée, mais Pékin menace sur les puces",
+      "facts": "Chine-Etats-Unis : la trêve prolongée, mais Pékin menace sur les puces",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/23/malgre-les-tensions-pekin-et-washington-prolongent-leur-treve-commerciale-2RVFCNMLOJDV7G575YVNOQDIYU/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-25",
+      "title": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté",
+      "facts": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/23/bombardements-russes-meurtriers-en-ukraine-a-quelques-heures-de-la-treve-de-noel-3ICTG4HEWNBEVF7PFPMI2CAUB4/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Politique",
+      "date": "2026-12-25",
+      "title": "Macron demande au président iranien de cesser les \"actions hostiles\" contre la France, Téhéran dément",
+      "facts": "Macron demande au président iranien de cesser les \"actions hostiles\" contre la France, Téhéran dément",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/24/macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france-OSEXU43E3NH6ZJFNGGYHZAWN6Q/"
         }
       ]
     },
@@ -413,6 +413,34 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-25",
+      "title": "RDC : l’intensification des combats fait fuir soignants et patients dans le Sud-Kivu",
+      "facts": "Médecins sans frontières dénonce les violences, ainsi que les attaques répétées contre les structures de santé, qui réduisent considérablement l’accès aux soins pour les populations touchées.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-l-intensification-des-combats-fait-fuir-soignants-et-patients-dans-le-sud-kivu_6825163_3212.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-25",
+      "title": "En Polynésie, la dépression tropicale Zita a engendré des dégâts matériels sans faire de victime, ni de blessé",
+      "facts": "Les alertes cycloniques ont été levées, jeudi, pour les quatre atolls – Mataiva, Tikehau, Rangiroa et Makatea – placés en vigilance rouge. Des restrictions de sortie ou de circulation restent en vigueur face à des conditions météorologiques encore instables.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/25/en-polynesie-la-depression-tropicale-zita-a-engendre-des-degats-materiels-sans-faire-de-victime-ni-de-blesse_6825130_3244.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-25",
       "title": "EN DIRECT, guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-feu provisoire globalement…",
       "facts": "La Russie ne pourra pas « voler » Noël aux Ukrainiens, a affirmé Volodymyr Zelensky qui a fait état d’une situation globalement « calme » à l’occasion de la trêve de Noël entre Moscou et Kiev, tout en évoquant des « violations » de la Russie. Vladimir Poutine…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -484,34 +512,6 @@
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-25",
-      "title": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
-      "facts": "Un rapport sur les modèles d’intelligence artificielle du laboratoire d’Anthropic ainsi que la démission d’un cadre de Google DeepMind ravivent les débats sur les risques liés à cette technologie, qui auront marqué l’année 2026.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-25",
-      "title": "Au Yémen, les houthistes s’emparent du mont Al-Arous, surplombant la ville-clé de Taëz",
-      "facts": "Depuis octobre, les combattants pro-iraniens, qui contrôlent depuis des années de larges pans du Yémen, ont renforcé leur siège de Taëz, troisième ville la plus peuplée du pays, l’isolant d’Aden (Sud), siège du gouvernement depuis 2014.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html"
         }
       ]
     },
