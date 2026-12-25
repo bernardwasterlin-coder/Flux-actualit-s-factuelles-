@@ -1,24 +1,38 @@
 {
-  "updated_at": "2026-12-24 20:27 UTC",
+  "updated_at": "2026-12-25 00:28 UTC",
   "items": [
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "Au Mexique, Noël d'angoisse pour la mère d'un jeune homme enrôlé en Russie",
-      "facts": "Au Mexique, Noël d'angoisse pour la mère d'un jeune homme enrôlé en Russie",
+      "date": "2026-12-25",
+      "title": "Le pape espère que \"la paix de Noël\" se répandra dans le monde entier",
+      "facts": "Le pape Léon XIV a prié pour que \"la paix de Noël\" se répande sur la planète, jeudi lors de la messe du réveillon de Noël, pendant que des fidèles célébraient la fête chrétienne à Bethléem dans l'espoir de jours meilleurs après plusieurs années de guerre au…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/24/au-mexique-noel-dangoisse-pour-la-mere-dun-jeune-homme-enrole-en-russie-GH4LIMYM7FAK3PZIW2OXH4AH7Q/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/25/le-pape-espere-que-la-paix-de-noel-se-repandra-dans-le-monde-entier-O4FIODZ73RGOLAN4F6GG3EOO2U/"
         }
       ]
     },
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
+      "title": "Pour sa messe de minuit, Mgr Terlinden appelle à prendre le parti des plus vulnérables",
+      "facts": "L'archevêque de Malines-Bruxelles, Luc Terlinden, a invité chacun \"à adopter le regard des petits, des pauvres et des victimes innocentes de toute forme de violence et de toute atteinte à la vie humaine\" lors de sa traditionnelle messe de minuit en la…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/25/pour-sa-messe-de-minuit-mgr-terlinden-appelle-a-prendre-le-parti-des-plus-vulnerables-2DYWU2NGWJHUHBZ7Z2DJASS7PY/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-25",
       "title": "Le BHV fermera définitivement ses portes le 27 décembre au soir, annonce la direction",
       "facts": "Le BHV fermera définitivement ses portes le 27 décembre au soir, annonce la direction",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -32,7 +46,7 @@
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "À Bethléem, une fresque représente la Vierge Marie coiffée d'un keffieh palestinien",
       "facts": "À Bethléem, une fresque représente la Vierge Marie coiffée d'un keffieh palestinien",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -46,7 +60,7 @@
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Yémen : les Houthis s'emparent d'un sommet surplombant la ville clé de Taëz",
       "facts": "Yémen : les Houthis s'emparent d'un sommet surplombant la ville clé de Taëz",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -60,7 +74,7 @@
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Attentat-suicide dans le nord-ouest du Pakistan : au moins 27 morts",
       "facts": "Attentat-suicide dans le nord-ouest du Pakistan : au moins 27 morts",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -74,7 +88,7 @@
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Le bilan de la coulée de boue dans les Andes au Pérou s'alourdit à 61 morts",
       "facts": "Le bilan de la coulée de boue dans les Andes au Pérou s'alourdit à 61 morts",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -88,7 +102,7 @@
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Bébés défenestrés : à Pantin près de Paris, un quartier sous le choc",
       "facts": "Bébés défenestrés : à Pantin près de Paris, un quartier sous le choc",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -100,23 +114,9 @@
       ]
     },
     {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "Chine-Etats-Unis : la trêve prolongée, mais Pékin menace sur les puces",
-      "facts": "Chine-Etats-Unis : la trêve prolongée, mais Pékin menace sur les puces",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/23/malgre-les-tensions-pekin-et-washington-prolongent-leur-treve-commerciale-2RVFCNMLOJDV7G575YVNOQDIYU/"
-        }
-      ]
-    },
-    {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
       "facts": "Felipe VI pide un debate migratorio “con profundidad y sosiego” y “respeto y concordia” en la legislatura que acaba de arrancar",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -126,27 +126,19 @@
           "url": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html"
         },
         {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-24/el-mensaje-de-navidad-del-rey-felipe-vi.html"
-        },
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-24/el-discurso-de-navidad-de-felipe-vi-en-ocho-claves.html"
-        },
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-24/lea-aqui-el-discurso-integro-de-navidad-de-felipe-vi.html"
-        },
-        {
           "name": "Portada // elmundo",
           "url": "https://www.elmundo.es/espana/2026/12/24/6b2d2f8be85ece4c508b4595.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261224/11716744/rey-avisa-riesgo-normalizar-enfrentamiento-division.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "De pie, en movimiento y en una sala cargada de historia: la apuesta de La Zarzuela para renovarse",
       "facts": "La Casa del Rey elige diferentes planos para dinamizar un tradicional mensaje y conectar con las generaciones más jóvenes",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -160,7 +152,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Un discurso que pone el énfasis en el “todos”",
       "facts": "El Rey hace equilibrios en su mensaje de Navidad entre el gobierno saliente y el que está por llegar",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -174,7 +166,29 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
+      "title": "El discurso de Navidad de Felipe VI en ocho claves",
+      "facts": "El Rey destaca la idea de caminar juntos para seguir adelante con un país próspero, democrático y sin enfrentamientos",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-24/el-discurso-de-navidad-de-felipe-vi-en-ocho-claves.html"
+        },
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-24/lea-aqui-el-discurso-integro-de-navidad-de-felipe-vi.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261224/11716753/lee-discurso-integro-nochebuena-felipe-vi.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-25",
       "title": "Espíritu de equipo",
       "facts": "Felipe VI alerta del peligro de que los jóvenes hereden un “país enfadado y dividido” y llama a la unidad para vencer los desafíos",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -188,7 +202,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Miguel Calleja: “Los agentes del CNI fueron asesinados por temor a que encontrasen a Sadam Husein”",
       "facts": "El coordinador de los espías abatidos en 2003 en Irak rememora la mayor tragedia del servicio secreto español",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -202,7 +216,21 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
+      "title": "“Vomitivo y asqueroso”, o sea, ‘En boca de todos’",
+      "facts": "No puede sorprendernos que en un programa que pone alfombra roja a los que llaman a “cazar inmigrantes” un individuo cuente ufano que ha intentado asesinar a uno de esos inmigrantes",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/television/2026-12-24/vomitivo-y-asqueroso-o-sea-en-boca-de-todos.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-25",
       "title": "El Rey, un Pepito Grillo cargado de sensatez",
       "facts": "Ni sobra la invitación del Rey al \"abrazo\" entre españoles y a bajar el diapasón entre tanta crispación en la nueva legislatura, ni podía no mojarse ante espantajos como la remigración&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -216,7 +244,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Dentro de la mayor cárcel de Japón, que se está convirtiendo en una residencia de ancianos",
       "facts": "EL MUNDO entra en la prisión de Fuchu, donde cientos de ancianos cumplen condena. Hay internos con demencia y enfermos terminales. La crisis demográfica de Japón, el país más envejecido del mundo, ha obligado a adaptar las celdas y formar a los reclusos…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -230,7 +258,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Conmoción en Francia después de que un hombre lanzara desde un tercer piso a las dos bebés de tres meses hijas de su ex pareja: una de…",
       "facts": "El hombre fue agredido en el lugar de los hechos por varios testigos y tuvo que ser hospitalizado&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -244,7 +272,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Alcaldes de Junts recelan de Puigdemont para combatir a Aliança y piden a Mas en campaña: \"Resta más que suma\"",
       "facts": "\"Volviendo al procés y al 1-O no movilizaremos a nuestro electorado. Orriols ha pasado página y nosotros también tenemos que pasarla\", defienden. \"Se construye más desde el centro\", añaden&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -258,7 +286,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "La doble okupación a M., ex funcionario de Hacienda de 75 años, en el centro de Madrid: \"Toda la vida trabajando para el Estado y ahora me…",
       "facts": "El propietario adquirió un inmueble en 2022 para alquilarlo y complementar su pensión: \"Mi única esperanza es que Feijóo sea fiel a su promesa electoral de articular leyes de desalojos\"&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -272,7 +300,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Trump asegura que promulgará la ley de chips a pesar de la oposición de China",
       "facts": "\"Creo que es un proyecto de ley que puede causar muchos problemas, pero lo voy a firmar. No voy a vetarlo\", declaró el mandatario.&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -286,7 +314,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Todo lo que subirá en 2027: alimentos, logística, hipotecas, SMI, telefonía...",
       "facts": "En el próximo año arrastra el 'shock' de los precios energéticos y el resto de costes seguirán en aumento, aunque a un menor ritmo&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -300,8 +328,22 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "Las negociaciones PP y Vox: posible investidura la semana del 11 de enero",
+      "date": "2026-12-25",
+      "title": "Los Reyes, junto a los españoles en un año de tragedias y crisis",
+      "facts": "La histórica visita a Ceuta y Melilla marca el año de la Corona",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261224/11716743/reyes-espanoles-ano-tragedias-crisis.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-25",
+      "title": "Las negociaciones PP y Vox: sin novedades antes de Reyes, pero posible investidura la semana del 11 de enero",
       "facts": "Abascal confirma su intención de formar parte del Gobierno si entra su partido",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
@@ -314,22 +356,8 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "El Rey convoca la ronda de consultas con los partidos para proponer un candidato a presidente del Gobierno",
-      "facts": "El monarca recibirá el 28 y 29 de diciembre&nbsp;tras verse con la presidenta del Congreso, Cayetana Álvarez de Toledo",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261223/11716055/rey-recibira-partidos-lunes-martes-proponer-candidato-investidura-presidente-gobierno-servimedia20261223.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "El PSOE estudia recurrir al TC si se eliminan las lenguas cooficiales del Congreso",
+      "date": "2026-12-25",
+      "title": "El PSOE estudiará recurrir al TC si se eliminan las lenguas cooficiales del Congreso",
       "facts": "Alfonso Rodríguez Gómez de Celis critica a Álvarez de Toledo por actuar “como buena marquesa” al reducir a asignaciones a los grupos",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
@@ -342,22 +370,8 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "Viva España, muera el ruido",
-      "facts": "Los tres mandamientos de la presidenta del Congreso: verdad, belleza y buena fe",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261224/11716087/viva-espana-muera-ruido.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "Sánchez se despide de las tropas españolas en el exterior: “Ha sido un honor”",
+      "date": "2026-12-25",
+      "title": "Sánchez se despide de las tropas españolas en el exterior: “Ha sido un inmenso honor”",
       "facts": "El presidente del Gobierno en funciones ha pronosticado que a España le tocará “redoblar su compromiso en defensa de la democracia, el derecho internacional y los derechos humanos",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
@@ -370,21 +384,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "Podemos y ERC ajustan el encaje parlamentario de Alejandra Sandoval",
-      "facts": "La diputada morada, electa en las listas republicanas por Barcelona, podría pasar al grupo mixto, donde se integrará la otra representante del partido",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261224/11716361/podemos-erc-ajustan-encaje-parlamentario-alejandra-sandoval.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Trump enfría la opción militar en Cuba ante la falta de petróleo de la isla",
       "facts": "La Casa Blanca considera que una intervención militar en la nación antillana sería mucho menos rentable que la operación especial que propició el cambio en Venezuela",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -398,7 +398,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "SpaceX admite que limitó Starlink en Ucrania y debilitó sus defensas aéreas ante ataques rusos",
       "facts": "La compañía de Elon Musk alega un uso no autorizado de sus conexiones por satélite para operaciones con drones, mientras Kyiv denuncia que las restricciones han costado vidas civiles",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -411,8 +411,22 @@
     },
     {
       "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-25",
+      "title": "EN DIRECT, guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-feu provisoire globalement…",
+      "facts": "La Russie ne pourra pas « voler » Noël aux Ukrainiens, a affirmé Volodymyr Zelensky qui a fait état d’une situation globalement « calme » à l’occasion de la trêve de Noël entre Moscou et Kiev, tout en évoquant des « violations » de la Russie. Vladimir Poutine…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-l-ukraine-celebre-un-cinquieme-noel-en-temps-de-guerre-au-c-ur-d-un-cessez-le-feu-provisoire-globalement-respecte_6823647_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
       "category": "Sports",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir",
       "facts": "Le grand magasin parisien, qui a connu de nombreux revers ces derniers mois, avait été placé en redressement judiciaire début novembre. Il s’apprête à être placé en liquidation judiciaire.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -430,9 +444,9 @@
     {
       "zone": "France",
       "category": "Politique",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba",
-      "facts": "Interrogé vendredi sur la possibilité de renverser les dirigeants de La Havane, le président américain avait déclaré que « quelque chose de très spectaculaire et de positif » se produirait à Cuba au cours des deux prochaines années, ou peut-être « plus vite ».",
+      "facts": "Déjà interrogé il y a quelques jours sur la possibilité de renverser les dirigeants de La Havane, le président américain avait déclaré que « quelque chose de très spectaculaire et de positif » se produirait à Cuba au cours des deux prochaines années, ou…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -448,7 +462,7 @@
     {
       "zone": "France",
       "category": "Politique",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Alain Cabantous, historien : « Des impératifs religieux d’hier aux injonctions sociétales aujourd’hui, Noël n’a jamais été une fête apaisée…",
       "facts": "Loin d’être une célébration immuable, la manière de fêter Noël a beaucoup changé tout au long des siècles. Chrétienne mais volontiers folklorique, sujette à débordements, elle a longtemps puisé dans divers imaginaires régionaux et nationaux, explique…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -462,7 +476,7 @@
     {
       "zone": "France",
       "category": "Sports",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Le ministère de l’intérieur visé par deux piratages, dont un effectué « dans le but de servir les intérêts d’une puissance étrangère »",
       "facts": "La direction générale de la sécurité intérieure (DGSI) a été saisie par la section cyber du parquet de Paris afin d’enquêter sur les connexions malveillantes au système d’information de gestion des téléphones mobiles professionnels des agents administratifs…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -475,22 +489,8 @@
     },
     {
       "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-24",
-      "title": "EN DIRECT, guerre en Ukraine : la Russie ne pourra pas « voler » Noël aux Ukrainiens, affirme Volodymyr Zelensky",
-      "facts": "Le président ukrainien a fait état d’une situation globalement « calme » à l’occasion du cessez-le-feu de Noël entre Moscou et Kiev, tout en évoquant des « violations » de la Russie. Vladimir Poutine a pour sa part déclaré que la trêve était « respectée par…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-la-russie-ne-pourra-pas-voler-noel-aux-ukrainiens-affirme-volodymyr-zelensky_6823647_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
       "facts": "Un rapport sur les modèles d’intelligence artificielle du laboratoire d’Anthropic ainsi que la démission d’un cadre de Google DeepMind ravivent les débats sur les risques liés à cette technologie, qui auront marqué l’année 2026.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -504,7 +504,7 @@
     {
       "zone": "France",
       "category": "Politique",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Au Yémen, les houthistes s’emparent du mont Al-Arous, surplombant la ville-clé de Taëz",
       "facts": "Depuis octobre, les combattants pro-iraniens, qui contrôlent depuis des années de larges pans du Yémen, ont renforcé leur siège de Taëz, troisième ville la plus peuplée du pays, l’isolant d’Aden (Sud), siège du gouvernement depuis 2014.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -517,68 +517,58 @@
     },
     {
       "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-24",
-      "title": "Guides de survie pour Noël : comment parler en famille des enjeux de la présidentielle sans s’étriper avant la bûche",
-      "facts": "Le Figaro a lu avec attention deux ouvrages adressés aux Français qui ont la chance de pouvoir parler d’écologie ou des origines de l’écriture inclusive quand ils se retrouvent à douze autour d’une table bruyante.",
+      "category": "Faits divers",
+      "date": "2026-12-25",
+      "title": "Comment le pape Léon XIV va fêter Noël ? Son programme s’annonce plus chargé que ses prédécesseurs",
+      "facts": "DÉCRYPTAGE - Son message urbi et orbi sur la paix est très attendu le 25 décembre à midi. L’évêque de Rome ira se reposer à Castel Gandolfo en fin de semaine.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/actualite-france/guides-de-survie-pour-noel-comment-parler-en-famille-des-enjeux-de-la-presidentielle-sans-s-etriper-avant-la-buche-20261223"
+          "url": "https://www.lefigaro.fr/actualite-france/comment-le-pape-leon-xiv-va-feter-noel-son-programme-s-annonce-plus-charge-que-ses-predecesseurs-20261224"
         },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/actualite-france/noel-en-famille-les-electeurs-de-melenchon-six-fois-plus-enclins-que-ceux-de-le-pen-a-tenter-de-faire-changer-l-opinion-de-leurs-proches-20261223"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "La magnifique hymne de Noël de François Cheng, envoyée par surprise aux lecteurs du Figaro",
-      "facts": "L’écrivain tant aimé des Français a composé une hymne de célébration de la Nativité qu’il nous a fait parvenir.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "url": "https://www.lefigaro.fr/flash-actu/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repande-sur-toute-la-terre-20261224"
+        },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/culture/la-magnifique-hymne-de-noel-de-francois-cheng-envoyee-par-surprise-aux-lecteurs-du-figaro-20261224"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-24",
-      "title": "Cadeaux de Noël : 40% des Français attendent le dernier moment pour finaliser leurs achats",
-      "facts": "Publiée ce mercredi, une étude de la place de marché Ankorstore indique que cette pratique est «bien ancrée chez de nombreux consommateurs».",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/conso/cadeaux-de-noel-40-des-francais-attendent-le-dernier-moment-pour-finaliser-leurs-achats-20261224"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-24",
-      "title": "À Noël, ces mets et boissons qui mettent votre foie à rude épreuve",
-      "facts": "Le Pr Gabriel Perlemuter, hépato-gastroentérologue et chef de service à l’hôpital Antoine-Béclère de Clamart, passe en revue les victuailles de la table de Noël qui sollicitent particulièrement le foie.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://madame.lefigaro.fr/bien-etre/nutrition/a-noel-ces-mets-et-boissons-qui-mettent-votre-foie-a-rude-epreuve-20261224"
+          "url": "https://www.lefigaro.fr/actualite-france/pourquoi-l-identite-catholique-resurgit-en-france-20261223"
         }
       ]
     },
     {
       "zone": "France",
       "category": "Politique",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
+      "title": "Adrien Candiard : « Et si vouloir réussir sa vie était le meilleur moyen de la rater ? »",
+      "facts": "ENTRETIEN - C’est la question que pose Adrien Candiard, 44 ans, un dominicain français en poste au Caire. Ancien élève de Normale Sup, il publie régulièrement des ouvrages de spiritualité qui rencontrent un grand succès. Le dernier, publié au Cerf, s’intitule…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/vox/societe/adrien-candiard-et-si-vouloir-reussir-sa-vie-etait-le-meilleur-moyen-de-la-rater-20261224"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-25",
+      "title": "Imitation de singe, menaces de mort, suspecté incarcéré… Ce que l’on sait de l’agression raciste d’enfants à Lisieux",
+      "facts": "Un homme de 33 ans, soupçonné d’avoir agressé des enfants en proférant des insultes racistes à Lisieux le 15 décembre, a été placé en détention provisoire. Le suspect est également mis en cause dans deux autres affaires à caractère raciste.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/faits-divers/imitation-de-singe-menaces-de-mort-suspecte-incarcere-ce-que-l-on-sait-de-l-agression-raciste-d-enfants-a-lisieux-20261224"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-25",
       "title": "«Macron, viens m’aider s’il te plaît» : recalé par l’Élysée, Hamza F., dit «la Douane», à nouveau arrêté par la police",
       "facts": "Déjà interpellé à onze reprises depuis juin 2025, l’adolescent de 14 ans a encore été arrêté par la police, quelques heures seulement après avoir été recalé par l’Élysée pour un stage dans les cuisines du palais présidentiel.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -591,22 +581,22 @@
     },
     {
       "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-24",
-      "title": "«Je ne suis pas votre élève» : à Saint-Denis, Bally Bagayoko chahuté par Révolution Permanente et le PS en conseil municipal",
-      "facts": "Elsa Marcel, élue de Révolution Permanente, demandait, avec insistance, à l’équipe municipale LFI de réintégrer un agent municipal, suspendu «injustement» sous la précédente mandature PS.",
+      "category": "Faits divers",
+      "date": "2026-12-25",
+      "title": "Échappant au contrôle d’Anthropic, des millions d’IA bâtissent les inquiétantes fondations d’une «civilisation» non humaine",
+      "facts": "DÉCRYPTAGE - Les chercheurs indépendants du METR ont eu accès pendant deux mois aux entrailles des laboratoires d’IA de la firme californienne. Ils craignent, dans un rapport de 358 pages, que les humains ne soient plus assez nombreux pour les superviser.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/flash-actu/je-ne-suis-pas-votre-eleve-a-saint-denis-bally-bagayoko-chahute-par-revolution-permanente-et-le-ps-en-conseil-municipal-20261224"
+          "url": "https://www.lefigaro.fr/secteur/high-tech/echappant-au-controle-d-anthropic-des-millions-d-ia-batissent-les-inquietantes-fondations-d-une-civilisation-non-humaine-20261224"
         }
       ]
     },
     {
       "zone": "Union européenne",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Azerbaijan targets 40% green electricity rise by 2030, pursuing 'giant project'",
       "facts": "Azerbaijan targets a 40% green electricity rise by 2030, expanding EU, US and regional links.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -620,7 +610,7 @@
     {
       "zone": "Union européenne",
       "category": "Économie",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Latest news bulletin | December 24th, 2026 – Evening",
       "facts": "Catch up with the most important stories from around Europe and beyond this December 24th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -634,7 +624,7 @@
     {
       "zone": "Union européenne",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Three dead, seven injured in Damascus taxi explosion",
       "facts": "The bombing occurred on Christmas Eve, and no group has claimed responsibility for it so far.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -648,7 +638,7 @@
     {
       "zone": "Union européenne",
       "category": "Faits divers",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Syrian Christians celebrate third Christmas after al-Assad's fall",
       "facts": "Some Damascus locals say the scaled-back celebrations come against the backdrop of the insecurity that Syrian Christians have faced in recent times.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -656,6 +646,20 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Sports",
+      "date": "2026-12-25",
+      "title": "Christmas traditions bring Bethlehem's Manger Square to life",
+      "facts": "On Christmas Eve, Bethlehem’s Manger Square came alive with festive decorations, families and hundreds of Palestinian Christian scout bands playing bagpipes and drums, carrying a message of peace, hope and solidarity with the Palestinian people.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life"
         }
       ]
     }
