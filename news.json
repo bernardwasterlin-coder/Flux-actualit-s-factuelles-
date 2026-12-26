@@ -1,76 +1,6 @@
 {
-  "updated_at": "2026-12-26 12:26 UTC",
+  "updated_at": "2026-12-26 16:21 UTC",
   "items": [
-    {
-      "zone": "Belgique",
-      "category": "Sports",
-      "date": "2026-12-26",
-      "title": "Tadej Pogacar est le Sportif européen de l'année selon les agences de presse européennes",
-      "facts": "Tadej Pogacar a été désigné Sportif européen de l'année 2026 par les agences de presse européennes à l'issue du traditionnel referendum organisé par l'agence de presse polonaise PAP, qui a annoncé les résultats samedi. ...",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/tadej-pogacar-est-le-sportif-europeen-de-lannee-selon-les-agences-de-presse-europeennes-PROCFXFSIJFGXFMOL6EKWE6LOA/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-26",
-      "title": "Le roi Charles III appelle à ne pas laisser l'IA \"éclipser\" notre humanité",
-      "facts": "Le roi Charles III appelle à ne pas laisser l'IA \"éclipser\" notre humanité",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/25/le-roi-charles-iii-appelle-a-ne-pas-laisser-lia-eclipser-notre-humanite-3CGZTBXCDNAOFDA5KVF6GH2N4M/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-26",
-      "title": "À la frontière du Bangladesh, le retour annoncé de Sheikh Hasina plonge les habitants dans l'angoisse",
-      "facts": "À la frontière du Bangladesh, le retour annoncé de Sheikh Hasina plonge les habitants dans l'angoisse",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/25/a-la-frontiere-du-bangladesh-lombre-dun-retour-de-sheikh-hasina-plonge-les-habitants-dans-langoisse-ROOPP3RA4NGS3DC47OXK4AGP4Q/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-26",
-      "title": "Neige, vent et inondations continuent de perturber le Noël des Américains",
-      "facts": "Neige, vent et inondations continuent de perturber le Noël des Américains",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/25/neige-vent-et-inondations-continuent-de-perturber-le-noel-des-americains-SZ43VAE4E5CMDLOTQIELT6CX2Y/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-26",
-      "title": "Le Brésil célèbre Noël accablé de chaleur",
-      "facts": "Le Brésil célèbre Noël accablé de chaleur",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/25/le-bresil-celebre-noel-accable-par-une-vague-de-chaleur-XOPRBY4XGBE4LBPXPZAHRKPYG4/"
-        }
-      ]
-    },
     {
       "zone": "Belgique",
       "category": "Faits divers",
@@ -89,13 +19,27 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-26",
-      "title": "Équateur, Pérou et Paraguay frappés par des intempéries meurtrières liées à El Niño",
-      "facts": "Équateur, Pérou et Paraguay frappés par des intempéries meurtrières liées à El Niño",
+      "title": "El Niño: ville évacuée au Paraguay, glissement mortel en Équateur",
+      "facts": "El Niño: ville évacuée au Paraguay, glissement mortel en Équateur",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/equateur-perou-et-paraguay-frappes-par-des-intemperies-meurtrieres-liees-a-el-nino-LMFRVOIOIBAZ5OWEPWSQA5M4OM/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Politique",
+      "date": "2026-12-26",
+      "title": "Israël : nouvelle manifestation antigouvernement prévue dans la soirée",
+      "facts": "Israël : nouvelle manifestation antigouvernement prévue dans la soirée",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/israel-nouvelle-manifestation-antigouvernement-prevue-dans-la-soiree-P5FVTL5F6ZFDBJQSK6IQULB4VM/"
         }
       ]
     },
@@ -110,6 +54,116 @@
         {
           "name": "Lalibre.be - Dernières dépeches",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/lethiopie-rejette-a-nouveau-toute-implication-dans-le-conflit-au-soudan-voisin-S2JVNW5QWFGBBMIKN2FKGTUKYI/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-26",
+      "title": "Meurthe-et-Moselle : mobilisation pour retrouver une adolescente disparue",
+      "facts": "Meurthe-et-Moselle : mobilisation pour retrouver une adolescente disparue",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/meurthe-et-moselle-mobilisation-pour-retrouver-une-adolescente-disparue-OP5Z77QHIJA4XBOWOUHWCQCQWI/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-26",
+      "title": "Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre et tentatives de meurtre",
+      "facts": "Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre et tentatives de meurtre",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre-B6IV6HSLWJCIXH3HLEH5XSV6YU/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-26",
+      "title": "L'Irak met en garde un groupe pro-iranien après des menaces contre les intérêts américains",
+      "facts": "L'Irak met en garde un groupe pro-iranien après des menaces contre les intérêts américains",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/lirak-met-en-garde-un-groupe-pro-iranien-apres-des-menaces-contre-les-interets-americains-JPLDQXJKDNFEVLWSMUJBRUCMMI/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-26",
+      "title": "Au Liban, le Hezbollah bloque l'aéroport de Beyrouth après une trêve à Noël",
+      "facts": "Au Liban, le Hezbollah bloque l'aéroport de Beyrouth après une trêve à Noël",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/au-liban-le-hezbollah-bloque-laeroport-de-beyrouth-apres-une-treve-a-noel-DOV3TYHNPFCADBFRZWQ76VVOTU/"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Sports",
+      "date": "2026-12-26",
+      "title": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
+      "facts": "El nuevo año traerá subidas en las pensiones, el salario mínimo y los sueldos públicos, pero también en los peajes, la energía, las cuotas sociales y las tarifas de telefonía",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-26",
+      "title": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
+      "facts": "El presidente de Estados Unidos alimenta con su retórica la posibilidad de una intervención en medio de maniobras militares cerca del país, mientras aplica un cerco energético que agudiza la miseria en que vive la población",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f9053e85ece6e528b458d.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20261226/11717056/avistan-buque-guerra-eeuu-cuba.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-26",
+      "title": "Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba",
+      "facts": "Un vídeo verificado por Reuters muestra el barco a 12 kilómetros de Playa Covarrubias, al este de la isla, en medio de una creciente tensión entre Washington y La Habana",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html"
         }
       ]
     },
@@ -145,49 +199,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-26",
-      "title": "Adelante Andalucía se estrena en el Congreso: recoger actas, pillar sitio, dejar huella",
-      "facts": "Los cuatro diputados del único partido nuevo en el Parlamento viven una intensa primera semana: “Esto es una yincana”",
+      "title": "De la A de Abascal a la Z de Zuckerberg, diccionario de la ola populista que recorre el mundo",
+      "facts": "El lenguaje muta y la propaganda gana terreno en un momento en el que los cordones sanitarios contra la ultraderecha han saltado por los aires",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-26/adelante-andalucia-se-estrena-en-el-congreso-recoger-actas-pillar-sitio-dejar-huella.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-26",
-      "title": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
-      "facts": "El presidente de Estados Unidos alimenta con su retórica la posibilidad de una intervención en medio de maniobras militares cerca del país, mientras aplica un cerco energético que agudiza la miseria en que vive la población",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-26",
-      "title": "Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba",
-      "facts": "Un vídeo verificado por Reuters muestra el barco a 12 kilómetros de Playa Covarrubias, al este de la isla, en medio de una creciente tensión entre Washington y La Habana",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261226/11717056/avistan-buque-guerra-eeuu-cuba.html"
+          "url": "https://elpais.com/internacional/2026-12-26/de-la-a-de-abascal-a-la-z-de-zuckerberg-diccionario-de-la-ola-populista-que-recorre-el-mundo.html"
         }
       ]
     },
@@ -207,29 +225,15 @@
     },
     {
       "zone": "Espagne",
-      "category": "Sports",
-      "date": "2026-12-26",
-      "title": "Diario de dos hermanos republicanos escondidos 23 años en su casa de Jaén: “Las telarañas me transmiten tranquilidad”",
-      "facts": "Un libro rescata la historia de dos hermanos que estuvieron ocultos en un zulo bajo el tejado de su vivienda en Bailén desde 1939 hasta la amnistía de 1962",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/andalucia/2026-12-26/diario-de-dos-hermanos-republicanos-escondidos-23-anos-en-su-casa-de-jaen-las-telaranas-me-transmiten-tranquilidad.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-26",
-      "title": "El nuevo canon del Reina Sofía: 40 obras para los 40 años del museo",
-      "facts": "Del ‘Guernica’ a Nan Goldin, artistas, cineastas, comisarios e historiadores del arte nacidos después de su inauguración escogen sus obras favoritas de la colección del museo, que este año ha celebrado su 40º aniversario. El resultado es una selección…",
+      "title": "Adam Ondra y un soplador eléctrico de hojas para secar una vía: ¿está el mundo de la escalada en roca perdiendo el norte?",
+      "facts": "El mejor escalador del siglo XXI solivianta a la comunidad con un ejercicio absurdo de polución sonora irrespetuosa con el medio ambiente",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/babelia/2026-12-26/el-nuevo-canon-del-reina-sofia-40-obras-para-los-40-anos-del-museo.html"
+          "url": "https://elpais.com/deportes/2026-12-26/adam-ondra-y-un-soplador-electrico-de-hojas-para-secar-una-via-esta-el-mundo-de-la-escalada-en-roca-perdiendo-el-norte.html"
         }
       ]
     },
@@ -265,27 +269,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-26",
-      "title": "Ian McEwan, autor del mejor libro de 2026: \"La novela es nuestro mejor relato de lo que significa ser humanos\"",
-      "facts": "En Lo que podemos saber (Anagrama), la novela que La Lectura ha reconocido como mejor novela internacional de 2026, el británico viaja a un futuro devastado para explorar los límites de la memoria, el saber y la intimidad, y preguntarse qué quedará de…",
+      "title": "Un detenido tras apuñalar a tres ancianos de 81, 86 y 91 años en el Parque Etxebarria de Bilbao",
+      "facts": "De los tres atacados, el hombre de 86 años presenta las heridas más graves. Varias patrullas de la Ertzaintza se han trasladado al lugar del suceso y han iniciado la búsqueda del sospechoso, que ha sido detenido poco después&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/la-lectura/2026/12/26/6b28ebe3fdddffba0e8b457e.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Sports",
-      "date": "2026-12-26",
-      "title": "Indignación por un 'selfie' de policías israelíes junto a una mujer palestina inconsciente",
-      "facts": "Su hijo contó que los agentes registraron la casa hace unas semanas sin encontrar nada, golpearon a su madre, enferma del corazón, se hicieron la foto con ella y la publicaron \"con orgullo, como si hubieran sometido a un enemigo\" y no avisaron a una…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f86e4e4d4d82d7c8b4571.html"
+          "url": "https://www.elmundo.es/pais-vasco/2026/12/26/6b2fb56d21efa0931c8b4589.html"
         }
       ]
     },
@@ -293,13 +283,17 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-26",
-      "title": "Rusia lanza misiles contra Kiev tras el fin de la tregua por Navidad que dejan un muerto y 13 heridos",
+      "title": "Rusia se niega a prolongar la tregua navideña y ataca Kiev con misiles balísticos",
       "facts": "Las dos siguientes treguas tendrán lugar del 31 de diciembre al 2 de enero por Año Nuevo y del 6 al 8 de enero por la Navidad ortodoxa&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
           "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20261226/11717059/rusia-ataca-kyiv-misiles-tregua.html"
         }
       ]
     },
@@ -321,31 +315,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-26",
-      "title": "Finlandia informa de una nueva presunta violación de su espacio aéreo por parte de un avión ruso",
-      "facts": "El ministro de Defensa ha asegurado que se ha abierto una investigación \"de inmediato\"&nbsp; Leer",
+      "title": "Jorge Alayeto, preso político hispanovenezolano recién liberado: \"Jamás pensé que aguantaría tanto. Dos presos no lo hicieron y se…",
+      "facts": "\"Horrible, horrible, horrible\". Así describe a EL MUNDO las torturas sufridas en la sede de la Dirección General de Contrainteligencia Militar&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f0b05e4d4d8d37e8b4593.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Économie",
-      "date": "2026-12-26",
-      "title": "El euro cumple 25 años: así ha cambiado la economía española",
-      "facts": "La divisa europea ha aportado estabilidad y mayor acceso al crédito frente a la España de la peseta y de la devaluación monetaria",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/economia/20261226/11716717/euro-cumple-25-anos-asi-cambiado-economia-espanola-moneda-unica.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/economia/20261226/11716718/redondeo-euforia-asi-llego-euro-25-anos.html"
+          "url": "https://www.elmundo.es/internacional/2026/12/26/6b2e446be9cf4a646c8b4576.html"
         }
       ]
     },
@@ -409,27 +385,27 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-26",
-      "title": "“Ante la IA hay que tomar los apuntes a mano y leer en papel”",
-      "facts": "La directora de publicaciones y evaluación educativa de Cambridge apunta a que la escuela no debe dejarse arrastrar por un modelo de IA solo porque es potente",
+      "title": "Renault pide a los dueños de 1.100 Alpine A390 que no circulen por riesgo de incendio en el motor",
+      "facts": "Es una remesa de 1.800 vehículos&nbsp; de los que 700 no están en carretera",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/vida/20261226/11715999/jane-mann-experta-cambridge-ia-hay-tomar-apuntes-mano-leer-papel.html"
+          "url": "https://www.lavanguardia.com/vida/20261226/11717155/renault-pide-duenos-1-100-modelos-alpine-a390-circulen-riesgo-incendio-motor.html"
         }
       ]
     },
     {
-      "zone": "France",
+      "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-26",
-      "title": "Renault immobilise plus de 1 100 Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
-      "facts": "Les propriétaires de ces voitures électriques à quatre roues motrices ont été prévenus jeudi et vendredi. « Nous sommes conscients du désagrément, en cette période de fêtes, et nous tâchons de trouver des solutions pour les personnes concernées », a déclaré…",
+      "title": "La gafa inteligente llega a España: así graban sin tu consentimiento",
+      "facts": "Antes podías ver cómo te grababan con un móvil, ahora no puedes fiarte de la gente con gafas",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html"
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/neo/gadgets/20261226/11715846/gafas-inteligentes-llegan-espana-grabaron-sin-consentimiento.html"
         }
       ]
     },
@@ -437,13 +413,27 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-26",
-      "title": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque aérienne russe sur Kiev s’alourdit à un mort et 13 blessés",
-      "facts": "La Russie a frappé Kiev avec des missiles, une heure après la fin de la trêve de Noël, selon le maire de la capitale, Vitali Klitschko, qui affirme que ces bombardements ont coupé l’approvisionnement en eau dans une grande partie de la ville.",
+      "title": "Côte d’Ivoire : la justice suspend provisoirement les activités du principal parti d’opposition",
+      "facts": "Le 17 décembre, le tribunal de première instance d’Abidjan a annulé l’élection de Tidjane Thiam à la tête du Parti démocratique de Côte d’Ivoire (PDCI), et ordonné la désignation d’un chef par intérim.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-aerienne-russe-sur-kiev-s-alourdit-a-un-mort-et-13-blesses_6823647_3210.html"
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/26/cote-d-ivoire-la-justice-suspend-provisoirement-les-activites-du-principal-parti-d-opposition_6825511_3212.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-26",
+      "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky met en garde contre de nouvelles frappes russes avant le Nouvel An",
+      "facts": "Le président ukrainien a par ailleurs dénoncé les dernières attaques de Moscou menées avant et après l’expiration de la trêve de Noël.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-volodymyr-zelensky-met-en-garde-contre-de-nouvelles-frappes-russes-avant-le-nouvel-an_6823647_3210.html"
         }
       ]
     },
@@ -451,13 +441,27 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-26",
-      "title": "Ebola en République démocratique du Congo : l’épidémie a fait plus de 7 000 morts, malgré des « signes positifs » dans quatre provinces",
-      "facts": "« Nous avons les connaissances, les outils, et la détermination nécessaires pour mettre fin à cette épidémie », mais « nous avons besoin de la paix », a martelé le directeur général de l’OMS, Tedros Adhanom Ghebreyesus lors d’un déplacement dans l’un des…",
+      "title": "En Arabie saoudite, deux morts et 24 blessés à Riyad après l’interception d’un missile houthiste",
+      "facts": "Il s’agit de la première attaque meurtrière dans la capitale saoudienne depuis la frappe menée par le mouvement pro-iranien contre l’aéroport, en octobre, qui avait fait 14 morts.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/26/ebola-en-republique-democratique-du-congo-l-epidemie-a-fait-plus-de-7-000-morts-malgre-des-signes-positifs-dans-quatre-provinces_6825496_3212.html"
+          "url": "https://www.lemonde.fr/international/article/2026/12/26/en-arabie-saoudite-deux-morts-et-24-blesses-a-riyad-apres-l-interception-d-un-missile-houthiste_6825508_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-26",
+      "title": "Entre Emmanuel Macron et les journalistes, l’histoire d’une grande défiance",
+      "facts": "« Macron, histoire d’une révolution manquée » (5/7). Durant dix ans, le chef de l’Etat a entretenu une relation ambivalente avec les journalistes, soit en leur refusant d’être les témoins de son action politique, soit en les choisissant pour répercuter ses…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/26/entre-emmanuel-macron-et-les-journalistes-l-histoire-d-une-grande-defiance_6825461_823448.html"
         }
       ]
     },
@@ -465,13 +469,17 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-26",
-      "title": "Le top 5 des films préférés des critiques du « Monde » en 2026",
-      "facts": "En cette fin d’année, nos sept critiques de cinéma révèlent les cinq longs-métrages sortis en salle qui les ont respectivement le plus enthousiasmés.",
+      "title": "Bébés défenestrés à Pantin : le suspect, ex-conjoint de la mère des deux enfants, mis en examen pour meurtre et tentatives de meurtre",
+      "facts": "Le mis en cause, Aboubacar G., risque la réclusion criminelle à perpétuité. L’une des jumelles, âgées d’à peine 3 mois, est morte, mercredi soir. Le deuxième nourrisson est toujours en soins intensifs.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/26/le-top-5-des-films-preferes-des-critiques-du-monde-en-2026_6825394_3246.html"
+          "url": "https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-ex-conjoint-de-la-mere-des-deux-enfants-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_6825503_3224.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/faits-divers/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentative-de-meurtre-20261226"
         }
       ]
     },
@@ -479,13 +487,13 @@
       "zone": "France",
       "category": "Sports",
       "date": "2026-12-26",
-      "title": "Au Bangladesh, des milliers de partisans de l’ex-première ministre renversée manifestent avant son possible retour d’exil",
-      "facts": "D’abord annoncé pour samedi à la frontière terrestre avec l’Inde, le retour de Sheikh Hasina est désormais prévu lundi, selon la Ligue Awami, le parti de l’ancienne première ministre renversée.",
+      "title": "Au Liban, le Hezbollah reprend sa mobilisation et bloque les accès à l’aéroport de Beyrouth après la trêve de Noël",
+      "facts": "Les manifestations avaient débuté début décembre, après la décision du gouvernement de porter devant la plus haute juridiction pénale d’exception du pays l’affaire de la saisie d’une demi-tonne d’explosifs du mouvement chiite.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/26/au-bangladesh-des-milliers-de-partisans-de-l-ex-premiere-ministre-renversee-manifestent-avant-son-possible-retour-d-exil_6825490_3210.html"
+          "url": "https://www.lemonde.fr/international/article/2026/12/26/au-liban-le-hezbollah-reprend-sa-mobilisation-et-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-la-treve-de-noel_6825501_3210.html"
         }
       ]
     },
@@ -493,14 +501,70 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-26",
-      "title": "Un avis de recherche national a été déposé pour retrouver Joy Valentin, une adolescente de 15 ans portée disparue en Meurthe-et-Moselle",
-      "facts": "La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette et sa cigarette électronique ont été retrouvées par la gendarmerie de Lunéville, qui continue ses recherches, aidée par des bénévoles.",
+      "title": "Cuba : un navire militaire américain a été aperçu au large de l’île",
+      "facts": "Le jeudi 24 décembre, un navire de guerre américain a été aperçu au large de Cuba. Cette présence militaire intervient alors que la tension monte entre Washington et La Havane depuis quelques jours.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/26/un-avis-de-recherche-national-a-ete-depose-pour-retrouver-joy-valentin-une-adolescente-de-15-ans-portee-disparue-en-meurthe-et-moselle_6825486_3224.html"
+          "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/cuba-un-navire-militaire-americain-a-ete-apercu-au-large-de-l-ile_6825500_6717263.html"
         },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/nous-passons-a-cote-d-un-navire-de-guerre-un-batiment-americain-repere-au-large-de-cuba-20261226"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-26",
+      "title": "A Gaza, des bombardements israéliens tuent quatre Palestiniens, selon la défense civile",
+      "facts": "Deux personnes ont été tuées dans « des bombardements de l’artillerie israélienne » et deux autres par une frappe aérienne, samedi, dans la bande de Gaza. L’armée israélienne affirme avoir visé des « terroristes ».",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/26/a-gaza-des-bombardements-israeliens-tuent-quatre-palestiniens-selon-la-defense-civile_6825499_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-26",
+      "title": "« Nous avons compris que tout cela était faux » : les confessions de Ding Xueliang, ex-garde rouge durant la Révolution culturelle chinoise",
+      "facts": "RÉCIT - À une heure où la figure du Grand Timonier fascine en Chine, cet ancien professeur d’université dresse un portrait sans concession de son passé maoïste. Interdites par Pékin, ses Mémoires ont été publiés à Taïwan.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/nous-avons-compris-que-tout-cela-etait-faux-les-confessions-de-ding-xueliang-ex-garde-rouge-durant-la-revolution-culturelle-chinoise-20261226"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-26",
+      "title": "Détestés à droite, doublés sur leur gauche, déclassés économiquement : le crépuscule des bobos",
+      "facts": "RÉCIT - Les scènes d’émeutes du 17 octobre dans le Paris des coffee shops ont mis à nu le déclassement des bobos. Devenue la cible favorite de la gauche mélenchoniste, qui lui reproche sa tiédeur, cette population est en train de perdre son statut économique…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/vox/societe/detestes-a-droite-doubles-sur-leur-gauche-declasses-economiquement-le-crepuscule-des-bobos-20261115"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-26",
+      "title": "Disparition de Joy en Meurthe-et-Moselle : la trottinette de l’adolescente retrouvée dans le canal",
+      "facts": "La jeune fille a disparu dans la nuit du 23 au 24 décembre. Sa trottinette et sa cigarette électronique ont été retrouvées. La battue organisée ce samedi matin reprend cet après-midi.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/faits-divers/meurthe-et-moselle-une-enquete-ouverte-apres-la-disparition-inquietante-de-joy-valentin-15-ans-20261226"
@@ -509,29 +573,15 @@
     },
     {
       "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-26",
-      "title": "Le Boxing Day, une institution au Royaume-Uni qui peine à séduire les autres grands championnats européens de football",
-      "facts": "Sept rencontres de Premier League sont au programme, samedi 26 décembre, au lendemain des festivités de Noël. Les autres championnats du Big 5 continental, quant à eux, observent une trêve hivernale pour permettre aux joueurs de se ressourcer.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/sport/article/2026/12/26/le-boxing-day-une-institution-au-royaume-uni-qui-peine-a-seduire-les-autres-grands-championnats-europeens-de-football_6825485_3242.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-26",
-      "title": "Les débuts du christianisme, par l’historien Pierre Maraval : la lente élaboration du Nouveau Testament",
-      "facts": "Les adeptes du Christ ajoutent à la Bible hébraïque un ensemble d’écrits qui les caractérisent. Selon un processus complexe exposé par le grand historien disparu en 2021, ce recueil sacralise les textes qu’il rassemble et en exclut d’autres.",
+      "title": "McDonald’s contre le groupe Bertrand : la course au gigantisme de deux enseignes de la restauration qui tissent leur toile sur le…",
+      "facts": "DÉCRYPTAGE - Dotés d’un appétit insatiable, les deux groupes multiplient les ouvertures et le développement de leur réseau de franchises.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/26/le-christianisme-du-message-de-jesus-a-une-religion-universelle-par-l-historien-pierre-maraval-la-lente-elaboration-du-nouveau-testament_6825470_6038514.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/actualite-france/mcdonald-s-contre-le-groupe-bertrand-la-course-au-gigantisme-de-deux-enseignes-de-la-restauration-qui-tissent-leur-toile-sur-le-territoire-francais-20261226"
         }
       ]
     },
@@ -539,45 +589,13 @@
       "zone": "France",
       "category": "Économie",
       "date": "2026-12-26",
-      "title": "Brie, camembert, gorgonzola, parmesan… La France et l’Italie sous la menace du «Farm bill» de Donald Trump",
-      "facts": "DÉCRYPTAGE - La loi agricole promulguée avant Noël, assortie d’un plan de financement de 1400 milliards de dollars, attaque les indications géographiques européennes. Elle est vue comme une concurrence déloyale pour les Européens.",
+      "title": "Sans sucre, sans caféine, au citron ou à la cerise… Pourquoi les géants du soda se sont lancés dans une course à l’innovation",
+      "facts": "DÉCRYPTAGE - Sur un marché mature et sous la pression d’une fiscalité accrue, Coca-Cola, PepsiCo ou encore Suntory multiplient les recettes.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/conjoncture/brie-camembert-gorgonzola-parmesan-la-france-et-l-italie-sous-la-menace-du-farm-bill-de-trump-20261226"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/conso/bientot-du-camembert-du-parmesan-ou-de-la-feta-made-in-usa-les-aop-europeennes-menacees-par-une-nouvelle-loi-de-donald-trump-20261224"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-26",
-      "title": "Face aux États-Unis accusés de «voler» la France aux «mille fromages», un appel à «surtaxer» les produits américains",
-      "facts": "Avec sa «Farm Bill» tout juste promulguée, Donald Trump cherche à laisser des producteurs américains utiliser des dénominations alimentaires avec un statut d’Appellation d’origine protégée. Le ministère de l’Agriculture est en cours d’analyse du texte et de…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/conso/face-aux-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-un-appel-a-surtaxer-les-produits-americains-20261225"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-26",
-      "title": "«Nous passons à côté d’un navire de guerre»: un bâtiment américain repéré au large de Cuba",
-      "facts": "Un passager d’un paquebot de croisière a filmé un navire de guerre américain près des côtes cubaines jeudi 24 décembre, alors que La Havane redoute une éventuelle intervention américaine sur son sol.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/nous-passons-a-cote-d-un-navire-de-guerre-un-batiment-americain-repere-au-large-de-cuba-20261226"
+          "url": "https://www.lefigaro.fr/conso/sans-sucre-sans-cafeine-au-citron-ou-a-la-cerise-pourquoi-les-geants-du-soda-se-sont-lances-dans-une-course-a-l-innovation-20261226"
         }
       ]
     },
@@ -596,30 +614,30 @@
       ]
     },
     {
-      "zone": "France",
-      "category": "Sports",
+      "zone": "Union européenne",
+      "category": "Faits divers",
       "date": "2026-12-26",
-      "title": "LFI run VS Lisnard run : qui gagne le match des joggings politiques du dimanche matin ?",
-      "facts": "REPORTAGE - Les partisans de Jean-Luc Mélenchon et de David Lisnard font campagne en baskets. Nous avons suivi les deux camps et avons tenté de les départager.",
+      "title": "Japan agrees in principle to raise US troop-hosting payments by 57%",
+      "facts": "Tokyo has agreed to contribute up to €9.6 billion towards hosting American forces over five years, as President Donald Trump presses US allies to shoulder more of their defence costs.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/politique/lfi-run-vs-lisnard-run-qui-gagne-le-match-des-joggings-politiques-du-dimanche-matin-20261226"
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57"
         }
       ]
     },
     {
-      "zone": "France",
-      "category": "Économie",
+      "zone": "Union européenne",
+      "category": "Faits divers",
       "date": "2026-12-26",
-      "title": "Quatre astuces de dernière minute pour alléger ses impôts",
-      "facts": "NOS CONSEILS - Il reste encore quelques jours pour baisser sa facture fiscale en 2026. À condition d’actionner les bons leviers et de faire vite.",
+      "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+      "facts": "More than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/finances-perso/quatre-astuces-de-derniere-minute-pour-alleger-ses-impots-20261226"
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded"
         }
       ]
     },
@@ -634,20 +652,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-26",
-      "title": "Latest news bulletin | December 26th, 2026 – Midday",
-      "facts": "Catch up with the most important stories from around Europe and beyond this December 26th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-midday"
         }
       ]
     }
