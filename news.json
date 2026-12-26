@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 12:24 UTC",
+  "updated_at": "2026-12-26 12:26 UTC",
   "items": [
     {
       "zone": "Belgique",
@@ -265,20 +265,6 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-26",
-      "title": "2026, el año en el que el Felipe VI se convirtió en la figura clave que siempre está cuando fallan el resto de instituciones",
-      "facts": "El Monarca confirma con su presencia en Ceuta y Melilla y al lado de las víctimas el cumplimiento del mandato constitucional&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/26/6b2e975fe4d4d8f5718b4591.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-26",
       "title": "Ian McEwan, autor del mejor libro de 2026: \"La novela es nuestro mejor relato de lo que significa ser humanos\"",
       "facts": "En Lo que podemos saber (Anagrama), la novela que La Lectura ha reconocido como mejor novela internacional de 2026, el británico viaja a un futuro devastado para explorar los límites de la memoria, el saber y la intimidad, y preguntarse qué quedará de…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -328,6 +314,20 @@
         {
           "name": "Portada // elmundo",
           "url": "https://www.elmundo.es/internacional/2026/12/26/6b12fc51fc6c8320798b45a9.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-26",
+      "title": "Finlandia informa de una nueva presunta violación de su espacio aéreo por parte de un avión ruso",
+      "facts": "El ministro de Defensa ha asegurado que se ha abierto una investigación \"de inmediato\"&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f0b05e4d4d8d37e8b4593.html"
         }
       ]
     },
