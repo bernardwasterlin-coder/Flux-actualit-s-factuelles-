@@ -1,76 +1,6 @@
 {
-  "updated_at": "2026-12-26 00:28 UTC",
+  "updated_at": "2026-12-26 04:31 UTC",
   "items": [
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-26",
-      "title": "Invasion de l'Ukraine - Des explosions à Kiev au sortir de la trêve de Noël",
-      "facts": "Des explosions ont résonné vendredi soir à Kiev après une alerte aux missiles russes, ont constaté des journalistes de l'AFP. Ces explosions sont intervenues un peu plus d'une heure après la fin du cessez-le-feu de Noël entre Moscou et Kiev (22h01 en…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/invasion-de-lukraine-des-explosions-a-kiev-au-sortir-de-la-treve-de-noel-UPFLU4SIORHINI3HXS26AWT74M/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-26",
-      "title": "Le trafic des trains interrompu entre Gand et Lokeren après une collision",
-      "facts": "Aucun train ne circulera pour le reste de la soirée de vendredi entre les gares de Gand-Damport et Lokeren après qu'un train a percuté une voiture à Destelbergen (province de Flandre orientale), a indiqué le gestionnaire du réseau ferroviaire Infrabel. La…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/le-trafic-des-trains-interrompu-entre-gand-et-lokeren-apres-une-collision-5QBXTU4X4RFMFFAMKQQD2BHHHA/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-26",
-      "title": "Neige, vent et pluies torrentielles : le ciel se déchaîne sur les Américains à Noël",
-      "facts": "Neige, vent et pluies torrentielles : le ciel se déchaîne sur les Américains à Noël",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/25/neige-vent-et-pluies-torrentielles-le-ciel-se-dechaine-sur-les-americains-a-noel-6Q7CQBJ5KZB5PG77NFLZABJXZI/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-26",
-      "title": "Cadeaux de Noël : la revente démarre, sur fond de pouvoir d'achat en berne",
-      "facts": "Cadeaux de Noël : la revente démarre, sur fond de pouvoir d'achat en berne",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/25/cadeaux-de-noel-la-revente-demarre-sur-fond-de-pouvoir-dachat-en-berne-VGU33WH3UNF4VFNXL75FVQ6KKY/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-26",
-      "title": "En Irak, des déplacés retrouvent le village natal de Saddam Hussein après un long exil",
-      "facts": "En Irak, des déplacés retrouvent le village natal de Saddam Hussein après un long exil",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/25/en-irak-des-deplaces-retrouvent-le-village-natal-de-saddam-hussein-apres-un-long-exil-IVFODLGAJBGDZOFP73UQENQLLQ/"
-        }
-      ]
-    },
     {
       "zone": "Belgique",
       "category": "Faits divers",
@@ -110,6 +40,66 @@
         {
           "name": "Lalibre.be - Dernières dépeches",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/12/25/a-la-frontiere-du-bangladesh-lombre-dun-retour-de-sheikh-hasina-plonge-les-habitants-dans-langoisse-ROOPP3RA4NGS3DC47OXK4AGP4Q/"
+        },
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/25/lex-premiere-ministre-sheikh-hasina-rentrera-au-bangladesh-par-la-frontiere-terrestre-lundi-dit-son-parti-63XM4XL6IZG4TMEPG5NSIS3QBA/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-26",
+      "title": "Explosions à Kiev après la fin de la trêve de Noël",
+      "facts": "Explosions à Kiev après la fin de la trêve de Noël",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/25/dernieres-heures-de-treve-pour-noel-entre-la-russie-et-lukraine-RS7KXQARGJCODPGQCOMMHYJJPY/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-26",
+      "title": "Le pape prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël",
+      "facts": "Le pape prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/25/le-pape-prie-pour-la-paix-de-noel-avant-sa-benediction-GKFBRGCPYZC5DEKENJYZCPNCXI/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-26",
+      "title": "La Finlande suspecte une nouvelle violation russe de son espace aérien",
+      "facts": "La Finlande suspecte une nouvelle violation russe de son espace aérien",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/25/finlande-lengin-volant-abattu-probablement-un-missile-russe-charge-dexplosifs-selon-helsinki-5LP6SH7RWFE65I3ZMG5WAHT4MQ/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-26",
+      "title": "Neige, vent et inondations continuent de perturber le Noël des Américains",
+      "facts": "Neige, vent et inondations continuent de perturber le Noël des Américains",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/25/neige-vent-et-inondations-continuent-de-perturber-le-noel-des-americains-SZ43VAE4E5CMDLOTQIELT6CX2Y/"
         }
       ]
     },
@@ -287,6 +277,24 @@
     },
     {
       "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-26",
+      "title": "Estados Unidos restringe el tráfico aéreo sobre Miami por \"operaciones especiales\"",
+      "facts": "La medida comienza a las 2am del sábado 26 (las 8 de la mañana en España) y se prolongará durante 24 horas&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20261225/11717014/trump-asegura-estados-unidos-decidira-interviene-cuba-proximas-semanas.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
       "category": "Sports",
       "date": "2026-12-26",
       "title": "El sentimiento antiinmigración se dispara en los países nórdicos y reconfigura el mapa político",
@@ -310,20 +318,6 @@
         {
           "name": "Portada // elmundo",
           "url": "https://www.elmundo.es/economia/2026/12/26/6b2ba39321efa0da568b4589.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Économie",
-      "date": "2026-12-26",
-      "title": "Los 51 días sin AVE (otra vez) que han asfixiado negocios y han dejado una factura en Andalucía de \"al menos\" dos décimas del PIB",
-      "facts": "El turismo nacional es, de nuevo, el más golpeado por la interrupción de la alta velocidad tras el accidente de Urda en octubre y la recuperación se espera lenta&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/andalucia/2026/12/25/6b2a5f7321efa06b248b4596.html"
         }
       ]
     },
@@ -356,20 +350,6 @@
         {
           "name": "Portada",
           "url": "https://www.lavanguardia.com/vida/20261225/11717011/iberia-e-ikea-suman-oleda-ciberataques-espana.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-26",
-      "title": "Trump asegura que Estados Unidos decidirá si interviene en Cuba “en las próximas semanas”",
-      "facts": "El presidente de Estados Unidos vuelve a abrir la opción militar un día después de que la enfriara porque la isla caribeña&nbsp;“no tiene petróleo” y una operación sería menos rentable que la realizada en Venezuela",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261225/11717014/trump-asegura-estados-unidos-decidira-interviene-cuba-proximas-semanas.html"
         }
       ]
     },
@@ -452,7 +432,7 @@
       "category": "Faits divers",
       "date": "2026-12-26",
       "title": "Tchad : plusieurs militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terrorisme »",
-      "facts": "Au moins 24 soldats ont été tués et plus de 100 blessés lors d’affrontements avec le groupe djihadiste, jeudi, dans la région du lac Tchad, selon l’AFP qui s’appuie sur des sources concordantes.",
+      "facts": "Au moins vingt-quatre soldats ont été tués et plus de 100 blessés lors d’affrontements avec le groupe djihadiste, jeudi, dans la région du lac Tchad, selon l’Agence France-Presse qui s’appuie sur des sources concordantes.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -465,7 +445,7 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-26",
-      "title": "En Equateur, au moins huit morts après des inondations et des glissements de terrain liés à El Niño",
+      "title": "En Equateur, au moins dix-sept morts après des inondations et des glissements de terrain liés à El Niño",
       "facts": "Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
@@ -483,7 +463,7 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-26",
-      "title": "Un groupe irakien pro-Iran revendique l’attaque menée jeudi au Koweït",
+      "title": "Un groupe irakien pro-Iran revendique une attaque menée jeudi au Koweït",
       "facts": "Les groupes irakiens pro-iraniens, que Washington désigne comme « organisations terroristes », ont régulièrement pris pour cible les intérêts américains en Irak.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
@@ -648,6 +628,34 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/video/2026/12/25/latest-news-bulletin-december-25th-2026-evening"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-26",
+      "title": "Japan approves a record €77.3 billion defence budget",
+      "facts": "China’s growing military activity near southwestern Japan and in the Pacific has alarmed Japanese defence officials and prompted calls to step up defence.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-26",
+      "title": "King Charles III leads royal family at Sandringham Christmas service",
+      "facts": "King Charles III leads the royal family at Sandringham’s Christmas service, while Queen Camilla misses the event as she recovers from seasonal flu.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/25/king-charles-iii-leads-royal-family-at-sandringham-christmas-service"
         }
       ]
     }
