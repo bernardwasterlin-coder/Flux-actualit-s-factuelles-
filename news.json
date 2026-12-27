@@ -1,21 +1,17 @@
 {
-  "updated_at": "2026-12-27 16:23 UTC",
+  "updated_at": "2026-12-27 20:18 UTC",
   "items": [
     {
       "zone": "Belgique",
-      "category": "Faits divers",
+      "category": "Sports",
       "date": "2026-12-27",
-      "title": "Riyad ciblé par une nouvelle attaque houthie, deux morts et 24 blessés",
-      "facts": "Riyad ciblé par une nouvelle attaque houthie, deux morts et 24 blessés",
+      "title": "Jupiler Pro League - La Gantoise retrouve le chemin de la victoire avec un succès 3-0 face à l'Antwerp",
+      "facts": "La Gantoise a retrouvé le chemin de la victoire après une disette de quatre matchs en écrasant l'Antwerp 3-0 dimanche dans le cadre de la 16e journée de Jupiler Pro League. Les Buffalos en panne en championnat depuis le 8 novembre (trois défaites, un nul) ont…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/riyad-cible-par-une-nouvelle-attaque-houthie-deux-morts-et-24-blesses-JWEGYBC25ZD5FDX3CE2UPVZ4QI/"
-        },
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/cameroun-21-morts-et-31-blesses-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-AFGIQQDV25D4DMM7OF467CXEIE/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/jupiler-pro-league-la-gantoise-retrouve-le-chemin-de-la-victoire-avec-un-succes-3-0-face-a-lantwerp-JQBNJCOZONHFPN2RREGTIDPCAM/"
         }
       ]
     },
@@ -23,13 +19,27 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "L'Irak met en garde un groupe pro-iranien après des menaces contre les intérêts américains",
-      "facts": "L'Irak met en garde un groupe pro-iranien après des menaces contre les intérêts américains",
+      "title": "\"Incident de sécurité\" en novembre chez Mistral, qui a depuis renforcé sa plateforme",
+      "facts": "\"Incident de sécurité\" en novembre chez Mistral, qui a depuis renforcé sa plateforme",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/lirak-met-en-garde-un-groupe-pro-iranien-apres-des-menaces-contre-les-interets-americains-JPLDQXJKDNFEVLWSMUJBRUCMMI/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-RZYPTXRLSBCMHHQGRK4VVK7GBQ/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-27",
+      "title": "Panne sur l'ISS : sortie spatiale de deux astronautes pour une réparation",
+      "facts": "Panne sur l'ISS : sortie spatiale de deux astronautes pour une réparation",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/panne-sur-liss-sortie-spatiale-de-deux-astronautes-pour-une-reparation-7BNHFLSV3RFUZKZGZTC3QIVF6Y/"
         }
       ]
     },
@@ -51,13 +61,13 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "Adolescente disparue : opérations de pompage d'un canal où sa trottinette a été retrouvée",
-      "facts": "Adolescente disparue : opérations de pompage d'un canal où sa trottinette a été retrouvée",
+      "title": "Vaste opération de vidange d'un canal pour retrouver une adolescente disparue en Meurthe-et-Moselle",
+      "facts": "Vaste opération de vidange d'un canal pour retrouver une adolescente disparue en Meurthe-et-Moselle",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/adolescente-disparue-le-canal-progressivement-vide-TKGOR3CBMJB65H7F3YDFLQEC2I/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/vaste-operation-de-vidange-dun-canal-pour-retrouver-une-adolescente-disparue-en-meurthe-et-moselle-63DUQZLDRBEU7EW4NWKVCCHVHQ/"
         }
       ]
     },
@@ -65,8 +75,8 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "\"C'est terrible pour la vie du quartier\" : le rideau se ferme sur le BHV, emblématique grand magasin parisien",
-      "facts": "\"C'est terrible pour la vie du quartier\" : le rideau se ferme sur le BHV, emblématique grand magasin parisien",
+      "title": "\"En colère et tristes\" : le BHV, emblématique grand magasin parisien, a fermé ses portes",
+      "facts": "\"En colère et tristes\" : le BHV, emblématique grand magasin parisien, a fermé ses portes",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -91,10 +101,10 @@
     },
     {
       "zone": "Belgique",
-      "category": "Faits divers",
+      "category": "Politique",
       "date": "2026-12-27",
-      "title": "Hasina sera immédiatement arrêtée si elle rentre au Bangladesh, avertit le procureur",
-      "facts": "Hasina sera immédiatement arrêtée si elle rentre au Bangladesh, avertit le procureur",
+      "title": "Bangladesh : un policier tué à la veille du retour annoncé de l'ex-Première ministre condamnée à mort",
+      "facts": "Bangladesh : un policier tué à la veille du retour annoncé de l'ex-Première ministre condamnée à mort",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -253,15 +263,15 @@
     },
     {
       "zone": "Espagne",
-      "category": "Économie",
+      "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "Zelenski deja de adular a Trump y Europa comienza a cortar su inteligencia con Washington",
-      "facts": "Tras dos años midiendo cada palabra, Ucrania acusa al presidente de EEUU de estar del lado de Putin. Servicios secretos europeos han decidido no envían sus informes sobre ataques rusos a la Casa Blanca por si acaban en el Kremlin&nbsp; Leer",
+      "title": "La Patria Grande sale en tromba a apoyar a la 'Disneylandia socialista' de la dictadura castrista",
+      "facts": "Mandatarios y ex dirigentes de la izquierda del continente claman contra la posible intervención militar de EEUU en la isla&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/26/6b2c086de4d4d86e168b4578.html"
+          "url": "https://www.elmundo.es/internacional/2026/12/27/6b313d16e4d4d8d5498b4577.html"
         }
       ]
     },
@@ -269,13 +279,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "El misil ruso abatido por Finlandia estaba a sólo tres minutos de un polvorín que arma a Ucrania",
-      "facts": "Dos días después, la posible incursión de un Antonov An-124 en plena Navidad lleva a Helsinki a convocar por segunda vez al embajador ruso&nbsp; Leer",
+      "title": "Republicanos y demócratas cierran filas contra una ofensiva de Trump en Cuba: \"No más muertes en otra guerra para cambiar un régimen\"",
+      "facts": "Legisladores de ambos partidos cuestionan la legalidad, el coste y las consecuencias de una operación militar, mientras los congresistas cubanoestadounidenses de Florida respaldan la presión de Trump sobre La Habana&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/27/6b2ffde421efa0b6628b4580.html"
+          "url": "https://www.elmundo.es/internacional/2026/12/27/6b315cc1e4d4d85a7f8b4571.html"
         }
       ]
     },
@@ -297,13 +307,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "Ignacio Galán, el ingeniero detrás de la 'supereléctrica': \"Fuimos pioneros en anticipar la electrificación y hoy somos líderes haciéndola…",
-      "facts": "En sus 25 años al frente, el salmantino ha llevado a Iberdrola a la Champions del sector, adelantándose a una nueva era que hoy está marcando el desarrollo económico mundial&nbsp; Leer",
+      "title": "Ruth López, la presa política más emblemática de El Salvador: un año y medio entre rejas por denunciar la corrupción y con su salud muy…",
+      "facts": "La defensora cumple más de año y medio en prisión preventiva; su familia denuncia negligencia médica y un proceso secreto, mientras defensores exiliados advierten que su caso forma parte de una persecución más amplia&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/economia/empresas/2026/12/26/6b25692be9cf4a415d8b456e.html"
+          "url": "https://www.elmundo.es/internacional/2026/12/27/6b2fa03ce4d4d887278b4581.html"
         }
       ]
     },
@@ -311,13 +321,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "ERC, EH Bildu y BNG constituyen un grupo conjunto en el Senado: Naciones por la Soberanía",
-      "facts": "El grupo estará integrado por 12 senadores y será el tercero con mayor representación de la Cámara Alta&nbsp; Leer",
+      "title": "El 'profesor' de los estudiantes gana la Presidencia de Serbia y entierra 14 años de Vucic, según datos premiliminares",
+      "facts": "El país está a la espera también de la formación del nuevo Gobierno&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/27/6b30fa3ae85eceba308b4577.html"
+          "url": "https://www.elmundo.es/internacional/2026/12/27/6b3168e3e9cf4a590e8b4572.html"
         }
       ]
     },
@@ -423,35 +433,27 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "Au moins 20 personnes sont mortes à Yaoundé au cours d’une bousculade avant un concert du rappeur Tiakola",
-      "facts": "Le concert du rappeur français a de nouveau fait l’objet d’un mouvement de foule, samedi à Yaoundé, une semaine après l’interruption de son précédent spectacle à Abidjan.",
+      "title": "Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches se poursuivent avec une vaste opération de vidange d’un canal",
+      "facts": "Le canal traversant la commune de Bauzemont, où les gendarmes ont découvert la trottinette électrique, la cigarette électronique ainsi que le téléphone portable de la mineure de 15 ans, est au centre de l’attention des enquêteurs.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-21-personnes_6825862_3213.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/flash-actu/cameroun-le-bilan-d-une-bousculade-avant-un-concert-du-rappeur-francais-tiakola-s-alourdit-a-21-morts-et-31-blesses-20261227"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/culture/de-la-courneuve-aux-stades-africains-qui-est-tiakola-le-rappeur-francais-dont-le-concert-a-tourne-a-la-tragedie-samedi-au-cameroun-20261227"
+          "url": "https://www.lemonde.fr/societe/article/2026/12/27/disparition-de-joy-valentin-en-meurthe-et-moselle-les-recherches-se-poursuivent-avec-une-vaste-operation-de-vidange-d-un-canal_6825864_3225.html"
         }
       ]
     },
     {
       "zone": "France",
-      "category": "Faits divers",
+      "category": "Économie",
       "date": "2026-12-27",
-      "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dénonce les « attaques cyniques » et « massives » de la Russie cette semaine",
-      "facts": "Au cours des dernières vingt-quatre heures, quatre personnes ont été tuées dans différentes attaques aériennes russes sur l’oblast de Kharkiv, selon le gouverneur militaire régional, et une attaque russe à Krementchouk a fait 26 blessés.",
+      "title": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant ; des routes de nouveau bloquées",
+      "facts": "Des partisans du mouvement pro-iranien ont de nouveau bloqué dimanche, dans la soirée, d’importantes routes de la capitale, selon les organisateurs.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-volodymyr-zelensky-denonce-les-attaques-cyniques-et-massives-de-la-russie-cette-semaine_6825724_3210.html"
+          "url": "https://www.lemonde.fr/international/article/2026/12/27/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_6825907_3210.html"
         }
       ]
     },
@@ -459,53 +461,13 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-27",
-      "title": "EN IMAGES - Israël élimine un chef militaire du Hezbollah et bombarde l’est du Liban ; Gadi Eisenkot salue « la neutralisation de menaces…",
-      "facts": "Le premier ministre israélien a félicité l’armée pour la mort du chef militaire du Hezbollah, Bilal Abou Issa, dans un bombardement israélien au sud de Beyrouth, le samedi 26 décembre.",
+      "title": "A l’Assemblée de Corse, la dernière transcriptrice des débats bientôt remplacée par une IA",
+      "facts": "Depuis la fin des années 1980, une équipe de sténotypistes prend en note l’intégralité des débats de l’institution installée à Ajaccio. La dernière encore en poste, qui a archivé tous les débats politiques de l’île, devrait être remplacée dans trois ans par…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/27/en-images-israel-elimine-un-chef-militaire-du-hezbollah-et-bombarde-l-est-du-liban-gadi-eisenkot-salue-la-neutralisation-de-menaces-immediates_6825881_6717263.html"
-        },
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/27/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes-lors-d-un-nouveau-rassemblement-contre-le-gouvernement-de-gadi-eisenkot_6825877_3210.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/pour-la-premiere-fois-en-six-mois-israel-bombarde-le-sud-de-beyrouth-20261227"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/flash-actu/apres-la-mort-de-son-chef-militaire-le-hezbollah-leve-le-blocage-de-l-aeroport-de-beyrouth-20261227"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-27",
-      "title": "« StravaLeaks » : les déplacements privés de Poutine localisables grâce aux données sportives de ses gardes du corps",
-      "facts": "Malgré la guerre en Ukraine et les précédentes révélations du « Monde » sur les failles de l’application sportive Strava, des gardes du corps du président russe continuent d’alimenter leur profil personnel. Ils révèlent ainsi des informations sur les…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-27",
-      "title": "« Les Red Devils sont dans un déni total » : le déclassement historique de Manchester United vu d’Angleterre",
-      "facts": "Lanterne rouge du championnat à Noël pour la première fois depuis la saison 1936-1937, le club de football, qui compte parmi les plus emblématiques du Royaume-Uni, voit la menace d’une relégation se préciser après plusieurs années de déclin.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/sport/article/2026/12/27/les-red-devils-sont-dans-un-deni-total-le-declassement-historique-de-manchester-united-vu-d-angleterre_6825878_3242.html"
+          "url": "https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html"
         }
       ]
     },
@@ -513,13 +475,41 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "La maison du général de Gaulle, à Colombey-les-Deux-Eglises, classée monument historique",
-      "facts": "Après plusieurs années de discussions avec les héritiers de Charles de Gaulle, le ministère de la culture a obtenu le classement du domaine de la Boisserie, qui restera la propriété des trois petits-fils du général.",
+      "title": "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique",
+      "facts": "Le 23 décembre, ce missile chargé d’explosifs avait pénétré dans l’espace aérien finlandais depuis la Russie, et avait été traqué pendant trente-cinq minutes par des avions de chasse F/A-18 Hornet avant d’être intercepté dans le centre du pays, à Pyhäjärvi.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/27/la-maison-du-general-de-gaulle-a-colombey-les-deux-eglises-classee-monument-historique_6825876_3246.html"
+          "url": "https://www.lemonde.fr/international/article/2026/12/27/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_6825904_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-27",
+      "title": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
+      "facts": "« Macron, histoire d’une révolution manquée » (6/6). Parvenu au pouvoir en 2017 en promettant de mettre fin à « l’assignation à résidence », le chef de l’Etat, qui a souvent opposé la « réussite » et la « rente », s’est retrouvé à gérer les urgences sociales…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-27",
+      "title": "Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire",
+      "facts": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, ont fermé définitivement leurs portes dimanche à 19 heures.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html"
         }
       ]
     },
@@ -527,13 +517,17 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-27",
-      "title": "Sébastien Lecornu se rendra en Guyane le 31 décembre, auprès des militaires qui luttent contre l’orpaillage illégal",
-      "facts": "Le cabinet du premier ministre a précisé les différentes rencontres prévues avec des régiments mobilisés dans le cadre de l’opération « Harpie », ainsi qu’un déplacement à Cayenne auprès des pompiers et soignants le soir du réveillon.",
+      "title": "Accident de manège à La Grande-Motte : une fillette de 6 ans est morte",
+      "facts": "La fillette, qui était accompagnée de ses grands-parents et qui est originaire de Lunel, est tombée sur les rails du manège, alors que ce dernier était en fonctionnement, a précisé le maire de la Grande-Motte, Stéphan Rossignol.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html"
+          "url": "https://www.lemonde.fr/societe/article/2026/12/27/une-fille-de-6-ans-est-morte-dans-un-accident-de-manege-dans-l-herault_6825901_3224.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/faits-divers/herault-une-fillette-de-six-ans-meurt-dans-un-accident-de-manege-a-la-grande-motte-20261227"
         }
       ]
     },
@@ -541,13 +535,63 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "Violences : alerte aux manifestations sauvages dans Paris, la préfecture de police sur le qui-vive",
-      "facts": "DÉCRYPTAGE - Depuis plusieurs jours, des dizaines d’étudiants politisés et d’activistes d’extrême gauche appellent à former des cortèges pour relancer le chaos, avant un nouvel appel au soulèvement le 2 janvier prochain. Un climat « quasi insurrectionnel »…",
+      "title": "EN DIRECT, guerre en Ukraine : Kiev affirme avoir abattu 127 des 161 drones russes envoyés dimanche",
+      "facts": "« L’attaque se poursuit », selon l’armée de l’air ukrainienne. La Russie a pour sa part déclaré avoir intercepté 16 drones ukrainiens dimanche.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-kiev-affirme-avoir-abattu-127-des-161-drones-russes-envoyes-dimanche_6825724_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2026-12-27",
+      "title": "« Ici, sans la Russie, nous ne sommes rien » : Kaliningrad redoute l’extension du conflit ukrainien à la Baltique",
+      "facts": "REPORTAGE - Les habitants de l’exclave, bastion russe avancé en Europe, ne croient pas à un blocus des Européens, mais déplorent les sanctions imposées par leurs voisins polonais et baltes et voient avec inquiétude se profiler des menaces sur le transport…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/actualite-france/violence-sociale-alerte-aux-manifestations-sauvages-dans-paris-la-prefecture-de-police-sur-le-qui-vive-20261227"
+          "url": "https://www.lefigaro.fr/international/ici-sans-la-russie-nous-ne-sommes-rien-kaliningrad-redoute-l-extension-du-conflit-ukrainien-a-la-baltique-20261227"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-27",
+      "title": "Face aux menaces de Vladimir Poutine sur Kaliningrad, les Européens refusent l’escalade",
+      "facts": "RÉCIT - Disant vouloir la protéger d’une possible invasion, Vladimir Poutine a annoncé l’envoi de renforts militaires dans cette exclave russe coincée entre la Pologne et la Lituanie.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/face-aux-menaces-de-vladimir-poutine-sur-kaliningrad-les-europeens-refusent-l-escalade-20261227"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/vox/monde/l-editorial-de-philippe-gelie-kaliningrad-le-thermometre-de-poutine-20261227"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-27",
+      "title": "François Bayrou, Hervé Morin, Bruno Le Maire… David Lisnard provoque la zizanie au centre",
+      "facts": "RÉCIT - Toutes les grandes formations centristes ne partagent pas la même analyse sur la dynamique Lisnard. Entre les partisans engagés, les hostiles et ceux qui réfléchissent, la divergence de vues révèle surtout une difficulté d’appréhension du phénomène.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/francois-bayrou-herve-morin-bruno-le-maire-david-lisnard-provoque-la-zizanie-au-centre-20261227"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/vox/politique/michel-onfray-face-a-david-lisnard-faut-il-un-anarchiste-ou-un-liberal-pour-sauver-la-france-20260416"
         }
       ]
     },
@@ -555,13 +599,13 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "«Tout le monde est très inquiet»: en Meurthe-et-Moselle, le village de Bauzemont suspendu à la disparition de Joy, 15 ans",
-      "facts": "REPORTAGE - L’adolescente a quitté le domicile familial dans la nuit du 23 au 24 décembre et reste, depuis, introuvable. Sa trottinette et son téléphone ont été découverts dans le canal qui doit progressivement être vidé pour les recherches.",
+      "title": "«C’est un désastre, ça me brise le cœur» : à Paris, le BHV a vécu son dernier jour d’existence",
+      "facts": "REPORTAGE - Ce dimanche 27 décembre, le bazar de l’hôtel de ville a fermé après 170 ans d’existence. Notamment connue pour son rayon bricolage, l’enseigne allait très mal depuis plusieurs années. Le 18 décembre, l’offre du dernier repreneur en lice a été…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/faits-divers/tout-le-monde-est-tres-inquiet-en-meurthe-et-moselle-le-village-de-bauzemont-suspendu-a-la-disparition-de-joy-15-ans-20261227"
+          "url": "https://www.lefigaro.fr/flash-actu/c-est-un-desastre-ca-me-brise-le-coeur-a-paris-le-bhv-a-vecu-son-dernier-jour-d-existence-20261227"
         }
       ]
     },
@@ -576,10 +620,6 @@
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/cinema/un-an-apres-la-disparition-de-brigitte-bardot-la-guerre-fait-rage-entre-son-compagnon-et-sa-fondation-20261227"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/culture/c-est-moi-qui-vivais-avec-brigitte-pas-toi-bernard-d-ormale-frappe-et-insulte-le-president-de-la-fondation-brigitte-bardot-apres-une-messe-a-saint-tropez-20261227"
         }
       ]
     },
@@ -587,41 +627,13 @@
       "zone": "Union européenne",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
-      "facts": "The climate phenomenon has seemingly caused over 200 deaths in Latin America and thousands of displaced people, with uneven impacts ranging from torrential rains to droughts and record temperatures.",
+      "title": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
+      "facts": "The epidemic is the deadliest in the country's history, with fighting and insecurity complicating efforts to contain the virus in the east.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "Díaz-Canel says Cuba will not surrender to possible US military aggression",
-      "facts": "The Cuban leader has responded to mounting pressure from Washington and reports of possible military intervention. The arrival of 22 tanker aircraft in Florida and recent US manoeuvres are further heightening tensions between the two countries.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "Belarusian Santa Claus takes a tank ride at the Stalin Line military complex",
-      "facts": "A \"military\" residence for Ded Moroz, the Belarusian version of Santa Claus, has opened near Minsk. Ded Moroz arrived there on a Soviet tank. Visitors can speak to him in person only after completing the festive drills.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/27/belarusian-santa-claus-takes-a-tank-ride-at-the-stalin-line-military-complex"
+          "url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
         }
       ]
     },
@@ -629,41 +641,13 @@
       "zone": "Union européenne",
       "category": "Économie",
       "date": "2026-12-27",
-      "title": "Latest news bulletin | December 27th, 2026 – Midday",
+      "title": "Latest news bulletin | December 27th, 2026 – Evening",
       "facts": "Catch up with the most important stories from around Europe and beyond this December 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-midday"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "OSCE reaches deal for future chairmanship after diplomatic deadlock",
-      "facts": "All 57 OSCE states begin a silence procedure on a new chairmanship lineup of Norway, Azerbaijan, Austria and Armenia, with adoption pending December 31. Created during the Cold War to engage East-West tensions, the OSCE is a global forum where Russia sits…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/27/osce-reaches-deal-for-future-chairmanship-after-diplomatic-deadlock"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "At least 31 police officers injured as anti-government protests continue in Israel",
-      "facts": "New Israeli Prime Minister Gadi Eisenkot said it was a \"duty of our leadership to draw a clear line between legitimate and appropriate protest and dangerous and false incitement.\"",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel"
+          "url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-evening"
         }
       ]
     }
