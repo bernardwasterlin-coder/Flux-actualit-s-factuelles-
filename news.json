@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 16:22 UTC",
+  "updated_at": "2026-12-27 16:23 UTC",
   "items": [
     {
       "zone": "Belgique",
@@ -281,15 +281,15 @@
     },
     {
       "zone": "Espagne",
-      "category": "Faits divers",
+      "category": "Économie",
       "date": "2026-12-27",
-      "title": "El insospechado poder de la confianza: por qué su desaparición tiene la culpa de todos nuestros problemas (y cómo podemos recuperarla)",
-      "facts": "Nuestros niveles de fe en el prójimo, en las instituciones y en nosotros mismos se han desplomado a niveles mínimos. Y la Historia alerta de que cuando la confianza cae, las sociedades se autodestruyen. ¿Cómo podemos recuperarla antes de que sea demasiado…",
+      "title": "De una fábrica en China a su árbol de Navidad: así opera la ruta del papel asiático que tiene en jaque a la industria española",
+      "facts": "España ha disparado un 44% las importaciones de papel y cartón de Asia. Las fábricas locales se han visto lastradas por el encarecimiento de la energía y su producción ha caído el doble que la media europea&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/papel/historias/2026/12/26/6b2be1cde9cf4a01358b457d.html"
+          "url": "https://www.elmundo.es/economia/empresas/2026/12/26/6b197555fdddff39488b4590.html"
         }
       ]
     },
