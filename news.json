@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 12:23 UTC",
+  "updated_at": "2026-12-27 12:26 UTC",
   "items": [
     {
       "zone": "Belgique",
@@ -128,6 +128,10 @@
         {
           "name": "Portada // elmundo",
           "url": "https://www.elmundo.es/espana/2026/12/27/6b30e8a321efa0e1068b458f.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261227/11717616/feijoo-respeto-institucional-pide-partidos-planton-rey-reconsideren.html"
         }
       ]
     },
@@ -331,41 +335,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "Los ciberataques encienden la alerta: en España se disparan por encima de la UE",
-      "facts": "El BCE, la CNMV o el Banco de España siguen de cerca la crisis de seguridad",
+      "title": "“La carpeta de Catalunya tendrá fórmula propia en el gobierno”",
+      "facts": "“Feijóo propondrá a Illa una reunión, si va como president y no como dirigente de Sánchez podrán entenderse en muchas cosas”, señala el alcalde de Badalona y diputado del PP en el Congreso.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/economia/20261227/11717214/ciberataques-encienden-alertas-empresas-bancos-autoridades.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "Félix Barrio, director del Incibe: “Las infraestructuras críticas están protegidas”",
-      "facts": "El Instituto Nacional de Ciberseguridad ejerce de primera línea de choque frente al desafío de los ciberataques de estos días",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/economia/20261227/11717221/infraestructuras-criticas-protegidas.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "Unos 6.000 menores esperan en Ceuta y Canarias su traslado",
-      "facts": "PP y Vox tienen en sus manos tumbar el reparto obligatorio entre comunidades",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261227/11717250/6000-menores-esperan-ceuta-canarias-traslados-peninsula.html"
+          "url": "https://www.lavanguardia.com/politica/20261227/11716006/albiol-carpeta-catalunya-tendra-formula-propia-gobierno.html"
         }
       ]
     },
@@ -387,27 +363,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "Netanyahu clama contra el Gobierno israelí ante sus seguidores, que se enfrentan a la policía",
-      "facts": "Cientos de manifestantes rompieron los perímetros de seguridad policiales y entraron en la autopista Ayalón, donde se enfrentaron a los agentes, lanzaron pirotecnia y prendieron fuegos",
+      "title": "Eisenkot tiene al enemigo en casa",
+      "facts": "Las protestas contra el nuevo gobierno israelí desatan la violencia interna mientras continúa la guerra en Líbano&nbsp;",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261226/11717347/netanyahu-clama-gobierno-israeli-seguidores-enfrentan-policia.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "Las protestas a favor de Netanyahu en Tel Aviv dejan 31 policías heridos y un centenar de detenidos",
-      "facts": "El ex primer ministro israelí&nbsp;llamó a sus seguidores a seguir luchando “hasta que caiga el Gobierno del engaño y el desastre”",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261227/11717536/protestas-favor-netanyahu-tel-aviv.html"
+          "url": "https://www.lavanguardia.com/internacional/20261227/11717614/eisenkot-enemigo-casa.html"
         }
       ]
     },
@@ -436,6 +398,34 @@
         {
           "name": "Portada",
           "url": "https://www.lavanguardia.com/opinion/20261227/11717354/mundo-feliz.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-27",
+      "title": "Los ciberataques encienden las alertas en empresas, bancos y autoridades",
+      "facts": "El BCE, la CNMV o el Banco de España siguen de cerca la crisis de seguridad",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/economia/20261227/11717214/ciberataques-encienden-alertas-empresas-bancos-autoridades.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-27",
+      "title": "“Hay que regresar a un amplio consenso sobre puntos sociales básicos”",
+      "facts": "“La Iglesia pide calma, a la sociedad y a ella misma”, dice el nuevo arzobispo de Barcelona",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/vida/20261227/11717252/fray-octavi-vila-hay-regresar-amplio-consenso-sobre-puntos-sociales-basicos.html"
         }
       ]
     },
@@ -648,6 +638,20 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-midday"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-27",
+      "title": "OSCE reaches deal for future chairmanship after diplomatic deadlock",
+      "facts": "All 57 OSCE states begin a silence procedure on a new chairmanship lineup of Norway, Azerbaijan, Austria and Armenia, with adoption pending December 31. Created during the Cold War to engage East-West tensions, the OSCE is a global forum where Russia sits…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/27/osce-reaches-deal-for-future-chairmanship-after-diplomatic-deadlock"
         }
       ]
     }
