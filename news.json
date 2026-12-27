@@ -1,115 +1,123 @@
 {
-  "updated_at": "2026-12-27 04:37 UTC",
+  "updated_at": "2026-12-27 08:30 UTC",
   "items": [
     {
       "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-27",
+      "title": "Guerre au Moyen-Orient - L'armée israélienne ordonne l'évacuation d'un secteur de l'est du Liban",
+      "facts": "L'armée israélienne a ordonné dimanche aux habitants d'un secteur du village de Nabi Chit, dans l'est du Liban, près de la frontière syrienne, d'évacuer leur logement, le premier ordre de ce type depuis septembre au Liban. ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/guerre-au-moyen-orient-larmee-israelienne-ordonne-levacuation-dun-secteur-de-lest-du-liban-AESJC54HD5H5PGICHKDVSRMTIU/"
+        },
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/guerre-au-moyen-orient-le-hezbollah-leve-le-blocage-de-laeroport-de-beyrouth-apres-la-mort-de-son-chef-militaire-PI7XUXCSPRCOTMJ6TF7I3VGT3U/"
+        },
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/guerre-au-moyen-orient-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-UPKSEJHSPNDCRCGRBBMLYOJXM4/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-27",
+      "title": "L'UAntwerpen remet les enregistrements de cours en ligne via sa propre plateforme",
+      "facts": "Privés de la plateforme d'apprentissage numérique Blackboard LMS, les étudiants de l'Université d'Anvers (UAntwerpen) ont de nouveau accès à la plupart des enregistrements de cours grâce à un outil propre à l'établissement, a indiqué le recteur Herwig Leirs…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/luantwerpen-remet-les-enregistrements-de-cours-en-ligne-via-sa-propre-plateforme-2MN5Q7QUOVHSRPQ56LP66Z5CKI/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Politique",
+      "date": "2026-12-27",
+      "title": "Bangladesh: l'ex-Première ministre sera \"immédiatement arrêtée\" si elle revient",
+      "facts": "L'ex-Première ministre Sheikh Hasina s'expose à être \"immédiatement arrêtée\" si elle revient au Bangladesh, a prévenu le procureur général du pays, à la veille de l'hypothétique retour de l'ancienne dirigeante qui avait fui son palais envahi par la foule en…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/bangladesh-lex-premiere-ministre-sera-immediatement-arretee-si-elle-revient-VJCKZDKB55FV5CZ26I7QWTL6RY/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-27",
+      "title": "Météo - Du soleil à la mer, de la pluie au sud et quelques timides flocons dans les Hautes Fagnes",
+      "facts": "Entre deux festivités de fin d'année, le ciel proposera à boire et à manger dimanche. Si la Flandre profitera de larges éclaircies, la Wallonie essuiera encore des averses, tandis que les Hautes Fagnes pourraient voir tomber quelques flocons, destinés à…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/meteo-du-soleil-a-la-mer-de-la-pluie-au-sud-et-quelques-timides-flocons-dans-les-hautes-fagnes-YLM2YTGVIBDJXGSS65O72XSAC4/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-27",
+      "title": "Cameroun: au moins neuf morts dans une bousculade avant un concert du rappeur Tiakola",
+      "facts": "Au moins neuf personnes sont mortes dans une bousculade samedi soir à Yaoundé alors que des spectateurs, pour la plupart très jeunes, tentaient d'accéder à un concert du rappeur français Tiakola, selon la radio publique camerounaise (CRTV). ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-WKLA55AJGZG2HESBZL4VOLPTE4/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-27",
+      "title": "Nouveau le 1er janvier - La procédure du congé de deuil est simplifiée pour les fonctionnaires fédérales",
+      "facts": "Les fonctionnaires de l'administration fédérale pourront prétendre dès le 1er janvier à congé de deuil en cas de perte de grossesse, même si celle-ci n'avait pas été déclarée à l'employeur. Une déclaration sur l'honneur suffira désormais. \"C'est une injustice…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/nouveau-le-1er-janvier-la-procedure-du-conge-de-deuil-est-simplifiee-pour-les-fonctionnaires-federales-A7LIAALWWFBOHFJITY72STX42I/"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
       "category": "Sports",
       "date": "2026-12-27",
-      "title": "L'Éthiopie rejette à nouveau toute implication dans le conflit au Soudan voisin",
-      "facts": "L'Éthiopie rejette à nouveau toute implication dans le conflit au Soudan voisin",
+      "title": "Vox enfría las prisas del PP por cerrar un acuerdo: “Dar una fecha es imposible”",
+      "facts": "El PP quiere llegar con nuevo presidente al Consejo Europeo de enero y busca un compromiso para cinco Presupuestos, pero Vox se resiste a fijar plazos y mantiene la incógnita sobre su entrada en el Gobierno",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/lethiopie-rejette-a-nouveau-toute-implication-dans-le-conflit-au-soudan-voisin-S2JVNW5QWFGBBMIKN2FKGTUKYI/"
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html"
         }
       ]
     },
     {
-      "zone": "Belgique",
-      "category": "Faits divers",
+      "zone": "Espagne",
+      "category": "Sports",
       "date": "2026-12-27",
-      "title": "El Niño : le Paraguay évacue des habitants cernés par l'eau, 17 morts en Équateur",
-      "facts": "El Niño : le Paraguay évacue des habitants cernés par l'eau, 17 morts en Équateur",
+      "title": "De Gaza a China, pasando por Marruecos: Feijóo se enfrenta a una cascada de frentes internacionales",
+      "facts": "El líder del PP acudirá el 21 de enero previsiblemente a su primer Consejo Europeo",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/equateur-perou-et-paraguay-frappes-par-des-intemperies-meurtrieres-liees-a-el-nino-LMFRVOIOIBAZ5OWEPWSQA5M4OM/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "Meurthe-et-Moselle : mobilisation pour retrouver une adolescente disparue",
-      "facts": "Meurthe-et-Moselle : mobilisation pour retrouver une adolescente disparue",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/meurthe-et-moselle-mobilisation-pour-retrouver-une-adolescente-disparue-OP5Z77QHIJA4XBOWOUHWCQCQWI/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "Riyad ciblé par une nouvelle attaque houthie, deux morts et 24 blessés",
-      "facts": "Riyad ciblé par une nouvelle attaque houthie, deux morts et 24 blessés",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/riyad-cible-par-une-nouvelle-attaque-houthie-deux-morts-et-24-blesses-JWEGYBC25ZD5FDX3CE2UPVZ4QI/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "Bébés défenestrés à Pantin : le suspect mis en examen et écroué pour meurtre et tentatives de meurtre",
-      "facts": "Bébés défenestrés à Pantin : le suspect mis en examen et écroué pour meurtre et tentatives de meurtre",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-et-ecroue-pour-meurtre-et-tentatives-de-meurtre-2CIUWF2AH5B7BNSHJX6WYXCJC4/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "L'Irak met en garde un groupe pro-iranien après des menaces contre les intérêts américains",
-      "facts": "L'Irak met en garde un groupe pro-iranien après des menaces contre les intérêts américains",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/lirak-met-en-garde-un-groupe-pro-iranien-apres-des-menaces-contre-les-interets-americains-JPLDQXJKDNFEVLWSMUJBRUCMMI/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "Au Liban, le Hezbollah bloque l'aéroport de Beyrouth, contraint de suspendre des vols",
-      "facts": "Au Liban, le Hezbollah bloque l'aéroport de Beyrouth, contraint de suspendre des vols",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/au-liban-le-hezbollah-bloque-laeroport-de-beyrouth-apres-une-treve-a-noel-DOV3TYHNPFCADBFRZWQ76VVOTU/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "Violences au Bangladesh avant l'hypothétique retour de Hasina",
-      "facts": "Violences au Bangladesh avant l'hypothétique retour de Hasina",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/26/violences-au-bangladesh-avant-lhypothetique-retour-de-hasina-TZKO43Q7W5E6JHMQ464XQM4WRI/"
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-27/de-gaza-a-china-pasando-por-marruecos-feijoo-se-enfrenta-a-una-cascada-de-frentes-internacionales.html"
         }
       ]
     },
@@ -117,21 +125,31 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "Díaz-Canel afirma que “no habrá rendición” si EE UU ataca Cuba",
-      "facts": "El presidente cubano también reconoció que el país experimenta “múltiples presiones económicas”",
+      "title": "Objetivo: abundancia para la España de los 50 millones de habitantes",
+      "facts": "España está vacía y apretada a la vez. Esa rareza es su mayor oportunidad. Bienvenidos a una utopía para el país que viene",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/us/2026-12-26/el-gobernante-de-cuba-afirma-que-no-habra-rendicion-si-ee-uu-ataca-la-isla.html"
+          "url": "https://elpais.com/eps/2026-12-27/objetivo-abundancia-para-la-espana-de-los-50-millones-de-habitantes.html"
         },
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/26/6b303f2ee4d4d8d3088b458f.html"
-        },
+          "url": "https://www.elmundo.es/espana/2026/12/27/6b2fa45fe4d4d8c8368b4584.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Économie",
+      "date": "2026-12-27",
+      "title": "2026, el año en el que Rusia estiró las líneas rojas de Europa",
+      "facts": "La preocupación crece en el continente ante la posibilidad de que los ataques híbridos de Putin contra los países que prestan apoyo a Kiev deriven en algún momento en una escalada más allá de Ucrania",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261226/11717355/diaz-canel-asegura-habra-rendicion-sorpresas-cuba-amenazas-ee-uu.html"
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/internacional/2026-12-27/2026-el-ano-en-el-que-rusia-estiro-las-lineas-rojas-de-europa.html"
         }
       ]
     },
@@ -139,13 +157,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
-      "facts": "El presidente de Estados Unidos alimenta con su retórica la posibilidad de una intervención en medio de maniobras militares cerca del país, mientras aplica un cerco energético que agudiza la miseria en que vive la población",
+      "title": "Palizas a los presos palestinos, violaciones y sarna, el atroz legado penitenciario de Netanyahu: “Ojalá hubiese muerto antes de entrar”",
+      "facts": "El maltrato a los reclusos en las prisiones y centros militares de detención, agravado desde 2023, vuelve al foco con el cambio de Gobierno en Israel",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html"
+          "url": "https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html"
         }
       ]
     },
@@ -153,25 +171,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "El ejército israelí asegura haber matado al jefe militar de Hezbolá en un bombardeo aéreo cerca de Beirut",
-      "facts": "De confirmarse, el asesinato de Bilal Abu Issa sería el de mayor entidad contra la milicia libanesa en un año. Israel mata en el mismo día en Gaza a un mando de Hamás y otras nueve personas",
+      "title": "La batalla de Cayetana",
+      "facts": "Álvarez de Toledo insiste en la beligerante regeneración del nacionalismo liberal español cuando el nacionalismo de Estado había sido condenado por la historia y deslegitimado por las ciencias sociales",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html"
-        },
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261226/11717217/cazas-polacos-interceptan-avion-militar-ruso-aguas-internacionales-baltico.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261226/11717345/israel-dice-matado-jefe-mayor-hizbula.html"
+          "url": "https://elpais.com/opinion/2026-12-27/la-batalla-de-cayetana.html"
         }
       ]
     },
@@ -179,31 +185,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "Netanyahu llama a luchar “hasta que caiga el Gobierno” en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv",
-      "facts": "El líder de la oposición ha acusado al Ejecutivo de Eisenkot de vender el Estado a “partidarios del terrorismo”",
+      "title": "Preparándose para lo que viene",
+      "facts": "A veces pienso que lo de mantener conversaciones con desconocidos es como un acto de resistencia ante tanta burbuja andante",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261226/11717347/netanyahu-clama-gobierno-israeli-seguidores-enfrentan-policia.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Sports",
-      "date": "2026-12-27",
-      "title": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
-      "facts": "El nuevo año traerá subidas en las pensiones, el salario mínimo y los sueldos públicos, pero también en los peajes, la energía, las cuotas sociales y las tarifas de telefonía",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html"
+          "url": "https://elpais.com/opinion/2026-12-27/preparandose-para-lo-que-viene.html"
         }
       ]
     },
@@ -211,27 +199,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "De la A de Abascal a la Z de Zuckerberg, diccionario de la ola populista que recorre el mundo",
-      "facts": "El lenguaje muta y la propaganda gana terreno en un momento en el que los cordones sanitarios contra la ultraderecha han saltado por los aires",
+      "title": "Instrucciones para una nueva etapa",
+      "facts": "Convendrá no confundir los asuntos sobre los que el poder nos invita a discutir con aquellos sobre los que decide con ese lenguaje de cartón piedra que presenta como el nuevo sentido común",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/internacional/2026-12-26/de-la-a-de-abascal-a-la-z-de-zuckerberg-diccionario-de-la-ola-populista-que-recorre-el-mundo.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "Fin de fiesta: por qué los jóvenes ya no salen de madrugada",
-      "facts": "El porcentaje de jóvenes que están “de ocio fuera de casa” un sábado a la una de la mañana se ha desplomado: era del 48% en 2003 y ahora es del 17%",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/actualidad/newsletter-kiko-llaneras/2026-12-26/fin-de-fiesta-por-que-los-jovenes-ya-no-salen-de-madrugada.html"
+          "url": "https://elpais.com/opinion/2026-12-27/instrucciones-para-una-nueva-etapa.html"
         }
       ]
     },
@@ -337,13 +311,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "Illa aboga por reforzar el autogobierno y el catalán",
-      "facts": "El president de la Generalitat envía un mensaje de optimismo y defiende la “prosperidad compartida”",
+      "title": "Los ciberataques encienden las alertas en empresas, bancos y autoridades",
+      "facts": "El BCE, la CNMV o el Banco de España siguen de cerca la crisis de seguridad",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261226/11717279/illa-aboga-reforzar-autogobierno-catalan-mensaje-navidad.html"
+          "url": "https://www.lavanguardia.com/economia/20261227/11717214/ciberataques-encienden-alertas-empresas-bancos-autoridades.html"
         }
       ]
     },
@@ -351,13 +325,83 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "Rusia ataca Kyiv con misiles tras el fin de la primera tregua navideña de 48 horas",
-      "facts": "A pesar del cumplimiento “en general” del alto el fuego, tanto rusos como ucranianos se acusan de haberlo violado en miles de ocasiones",
+      "title": "Félix Barrio, director del Incibe: “Las infraestructuras críticas están protegidas”",
+      "facts": "El Instituto Nacional de Ciberseguridad ejerce de primera línea de choque frente al desafío de los ciberataques de estos días",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261226/11717059/rusia-ataca-kyiv-misiles-tregua.html"
+          "url": "https://www.lavanguardia.com/economia/20261227/11717221/infraestructuras-criticas-protegidas.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-27",
+      "title": "Unos 6.000 menores esperan en Ceuta y Canarias sus traslados",
+      "facts": "PP y Vox tienen en sus manos tumbar el reparto obligatorio entre comunidades",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261227/11717250/6000-menores-esperan-ceuta-canarias-traslados-peninsula.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-27",
+      "title": "Las pesquisas sobre el asalto de Ceuta ponen el foco en Marruecos y la respuesta de Sánchez",
+      "facts": "La jueza Tardón dirige la causa hacia la acción o pasividad del Gobierno",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261227/11717253/pesquisas-sobre-asalto-ceuta-ponen-foco-marruecos-sanchez.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-27",
+      "title": "Netanyahu clama contra el Gobierno israelí ante sus seguidores, que se enfrentan a la policía",
+      "facts": "Cientos de manifestantes rompieron los perímetros de seguridad policiales y entraron en la autopista Ayalón, donde se enfrentaron a los agentes, lanzaron pirotecnia y prendieron fuegos",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20261226/11717347/netanyahu-clama-gobierno-israeli-seguidores-enfrentan-policia.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-27",
+      "title": "Las protestas a favor de Netanyahu en Tel Aviv dejan 31 policías heridos y un centenar de detenidos",
+      "facts": "El ex primer ministro israelí&nbsp;llamó a sus seguidores a seguir luchando “hasta que caiga el Gobierno del engaño y el desastre”",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20261227/11717536/protestas-favor-netanyahu-tel-aviv.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-27",
+      "title": "Hizbulah confirma la muerte de su jefe de Estado Mayor en un ataque de Israel",
+      "facts": "Bilal Abu Isa ostentaba el cargo desde noviembre del 2025, en sustitución de Haitham Ali Tabatabai",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20261227/11717541/hizbulah-confirma-muerte-jefe-mayor.html"
         }
       ]
     },
@@ -376,16 +420,66 @@
       ]
     },
     {
-      "zone": "Espagne",
-      "category": "Faits divers",
+      "zone": "France",
+      "category": "Économie",
       "date": "2026-12-27",
-      "title": "¿La guerra de Ucrania se acerca al estrecho de Gibraltar?",
-      "facts": "¿La guerra de Ucrania se acerca al estrecho de Gibraltar?",
+      "title": "Menace russe : comment l’Europe fortifie ses frontières à l’Est",
+      "facts": "A la lisière de la Russie et de la Biélorussie, les clôtures et les barbelés érigés historiquement pour bloquer les migrants se doublent désormais de fossés antichars et d’obstacles destinés à freiner une éventuelle offensive russe.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/vanguardia-dossier/revista/20261226/11716412/guerra-ucrania-acerca-estrecho-gibraltar.html"
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/menace-russe-visualisez-comment-l-europe-fortifie-ses-frontieres-a-l-est_6825593_4355770.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-27",
+      "title": "Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne",
+      "facts": "Le candidat à l’Elysée a tenu son premier meeting de campagne dans son archipel natal, samedi soir, où il espère récolter de nombreux parrainages.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/politique/en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-20261227"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-27",
+      "title": "EN DIRECT, guerre en Ukraine : un drone « très probablement russe » s’est écrasé en Pologne",
+      "facts": "L’appareil a terminé sa course dans un champ, dans le sud-est du pays, samedi soir, selon le ministre de la défense polonais, Wladyslaw Kosiniak-Kamysz. L’incident s’est produit au lendemain de l’expiration de la première des trêves conclues entre Moscou et…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html"
+        },
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-27",
+      "title": "Liban : le Hezbollah annonce la mort de son chef militaire, Bilal Abou Issa, dans une frappe d’Israël au sud de Beyrouth",
+      "facts": "Le mouvement islamiste a précisé que Bilal Abou Issa, 55 ans, avait rejoint ses rangs au milieu des années 1980 et en avait pris le commandement militaire en 2025.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html"
         }
       ]
     },
@@ -408,7 +502,7 @@
       "category": "Politique",
       "date": "2026-12-27",
       "title": "Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel-Aviv, contre le gouvernement Eisenkot",
-      "facts": "Plusieurs milliers de personnes ont répondu au nouvel appel à descendre dans la rue lancé par l’ancien premier ministre, Benyamin Nétanyahou. La police a annoncé que 31 de ses agents avaient été blessés et que 29 émeutiers avaient été interpellés, dans la…",
+      "facts": "Plusieurs milliers de personnes ont répondu au nouvel appel à descendre dans la rue lancé par l’ancien premier ministre Benyamin Nétanyahou. La police a annoncé que 31 de ses agents avaient été blessés et que 29 émeutiers avaient été interpellés, dans la nuit…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -419,19 +513,43 @@
     },
     {
       "zone": "France",
-      "category": "Faits divers",
+      "category": "Politique",
       "date": "2026-12-27",
-      "title": "Cuba : l’armée américaine repositionne une vingtaine d’avions ravitailleurs en Floride",
-      "facts": "Ces mouvements interviennent alors que les spéculations se multiplient sur une possible opération américaine à Cuba.",
+      "title": "Cuba : l’armée américaine repositionne une vingtaine d’avions ravitailleurs en Floride, accroissant la pression sur La Havane",
+      "facts": "Ces mouvements interviennent alors que les spéculations se multiplient sur une possible opération américaine. Le président cubain, Miguel Diaz-Canel, a de son côté affirmé samedi que son pays ne se rendrait pas en cas d’attaque des Etats-Unis.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html"
-        },
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-27",
+      "title": "En Meurthe-et-Moselle, Joy, 15 ans, est toujours introuvable, la piste accidentelle «privilégiée»",
+      "facts": "La jeune fille avait quitté la maison familiale de Bauzemont, un village de 150 habitants situé à une quarantaine de kilomètres de Nancy, vers 3 heures du matin le 24 décembre.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/cuba-ne-se-rendra-pas-face-a-une-agression-americaine-affirme-son-president-20261227"
+          "url": "https://www.lefigaro.fr/faits-divers/en-meurthe-et-moselle-joy-15-ans-est-toujours-introuvable-la-piste-accidentelle-privilegiee-20261227"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-27",
+      "title": "Kylian Mbappé finira-t-il sa carrière sans Ballon d’Or ?",
+      "facts": "Deuxième du classement derrière Harry Kane cette année, Kylian Mbappé court toujours après le Ballon d’Or à bientôt 28 ans. Cette récompense qui lui était promise va-t-elle lui échapper ?",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/sports/football/kylian-mbappe-finira-t-il-sa-carriere-sans-ballon-d-or-20261227"
         }
       ]
     },
@@ -439,115 +557,13 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-27",
-      "title": "EN DIRECT, guerre en Ukraine : Moscou a utilisé des « missiles balistiques nord-coréens contre une centrale électrique à Kiev », selon…",
-      "facts": "« Les Russes n’ont aucun problème pour obtenir des missiles balistiques de leurs partenaires. Alors que nous, en Ukraine, avons malheureusement encore des problèmes d’approvisionnement en intercepteurs antibalistiques », a déploré sur X le président ukrainien.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-27",
-      "title": "En Serbie, une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
-      "facts": "Deux mois après sa victoire historique aux législatives, le mouvement étudiant aborde le scrutin du dimanche 27 décembre en grand favori avec la candidature du professeur Radomir Saicic. L’enjeu principal de cette élection à cette fonction essentiellement…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "Meurthe-et-Moselle : Joy Valentin, une adolescente de 15 ans portée disparue toujours introuvable, les recherches se poursuivront dimanche",
-      "facts": "La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette, sa cigarette électronique et son téléphone ont été retrouvés.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/26/meurthe-et-moselle-joy-valentin-une-adolescente-de-15-ans-portee-disparue-toujours-introuvable-les-recherches-poursuivront-dimanche_6825486_3225.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/faits-divers/meurthe-et-moselle-une-enquete-ouverte-apres-la-disparition-inquietante-de-joy-valentin-15-ans-20261226"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-27",
-      "title": "Opération « Boléro-Paprika » : quand la France expulsait des réfugiés espagnols vers l’Europe de l’Est en pleine guerre froide",
-      "facts": "En septembre 1950, la police française a lancé plusieurs centaines d’arrestations visant principalement des républicains espagnols d’obédience communiste. Soupçonnés d’agir pour le compte de l’URSS, nombre de ces anciens combattants, installés légalement en…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/histoire/article/2026/12/26/operation-bolero-paprika-quand-la-france-expulsait-des-refugies-espagnols-vers-l-urss-en-pleine-guerre-froide_6825462_4655323.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "La reprise du trafic du RER B, interrompu au sud de Paris après un incendie, repoussée à une date indéterminée",
-      "facts": "La RATP avait prévenu, mercredi, que le trafic pourrait reprendre au plus tôt le 28 décembre sur cette portion qui compte sept gares actuellement non desservies en train, dans les Hauts-de-Seine et en Essonne.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "«Nous passons à côté d’un navire de guerre»: un bâtiment américain repéré au large de Cuba",
-      "facts": "Un passager d’un paquebot de croisière a filmé un navire de guerre américain près des côtes cubaines jeudi 24 décembre, alors que La Havane redoute une éventuelle intervention américaine sur son sol.",
+      "title": "« Chez les de Gaulle, tout le monde est libre de faire de la politique » : du RN à Dominique de Villepin, les descendants du général…",
+      "facts": "RÉCIT - Symbole de l’éclatement de la droite et de la tentation d’un rapprochement avec le Rassemblement national, les descendants du général de Gaulle engagés en politique se dispersent et soutiennent Bruno Retailleau ou Dominique de Villepin, quand d’autres…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/nous-passons-a-cote-d-un-navire-de-guerre-un-batiment-americain-repere-au-large-de-cuba-20261226"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "«Tout Cubain doit savoir tirer et tirer bien» : à La Havane, les civils se préparent à un assaut américain",
-      "facts": "REPORTAGE - Les Forces armées révolutionnaires mènent des entraînements dans les quartiers les plus stratégiques et mobilisent les étudiants pour des exercices de tir.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/tout-cubain-doit-savoir-tirer-et-tirer-bien-a-la-havane-les-civils-se-preparent-a-un-assaut-americain-20261224"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "De 25°C à Noël à de la neige pour le Nouvel An… La météo s’apprête à changer en France",
-      "facts": "Si le mercure a frôlé les 25°C dans les Pyrénées-Orientales ce 25 décembre, il n’a pas dépassé les 5°C à Chambéry. La douceur devrait progressivement céder la place à un temps froid et agité pour la Saint-Sylvestre.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/meteo/de-250c-a-noel-a-de-la-neige-pour-le-nouvel-an-un-changement-de-temps-se-prepare-en-france-20261226"
+          "url": "https://www.lefigaro.fr/elections/presidentielles/chez-les-de-gaulle-tout-le-monde-est-libre-de-faire-de-la-politique-du-rn-a-dominique-de-villepin-les-descendants-du-general-eparpilles-20261227"
         }
       ]
     },
@@ -581,15 +597,29 @@
     },
     {
       "zone": "France",
-      "category": "Économie",
+      "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "Détestés à droite, doublés sur leur gauche, déclassés économiquement : le crépuscule des bobos",
-      "facts": "RÉCIT - Les scènes d’émeutes du 17 octobre dans le Paris des coffee shops ont mis à nu le déclassement des bobos. Devenue la cible favorite de la gauche mélenchoniste, qui lui reproche sa tiédeur, cette population est en train de perdre son statut économique…",
+      "title": "De la Courneuve aux stades africains : qui est Tiakola, le rappeur français dont le concert a tourné à la tragédie samedi au Cameroun ?",
+      "facts": "PORTRAIT - A 27 ans, il est l’un des artistes français les plus écoutés à l’étranger. Au moins neuf personnes sont mortes dans une bousculade en amont de son spectacle à Yaoundé, samedi 26 décembre.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/vox/societe/detestes-a-droite-doubles-sur-leur-gauche-declasses-economiquement-le-crepuscule-des-bobos-20261115"
+          "url": "https://www.lefigaro.fr/culture/de-la-courneuve-aux-stades-africains-qui-est-tiakola-le-rappeur-francais-dont-le-concert-a-tourne-a-la-tragedie-samedi-au-cameroun-20261227"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2026-12-27",
+      "title": "NBA : victime de plusieurs fautes face à New York, Victor Wembanyama souffre d’une entorse de la cheville",
+      "facts": "Le Français des San Antonio Spurs est incertain pour le match face à Atlanta ce dimanche.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/sports/basket/nba/nba-victime-de-plusieurs-fautes-face-a-new-york-victor-wembanyama-souffre-d-une-entorse-d-une-cheville-20261227"
         }
       ]
     },
@@ -597,27 +627,13 @@
       "zone": "Union européenne",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
-      "facts": "Polled at under 2% for the 2027 presidential election, the independent candidate holds his first rally in Guadeloupe. In November, he caused controversy by saying that Ukraine \"is not our war\".",
+      "title": "Zelenskyy warns of potential 'massive' Russian attack ahead of New Year",
+      "facts": "The second of three 48-hour ceasefires between Ukrainian and Russian forces is due to take place from 31 December to 2 January.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-27",
-      "title": "Latest news bulletin | December 26th, 2026 – Evening",
-      "facts": "Catch up with the most important stories from around Europe and beyond this December 26th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-evening"
+          "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
         }
       ]
     },
@@ -625,41 +641,13 @@
       "zone": "Union européenne",
       "category": "Faits divers",
       "date": "2026-12-27",
-      "title": "Japan agrees in principle to raise US troop-hosting payments by 57%",
-      "facts": "Tokyo has agreed to contribute up to €9.6 billion towards hosting American forces over five years, as President Donald Trump presses US allies to shoulder more of their defence costs.",
+      "title": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
+      "facts": "Hezbollah confirmed Abu Issa was killed in an attack on the Doha al-Hoss area south of Beirut and that a funeral would take place at 2:30 pm local time.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
-      "facts": "More than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-27",
-      "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
-      "facts": "Heavy rains force the suspension of operations at the country's largest refinery, while Peru and Paraguay also suffer severe, widespread flooding.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead"
+          "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon"
         }
       ]
     }
