@@ -1,66 +1,6 @@
 {
-  "updated_at": "2026-12-28 16:37 UTC",
+  "updated_at": "2026-12-28 16:38 UTC",
   "items": [
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Cuba souligne son \"droit légitime\" à se défendre et dément menacer les États-Unis",
-      "facts": "Cuba souligne son \"droit légitime\" à se défendre et dément menacer les États-Unis",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/28/cuba-souligne-son-droit-legitime-a-se-defendre-et-dement-menacer-les-etats-unis-MO6CPN62Q5GWNOSIDOAIFYY5PU/"
-        },
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/les-etats-unis-deploient-des-avions-pres-de-cuba-dont-le-president-avertit-quelle-ne-se-rendra-pas-DHIALN2UOVCYTNXVR6VTC25RNY/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Cameroun : 21 morts avant un concert de Tiakola, les organisateurs appréhendés",
-      "facts": "Cameroun : 21 morts avant un concert de Tiakola, les organisateurs appréhendés",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/cameroun-21-morts-et-31-blesses-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-AFGIQQDV25D4DMM7OF467CXEIE/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant",
-      "facts": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/le-liban-denonce-une-escalade-apres-une-serie-de-frappes-israeliennes-LBB5PH65CBHMHNJYN6KHQBFKG4/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Politique",
-      "date": "2026-12-28",
-      "title": "En Serbie, le candidat des étudiants Radomir Saicic élu président",
-      "facts": "En Serbie, le candidat des étudiants Radomir Saicic élu président",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/en-serbie-les-etudiants-favoris-de-la-presidentielle-apres-le-choc-des-explosions-5UQCZHJN5FFQ5K7HKO5XMBLKAM/"
-        }
-      ]
-    },
     {
       "zone": "Belgique",
       "category": "Faits divers",
@@ -104,6 +44,76 @@
       ]
     },
     {
+      "zone": "Belgique",
+      "category": "Politique",
+      "date": "2026-12-28",
+      "title": "Washington frappe La Havane, qui dit vouloir répondre à toute nouvelle attaque",
+      "facts": "Washington frappe La Havane, qui dit vouloir répondre à toute nouvelle attaque",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/28/washington-frappe-des-cibles-militaires-a-la-havane-met-en-garde-contre-une-riposte-RTR26ABFCZCDHBD5XS4JV2LMH4/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-28",
+      "title": "Le corps de la jeune Joy a été retrouvé, la thèse de l'accident privilégiée",
+      "facts": "Le corps de la jeune Joy a été retrouvé, la thèse de l'accident privilégiée",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/28/disparition-de-joy-valentin-un-corps-a-ete-retrouve-S2BH5ZKK3NGBTEC3BOPO6TVR3U/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-28",
+      "title": "Paracétamol : le \"Made in France\" en pharmacie dès juillet, sans hausse pour le patient",
+      "facts": "Paracétamol : le \"Made in France\" en pharmacie dès juillet, sans hausse pour le patient",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/28/paracetamol-le-made-in-france-en-pharmacie-des-juillet-sans-hausse-pour-le-patient-63FCOG3ML5HYVLZWO6LMWELFHE/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Politique",
+      "date": "2026-12-28",
+      "title": "Après le rejet primaire, Hollywood s'ouvre peu à peu à l'IA",
+      "facts": "Après le rejet primaire, Hollywood s'ouvre peu à peu à l'IA",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/28/apres-le-rejet-primaire-hollywood-souvre-peu-a-peu-a-lia-A6HVMWBKMNDE7O6UVH74O7E7TE/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-28",
+      "title": "Soudan : des milliers de personnes fuient les combats, l'Éthiopie à nouveau accusée d'ingérence",
+      "facts": "Soudan : des milliers de personnes fuient les combats, l'Éthiopie à nouveau accusée d'ingérence",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/soudan-des-milliers-de-personnes-fuient-les-combats-addis-abeba-a-nouveau-accuse-dingerence-FC7GXDT7KBETNINPUYNSWH47VE/"
+        }
+      ]
+    },
+    {
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-28",
@@ -133,7 +143,7 @@
         },
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/us/2026-12-28/cuba-rompe-relaciones-con-estados-unidos-tras-el-ataque-militar-en-la-habana.html"
+          "url": "https://elpais.com/us/2026-12-28/trump-mantiene-su-amenaza-contra-el-regimen-de-cuba-no-hemos-terminado.html"
         }
       ]
     },
@@ -601,20 +611,6 @@
       "zone": "États-Unis",
       "category": "Faits divers",
       "date": "2026-12-28",
-      "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
-      "facts": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NPR Topics: News",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-28",
       "title": "How botched executions and a firing squad defined the death penalty in 2026",
       "facts": "Botched lethal injections and the military's first firing squad execution in more than half a century made headlines in 2026, as public support for the death penalty sunk to new lows.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -622,6 +618,20 @@
         {
           "name": "NPR Topics: News",
           "url": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2026-12-28",
+      "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
+      "facts": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NPR Topics: News",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury"
         }
       ]
     },
