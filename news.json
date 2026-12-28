@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 12:37 UTC",
+  "updated_at": "2026-12-28 12:38 UTC",
   "items": [
     {
       "zone": "Belgique",
@@ -589,20 +589,6 @@
       "zone": "États-Unis",
       "category": "Faits divers",
       "date": "2026-12-28",
-      "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
-      "facts": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NPR Topics: News",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-28",
       "title": "How botched executions and a firing squad defined the death penalty in 2026",
       "facts": "Botched lethal injections and the military's first firing squad execution in more than half a century made headlines in 2026, as public support for the death penalty sunk to new lows.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -610,6 +596,20 @@
         {
           "name": "NPR Topics: News",
           "url": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2026-12-28",
+      "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
+      "facts": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NPR Topics: News",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury"
         }
       ]
     },
