@@ -1,48 +1,6 @@
 {
-  "updated_at": "2026-12-28 00:28 UTC",
+  "updated_at": "2026-12-28 04:53 UTC",
   "items": [
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Panne sur l'ISS : une troisième sortie spatiale nécessaire pour achever les réparations",
-      "facts": "Panne sur l'ISS : une troisième sortie spatiale nécessaire pour achever les réparations",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/panne-sur-liss-sortie-spatiale-de-deux-astronautes-pour-une-reparation-7BNHFLSV3RFUZKZGZTC3QIVF6Y/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "La maison du général de Gaulle à Colombey monument historique, en accord avec ses héritiers",
-      "facts": "La maison du général de Gaulle à Colombey monument historique, en accord avec ses héritiers",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/la-maison-du-general-de-gaulle-a-colombey-monument-historique-en-accord-avec-ses-heritiers-TPKJKIWXTFFP7LU7PTVD5F5BKI/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Vaste opération de vidange d'un canal pour retrouver une adolescente disparue en Meurthe-et-Moselle",
-      "facts": "Vaste opération de vidange d'un canal pour retrouver une adolescente disparue en Meurthe-et-Moselle",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/vaste-operation-de-vidange-dun-canal-pour-retrouver-une-adolescente-disparue-en-meurthe-et-moselle-63DUQZLDRBEU7EW4NWKVCCHVHQ/"
-        }
-      ]
-    },
     {
       "zone": "Belgique",
       "category": "Faits divers",
@@ -82,6 +40,10 @@
         {
           "name": "Lalibre.be - Dernières dépeches",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/hasina-sera-immediatement-arretee-si-elle-rentre-au-bangladesh-avertit-le-procureur-MFN7XDTNOVESDIKFW3FF6X2NGI/"
+        },
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/28/lex-dirigeante-du-bangladesh-hasina-se-prepare-a-un-hypothetique-retour-dexil-3H4EQ2AHEVCQFME2YHNNVJB3GI/"
         }
       ]
     },
@@ -114,6 +76,34 @@
       ]
     },
     {
+      "zone": "Belgique",
+      "category": "Politique",
+      "date": "2026-12-28",
+      "title": "En Serbie, le candidat des étudiants Radomir Saicic élu président",
+      "facts": "En Serbie, le candidat des étudiants Radomir Saicic élu président",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/en-serbie-les-etudiants-favoris-de-la-presidentielle-apres-le-choc-des-explosions-5UQCZHJN5FFQ5K7HKO5XMBLKAM/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-28",
+      "title": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant",
+      "facts": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/le-liban-denonce-une-escalade-apres-une-serie-de-frappes-israeliennes-LBB5PH65CBHMHNJYN6KHQBFKG4/"
+        }
+      ]
+    },
+    {
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-28",
@@ -124,18 +114,6 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/27/6b3128b2e85ece601e8b456d.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/27/6b315cc1e4d4d85a7f8b4571.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/28/6b31983ce4d4d823238b4578.html"
         }
       ]
     },
@@ -150,6 +128,10 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/us/2026-12-27/naciones-caribenas-ofrecen-mediar-entre-estados-unidos-y-cuba-en-medio-de-la-creciente-tension.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/28/6b31983ce4d4d823238b4578.html"
         }
       ]
     },
@@ -178,10 +160,6 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/espana/elecciones-generales/2026-12-27/feijoo-pide-a-los-grupos-que-no-iran-a-consultas-con-el-rey-que-reconsideren-su-postura.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/27/6b30e8a321efa0e1068b458f.html"
         },
         {
           "name": "Portada",
@@ -249,13 +227,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-28",
-      "title": "El PSOE denuncia el \"paripé\" de la negociación de PP y Vox con una \"agenda ultra\" ya pactada: \"¿A qué juegan? ¿A ver si Abascal quiere o no…",
-      "facts": "Pilar Bernabé critica que Feijóo y Abascal estén jugando a \"repartirse los asientos\" ante las dudas de Vox sobre su entrada en el futuro gobierno&nbsp; Leer",
+      "title": "Tijeretazo a los grupos del Congreso: la oposición pierde un tercio de sus ingresos y PP y PSOE ganan dinero",
+      "facts": "Con la propuesta de PP y Vox para recortar las subvenciones a los grupos del Congreso, los más pequeños perderían mucho. El cambio puede aprobarse el próximo día 7&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/27/6b30f6d9fdddffd6628b4580.html"
+          "url": "https://www.elmundo.es/espana/2026/12/27/6b315261fc6c8381698b459d.html"
         }
       ]
     },
@@ -263,13 +241,55 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-28",
-      "title": "La Patria Grande sale en tromba a apoyar a la 'Disneylandia socialista' de la dictadura castrista",
-      "facts": "Mandatarios y ex dirigentes de la izquierda del continente claman contra la posible intervención militar de EEUU en la isla&nbsp; Leer",
+      "title": "La fiscal Lastra denuncia ante el Supremo la 'vendetta' de Peramato: \"No se me perdona el papel que jugué en el juicio del fiscal general\"",
+      "facts": "Recurre ante la Sala Tercera la negativa de la fiscal general del Estado a mantenerla como jefa de la Fiscalía Superior de la Comunidad de Madrid&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/27/6b313d16e4d4d8d5498b4577.html"
+          "url": "https://www.elmundo.es/espana/2026/12/28/6b313e93fc6c83fd638b4572.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Sports",
+      "date": "2026-12-28",
+      "title": "La ronda del Rey arranca hoy sin suspense: Feijóo será el elegido mientras Vox dilucida si se sentará en el Consejo de Ministros",
+      "facts": "Felipe VI desprecinta la preceptiva ronda de consultas para designar candidato a la investidura, como establece la Constitución&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/28/6b3155ee21efa0dc578b45a3.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-28",
+      "title": "Rosalía, la estrella mundial que ha cambiado la música sin renunciar a sus raíces: \"Dentro de 50 años, recordaremos el nombre de Rosalía\"",
+      "facts": "Hace una década que Rosalía apareció en el panorama cultural y, desde entonces, ha renovado el flamenco, ha transformado la música latina y ahora es un icono del pop mundial con una propuesta rompedora que no renuncia a sus raíces.&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/cultura/musica/2026/12/27/6b2c08b621efa0a1388b45ac.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-28",
+      "title": "Feijóo, Meloni y el reto de acercar a dos \"países hermanos\"",
+      "facts": "Cerrada la etapa de Sánchez, España e Italia están llamadas a resintonizar&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/28/6b317440e85eced6338b4589.html"
         }
       ]
     },
@@ -277,13 +297,13 @@
       "zone": "Espagne",
       "category": "Économie",
       "date": "2026-12-28",
-      "title": "De una fábrica en China a su árbol de Navidad: así opera la ruta del papel asiático que tiene en jaque a la industria española",
-      "facts": "España ha disparado un 44% las importaciones de papel y cartón de Asia. Las fábricas locales se han visto lastradas por el encarecimiento de la energía y su producción ha caído el doble que la media europea&nbsp; Leer",
+      "title": "El peligro de perder miles de millones en la negociación europea tensa el traspaso de poderes entre Carlos Cuerpo y Alberto Nadal",
+      "facts": "El PP critica el hermetismo del vicepresidente primero en funciones con el Marco Financiero Plurianual de la UE y en el Gobierno, la agresividad del responsable económico 'popular'&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/economia/empresas/2026/12/26/6b197555fdddff39488b4590.html"
+          "url": "https://www.elmundo.es/economia/2026/12/28/6b314d20fc6c8322348b4579.html"
         }
       ]
     },
@@ -291,13 +311,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-28",
-      "title": "Un tren de alta velocidad choca contra unos jabalíes en Subirats y obliga a los pasajeros a transbordar",
-      "facts": "Los operarios han establecido un paso alternativo de los trenes por la vía 2&nbsp; Leer",
+      "title": "La madre de una de las víctimas de la T-4, 20 años después: \"Me duele ver cómo tienen el homenaje a mi hijo\"",
+      "facts": "Jaqueline Sivisapa, madre de Diego Armando Estacio, uno de los dos ecuatorianos fallecidos en el atentado con el que ETA rompió el diálogo con Zapatero, rompe su silencio para pedir dignidad para su monumento&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/economia/2026/12/28/6b31a659e9cf4a590e8b457b.html"
+          "url": "https://www.elmundo.es/espana/2026/12/27/6b314a75e85ece622c8b4579.html"
         }
       ]
     },
@@ -401,12 +421,30 @@
     },
     {
       "zone": "France",
-      "category": "Politique",
+      "category": "Sports",
       "date": "2026-12-28",
-      "title": "Etats-Unis : des élus s’opposent à une offensive militaire à Cuba, tandis que Donald Trump entretient le doute sur une possible opération",
-      "facts": "« Nous ne pouvons pas laisser ce président plonger notre nation dans un énième conflit militaire anticonstitutionnel et irréfléchi », a écrit le sénateur démocrate Cory Booker, membre de la commission des affaires étrangères du Sénat. Les Etats-Unis ont…",
+      "title": "La France à l’heure du déclassement : enquête sur un modèle qui vacille",
+      "facts": "De la désindustrialisation au recul des performances en matière d’éducation, en passant par la dette record et l’instabilité gouvernementale, de nombreux indicateurs alimentent un profond pessimisme quant à la situation française. Un contexte qui influence la…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/28/la-france-a-l-heure-du-declassement-enquete-sur-un-modele-qui-vacille_6826021_823448.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-28",
+      "title": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
+      "facts": "Le président américain redoute notamment que ce texte, qu’il ne signera pas mais qu’il laissera « suivre son cours », sans mettre son veto, ne porte « gravement atteinte » aux relations entre Washington et Pékin.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html"
+        },
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html"
@@ -414,10 +452,6 @@
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/international/des-elus-americains-mettent-en-garde-donald-trump-contre-une-intervention-militaire-a-cuba-20261227"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/politique/cuba-jean-luc-melenchon-accuse-les-etats-unis-de-preparer-une-invasion-violente-et-destructrice-de-l-ile-20261227"
         }
       ]
     },
@@ -439,8 +473,8 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-28",
-      "title": "En Serbie, Radomir Saicic, le candidat des étudiants, élu président, selon des résultats préliminaires",
-      "facts": "Novice en politique, le professeur de chimie a remporté 86,6 % des voix selon des résultats préliminaires, annoncés par la Liste étudiante. La participation, estimée aux alentours de 33 % à la sortie des urnes, a été faible.",
+      "title": "En Serbie, Radomir Saicic, le candidat des étudiants, élu président au terme d’un scrutin sans suspense",
+      "facts": "Novice en politique, le professeur de chimie a remporté 84,75 % des voix, selon des résultats quasiment définitifs, publiés par la Commission électorale. La participation a été faible, s’établissant à environ 33 %.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -499,34 +533,6 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-28",
-      "title": "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique",
-      "facts": "Le 23 décembre, ce missile chargé d’explosifs avait pénétré dans l’espace aérien finlandais depuis la Russie, et avait été traqué pendant trente-cinq minutes par des avions de chasse F/A-18 Hornet avant d’être intercepté dans le centre du pays, à Pyhäjärvi.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/27/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_6825904_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
-      "facts": "« Macron, histoire d’une révolution manquée » (6/6). Parvenu au pouvoir en 2017 en promettant de mettre fin à « l’assignation à résidence », le chef de l’Etat, qui a souvent opposé la « réussite » et la « rente », s’est retrouvé à gérer les urgences sociales…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-28",
       "title": "Hérault : une fillette de six ans meurt dans un accident de manège à La Grande-Motte, plusieurs personnes en garde à vue",
       "facts": "Accompagnée de ses grands-parents, la fillette est tombée d’une nacelle d’un manège ce dimanche vers midi. Le parquet de Montpellier a ouvert une enquête notamment pour homicide involontaire.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -571,6 +577,20 @@
     },
     {
       "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-28",
+      "title": "Cuba clame son «droit légitime» à se défendre face à une attaque américaine",
+      "facts": "Depuis plusieurs semaines, des médias américains évoquent la possibilité que Donald Trump ordonne une opération militaire pour renverser le gouvernement communiste cubain.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/cuba-clame-son-droit-legitime-a-se-defendre-face-a-une-attaque-americaine-20261228"
+        }
+      ]
+    },
+    {
+      "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-28",
       "title": "«Soutenir la libération» de Cuba est un «devoir moral», estime l'Argentin Milei",
@@ -580,6 +600,20 @@
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/international/soutenir-la-liberation-de-cuba-est-un-devoir-moral-estime-l-argentin-milei-20261228"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Politique",
+      "date": "2026-12-28",
+      "title": "Student movement-backed Radomir Saicic wins Serbian presidency, vows to be president for all",
+      "facts": "Official preliminary results give the chemistry professor almost 85 percent of the vote",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
         }
       ]
     },
@@ -626,48 +660,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-evening"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
-      "facts": "The climate phenomenon has seemingly caused over 200 deaths in Latin America and thousands of displaced people, with uneven impacts ranging from torrential rains to droughts and record temperatures.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Díaz-Canel says Cuba will not surrender to possible US military aggression",
-      "facts": "The Cuban leader has responded to mounting pressure from Washington and reports of possible military intervention. The arrival of 22 tanker aircraft in Florida and recent US manoeuvres are further heightening tensions between the two countries.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Belarusian Santa Claus takes a tank ride at the Stalin Line military complex",
-      "facts": "A \"military\" residence for Ded Moroz, the Belarusian version of Santa Claus, has opened near Minsk. Ded Moroz arrived there on a Soviet tank. Visitors can speak to him in person only after completing the festive drills.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/27/belarusian-santa-claus-takes-a-tank-ride-at-the-stalin-line-military-complex"
         }
       ]
     }
