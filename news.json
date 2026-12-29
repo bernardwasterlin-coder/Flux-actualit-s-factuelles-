@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 16:36 UTC",
+  "updated_at": "2026-12-29 16:37 UTC",
   "items": [
     {
       "zone": "Belgique",
@@ -691,20 +691,6 @@
       "zone": "États-Unis",
       "category": "Faits divers",
       "date": "2026-12-29",
-      "title": "In Memoriam 2026: The Musicians We Lost",
-      "facts": "Music imprints on us through the people who make it, and the effect lingers after they are gone. We remember the singers, songwriters, instrumentalists and others the world of music lost in 2026.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NPR Topics: News",
-          "url": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-29",
       "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
       "facts": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -712,6 +698,20 @@
         {
           "name": "NPR Topics: News",
           "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "In Memoriam 2026: The Musicians We Lost",
+      "facts": "Music imprints on us through the people who make it, and the effect lingers after they are gone. We remember the singers, songwriters, instrumentalists and others the world of music lost in 2026.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NPR Topics: News",
+          "url": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost"
         }
       ]
     }
