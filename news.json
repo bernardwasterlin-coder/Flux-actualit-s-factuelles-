@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-28 20:26 UTC",
+  "updated_at": "2026-12-29 00:45 UTC",
   "items": [
     {
       "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant",
-      "facts": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant",
+      "category": "Politique",
+      "date": "2026-12-29",
+      "title": "Attaque contre Cuba - La Colombie \"soutient fermement\" l'attaque des États-Unis contre Cuba",
+      "facts": "Le président colombien Abelardo de la Espriella a déclaré lundi soutenir \"fermement\" la décision de Donald Trump de frapper des installations militaires à Cuba, \"dictature communiste et meurtrière\". ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/le-liban-denonce-une-escalade-apres-une-serie-de-frappes-israeliennes-LBB5PH65CBHMHNJYN6KHQBFKG4/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/29/attaque-contre-cuba-la-colombie-soutient-fermement-lattaque-des-etats-unis-contre-cuba-JIGFGCFOYVFYTFJDKU3WULRPB4/"
         }
       ]
     },
     {
       "zone": "Belgique",
       "category": "Politique",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "En Serbie, le candidat des étudiants Radomir Saicic élu président",
       "facts": "En Serbie, le candidat des étudiants Radomir Saicic élu président",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -32,21 +32,7 @@
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "L'ex-dirigeante du Bangladesh Hasina dit avoir été empêchée de rentrer dans son pays",
-      "facts": "L'ex-dirigeante du Bangladesh Hasina dit avoir été empêchée de rentrer dans son pays",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/28/lex-dirigeante-du-bangladesh-hasina-se-prepare-a-un-hypothetique-retour-dexil-3H4EQ2AHEVCQFME2YHNNVJB3GI/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "Taïwan rejette des propos attribués à Trump sur une potentielle invasion chinoise",
       "facts": "Taïwan rejette des propos attribués à Trump sur une potentielle invasion chinoise",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -60,7 +46,7 @@
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "À Beyrouth, un incendie provoque de puissantes explosions dans un fief du Hezbollah",
       "facts": "À Beyrouth, un incendie provoque de puissantes explosions dans un fief du Hezbollah",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -74,7 +60,7 @@
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "Le corps de la jeune Joy a été retrouvé, la thèse de l'accident privilégiée",
       "facts": "Le corps de la jeune Joy a été retrouvé, la thèse de l'accident privilégiée",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -88,7 +74,7 @@
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "Paracétamol : le \"Made in France\" en pharmacie dès juillet, sans hausse pour le patient",
       "facts": "Paracétamol : le \"Made in France\" en pharmacie dès juillet, sans hausse pour le patient",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -102,7 +88,7 @@
     {
       "zone": "Belgique",
       "category": "Politique",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "Après le rejet primaire, Hollywood s'ouvre peu à peu à l'IA",
       "facts": "Après le rejet primaire, Hollywood s'ouvre peu à peu à l'IA",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -114,20 +100,34 @@
       ]
     },
     {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "Des centres de données flottants qui génèrent leur propre électricité, la tech se tourne vers la mer",
+      "facts": "Des centres de données flottants qui génèrent leur propre électricité, la tech se tourne vers la mer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/28/des-centres-de-donnees-flottants-qui-generent-leur-propre-electricite-la-tech-se-tourne-vers-la-mer-S6BJIQBCWZB7VCKKWITMAFTDFI/"
+        }
+      ]
+    },
+    {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a…",
-      "facts": "El presidente estadounidense amenaza con usar “una fuerza como nunca han visto” si la isla responde a la operación y advierte: “Nuestra paciencia no es ilimitada” | Cuba rompe relaciones diplomáticas con Estados Unidos",
+      "date": "2026-12-29",
+      "title": "Estados Unidos lanza un “ataque de precisión” contra Cuba",
+      "facts": "El presidente estadounidense dice que el objetivo era eliminar un “programa de drones”, tilda la operación de “éxito absoluto” y amenaza con más bombardeos si La Habana responde. El régimen cubano replica: “Patria o muerte, venceremos”",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html"
+          "url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html"
         },
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html"
+          "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html"
         },
         {
           "name": "EL PAÍS: el periódico global",
@@ -143,14 +143,14 @@
         },
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/america/2026-12-28/analisis-del-arsenal-por-el-que-estados-unidos-ha-atacado-a-cuba-un-dron-naval-de-gran-eslora-y-un-punado-de-aparatos-no-tripulados-de-bajo-coste.html"
+          "url": "https://elpais.com/internacional/2026-12-28/el-gobierno-de-cuba-condena-el-ataque-de-estados-unidos-patria-o-muerte.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "Falta la voz de los cubanos",
       "facts": "Con el ataque a Cuba, Estados Unidos vuelve a arrogarse el derecho a intervenir en un país soberano al margen de la ley internacional",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -164,63 +164,105 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Cuba y Washington: la batalla final",
-      "facts": "No es, ni por asomo, Venezuela, donde el chavismo no eliminó la propiedad privada, la economía de mercado pervivió por maltrecha que fuera y la oposición nunca desapareció, llegando a ganar unas elecciones presidenciales en 2024&nbsp; Leer",
+      "date": "2026-12-29",
+      "title": "La desesperada búsqueda de 'una Delcy' cubana para la 'Cubastroika'",
+      "facts": "El secretario de Estado de EEUU, Marco Rubio, se lanzó en enero sin éxito a buscar en la isla la réplica del modelo político que él mismo implantó en Venezuela&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/28/6b3233c121efa0bb498b4570.html"
+          "url": "https://www.elmundo.es/internacional/2026/12/28/6b329bdce85ece13778b4592.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "El reloj de arena que obliga a cambiar todas las cerraduras de Internet cada vez más rápido y hace temblar a la banca y el bitcoin",
-      "facts": "Los expertos piden acelerar la transición a la criptografía post cuántica ante los recientes avances que amenazan con terminar con las criptodivisas y dejar al descubierto los mayores secretos financieros&nbsp; Leer",
+      "date": "2026-12-29",
+      "title": "La renta de un trabajador agrario se desploma un 9,7% en 2026, hasta niveles de 1990, y expulsa a 17.900 profesionales del sector",
+      "facts": "La sequía, el calor extremo y la escalada de los costes de producción hunden la rentabilidad agraria, que ya es un 1,8% inferior a la de hace 36 años&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/economia/empresas/2026/12/28/6b25785be9cf4ac5538b459f.html"
+          "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/29/6b3270f7fc6c83ba668b4574.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Feijóo sólo amarra por ahora el voto de UPN: el PNV rechaza apoyar un Gobierno que dependa de Vox y CC pone condiciones",
-      "facts": "Los primeros partidos minoritarios reclaman al PP \"reconsiderar\" el recorte de subvenciones a los grupos del Congreso&nbsp; Leer",
+      "date": "2026-12-29",
+      "title": "Bombas de 100 kilos para acabar con drones de juguete",
+      "facts": "Ninguna de las armas de supuesta fabricación cubana exhibidas por la Casa Blanca parece tener la mínima sofisticación ni hay motivos para ver detrás de ellas tecnología iraní&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/28/6b324dfae85eceb02a8b458e.html"
+          "url": "https://www.elmundo.es/internacional/2026/12/28/6b328a96e9cf4aae428b45ac.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Économie",
+      "date": "2026-12-29",
+      "title": "Las diferencias de PP y Vox en política exterior quedan al descubierto mientras negocian un pacto de gobierno",
+      "facts": "Discrepan en el ataque de EEUU a Cuba, en la idea de Europa, la relación con Marruecos, la ofensiva de Israel en Gaza o el acuerdo con Mercosur&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/29/6b32bc3afdddff63118b457b.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Nuevas amenazas contra la juez Biedma: \"Van a ocurrir hechos muy graves, es el último aviso\"",
-      "facts": "La magistrada del caso del 'hermanísimo' denuncia el \"contexto de hostilidad\" contra su persona impulsado por reiterados ataques y descalificaciones públicas por parte de responsables políticos&nbsp; Leer",
+      "date": "2026-12-29",
+      "title": "Cuba, último territorio de ultramar, con 183.000 españoles y un reto para Feijóo: \"Con el PSOE España perdió la oportunidad de participar…",
+      "facts": "Albares opta por el silencio tras el ataque de Trump. La única comunicación pública fue un mensaje de la Embajada en La Habana para informar de la cancelación de citas para trámites&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/extremadura/2026/12/28/6b322e92e85eceb02a8b457f.html"
+          "url": "https://www.elmundo.es/espana/2026/12/28/6b32a05fe85ece95238b4594.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
+      "title": "PP y Vox llegan sin pacto a la ronda con el Rey y piden \"calma y discreción\": \"El mejor acuerdo es el que no se cuenta hasta que sucede\"",
+      "facts": "La primera jornada de consultas del Monarca se salda con un único apoyo a Feijóo, el de UPN&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/28/6b32b153fdddff8a098b456d.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "EE.UU. bombardea por primera vez Cuba desde el triunfo castrista",
+      "facts": "La Casa Blanca usó el argumento de destruir un programa de drones y misiles en el puerto de La Habana",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20261229/11718428/bomba-guerra-ee-uu-bombardea-primera-vez-cuba-triunfo-castrista.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-29",
       "title": "Los cubanos, a la espera del cambio",
       "facts": "La población civil sobrevive atrapada entre la resignación y el deseo de una vida más justa",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -232,9 +274,23 @@
       ]
     },
     {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "Un cubano no ha votado jamás",
+      "facts": "Franco y la extrema izquierda tienen en común su simpatía por la dictadura cubana",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/opinion/20261229/11718377/cubano-votado.html"
+        }
+      ]
+    },
+    {
       "zone": "France",
       "category": "Faits divers",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral",
       "facts": "L’accès au site « cadastre.gouv.fr » est interrompu par les services du ministère depuis le 24 décembre. L’ampleur des informations dérobées et le nombre de personnes concernées sont toujours en cours d’analyse.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -248,7 +304,7 @@
     {
       "zone": "France",
       "category": "Politique",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "Cuba : Donald Trump peine à clarifier sa stratégie et laisse planer le doute sur la possibilité de nouvelles frappes",
       "facts": "Le président américain a justifié les frappes aériennes contre La Havane, en assurant que les Cubains étaient en train de se munir de nouveaux armements dans l’objectif de mener des actions contre les Etats-Unis, sans apporter de preuves. Chuck Schumer, le…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -282,7 +338,7 @@
     {
       "zone": "France",
       "category": "Politique",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "EN DIRECT, Cuba : « Cuba n’attaquera jamais les Etats-Unis, mais nous ne renoncerons jamais à notre droit souverain de nous défendre »…",
       "facts": "Le chef de l’Etat cubain s’est exprimé à la télévision cubaine avant de rejoindre une manifestation devant l’ambassade américaine à La Havane. Lors d’une conférence de presse, Donald Trump a justifié les bombardements de lundi matin sur La Havane et envisagé…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -300,7 +356,7 @@
     {
       "zone": "France",
       "category": "Faits divers",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "L’actualité scientifique 2026 vue par « Le Monde » : retrouvez les 24 faits marquants et cinq personnalités de l’année",
       "facts": "L’espoir d’un vaccin contre le cancer, le survol de la Lune par Artemis-2, des fossiles préhumains au Maroc… (Re)découvrez les temps forts de l’actualité scientifique et médicale, ainsi que les personnalités qui ont laissé leur empreinte sur l’année écoulée.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -314,7 +370,7 @@
     {
       "zone": "France",
       "category": "Politique",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dit que la Russie prépare une offensive de grande ampleur, à la veille d’une deuxième…",
       "facts": "Sur sa chaîne Telegram, le président ukrainien écrit lundi soir que la Russie prévoit « d’envoyer 70 missiles » sur « les infrastructures énergétiques, les infrastructures critiques et en approvisionnement en eau ».",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -328,7 +384,7 @@
     {
       "zone": "France",
       "category": "Politique",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique",
       "facts": "Lors d’un appel à son initiative avec son homologue finlandais, Alexandre Stubb, le président de la Russie a « présenté ses excuses » à la Finlande. Le missile identifié comme russe par Helsinki, avait été abattu dans son espace aérien le 23 décembre.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -342,7 +398,7 @@
     {
       "zone": "France",
       "category": "Faits divers",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "Ultradroite : deux hommes condamnés à un an de prison avec sursis pour « violences volontaires » dans un bar du Gard proche du PCF",
       "facts": "L’agression, en mai 2025, de bénévoles et de clients du bar associatif « Le Prolé » avait fait l’objet d’une « organisation préalable » des membres d’ultradroite, d’après le tribunal judiciaire d’Alès.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -356,7 +412,7 @@
     {
       "zone": "France",
       "category": "Faits divers",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "« Où serons-nous en sécurité ? » : le regard de deux familles françaises, l’une de confession juive, l’autre musulmane, sur l’antisémitisme…",
       "facts": "Trois générations racontent leurs craintes pour l’avenir de leurs proches dans une France où les actes contre les juifs et les musulmans se maintiennent à un niveau historiquement haut.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -370,7 +426,7 @@
     {
       "zone": "France",
       "category": "Politique",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "Doyenne des Français, Madeleine Dellamonica est décédée à l’âge de 114 ans",
       "facts": "Le maire du Vésinet, une petite commune des Yvelines où elle résidait depuis plusieurs années, a annoncé sa disparition ce lundi dans une publication sur les réseaux sociaux.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -384,7 +440,7 @@
     {
       "zone": "Union européenne",
       "category": "Faits divers",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "Kashmir hit by heaviest snowfall in a decade, disrupting travel",
       "facts": "Heavy snowfall in Srinagar, Indian-administered Kashmir, damaged vehicles and a houseboat, disrupted power and left tourists and residents stranded.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -398,7 +454,7 @@
     {
       "zone": "Union européenne",
       "category": "Sports",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "11-storey building collapses onto busy Istanbul highway",
       "facts": "An 11-storey building toppled towards Istanbul's busy E-5 highway during a demolition operation on Monday 28 December 2026. Several vehicles were damaged, but no injuries were reported.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -412,7 +468,7 @@
     {
       "zone": "Union européenne",
       "category": "Faits divers",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "Protests erupt in Rome and Berlin over US strikes on Cuba",
       "facts": "Demonstrators gathered outside United States embassies in Rome and Berlin on Monday 28 December 2026 to protest against American airstrikes on Cuba. The protests come amid a major diplomatic rupture between Washington and Havana.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -434,7 +490,7 @@
     {
       "zone": "Union européenne",
       "category": "Faits divers",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "Cameroon: Death toll rises to 21 after crowd crush before French rap star’s concert",
       "facts": "Abandoned shoes and personal belongings lay scattered outside Yaoundé’s Military Stadium on Sunday 27 December 2026, the day after a deadly crowd crush ahead of a concert by a French rap star. At least 21 people were killed and 31 others injured, according to…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -448,7 +504,7 @@
     {
       "zone": "Union européenne",
       "category": "Économie",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "Latest news bulletin | December 28th, 2026 – Evening",
       "facts": "Catch up with the most important stories from around Europe and beyond this December 28th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -462,7 +518,7 @@
     {
       "zone": "Union européenne",
       "category": "Faits divers",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
       "facts": "The Ukrainian Armed Forces have, in turn, launched several strikes on Russian defence and industrial sites, including the Smolensk aircraft plant producing missiles used in the war against Ukraine.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -476,36 +532,26 @@
     {
       "zone": "États-Unis",
       "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
-      "facts": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.",
+      "date": "2026-12-29",
+      "title": "Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes",
+      "facts": "It is unclear how the U.S. strike will reverberate politically for the secretary of state, who is seen by Republicans as a strong presidential contender.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
+          "url": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html"
         },
         {
-          "name": "Home - CBSNews.com",
-          "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
-      "facts": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
           "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html"
+          "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html"
         },
         {
           "name": "NPR Topics: News",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine"
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes"
+        },
+        {
+          "name": "NPR Topics: News",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless"
         },
         {
           "name": "NPR Topics: News",
@@ -514,21 +560,31 @@
         {
           "name": "NPR Topics: News",
           "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba"
-        },
-        {
-          "name": "NPR Topics: News",
-          "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel"
-        },
-        {
-          "name": "NPR Topics: News",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips"
         }
       ]
     },
     {
       "zone": "États-Unis",
       "category": "Faits divers",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
+      "title": "In Striking Cuba, Trump Defies Post-Midterm Politics",
+      "facts": "The president has made clear that he will ignore the sharp shift against him in the political climate and that he has no intention of governing like a lame duck.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html"
+        },
+        {
+          "name": "NPR Topics: News",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2026-12-29",
       "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
       "facts": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -542,7 +598,7 @@
     {
       "zone": "États-Unis",
       "category": "Faits divers",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "Nor’easter Batters the East Coast With Rain, Snow and High Winds",
       "facts": "The Mid-Atlantic and Northeast on Monday contended with what a forecaster called “just nasty” weather conditions, days after another storm disrupted holiday travel.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -553,14 +609,14 @@
         },
         {
           "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html"
+          "url": "https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html"
         }
       ]
     },
     {
       "zone": "États-Unis",
       "category": "Faits divers",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
       "facts": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -574,7 +630,7 @@
     {
       "zone": "États-Unis",
       "category": "Faits divers",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "Kansas City’s Taylor Swift Era Has Been Good for Business",
       "facts": "The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -588,21 +644,21 @@
     {
       "zone": "États-Unis",
       "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "The Killer in the Family Might Help Save Her Life",
-      "facts": "Linde Jacobs and her uncle shared a devastating genetic mutation. When he was nearing death, she dived into her family’s darkest secret.",
+      "date": "2026-12-29",
+      "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+      "facts": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/28/us/frontotemporal-dementia-mutation-linde-jacobs.html"
+          "name": "NPR Topics: News",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike"
         }
       ]
     },
     {
       "zone": "États-Unis",
       "category": "Faits divers",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
       "facts": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -616,102 +672,42 @@
     {
       "zone": "États-Unis",
       "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Remembering the actors, writers and artists we lost in 2026",
-      "facts": "As 2026 comes to a close, we're taking a moment to remember some of the cultural icons we lost this year — the actors, writers and artists who helped us laugh, made us cry, and expanded our thinking.",
+      "date": "2026-12-29",
+      "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+      "facts": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "NPR Topics: News",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026"
+          "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel"
         }
       ]
     },
     {
       "zone": "États-Unis",
       "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
-      "facts": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy",
+      "date": "2026-12-29",
+      "title": "\"Wishing Wall\" invites you to get involved in the Times Square ball drop from anywhere",
+      "facts": "The \"Wishing Wall\" invites people to jot down their hopes and dreams for 2027, which gets printed onto the confetti used to ring in the new year in Times Square, showering down on a million or so people. Tony Dokoupil has the story.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "NPR Topics: News",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury"
+          "name": "Home - CBSNews.com",
+          "url": "https://www.cbsnews.com/video/wishing-wall-invites-involved-times-square-ball-drop-from-anywhere/"
         }
       ]
     },
     {
       "zone": "États-Unis",
       "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Wall Street reacts to U.S. airstrikes on Cuba",
-      "facts": "CBS News business contributor Javier David discusses how Monday morning's U.S. strikes against Cuba are impacting the stock market.",
+      "date": "2026-12-29",
+      "title": "Vance was not heavily involved in Cuba operation, sources say",
+      "facts": "Vice President JD Vance wasn't heavily involved in planning or execution the U.S. military strikes in Cuba, sources told CBS News.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Home - CBSNews.com",
-          "url": "https://www.cbsnews.com/video/wall-street-reacts-to-us-airstrikes-on-cuba/"
-        },
-        {
-          "name": "Home - CBSNews.com",
-          "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Cuba warns U.S. it \"will respond forcefully\" to further attacks",
-      "facts": "Cuba's prime minister said Monday the country \"will respond forcefully\" to any further strikes after U.S. attack",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Home - CBSNews.com",
-          "url": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Minnesota DHS employee sues, says she was investigated over fraud concerns",
-      "facts": "Faye Bernstein says she began raising concerns about fraud at the Minnesota Department of Human Services in 2019 and was retaliated against. Her lawsuit became public over the weekend.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Home - CBSNews.com",
-          "url": "https://www.cbsnews.com/news/minnesota-dhs-whistleblower-faye-bernstein-lawsuit-retaliation/"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Family driving wrongfully accused son home from jail killed in crash",
-      "facts": "Jordy Lopez and his father, mother and older brother were killed when their Honda Accord was rear-ended by a box truck.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Home - CBSNews.com",
-          "url": "https://www.cbsnews.com/news/new-york-family-killed-crash-wrongfully-accused-son-home/"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-28",
-      "title": "Moon rocket moved to launch pad for fueling test",
-      "facts": "NASA will test redesigned seals in propellant feed lines that leaked during two earlier Artemis launches.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Home - CBSNews.com",
-          "url": "https://www.cbsnews.com/news/nasa-moon-rocket-fueling-test/"
+          "url": "https://www.cbsnews.com/news/vance-cuba-military-strikes-trump/"
         }
       ]
     }
