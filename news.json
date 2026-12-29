@@ -1,62 +1,6 @@
 {
-  "updated_at": "2026-12-29 12:38 UTC",
+  "updated_at": "2026-12-29 16:36 UTC",
   "items": [
-    {
-      "zone": "Belgique",
-      "category": "Politique",
-      "date": "2026-12-29",
-      "title": "Chute du gouvernement - Vooruit rejette la nouvelle proposition budgétaire de Bart De Wever",
-      "facts": "Les socialistes flamands de Vooruit rejettent la nouvelle proposition budgétaire formulée par le Premier ministre démissionnaire Bart De Wever (N-VA). À leurs yeux, celle-ci reste déséquilibrée et contient encore trop de mesures affectant le pouvoir d'achat…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/29/chute-du-gouvernement-vooruit-rejette-la-nouvelle-proposition-budgetaire-de-bart-de-wever-X3WXHHAVIRHN3F3TUTIKCEPPAI/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "TC Namur - Dix-huit mois avec sursis pour une fausse alerte à la bombe à l'hôpital de Mont-Godinne",
-      "facts": "Le tribunal correctionnel de Namur a condamné mardi un homme à 18 mois d'emprisonnement, avec un sursis de quatre ans, pour avoir téléphoné à plusieurs reprises à la centrale 112 pour donner de fausses informations. Il avait provoqué des alertes à la bombe…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/29/tc-namur-dix-huit-mois-avec-sursis-pour-une-fausse-alerte-a-la-bombe-a-lhopital-de-mont-godinne-LNZV4PZD2FDNJHFYFNT2O6B54Q/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "Attaque contre Cuba - Cuba: une figure de la dissidence emprisonné après l'attaque américaine",
-      "facts": "L'opposant Manuel Cuesta, une figure de la dissidence cubaine, a été arrêté lundi à La Havane peu après l'attaque américaine contre des installations militaires, a dénoncé mardi l'organisation qu'il préside. ...",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/29/attaque-contre-cuba-cuba-une-figure-de-la-dissidence-emprisonne-apres-lattaque-americaine-VLLDGN2E2FA6XL3WPSPT3GJQZY/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "Le corps de la jeune Joy a été retrouvé, la thèse de l'accident privilégiée",
-      "facts": "Le corps de la jeune Joy a été retrouvé, la thèse de l'accident privilégiée",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/28/disparition-de-joy-valentin-un-corps-a-ete-retrouve-S2BH5ZKK3NGBTEC3BOPO6TVR3U/"
-        }
-      ]
-    },
     {
       "zone": "Belgique",
       "category": "Faits divers",
@@ -103,6 +47,48 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2026-12-29",
+      "title": "L'ex-dirigeante du Bangladesh Hasina dit avoir été empêchée de rentrer dans son pays",
+      "facts": "L'ex-dirigeante du Bangladesh Hasina dit avoir été empêchée de rentrer dans son pays",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/28/lex-dirigeante-du-bangladesh-hasina-se-prepare-a-un-hypothetique-retour-dexil-3H4EQ2AHEVCQFME2YHNNVJB3GI/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "La Havane refuse de céder face aux menaces de Trump d'aller \"jusqu'au bout\"",
+      "facts": "La Havane refuse de céder face aux menaces de Trump d'aller \"jusqu'au bout\"",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/28/washington-frappe-des-cibles-militaires-a-la-havane-met-en-garde-contre-une-riposte-RTR26ABFCZCDHBD5XS4JV2LMH4/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Économie",
+      "date": "2026-12-29",
+      "title": "Cuba : des milliers de manifestants dans les capitales européennes contre \"l'agression yankee\"",
+      "facts": "Cuba : des milliers de manifestants dans les capitales européennes contre \"l'agression yankee\"",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/28/cuba-des-milliers-de-manifestants-dans-les-capitales-europeennes-contre-lagression-yankee-QAPAATCQHZCXPDFG75WKMUZO5U/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-29",
       "title": "Un garçon de 11 ans devient le chef spirituel du bouddhisme mongol, au risque d'irriter Pékin",
       "facts": "Un garçon de 11 ans devient le chef spirituel du bouddhisme mongol, au risque d'irriter Pékin",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -114,24 +100,72 @@
       ]
     },
     {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "Habemus canem! Le Vatican publie des photos du chiot papal",
+      "facts": "Habemus canem! Le Vatican publie des photos du chiot papal",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/29/habemus-canem-le-vatican-publie-des-photos-du-chiot-papal-BIS5X34O6RB3DJBOMAW75TY7SU/"
+        }
+      ]
+    },
+    {
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-29",
-      "title": "Última hora de la actualidad política, en directo | Abascal informa a Felipe VI de que apoyará a Feijóo: “La investidura va a producirse en…",
-      "facts": "El líder de Vox dice que las negociaciones con el PP progresan, pero son complejas: “Hay muchos asuntos en los que nuestras posiciones son muy distantes” | El Rey acaba las consultas con Feijóo, el previsible candidato, y cita a Álvarez de Toledo",
+      "title": "Feijóo pone fecha a su investidura para el 12 y 13 de enero y mantiene su apuesta de gobernar en coalición con Vox",
+      "facts": "El líder del PP cree que las conversaciones con Vox “progresan adecuadamente” y que la extrema derecha “está actuando con seriedad y responsabilidad”",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html"
+          "url": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html"
         },
         {
           "name": "Portada // elmundo",
           "url": "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html"
         },
         {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/cronica/2026/12/29/6b2cb295e9cf4a115b8b4572.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/29/6b33841be85eceb37a8b45a2.html"
+        },
+        {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261229/11718613/ataque-estados-unidos-cuba-trump-la-habana-ultima-hora-hoy-en-directo.html"
+          "url": "https://www.lavanguardia.com/politica/20261229/11718882/feijoo-propuesto-rey-candidato-investidura.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Économie",
+      "date": "2026-12-29",
+      "title": "Abascal exige a Feijóo que su pacto esté por encima de los compromisos europeos del PP",
+      "facts": "El líder de Vox advierte de que no sería posible un Gobierno de coalición con diferentes posiciones internacionales",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-29/abascal-exige-a-feijoo-que-su-pacto-este-por-encima-de-los-compromisos-europeos-del-pp.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/29/6b33b713fdddff34458b458c.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261229/11718856/armengol-traslada-rey-preocupacion-psoe-gobierno-entregado-extrema-derecha.html"
         }
       ]
     },
@@ -148,16 +182,16 @@
           "url": "https://elpais.com/america/2026-12-29/el-ataque-de-estados-unidos-abre-una-etapa-de-incertidumbre-en-el-regimen-cubano.html"
         },
         {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/us/2026-12-29/alina-fernandez-hija-de-fidel-castro-respalda-la-presion-de-estados-unidos-sobre-cuba.html"
+        },
+        {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/28/6b32b8a5e4d4d897198b4584.html"
+          "url": "https://www.elmundo.es/internacional/2026/12/29/6b3396f6e9cf4a202d8b458f.html"
         },
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261229/11718615/policia-miami-evita-enfrentamientos-partidarios-detractores-ataque-estados-unidos-cuba.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261229/11718368/miami-exige-cambio-regimen-washington-hacerlo.html"
+          "url": "https://www.lavanguardia.com/internacional/20261229/11718428/bomba-guerra-ee-uu-bombardea-primera-vez-cuba-triunfo-castrista.html"
         }
       ]
     },
@@ -193,67 +227,7 @@
         },
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/us/2026-12-29/el-nuevo-congreso-se-prepara-para-pararle-los-pies-a-trump-en-cuba-e-iran.html"
-        },
-        {
-          "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/espana/2026-12-29/el-apoyo-sin-fisuras-al-ataque-a-cuba-distancia-a-abascal-de-sus-socios-de-la-ultraderecha-europea.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "La Oreja de Van Gogh: dentro de una gira que convirtió lo imposible en una hazaña",
-      "facts": "El grupo donostiarra pone el miércoles en Madrid el broche a un exitoso ‘tour’ que ha discurrido entre el fervor de los escenarios y una extraña controversia en las redes sociales",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/cultura/2026-12-29/la-oreja-de-van-gogh-dentro-de-una-gira-que-convirtio-lo-imposible-en-una-hazana.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "El Supremo rechaza repetir las elecciones generales en Melilla como pedía Vox",
-      "facts": "La Sala de lo Contencioso concluye que \"ninguna de las irregularidades\" denunciadas en \"viene avalada por datos que permitan valorarlas como indicios objetivos suficientes para cuestionar la totalidad del resultado\"&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/29/6b3389dae85ece51208b4574.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "Rechazo trasversal en el Congreso al tijeretazo a las minorías: \"No tendremos voz\"",
-      "facts": "UPN y CC se unen al grito de la izquierda y piden retirar el recorte en el Congreso&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/29/6b32b1b5fdddff7c1d8b457d.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "Bombas de 100 kilos para acabar con drones de juguete",
-      "facts": "Ninguna de las armas de supuesta fabricación cubana exhibidas por la Casa Blanca parece tener la mínima sofisticación ni hay motivos para ver detrás de ellas tecnología iraní&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/28/6b328a96e9cf4aae428b45ac.html"
         }
       ]
     },
@@ -275,83 +249,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-29",
-      "title": "Derecho y geografía contrapuestos en Cuba",
-      "facts": "Llama la atención la soledad que Washington ha elegido exhibir; hay motivos para inquietarse por el precedente que constituye el bombardeo&nbsp; Leer",
+      "title": "Trump golpea a otro aliado de Xi Jinping y pone a prueba el poder de China a las puertas de Florida",
+      "facts": "Tras el derrocamiento de Maduro y la guerra contra Irán, Pekín ve amenazados sus intereses estratégicos en Cuba, donde apoya al régimen comunista con energía y ayuda económica y, según Washington, opera centros de espionaje&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/29/6b32afadfc6c831f688b45ac.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "El horizonte cada vez más cercano de la automejora recursiva: 2027, el año en que la IA puede empezar a construirse sola",
-      "facts": "Los laboratorios admiten que sus modelos ya ayudan a fabricar a los siguientes. Dos nombres del informe 'AI 2027' y un experto en seguridad cuentan qué puede pasar&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/papel/futuro/2026/12/28/6b28eae921efa098368b4589.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "“No era una bomba, era la guerra”: EE.UU. bombardea por primera vez Cuba desde el triunfo castrista",
-      "facts": "La Casa Blanca usó el argumento de destruir un programa de drones y misiles en el puerto de La Habana",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261229/11718428/bomba-guerra-ee-uu-bombardea-primera-vez-cuba-triunfo-castrista.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "Bahía de Cochinos: cómo JFK tomó con Cuba la peor decisión de su presidencia",
-      "facts": "Estados Unidos bombardeó ayer Cuba. Resulta inevitable pensar en el precedente de 1961, cuando Kennedy patrocinó un ataque que se saldó con un clamoroso desastre. El proceso de toma de decisiones encadenó un error tras otro",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/historiayvida/historia-contemporanea/20261229/11718349/bahia-cochinos-como-jfk-tomo-cuba-peor-decision-presidencia.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "Guevara en Madrid",
-      "facts": "Cauta reacción de la derecha española al ataque de Estados Unidos a la depauperada Cuba",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261229/11718607/guevara-madrid-cuba.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "Un cubano no ha votado jamás",
-      "facts": "Franco y la extrema izquierda tienen en común su simpatía por la dictadura cubana",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/opinion/20261229/11718377/cubano-votado.html"
+          "url": "https://www.elmundo.es/internacional/2026/12/29/6b33bf89e9cf4a9b6b8b457e.html"
         }
       ]
     },
@@ -359,13 +263,27 @@
       "zone": "Espagne",
       "category": "Économie",
       "date": "2026-12-29",
-      "title": "Cuba, ¿libre?",
-      "facts": "El ataque de Trump genera en Europa tantas dudas como esperanza entre los cubanos",
+      "title": "El Cercle d'Economia avisa al nuevo Gobierno que sería “inaceptable” una recentralización",
+      "facts": "La entidad carga contra Vox y reclama no alterar unilateralmente los consensos de la España democrática: el compromiso europeo, el modelo territorial y el estado del bienestar",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/opinion/20261229/11718181/cuba-libre.html"
+          "url": "https://www.lavanguardia.com/economia/20261229/11718635/cercle-d-economia-avisa-nuevo-gobierno-seria-inaceptable-recentralizacion.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "El Tribunal Supremo avala la victoria del PSOE en Melilla el 29-N",
+      "facts": "El alto tribunal desestima el recurso interpuesto por Vox con el que la extrema derecha pedía repetir los comicios en la ciudad autónoma que terminaron con tres décadas de hegemonía del Partido Popular",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/politica/20261229/11718716/tribunal-supremo-avala-victoria-psoe-melilla-29-n.html"
         }
       ]
     },
@@ -373,13 +291,13 @@
       "zone": "France",
       "category": "Sports",
       "date": "2026-12-29",
-      "title": "Au Nigeria, un camion surchargé se renverse, 41 morts et 71 blessés",
-      "facts": "L’accident du camion, qui transportait 112 passagers, a eu lieu lundi sur la route entre Lapai et Lambata, dans le centre du pays.",
+      "title": "Huawei, le géant chinois des télécoms, a mis en vente son usine flambant neuve en Alsace",
+      "facts": "Menacé de voir ses équipements télécoms bannis de l’Union européenne, ce fleuron de la tech chinoise, qui ambitionnait de fabriquer des antennes 4G et 5G dans ce vaste complexe de 52 000 mètres carrés, a été contraint de revoir ses plans.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/29/au-nigeria-un-camion-surcharge-se-renverse-41-morts-et-71-blesses_6826251_3212.html"
+          "url": "https://www.lemonde.fr/economie/article/2026/12/29/huawei-le-geant-chinois-des-telecoms-a-mis-en-vente-son-usine-flambant-neuve-en-alsace_6826280_3234.html"
         }
       ]
     },
@@ -387,89 +305,45 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-29",
-      "title": "EN DIRECT, Cuba : le dialogue entre la Russie et les Etats-Unis se poursuivra malgré l’attaque à La Havane, dit le porte-parole du Kremlin",
-      "facts": "Dmitri Peskov a souligné, mardi, que la communication entre la Russie et les Etats-Unis se poursuivrait malgré la condamnation par Moscou des bombardements américains à Cuba.",
+      "title": "Après l’attentat de Trappes, l’antiracisme divise plus qu’il ne rassemble à gauche",
+      "facts": "Longtemps facteur de rassemblement, la lutte contre le racisme oppose aujourd’hui deux conceptions irréconciliables : l’une « morale », issue des années 1980-1990 et défendue par le Parti socialiste ; l’autre « systémique », portée par La France insoumise et…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-le-dialogue-entre-la-russie-et-les-etats-unis-se-poursuivra-malgre-l-attaque-a-la-havane-dit-le-porte-parole-du-kremlin_6826037_3210.html"
+          "url": "https://www.lemonde.fr/politique/article/2026/12/29/apres-l-attentat-de-trappes-l-antiracisme-divise-plus-qu-il-ne-rassemble-a-gauche_6826197_823448.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "EN DIRECT, Cuba : à la réunion d’urgence de l’ONU à la suite du bombardement américain, le secrétaire général demande aux deux pays de «…",
+      "facts": "Devant le Conseil de sécurité, la Russie a accusé les Etats-Unis d’imposer leurs « diktats néocoloniaux à des pays souverains » et la Chine leur a demandé de « cesser immédiatement » leurs opérations militaires contre Cuba.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-a-la-reunion-d-urgence-de-l-onu-apres-le-bombardement-americain-le-secretaire-general-demande-aux-deux-pays-de-renoncer-a-toute-action-militaire_6826037_3210.html"
         },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/international/en-direct-frappes-americaines-a-cuba-l-ile-communiste-sous-la-menace-de-nouvelles-attaques-20261229"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/cuba-le-dissident-politique-manuel-cuesta-morua-arrete-denonce-un-collectif-d-opposition-20261228"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/pourquoi-les-etats-unis-ont-toujours-ete-obsedes-par-cuba-20261228"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-les-images-satellites-des-degats-sur-les-batiments-militaires-du-regime-castriste-20261229"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/cuba-l-ancien-president-raul-castro-aurait-ordonne-a-sa-famille-de-le-tuer-s-il-etait-capture-par-les-etats-unis-20261229"
         }
       ]
     },
     {
       "zone": "France",
-      "category": "Sports",
+      "category": "Économie",
       "date": "2026-12-29",
-      "title": "Les tarifs des trains Intercités Paris-Clermont et Paris-Toulouse resteront gelés en 2027",
-      "facts": "Ces deux lignes, qui transportent 4 millions de personnes par an, continuent d’accumuler les incidents malgré les rénovations annoncées.",
+      "title": "Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d’une erreur de procédure, est visé par un mandat d’arrêt",
+      "facts": "Neuf jours après sa libération sous bracelet électronique à la suite d’une erreur de procédure, ce quadragénaire originaire de la Seine-Saint-Denis, soupçonné d’être l’un des plus importants trafiquants de drogue de France, a disparu.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/29/les-tarifs-des-trains-intercites-paris-clermont-et-paris-toulouse-resteront-geles-en-2027_6826250_3234.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "Cuba : l’administration Trump engagée dans une nouvelle errance stratégique",
-      "facts": "Les bombardements américains sur le port de La Havane, lundi 28 décembre, ont peu de chances de mettre un terme à la vieille obsession de Washington pour l’île. Malgré leur supériorité militaire, les Etats-Unis avancent sans objectifs clairs face à un régime…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/29/a-cuba-l-administration-trump-engagee-dans-une-nouvelle-errance-strategique_6826246_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "Les trafics d’animaux sauvages, de plantes, d’ivoire et de coraux en expansion, selon les douanes françaises",
-      "facts": "Cent trente-neuf pays, dont la France, ont participé à la dixième édition de l’opération « Thunder » entre les 15 septembre et 15 octobre, organisée par l’Organisation mondiale des douanes et Interpol.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/planete/article/2026/12/29/les-trafics-d-animaux-sauvages-de-plantes-d-ivoire-et-de-coraux-en-expansion-selon-les-douanes-francaises_6826243_3244.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "La Mongolie intronise un garçon de 11 ans comme chef spirituel de la branche locale du bouddhisme, principale religion du pays, au risque…",
-      "facts": "Le dalaï-lama avait reconnu le garçonnet comme la réincarnation du 9ᵉ Jetsun Dhampa Khutughtu, leader spirituel du bouddhisme mongol, au cours d’une visite en 2016. Cette reconnaissance avait été rendue publique en 2023, provoquant l’ire de Pékin.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/29/la-mongolie-intronise-un-garcon-de-11-ans-comme-chef-spirituel-de-la-branche-locale-du-bouddhisme-principale-religion-du-pays-au-risque-d-irriter-la-chine_6826242_3210.html"
+          "url": "https://www.lemonde.fr/societe/article/2026/12/29/remis-en-liberte-a-la-suite-d-une-erreur-des-juges-mouez-kattoursi-un-narcotrafiquant-d-envergure-est-considere-comme-en-fuite_6826267_3224.html"
         }
       ]
     },
@@ -477,13 +351,13 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-29",
-      "title": "Au Japon, le gouvernement accélère le rythme des exécutions capitales",
-      "facts": "Trois personnes ont été exécutées en 2026, contre une en 2025 et zéro en 2024. La première ministre, Sanae Takaichi, n’a jamais pris position publiquement sur la question et a nommé des ministres de la justice favorables à la peine capitale.",
+      "title": "Espagne : Alberto Nuñez Feijoo, dirigeant de droite actuellement en négociation avec l’extrême droite, est chargé de former un gouvernement",
+      "facts": "Le débat sur l’investiture de M. Nuñez Feijoo, garantie grâce au parti d’extrême droite Vox, qui a déjà annoncé qu’il le soutiendrait, interviendra les 12 et 13 janvier.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/29/au-japon-le-gouvernement-accelere-le-rythme-des-executions-capitales_6826241_3210.html"
+          "url": "https://www.lemonde.fr/international/article/2026/12/29/espagne-le-chef-de-la-droite-alberto-nunez-feijoo-charge-de-former-un-gouvernement_6826265_3210.html"
         }
       ]
     },
@@ -491,13 +365,41 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-29",
-      "title": "Vigipirate : Sébastien Lecornu annonce le maintien des niveaux d’alerte actuels : « Cette posture marque l’effort sur la sécurisation des…",
-      "facts": "Le niveau d’alerte du plan Vigipirate, qui concerne la sécurité du quotidien et la protection du public, reste à son niveau intermédiaire « vigilance renforcée » pour la période hiver-printemps 2027.",
+      "title": "Disparition de Joy Valentin : l’autopsie confirme l’origine accidentelle de la mort de l’adolescente, annonce le parquet de Nancy",
+      "facts": "Pour des raisons encore inconnues, la jeune fille avait quitté la maison familiale située à Beauzemont, un village proche de Nancy, à 2 h 50 dans la nuit du 23 au 24 décembre, comme l’atteste une caméra de surveillance d’un voisin.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/29/vigipirate-sebastien-lecornu-annonce-le-maintien-des-niveaux-d-alerte-actuels-cette-posture-marque-l-effort-sur-la-securisation-des-grandes-fetes-religieuses-et-des-echeances-electorales-nationales-du-printemps_6826240_3224.html"
+          "url": "https://www.lemonde.fr/societe/article/2026/12/29/disparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-de-l-adolescente-annonce-le-parquet-de-nancy_6826263_3224.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-29",
+      "title": "Cuba : Manuel Cuesta, figure de la dissidence, arrêté après les bombardements américains, selon son organisation",
+      "facts": "M. Cuesta a été interpellé lundi à son domicile d’Alamar, à l’est de La Havane, par des agents de la sécurité d’Etat cubaine, a fait savoir une responsable du Conseil pour la transition démocratique à Cuba, dont il est président.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/29/cuba-manuel-cuesta-figure-de-la-dissidence-arrete-apres-les-bombardements-americains-selon-son-organisation_6826262_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-29",
+      "title": "« Erstein aux Ersteinois » : après un courrier raciste envoyé à un habitant d’une commune d’Alsace, le gouvernement saisit la justice à la…",
+      "facts": "Un père de famille résidant à Erstein, dans le Bas-Rhin, a reçu, peu avant Noël, cette lettre anonyme. Selon une copie qui circule sur les réseaux sociaux, celle-ci commence par les mots « Sale nègre » et s’achève par une croix gammée accompagnée du slogan «…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/29/un-habitant-d-une-commune-en-alsace-recoit-un-courrier-raciste-aurore-berge-saisit-la-justice_6826261_3224.html"
         }
       ]
     },
@@ -512,6 +414,10 @@
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/international/marco-rubio-le-consul-d-amerique-latine-qui-se-revait-president-de-cuba-20261228"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/cuba-l-ancien-president-raul-castro-aurait-ordonne-a-sa-famille-de-le-tuer-s-il-etait-capture-par-les-etats-unis-20261229"
         }
       ]
     },
@@ -519,13 +425,85 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-29",
-      "title": "Libéré en raison d’une erreur des juges, le narcotrafiquant Mouez Kattoursi s’est volatilisé",
-      "facts": "Figure du narcotrafic, Mouez Kattoursi a disparu depuis le 25 décembre. Un mandat d’arrêt a été délivré à son encontre, selon des informations du Figaro.",
+      "title": "Frappes américaines à Cuba : Vladimir Poutine affiche sa «ferme solidarité» avec La Havane",
+      "facts": "Au lendemain des frappes américaines sur Cuba, Vladimir Poutine a assuré ce mardi 29 décembre son homologue cubain Miguel Diaz-Canel de sa «ferme solidarité», dénonçant une violation du droit international par Washington.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/faits-divers/libere-en-raison-d-une-erreur-des-juges-le-narcotrafiquant-mouez-kattoursi-s-est-volatilise-20261229"
+          "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-vladimir-poutine-affiche-sa-ferme-solidarite-avec-la-havane-20261229"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/qui-est-miguel-diaz-canel-le-president-cubain-propulse-au-premier-plan-apres-les-frappes-americaines-20261229"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/apres-les-frappes-americaines-la-diaspora-cubaine-en-france-partagee-entre-soulagement-et-rejet-de-l-ingerence-de-trump-20261229"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-les-images-satellites-des-degats-sur-les-batiments-militaires-du-regime-castriste-20261229"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "Pourquoi les États-Unis ont toujours été obsédés par Cuba",
+      "facts": "ANALYSE - Placée sur une route géostratégique et commerciale clé, l’île a toujours été perçue comme d’intérêt vital à Washington.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/pourquoi-les-etats-unis-ont-toujours-ete-obsedes-par-cuba-20261228"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-29",
+      "title": "UN chief Guterres says US strikes on Cuba violated international law",
+      "facts": "The attack on Havana sparked widespread condemnation from the international community and led to protests in a number of major European cities, including Paris, Berlin and Madrid.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/29/un-chief-guterres-says-us-strikes-on-cuba-violated-international-law"
+        },
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/29/us-bombing-of-havana-seen-as-anaconda-plan-to-force-cuba-into-deal-analyst-says"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "Russia planning massive attack before New Year truce, Zelenskyy warns",
+      "facts": "The US brokered three festive 48-hour ceasefires between Russia and Ukraine covering Christmas, New Year and Orthodox Christmas in early January.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "Astronauts conduct third spacewalk to fix International Space Station cooling system",
+      "facts": "A pump on one of the International Space Station's two cooling systems failed on 21 December, prompting urgent repairs.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
         }
       ]
     },
@@ -575,20 +553,6 @@
       "zone": "Union européenne",
       "category": "Faits divers",
       "date": "2026-12-29",
-      "title": "US bombing of Havana seen as Anaconda Plan to force Cuba into deal, analyst says",
-      "facts": "Analyst Rogelio Núñez explains Trump’s strategy to bypass Congress, pressure Cuba’s leadership without sparking a migrant crisis and the impact on Russia, China and wider Latin America.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/29/us-bombing-of-havana-seen-as-anaconda-plan-to-force-cuba-into-deal-analyst-says"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-29",
       "title": "Chilean protesters clash with police over river pollution",
       "facts": "Thousands rally in Santiago against Anglo American, blaming its copper mines for polluting the Mapocho River and demanding closure and cleanup.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -600,44 +564,28 @@
       ]
     },
     {
-      "zone": "Union européenne",
+      "zone": "États-Unis",
       "category": "Faits divers",
       "date": "2026-12-29",
-      "title": "Calabar carnival transforms Nigerian streets into Africa’s biggest party",
-      "facts": "Dancers in vivid costumes filled Calabar for Nigeria’s Calabar Carnival, celebrating music, dance and culture in Africa’s ‘biggest street party’.",
+      "title": "Why Trump Ordered Strikes on Cuba",
+      "facts": "The U.S. government released images that may have been Cuban drones targeted in strikes ordered by President Trump. According to independent analysts, these drones did not pose an immediate security risk to the mainland United States. Our national security…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/29/calabar-carnival-transforms-nigerian-streets-into-africas-biggest-party"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "Cuba defiant as Trump threatens to 'go all the way' with more US air strikes",
-      "facts": "The United States said it succeeded in destroying a military facility on Monday and alleged stockpiles of drones that it deemed a threat to US national security.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html"
+        },
         {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "An 11-year-old boy is Mongolia's new spiritual leader",
-      "facts": "The Bogd is the Mongolian leader of Tibetan Buddhism, the country's main religion. The selection process is often fraught with geopolitical tension, with China on one side and the Dalai Lama on the other.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html"
+        },
         {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
+          "name": "NPR Topics: News",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code"
+        },
+        {
+          "name": "NPR Topics: News",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
         }
       ]
     },
@@ -652,24 +600,6 @@
         {
           "name": "NYT > Top Stories",
           "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html"
-        },
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
-      "facts": "The bombing of drone and missile stores in Havana reflected President Trump’s version of the Monroe Doctrine: “The bottom line is, they will do as we say.”",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html"
         }
       ]
     },
@@ -684,6 +614,104 @@
         {
           "name": "NYT > Top Stories",
           "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+      "facts": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Sports",
+      "date": "2026-12-29",
+      "title": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
+      "facts": "As Russia pummels Ukraine, Kyiv has fought back by striking transport links to the occupied Crimean Peninsula, destabilizing its residents.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "The Best Longevity Advice of 2026",
+      "facts": "These nine tips are backed by research and surprisingly simple.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2026/12/29/well/best-longevity-advice-2026.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+      "facts": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+      "facts": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years. Originally broadcast Nov. 2026.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NPR Topics: News",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "In Memoriam 2026: The Musicians We Lost",
+      "facts": "Music imprints on us through the people who make it, and the effect lingers after they are gone. We remember the singers, songwriters, instrumentalists and others the world of music lost in 2026.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NPR Topics: News",
+          "url": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+      "facts": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NPR Topics: News",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny"
         }
       ]
     }
