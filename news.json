@@ -1,45 +1,17 @@
 {
-  "updated_at": "2026-12-29 05:39 UTC",
+  "updated_at": "2026-12-29 08:41 UTC",
   "items": [
     {
       "zone": "Belgique",
-      "category": "Faits divers",
+      "category": "Sports",
       "date": "2026-12-29",
-      "title": "Climat - L'année 2026 a été marquée par une chaleur extrême",
-      "facts": "L'année 2026 restera dans l'histoire comme l'une des plus chaudes, voire la plus chaude jamais enregistrée, marquée par une chaleur extrême, ressort-il du bilan annuel du World Weather Attribution (WWA) publié mardi. L'impact du phénomène climatique naturel…",
+      "title": "Tadej Pogacar et Demi Vollering sacrés Champions des Champions par l'Equipe",
+      "facts": "Deux acteurs du monde du cyclisme, le Slovène Tadej Pogacar et la Néerlandaise Demi Vollering ont été désignés Champion des Champions pour l'année 2026 au traditionnel référendum du quotidien sportif français L'Equipe, dévoilé mardi. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/29/climat-lannee-2026-a-ete-marquee-par-une-chaleur-extreme-NYHMZUDSCZC37PQT3R5YLWJABM/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "Météo - Quelques éclaircies sous des températures froides",
-      "facts": "Ce matin, des éclaircies seront présentes surtout dans la moitié nord du pays. Au fil de la journée, le ciel deviendra partiellement à très nuageux dans de nombreuses régions avec le risque de quelques faibles pluies ou bruines, selon les prévisions de…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/29/meteo-quelques-eclaircies-sous-des-temperatures-froides-BEEL24WFJFBPHA37X2MEHQYCYM/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "Invasion de l'Ukraine - Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
-      "facts": "Des responsables ukrainien et russe ont annoncé un accord sur les listes en vue d'un prochain échange de prisonniers de guerre, prévu mercredi selon la partie ukrainienne, et entre mercredi et jeudi selon Moscou. ...",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/29/invasion-de-lukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine-PVO3PHA6WREQPDUEGEEGT67O5Q/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/29/tadej-pogacar-et-demi-vollering-sacres-champions-des-champions-par-lequipe-SMKM6GLF55FRDJR7CRIHRKCGHI/"
         }
       ]
     },
@@ -114,11 +86,39 @@
       ]
     },
     {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "Expulsée des États-Unis en Centrafrique, une femme trans cubaine contrainte de \"détransitionner\"",
+      "facts": "Expulsée des États-Unis en Centrafrique, une femme trans cubaine contrainte de \"détransitionner\"",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/28/expulsee-des-etats-unis-en-centrafrique-une-femme-trans-cubaine-contrainte-de-detransitionner-OGGJIQEBDZDU7I6J52UWFMAEYQ/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "L'ex-dirigeante du Bangladesh Hasina dit avoir été empêchée de rentrer dans son pays",
+      "facts": "L'ex-dirigeante du Bangladesh Hasina dit avoir été empêchée de rentrer dans son pays",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/28/lex-dirigeante-du-bangladesh-hasina-se-prepare-a-un-hypothetique-retour-dexil-3H4EQ2AHEVCQFME2YHNNVJB3GI/"
+        }
+      ]
+    },
+    {
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-29",
       "title": "El ataque de Estados Unidos abre una etapa de incertidumbre en el régimen cubano",
-      "facts": "El Gobierno de la isla exhibe una actitud de resistencia pétrea ante Trump, que ha mostrado su disposición a hablar con La Habana “por un breve periodo”",
+      "facts": "El Gobierno de la isla exhibe una actitud de resistencia pétrea ante Trump, que ha mostrado su disposición a hablar con La Habana “por un breve período”",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -131,11 +131,7 @@
         },
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html"
-        },
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/america/2026-12-29/miles-de-personas-en-la-habana-se-manifiestan-en-contra-del-ataque-de-ee-uu-este-suceso-confirma-que-no-desean-ningun-bien-a-la-nacion-cubana.html"
+          "url": "https://elpais.com/america/2026-12-29/el-laberinto-del-poder-en-cuba-quienes-mandan-en-la-isla.html"
         },
         {
           "name": "EL PAÍS: el periódico global",
@@ -144,6 +140,38 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-29/hasta-donde-esta-dispuesto-a-llegar-trump-en-cuba.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/28/6b32b8a5e4d4d897198b4584.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "Ataque de EE UU a Cuba, en vivo | La UE muestra su “preocupación” por el ataque, pero evita condenarlo",
+      "facts": "Trump amenaza con usar “una fuerza como nunca han visto” si la isla responde | Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "Miles de personas en La Habana se manifiestan en contra del ataque de EE UU: “Este suceso confirma que no desean ningún bien a la nación…",
+      "facts": "El Gobierno convocó a una concentración y marcha en respuesta al bombardeo aéreo ejecutado en la madrugada del lunes",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/america/2026-12-29/miles-de-personas-en-la-habana-se-manifiestan-en-contra-del-ataque-de-ee-uu-este-suceso-confirma-que-no-desean-ningun-bien-a-la-nacion-cubana.html"
         }
       ]
     },
@@ -158,6 +186,20 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/us/2026-12-29/marco-rubio-se-juega-su-futuro-politico-y-el-de-cuba-en-la-misma-partida.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "La desesperada búsqueda de 'una Delcy' cubana para la 'Cubastroika'",
+      "facts": "El secretario de Estado de EEUU, Marco Rubio, se lanzó en enero sin éxito a buscar en la isla la réplica del modelo político que él mismo implantó en Venezuela&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/28/6b329bdce85ece13778b4592.html"
         }
       ]
     },
@@ -221,27 +263,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-29",
-      "title": "EE.UU. bombardea por primera vez Cuba desde el triunfo castrista",
+      "title": "“No era una bomba, era la guerra”: EE.UU. bombardea por primera vez Cuba desde el triunfo castrista",
       "facts": "La Casa Blanca usó el argumento de destruir un programa de drones y misiles en el puerto de La Habana",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
           "url": "https://www.lavanguardia.com/internacional/20261229/11718428/bomba-guerra-ee-uu-bombardea-primera-vez-cuba-triunfo-castrista.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "Los cubanos, a la espera del cambio",
-      "facts": "La población civil sobrevive atrapada entre la resignación y el deseo de una vida más justa",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261228/11717989/cubanos-espera-cambio-eeuu-ataque-cuba.html"
         }
       ]
     },
@@ -260,10 +288,86 @@
       ]
     },
     {
+      "zone": "Espagne",
+      "category": "Économie",
+      "date": "2026-12-29",
+      "title": "Cuba, ¿libre?",
+      "facts": "El ataque de Trump genera en Europa tantas dudas como esperanza entre los cubanos",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/opinion/20261229/11718181/cuba-libre.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2026-12-29",
+      "title": "Bande de Gaza : 75 000 personnes ont été tuées depuis le début de la guerre, selon le ministère de la santé du Hamas",
+      "facts": "Ce bilan est dressé un peu plus d’un an après l’entrée en vigueur, en octobre 2025, du cessez-le-feu négocié par les Etats-Unis ; les bombardements israéliens sur le territoire palestinien ont diminué, sans jamais cesser.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/29/bande-de-gaza-75-000-personnes-ont-ete-tuees-depuis-le-debut-de-la-guerre-selon-le-ministere-de-la-sante-du-hamas_6826223_6325529.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-29",
+      "title": "L’armée cubaine ne représente pas une menace pour les Etats-Unis, contrairement à ce qu’affirme Donald Trump, estiment les experts",
+      "facts": "Le président américain a mis en ligne, pour justifier l’attaque de lundi 28 décembre, des photos montrant l’arsenal dont disposerait La Havane, mais plusieurs experts sont sceptiques quant au danger que représentent pour Washington les drones qui y…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/29/selon-les-experts-l-armee-cubaine-ne-represente-pas-une-menace-pour-les-etats-unis-contrairement-a-ce-qu-affirme-donald-trump_6826154_3210.html"
+        },
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/29/cuba-la-gauche-francaise-se-retrouve-dans-la-critique-de-donald-trump-malgre-quelques-divergences_6826153_823448.html"
+        },
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/28/cuba-donald-trump-peine-a-clarifier-sa-strategie-et-laisse-planer-le-doute-sur-la-possibilite-de-nouvelles-frappes_6826089_3210.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/pourquoi-les-etats-unis-ont-toujours-ete-obsedes-par-cuba-20261228"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/attaques-a-cuba-donald-trump-lance-des-raids-aeriens-sur-la-havane-pour-tenter-de-faire-capituler-le-regime-cubain-20261228"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/en-direct-frappes-americaines-a-cuba-l-ile-communiste-sous-la-menace-de-nouvelles-attaques-20261229"
+        }
+      ]
+    },
+    {
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-29",
-      "title": "EN DIRECT, guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
+      "title": "EN DIRECT, Cuba : une réunion d’urgence du Conseil de sécurité des Nations unies se tiendra mardi à 16 heures",
+      "facts": "« Le 29 décembre, à 10 heures, heure de New York, le Conseil de sécurité de l’ONU tiendra une réunion d’urgence demandée par la Russie et la Chine en lien avec l’usage illégal de la force par les Etats-Unis contre Cuba », a annoncé la mission russe auprès des…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies-se-tiendra-mardi-a-16-heures_6826037_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "EN DIRECT, guerre en Ukraine : Kiev et la Russie annoncent un échange de 700 prisonniers cette semaine",
       "facts": "Sur sa chaîne Telegram, Volodymyr Zelensky a déclaré lundi soir que la Russie préparait une offensive de grande ampleur, à la veille d’une deuxième trêve.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
@@ -284,40 +388,6 @@
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/international/article/2026/12/29/frappes-americaines-a-cuba-en-europe-des-reactions-prudentes-a-moscou-et-pekin-des-condamnations-non-denuees-d-arriere-pensees_6826187_3210.html"
-        },
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/28/cuba-donald-trump-peine-a-clarifier-sa-strategie-et-laisse-planer-le-doute-sur-la-possibilite-de-nouvelles-frappes_6826089_3210.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/attaques-a-cuba-donald-trump-lance-des-raids-aeriens-sur-la-havane-pour-tenter-de-faire-capituler-le-regime-cubain-20261228"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/trump-tacle-macron-et-l-appelle-a-se-concentrer-sur-la-revolution-francaise-plutot-que-sur-cuba-20261228"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/adolescent-je-n-avais-qu-une-envie-que-ce-regime-tombe-les-frappes-a-cuba-ravivent-le-fol-espoir-d-un-ecrivain-franco-cubain-en-exil-20261228"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/vive-le-peuple-cubain-fascines-par-le-castrisme-lfi-et-jean-luc-melenchon-en-premiere-ligne-pour-soutenir-cuba-20261228"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "Cuba : la gauche française se retrouve dans la critique de Donald Trump malgré quelques divergences",
-      "facts": "Réunis à Paris lundi 28 décembre, à l’appel du Parti communiste, élus et militants ont unanimement fustigé les bombardements américains sur La Havane et critiqué la « retenue » d’Emmanuel Macron. Les divisions sont apparues entre les sociaux-démocrates et les…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/29/cuba-la-gauche-francaise-se-retrouve-dans-la-critique-de-donald-trump-malgre-quelques-divergences_6826153_823448.html"
         }
       ]
     },
@@ -339,49 +409,13 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-29",
-      "title": "EN DIRECT, Cuba : « Cuba n’attaquera jamais les Etats-Unis, mais nous ne renoncerons jamais à notre droit souverain de nous défendre »…",
-      "facts": "Le chef de l’Etat cubain s’est exprimé à la télévision cubaine avant de rejoindre une manifestation devant l’ambassade américaine à La Havane. Lors d’une conférence de presse, Donald Trump a justifié les bombardements de lundi matin sur La Havane et envisagé…",
+      "title": "Marco Rubio, le consul d’Amérique latine qui se rêvait président de Cuba",
+      "facts": "PORTRAIT - Le secrétaire d’État américain, également conseiller à la sécurité nationale, est le principal architecte de la politique de Washington en Amérique latine.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-cuba-n-attaquera-jamais-les-etats-unis-mais-nous-ne-renoncerons-jamais-a-notre-droit-souverain-de-nous-defendre-affirme-le-president-miguel-diaz-canel_6826037_3210.html"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/pourquoi-les-etats-unis-ont-toujours-ete-obsedes-par-cuba-20261228"
-        },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/international/marco-rubio-le-consul-d-amerique-latine-qui-se-revait-president-de-cuba-20261228"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "L’actualité scientifique 2026 vue par « Le Monde » : retrouvez les 24 faits marquants et cinq personnalités de l’année",
-      "facts": "L’espoir d’un vaccin contre le cancer, le survol de la Lune par Artemis-2, des fossiles préhumains au Maroc… (Re)découvrez les temps forts de l’actualité scientifique et médicale, ainsi que les personnalités qui ont laissé leur empreinte sur l’année écoulée.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/sciences/article/2026/12/28/l-actualite-scientifique-2026-vue-par-le-monde-retrouvez-les-24-faits-marquants-et-cinq-personnalites-de-l-annee_6826075_1650684.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-29",
-      "title": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique",
-      "facts": "Lors d’un appel à son initiative avec son homologue finlandais, Alexandre Stubb, le président de la Russie a « présenté ses excuses » à la Finlande. Le missile identifié comme russe par Helsinki, avait été abattu dans son espace aérien le 23 décembre.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/28/missile-russe-abattu-en-finlande-vladimir-poutine-reconnait-la-responsabilite-de-la-russie-et-evoque-une-erreur-technique_6826073_3211.html"
         }
       ]
     },
@@ -403,21 +437,39 @@
       "zone": "Union européenne",
       "category": "Faits divers",
       "date": "2026-12-29",
-      "title": "Democrats vow to restrain Trump on Cuba once they take control of Congress in January",
-      "facts": "Trump has insisted that Cuban drones posed a “direct threat” to the US homeland, providing no evidence, and US military officials have not publicly highlighted any military threat from Cuba during his time in office.",
+      "title": "Protesters in US cities rally against Trump’s military strikes on Cuba",
+      "facts": "Protesters in New York and Washington rally against US strikes on Cuba, condemning military intervention and backing Cuban sovereignty.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/29/protesters-in-us-cities-rally-against-trumps-military-strikes-on-cuba"
+        },
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january"
         },
         {
           "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/28/eu-urges-trump-to-show-restraint-after-us-strikes-on-cuba"
+          "url": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-29",
+      "title": "Latest news bulletin | December 29th, 2026 – Morning",
+      "facts": "Catch up with the most important stories from around Europe and beyond this December 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-morning"
         },
         {
           "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/28/trump-says-cuba-has-been-a-base-for-foreign-powers-following-strikes-on-havana"
+          "url": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-evening"
         }
       ]
     },
@@ -453,20 +505,6 @@
       "zone": "Union européenne",
       "category": "Faits divers",
       "date": "2026-12-29",
-      "title": "Protests erupt in Rome and Berlin over US strikes on Cuba",
-      "facts": "Demonstrators gathered outside United States embassies in Rome and Berlin on Monday 28 December 2026 to protest against American airstrikes on Cuba. The protests come amid a major diplomatic rupture between Washington and Havana.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-29",
       "title": "Cameroon: Death toll rises to 21 after crowd crush before French rap star’s concert",
       "facts": "Abandoned shoes and personal belongings lay scattered outside Yaoundé’s Military Stadium on Sunday 27 December 2026, the day after a deadly crowd crush ahead of a concert by a French rap star. At least 21 people were killed and 31 others injured, according to…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -474,20 +512,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/video/2026/12/28/cameroon-death-toll-rises-to-21-after-crowd-crush-before-french-rap-stars-concert"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-29",
-      "title": "Latest news bulletin | December 28th, 2026 – Evening",
-      "facts": "Catch up with the most important stories from around Europe and beyond this December 28th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-evening"
         }
       ]
     },
@@ -554,6 +578,14 @@
         {
           "name": "NYT > Top Stories",
           "url": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html"
+        },
+        {
+          "name": "NPR Topics: News",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast"
+        },
+        {
+          "name": "Home - CBSNews.com",
+          "url": "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/"
         }
       ]
     },
@@ -575,6 +607,38 @@
       "zone": "États-Unis",
       "category": "Faits divers",
       "date": "2026-12-29",
+      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+      "facts": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NPR Topics: News",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2026-12-29",
+      "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+      "facts": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NPR Topics: News",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+        },
+        {
+          "name": "Home - CBSNews.com",
+          "url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2026-12-29",
       "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
       "facts": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -589,13 +653,13 @@
       "zone": "États-Unis",
       "category": "Faits divers",
       "date": "2026-12-29",
-      "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-      "facts": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+      "title": "Russia targeting U.K. banks could impact Americans, experts warn",
+      "facts": "Ukraine says Russia will target London as a global financial hub. Experts tell CBS News it already is, and it could impact \"ordinary American citizens.\"",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "NPR Topics: News",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
+          "name": "Home - CBSNews.com",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/"
         }
       ]
     },
@@ -610,34 +674,6 @@
         {
           "name": "Home - CBSNews.com",
           "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "1 dead, 5 injured after Sikh temple shooting in Northern California",
-      "facts": "Investigators say there's no indication the Sikh community was intentionally targeted in Sunday's mass shooting at a temple in Northern California.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Home - CBSNews.com",
-          "url": "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-29",
-      "title": "\"Wishing Wall\" invites you to get involved in the Times Square ball drop from anywhere",
-      "facts": "The \"Wishing Wall\" invites people to jot down their hopes and dreams for 2027, which gets printed onto the confetti used to ring in the new year in Times Square, showering down on a million or so people. Tony Dokoupil has the story.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Home - CBSNews.com",
-          "url": "https://www.cbsnews.com/video/wishing-wall-invites-involved-times-square-ball-drop-from-anywhere/"
         }
       ]
     }
