@@ -1,17 +1,91 @@
 {
-  "updated_at": "2026-12-30 04:43 UTC",
+  "updated_at": "2026-12-30 08:41 UTC",
   "items": [
     {
       "zone": "Belgique",
-      "category": "Politique",
+      "category": "Sports",
       "date": "2026-12-30",
-      "title": "Attaque contre Cuba - Trump qualifie d'\"extrêmement bonnes\" les discussions que mène Rubio avec Cuba",
-      "facts": "Donald Trump a assuré que le chef de la diplomatie américaine Marco Rubio menait des \"discussions extrêmement bonnes\" avec Cuba, après les frappes menées par les États-Unis. ...",
+      "title": "NBA - Pour le retour de Daimian Lillard, Portland - avec Camara - s'impose face à Brooklyn (2)",
+      "facts": "Portland Trail Blazers s'est imposé avec Toumani Camara, 132-118 face à Brooklyn lors des rencontres disputées mardi dans le championnat nord-américain de basket (NBA). ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/30/attaque-contre-cuba-trump-qualifie-dextremement-bonnes-les-discussions-que-mene-rubio-avec-cuba-NUHV37HABJEEXHL6WVUYCRATBE/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/30/nba-pour-le-retour-de-daimian-lillard-portland-avec-camara-simpose-face-a-brooklyn-2-4W6DTB27SFDFVNQWULJGJCY5XU/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-30",
+      "title": "Effondrement d'un immeuble en Allemagne : le corps d'une huitième victime retrouvé",
+      "facts": "Les pompiers ont retrouvé le corps de la dernière personne portée disparue dans les décombres de l'immeuble d'appartements effondré à Leverkusen, en Allemagne, a annoncé la chaîne de télévision Westdeutscher Rundfunk (WDR). Le bilan s'élève désormais à huit…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/30/effondrement-dun-immeuble-en-allemagne-le-corps-dune-huitieme-victime-retrouve-TBHEFBF2UJF5HLRARX46223WPU/"
+        },
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/30/allemagne-un-septieme-corps-retrouve-dans-limmeuble-effondre-a-leverkusen-5FFL5DONUBBC5DJKMRHZ7PJSK4/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Sports",
+      "date": "2026-12-30",
+      "title": "Trois morts dans un accident de bateaux près de Rio, le gardien de Santos porté disparu",
+      "facts": "Un accident impliquant des bateaux à moteur a fait au moins trois morts mardi dans l'État brésilien de Rio de Janeiro, selon des sources officielles. Le gardien de but du club de football de Santos, Diógenes, est toujours porté disparu. Sa mère, son bébé de…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/30/trois-morts-dans-un-accident-de-bateaux-pres-de-rio-le-gardien-de-santos-porte-disparu-TS2667OM7FCCLJY32ONDT4EFZU/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Économie",
+      "date": "2026-12-30",
+      "title": "Bourses: Tokyo et Séoul se sont envolées de plus de 20% en 2026 grâce aux puces IA",
+      "facts": "Les Bourses asiatiques ont hésité mercredi dans des volumes restreints, pour leur dernier jour de cotation d'une année 2026 marquée par une envolée de plus de 20% pour Tokyo et Séoul grâce au boom des semi-conducteurs alimentant l'IA. ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/30/bourses-tokyo-et-seoul-se-sont-envolees-de-plus-de-20-en-2026-grace-aux-puces-ia-IA3LLUSEMRHWPFPEFSADALDVPY/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Économie",
+      "date": "2026-12-30",
+      "title": "La Défense accélère des achats de munitions pour garantir l'effort de 2 % en 2026",
+      "facts": "La Défense accélère l'achat de munitions urgentes pour garantir l'effort de 2 % du produit intérieur brut (PIB) en 2026 conformément à la norme Otan, a indiqué le cabinet de Theo Francken mardi soir. ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/30/la-defense-accelere-des-achats-de-munitions-pour-garantir-leffort-de-2-en-2026-M3IL4ZGBBZFVBGYD5LZCD7MQJM/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Économie",
+      "date": "2026-12-30",
+      "title": "Une année record à 51 milliards pour les fusions-acquisitions en Belgique",
+      "facts": "Le marché belge des fusions-acquisitions clôt la deuxième meilleure année de son histoire, rapporte L'Echo mercredi. Avec plus de 50,7 milliards d'euros, il s'agit du bilan le plus élevé depuis 2015. ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/30/une-annee-record-a-51-milliards-pour-les-fusions-acquisitions-en-belgique-EFMU7EW5BFCERA24INVONOVVXA/"
         }
       ]
     },
@@ -30,86 +104,32 @@
       ]
     },
     {
-      "zone": "Belgique",
+      "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-30",
-      "title": "Cuba: dans Casablanca traumatisée, entre envie de routine festive et peur d'escalade guerrière",
-      "facts": "Cuba: dans Casablanca traumatisée, entre envie de routine festive et peur d'escalade guerrière",
+      "title": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
+      "facts": "“Tenemos Groenlandia, tenemos Venezuela y están pasando otras muchas cosas”, ha presumido el presidente estadounidense en una deslucida cita a la que faltaron varios dirigentes de la región",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/29/cuba-dans-casablanca-traumatisee-entre-envie-de-routine-festive-et-peur-descalade-guerriere-RBM7RFGPD5AONNVHQ5F2DHBV4A/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "Un garçon de 11 ans devient le chef spirituel du bouddhisme mongol, au risque d'irriter Pékin",
-      "facts": "Un garçon de 11 ans devient le chef spirituel du bouddhisme mongol, au risque d'irriter Pékin",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html"
+        },
         {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/29/un-garcon-de-11-ans-devient-le-chef-spirituel-du-bouddhisme-mongol-au-risque-dirriter-pekin-PQLTOIJOONGQ7KSX7CBFN3P7ZY/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "Habemus canem! Le Vatican publie des photos du chiot papal",
-      "facts": "Habemus canem! Le Vatican publie des photos du chiot papal",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/america/2026-12-29/miedo-incertidumbre-y-lagrimas-en-casablanca-tras-el-bombardeo-de-trump.html"
+        },
         {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/29/habemus-canem-le-vatican-publie-des-photos-du-chiot-papal-BIS5X34O6RB3DJBOMAW75TY7SU/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Économie",
-      "date": "2026-12-30",
-      "title": "Nouvelle augmentation du prix des cigarettes au 1er janvier",
-      "facts": "Nouvelle augmentation du prix des cigarettes au 1er janvier",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/30/6b344a6521efa07f718b45b3.html"
+        },
         {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/29/nouvelle-augmentation-du-prix-des-cigarettes-au-1er-janvier-TZ6H7DSKUNEFPD7NB3VJNSB6LY/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
-      "facts": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/29/6b33c84cfc6c83b4148b4588.html"
+        },
         {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/29/joseph-menconi-figure-du-grand-banditisme-corse-assassine-a-cannes-OQ4MGS47NFADJDXAYZHFE555TU/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "Frappes américaines contre Cuba : choses vues et entendues",
-      "facts": "Frappes américaines contre Cuba : choses vues et entendues",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/29/frappes-americaines-contre-cuba-choses-vues-choses-entendues-a-la-havane-et-ailleurs-dans-le-monde-ESPUUJMBKVB6DGLJFG2BSHAKDU/"
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20261230/11719024/ataque-habana-marco-rubio-reanuda-dificil-busqueda-delcy-cubano.html"
         }
       ]
     },
@@ -117,18 +137,98 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-30",
-      "title": "Feijóo pone fecha a su investidura mientras Abascal deja en el aire el acuerdo de Gobierno",
-      "facts": "El líder del PP se someterá a la votación para ser investido el 12 y el 13 de enero, aunque el de Vox solo le garantiza su voto afirmativo y de momento ningún otro pacto de estabilidad",
+      "title": "El juez Ignacio de Torres Guajardo, un karateka de cinturón negro al frente del juicio contra Begoña Gómez",
+      "facts": "El magistrado de la Audiencia de Madrid, de la asociación moderada Francisco de Vitoria, lleva más de 25 años en la carrera judicial y tiene una tesis doctoral sobre las víctimas de los delitos sexuales",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html"
-        },
+          "url": "https://elpais.com/espana/2026-12-30/el-juez-ignacio-de-torres-guajardo-un-karateka-de-cinturon-negro-al-frente-del-juicio-contra-begona-gomez.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-30",
+      "title": "Madrid concede ocho semanas extra de permiso de maternidad a las empleadas municipales y solo una a los hombres",
+      "facts": "Un trabajador que adoptó una niña denuncia la desigualdad entre padres y madres, una diferencia que el consistorio atribuye al convenio de 2019 y que los sindicatos sostienen que puede actualizarse sin necesidad de renegociarlo",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-29/abascal-exige-a-feijoo-que-su-pacto-este-por-encima-de-los-compromisos-europeos-del-pp.html"
+          "url": "https://elpais.com/espana/madrid/2026-12-30/madrid-concede-ocho-semanas-extra-de-permiso-de-maternidad-a-las-empleadas-municipales-mujeres-y-solo-una-a-los-hombres.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-30",
+      "title": "Detenido en Barcelona el presunto autor del ciberataque que afectó a la DGT",
+      "facts": "La Guardia Civil ha arrestado a un hombre que atacó los sistemas de tráfico con una herramienta de inteligencia artificial",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html"
         },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/vida/20261230/11719268/detenido-barcelona-sospechoso-ciberataque-dgt.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-30",
+      "title": "El mundo no empeora, mejora: 42 buenas noticias para empezar 2027 con optimismo",
+      "facts": "Una lista con datos positivos para el año nuevo, en la ‘newsletter’ de Kiko Llaneras",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/actualidad/newsletter-kiko-llaneras/2026-12-30/el-mundo-no-empeora-mejora-42-buenas-noticias-para-empezar-2027-con-optimismo.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-30",
+      "title": "La mansión en una atalaya de Zarautz que debe demolerse podrá acabar con una multa millonaria a todos los implicados",
+      "facts": "Parapentistas de Gipuzkoa advierten de que cargos del PNV en Aia y promotores del chalé con 11 dormitorios se exponen a una causa penal por la construcción ilegal",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/espana/2026-12-30/la-mansion-en-una-atalaya-de-zarautz-que-debe-demolerse-podra-acabar-con-una-multa-millonaria-a-todos-los-implicados.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Économie",
+      "date": "2026-12-30",
+      "title": "Menú de Nochevieja en formato bufé para no pisar la cocina en la cena",
+      "facts": "Ideas sencillas para un banquete que se puede preparar con antelación y te ahorra los 45 viajes a la cocina mientras los demás disfrutan de la última comida del año",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/gastronomia/el-comidista/2026-12-30/menu-de-nochevieja-en-formato-bufe-para-no-pisar-la-cocina-en-la-cena.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Sports",
+      "date": "2026-12-30",
+      "title": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
+      "facts": "El líder del PP, que se someterá al debate de investidura el 12 y 13 de enero, aboga por un Gobierno \"estable\" y empuja al partido de Abascal a formar parte del Consejo de Ministros&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
           "name": "Portada // elmundo",
           "url": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html"
@@ -138,74 +238,8 @@
           "url": "https://www.elmundo.es/economia/2026/12/29/6b33811121efa091028b45a2.html"
         },
         {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/30/6b33c931e4d4d889758b45aa.html"
-        },
-        {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261229/11718882/feijoo-propuesto-rey-candidato-investidura.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Sports",
-      "date": "2026-12-30",
-      "title": "La ONU escenifica el aislamiento internacional de Trump en su ataque a Cuba",
-      "facts": "La abrumadora mayoría de los participantes en el Consejo de Seguridad convocado de urgencia tras la operación militar de EE UU critica que vulnera la legalidad",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/america/2026-12-29/la-onu-escenifica-el-aislamiento-internacional-de-trump-en-su-ataque-a-cuba.html"
-        },
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/internacional/2026-12-29/la-union-europea-expresa-su-preocupacion-por-el-ataque-a-cuba-pero-evita-el-choque-con-trump.html"
-        },
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/espana/2026-12-29/el-apoyo-sin-fisuras-al-ataque-a-cuba-distancia-a-abascal-de-sus-socios-de-la-ultraderecha-europea.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/economia/2026/12/30/6b32456fe4d4d8c71a8b4577.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/29/6b33c84cfc6c83b4148b4588.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "El Gobierno cubano aumenta la vigilancia domiciliaria y las detenciones de activistas y opositores tras el ataque de Estados Unidos",
-      "facts": "Las organizaciones que abogan por los derechos de los presos políticos y documentan el acoso a los críticos denuncian cinco arrestos",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/america/2026-12-29/el-gobierno-cubano-aumenta-la-vigilancia-domiciliaria-y-las-detenciones-de-activistas-y-opositores-tras-el-ataque-de-estados-unidos.html"
-        },
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/us/2026-12-29/alina-fernandez-hija-de-fidel-castro-respalda-la-presion-de-estados-unidos-sobre-cuba.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "La Oreja de Van Gogh: dentro de una gira que convirtió lo imposible en una hazaña",
-      "facts": "El grupo donostiarra pone el miércoles en Madrid el broche a un exitoso ‘tour’ que ha discurrido entre el fervor de los escenarios y una extraña controversia en las redes sociales",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/cultura/2026-12-29/la-oreja-de-van-gogh-dentro-de-una-gira-que-convirtio-lo-imposible-en-una-hazana.html"
+          "url": "https://www.lavanguardia.com/politica/20261230/11719051/feijoo-sera-investido-dia-13-aun-vox-estara-gobierno.html"
         }
       ]
     },
@@ -255,6 +289,20 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-30",
+      "title": "Victoria Otero: \"Estamos viviendo la revolución industrial de las matemáticas\"",
+      "facts": "La presidenta de la Real Sociedad Matemática Española reivindica el esfuerzo intelectual frente a la IA y advierte del peligro de que las grandes tecnológicas decidan qué matemáticas merece la pena investigar&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/ciencia/2026/12/30/6b32b3d8e85ecee81b8b459d.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-30",
       "title": "El abrelatas de Abascal",
       "facts": "Abascal reprocha a Feijóo que quiera echar al PSOE pero pacte con los socialistas en Bruselas",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -269,13 +317,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-30",
-      "title": "Armengol traslada al Rey que el PSOE no apoyará a un gobierno “retrógrado y entregado a la extrema derecha”",
-      "facts": "La presidenta de la gestora del PSOE lamenta que un mes después de las elecciones las negociaciones entre PP y Vox “siguen siendo de absoluta oscuridad sin las luces y taquígrafos que nos exigían&nbsp;",
+      "title": "Illa, negociar o resistir",
+      "facts": "Illa, negociar o resistir",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261229/11718856/armengol-traslada-rey-preocupacion-psoe-gobierno-entregado-extrema-derecha.html"
+          "url": "https://www.lavanguardia.com/politica/20261230/11719015/illa-negociar-resistir.html"
         }
       ]
     },
@@ -295,15 +343,15 @@
     },
     {
       "zone": "Espagne",
-      "category": "Économie",
+      "category": "Faits divers",
       "date": "2026-12-30",
-      "title": "El Cercle d'Economia avisa al nuevo Gobierno que sería “inaceptable” una recentralización",
-      "facts": "La entidad carga contra Vox y reclama no alterar unilateralmente los consensos de la España democrática: el compromiso europeo, el modelo territorial y el estado del bienestar",
+      "title": "Los cascos azules españoles se marchan de Líbano... sin cumplir la misión",
+      "facts": "La Fuerza Provisional de Naciones Unidas en Líbano (Finul) dejará de operar con su actual mandato el próximo 31 de diciembre",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/economia/20261229/11718635/cercle-d-economia-avisa-nuevo-gobierno-seria-inaceptable-recentralizacion.html"
+          "url": "https://www.lavanguardia.com/politica/20261230/11719003/cascos-azules-espanoles-marchan-libano-cumplir-mision.html"
         }
       ]
     },
@@ -311,13 +359,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2026-12-30",
-      "title": "Guevara en Madrid",
-      "facts": "Cauta reacción de la derecha española ante el ataque de Estados Unidos a la depauperada Cuba",
+      "title": "Resistir o cambio, la agresión de EE.UU. divide a los cubanos",
+      "facts": "El Gobierno llama a cerrar filas pero la población teme una escalada bélica",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261229/11718607/guevara-madrid-cuba.html"
+          "url": "https://www.lavanguardia.com/internacional/20261230/11719091/agresion-ee-uu-divide-cubanos-ganas-resistir-deseos-cambio.html"
         }
       ]
     },
@@ -325,27 +373,35 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-30",
-      "title": "La France à l’heure du déclassement : le logement, pierre angulaire du sentiment de relégation",
-      "facts": "« La peur du déclassement français » (4/10). Taux d’intérêt, coût des constructions, fin des niches fiscales… il n’a jamais été aussi compliqué d’accéder à la propriété en France.",
+      "title": "Cuba : à l’ONU, les Etats-Unis rejouent, de manière peu crédible, la crise des missiles de 1962",
+      "facts": "Au cours d’une réunion d’urgence convoquée à la demande de La Havane par la Chine et la Russie, Washington a tenté de justifier, mardi, ses frappes contre l’île communiste. Une mise en scène qui évoque un remake désolant d’un célèbre épisode de la guerre…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/30/la-france-a-l-heure-du-declassement-le-logement-pierre-angulaire-du-sentiment-de-relegation_6826485_3224.html"
+          "url": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-au-conseil-de-securite-de-l-onu-les-etats-unis-rejouent-de-maniere-peu-credible-la-crise-des-missiles-de-1962_6826556_3210.html"
         }
       ]
     },
     {
       "zone": "France",
-      "category": "Faits divers",
+      "category": "Politique",
       "date": "2026-12-30",
-      "title": "EN DIRECT, guerre en Ukraine : un mort et un blessé dans de nouvelles attaques contre Kiev",
-      "facts": "Une pause de 48 heures dans les combats – la deuxième des trois trêves de Noël et du Nouvel An négociées par les Etats-Unis – doit entrer en vigueur mercredi soir.",
+      "title": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives inaccessibles mercredi matin",
+      "facts": "Selon le site spécialisé dans les fuites de données FrenchBreaches, qui a repéré l’attaque, il s’agirait du même pirate qui a visé la direction générale des finances publiques lors d’un autre piratage, dans la nuit du 23 au 24 décembre.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-mort-et-un-blesse-dans-de-nouvelles-attaques-contre-kiev_6825724_3210.html"
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/politique/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates-20261230"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/trente-cinq-millions-de-proprietaires-pourraient-avoir-ete-pirates-apres-la-cyberattaque-des-services-du-cadastre-20261229"
         }
       ]
     },
@@ -367,59 +423,17 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-30",
-      "title": "Congo-Brazzaville : libération de Jean-Marie Michel Mokoko et André Okombi Salissa, figures de l’opposition graciées par le président Denis…",
-      "facts": "Les deux hommes, ex-chef d’Etat-major et ancien ministre, tous deux candidats à l’élection présidentielle de 2016, avaient été condamnés en 2018 et 2019 à vingt ans de prison.",
+      "title": "Cuba : « Le peuple cubain mérite de pouvoir déterminer qui le dirige », selon Marco Rubio",
+      "facts": "« Nous ne voulons pas de mainmise. Nous ne voulons pas de domination », a déclaré le chef de la diplomatie américaine au cours du dîner, mardi soir, dans la résidence de Mar-a-Lago de Donald Trump, à Palm Beach (Floride), rassemblant des dirigeants…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-30",
-      "title": "Décès de Paul Jorion, anthropologue et économiste belge qui avait anticipé la crise des subprimes",
-      "facts": "Auteur de nombreux essais, Paul Jorion a d’abord enseigné l’anthropologie sociale à Bruxelles et à Cambridge avant de s’intéresser à la finance.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/deces-de-paul-jorion-anthropologue-et-economiste-belge-qui-avait-anticipe-la-crise-des-subprimes_6826450_3382.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-30",
-      "title": "EN DIRECT, Cuba : Donald Trump qualifie d’« extrêmement bonnes » les discussions que mène Marco Rubio avec La Havane",
-      "facts": "Le président américain a expliqué que son secrétaire d’Etat avait exposé aux autorités cubaines les « conditions » des Etats-Unis et a assuré que Marco Rubio échangeait en permanence avec des responsables cubains.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-la-havane_6826037_3210.html"
+          "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-selon-marco-rubio_6826037_3210.html"
         },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/en-direct-frappes-americaines-a-cuba-l-ile-communiste-sous-la-menace-de-nouvelles-attaques-20261229"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-30",
-      "title": "Le Brésil, interdit d’exporter sa viande et son miel vers l’Union européenne, envisage des mesures de « réciprocité »",
-      "facts": "Brasilia dénonce un traitement discriminatoire de l’UE et menace d’utiliser tous les recours juridiques pour défendre ses exportations agricoles.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/30/le-bresil-interdit-d-exporter-sa-viande-et-son-miel-vers-l-union-europeenne-envisage-des-mesures-de-reciprocite_6826417_3234.html"
+          "url": "https://www.lefigaro.fr/international/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-et-quelle-direction-son-pays-peut-prendre-affirme-marco-rubio-20261230"
         }
       ]
     },
@@ -427,13 +441,111 @@
       "zone": "France",
       "category": "Politique",
       "date": "2026-12-30",
-      "title": "Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4",
-      "facts": "Le groupe travaille avec le FBI pour identifier l’auteur du vol, qui a exploité « une vulnérabilité impliquant un identifiant d’employé » pour s’introduire dans un espace en ligne isolé, réservé aux tests.",
+      "title": "Gaëtan Bruel, président du CNC : « Le modèle français du cinéma n’a jamais été aussi utile »",
+      "facts": "Les salles de cinéma françaises ont enregistré 190 millions d’entrées en 2026, leur meilleur résultat depuis 2020. Un motif de satisfaction pour le président du Centre national de la cinématographie et de l’image animé qui redoute néanmoins, dans un entretien…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html"
+          "url": "https://www.lemonde.fr/economie/article/2026/12/30/gaetan-bruel-president-du-cnc-le-modele-francais-du-cinema-n-a-jamais-ete-aussi-utile_6826562_3234.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-30",
+      "title": "La Corée du Sud accuse la Corée du Nord d’avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record",
+      "facts": "Outre le piratage spectaculaire de Binance, le FBI accuse Pyongyang d’avoir « agressivement ciblé des personnes travaillant dans les secteurs des cryptomonnaies et du Web3, en recourant à des techniques trompeuses d’ingénierie sociale ».",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-30",
+      "title": "En Egypte, l’heure de vérité pour le site d’information « Mada Masr », épine dans le pied du régime Al-Sissi",
+      "facts": "Rare média indépendant encore en activité en Egypte, le site joue sa survie, mercredi 30 décembre, lors d’un procès en appel. En première instance, la justice en avait ordonné la fermeture pour défaut de licence. Depuis sa création, en 2013, l’organe…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/30/en-egypte-l-heure-de-verite-pour-le-site-d-information-mada-masr-epine-dans-le-pied-du-regime-al-sissi_6826558_3212.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-30",
+      "title": "Bombardements américains à Cuba : les démocrates comptent mettre la pression sur Donald Trump au Congrès",
+      "facts": "Au lendemain de l’attaque contre La Havane, la nouvelle majorité démocrate, qui doit s’installer, le 3 janvier, à la Chambre des représentants et au Sénat, semble décidée à brider les ambitions de la Maison Blanche en matière d’intervention militaire. Le…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-les-democrates-comptent-mettre-la-pression-sur-donald-trump-au-congres_6826552_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-30",
+      "title": "Guerre en Ukraine : 223 mineurs bloqués sous terre après des frappes russes sur le réseau électrique",
+      "facts": "Des frappes russes contre les infrastructures énergétiques ukrainiennes ont provoqué d’importantes coupures d’électricité, notamment à Kryvy Rig et à Kharkiv.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-223-mineurs-bloques-sous-terre-apres-des-frappes-russes-sur-le-reseau-electrique-20261230"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2026-12-30",
+      "title": "« Dans quelques mois, Kramatorsk sera entièrement rasée » : dans le Donbass, les Ukrainiens s’accrochent aux villes-forteresses pilonnées…",
+      "facts": "REPORTAGE - L’armée ukrainienne tient le front, mais, à coups de bombes, de missiles et de drones, la Russie étend de plus en plus loin les ravages de la guerre. Elle cherche à faire plier la population civile.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/dans-quelques-mois-kramatorsk-sera-entierement-rasee-dans-le-donbass-les-ukrainiens-s-accrochent-aux-villes-forteresses-pilonnees-par-les-russes-20261229"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-30",
+      "title": "Impôts, comptes bancaires… Pourquoi l’État peine-t-il à protéger les données des Français ?",
+      "facts": "INFOGRAPHIE – Entre 2024 et 2026, près d’une cyberattaque sur trois recensée en France visait l’administration publique, une proportion supérieure à celles observées en Allemagne et au Royaume-Uni.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/impots-comptes-bancaires-pourquoi-l-etat-peine-t-il-a-proteger-les-donnees-des-francais-20261208"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-30",
+      "title": "«Peu de ministères sont au niveau requis» : face à l’intensification des cyberattaques, les inquiétantes failles de l’État",
+      "facts": "DÉCRYPTAGE - Plan d’investissement, loi spécifique, unité de cyberdéfense… Dans un contexte budgétaire tendu, le gouvernement cherche la parade face aux intrusions qui se multiplient.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/conjoncture/l-etat-a-la-peine-pour-proteger-ses-administrations-contre-les-cyberattaques-20261229"
         }
       ]
     },
@@ -448,70 +560,90 @@
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/international/nous-souhaitons-voir-dans-l-ideal-un-cuba-libre-ces-nombreuses-zones-d-ombre-autour-de-l-operation-americaine-20261229"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/nous-n-avons-pas-de-bouton-d-arret-les-options-limitees-des-democrates-pour-empecher-une-nouvelle-attaque-contre-cuba-20261229"
         }
       ]
     },
     {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-30",
-      "title": "Qui est Miguel Diaz-Canel, le président cubain propulsé au premier plan après les frappes américaines ?",
-      "facts": "PORTRAIT - Le dirigeant a condamné des attaques «injustifiées» après la frappe menée par Washington à La Havane. Au pouvoir depuis 2018, il est directement visé par des sanctions américaines depuis 2025.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/qui-est-miguel-diaz-canel-le-president-cubain-propulse-au-premier-plan-apres-les-frappes-americaines-20261229"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/apres-les-frappes-americaines-la-diaspora-cubaine-en-france-partagee-entre-soulagement-et-rejet-de-l-ingerence-de-trump-20261229"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Sports",
-      "date": "2026-12-30",
-      "title": "Stations d’écoute, drones, bases aériennes… Ces possibles prochaines cibles à Cuba dans le viseur de Washington",
-      "facts": "DÉCRYPTAGE - Les équipements militaires cubains sont vétustes et ne devraient pas gêner d’éventuelles opérations aériennes américaines. Mais les États-Unis soupçonnent l’île d’abriter des armements plus modernes.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/stations-d-ecoute-drones-bases-aeriennes-ces-possibles-prochaines-cibles-a-cuba-dans-le-viseur-de-washington-20261229"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-30",
-      "title": "Qu’est-ce que le «GAESA», ce puissant conglomérat militaire qui contrôle des pans entiers de l’économie cubaine ?",
-      "facts": "Du tourisme aux banques en passant par le commerce et la logistique, ce conglomérat contrôlé par l’armée cubaine est dans le viseur de Donald Trump depuis plusieurs mois.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/conjoncture/qu-est-ce-que-le-gaesa-ce-puissant-conglomerat-militaire-qui-controle-des-pans-entiers-de-l-economie-cubaine-20261229"
-        }
-      ]
-    },
-    {
-      "zone": "France",
+      "zone": "Union européenne",
       "category": "Faits divers",
       "date": "2026-12-30",
-      "title": "De Cuba sous embargo au soleil de la Floride, l’incroyable destin d’Alina Fernández, la fille illégitime et rebelle de Fidel Castro",
-      "facts": "PORTRAIT.- Au lendemain des frappes américaines sur Cuba, Alina Fernández espère toujours voir tomber le régime instauré par son père. De son enfance à La Havane à sa fuite rocambolesque vers les États-Unis, retour sur le parcours de la fille d’«El…",
+      "title": "Thousands carry flaming torches through Edinburgh to kick off Hogmanay",
+      "facts": "Around 15,000 torchbearers lit up Edinburgh’s Old Town as Hogmanay began, with Vikings, Celtic performers and pipe bands leading a fiery procession.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://madame.lefigaro.fr/societe/de-cuba-sous-embargo-au-soleil-de-la-floride-l-incroyable-destin-d-alina-fernandez-la-fille-illegitime-et-rebelle-de-fidel-castro-20261229"
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/30/thousands-carry-flaming-torches-through-edinburgh-to-kick-off-hogmanay"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-30",
+      "title": "Trump hails 'extremely good' Cuba talks, suggests Iran could have supplied some weaponry",
+      "facts": "Washington insisted its attack had been justified and that Cuba posed a military threat to the United States, a claim rejected by Havana and questioned by analysts.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-30",
+      "title": "Behind the lights: Moscow's lavish New Year displays try to mask fifth year of war with Ukraine",
+      "facts": "Before New Year, Russian authorities try to create an illusion of normal peaceful life. In year five of the full-scale war on Ukraine, over 3 billion roubles (€34 million) go on festive decorations in Russian cities.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/30/behind-the-lights-moscows-lavish-new-year-displays-try-to-mask-fifth-year-of-war-with-ukra"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2026-12-30",
+      "title": "Latest news bulletin | December 30th, 2026 – Morning",
+      "facts": "Catch up with the most important stories from around Europe and beyond this December 30th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-morning"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-30",
+      "title": "Taiwan says Trump's repeated suggestions the island is part of China hurt chip supply chain efforts",
+      "facts": "The dispute follows a social media post Sunday in which Trump said almost all chips are made 'in China (Taiwan!)' and other remarks in recent days that have raised questions about whether Washington is changing its position.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-30",
+      "title": "North Korea's Kim Jong Un condemns US strikes on Cuba, vows bigger nuclear arsenal",
+      "facts": "In a speech Tuesday to the Supreme People's Assembly, the country's rubber-stamp parliament, Kim called the United States a \"rogue state\" that has destabilised the international order.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/30/north-korean-leader-condemns-us-attack-on-cuba-pledging-bigger-nuclear-arsenal-to-protect-"
         }
       ]
     },
@@ -540,154 +672,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/video/2026/12/29/historic-french-paper-mill-keeps-centuries-old-craft-alive"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
-      "facts": "Maria Zakharova, a spokesperson for Russia's foreign ministry, has described the attack on Havana as an \"unprovoked act of aggression.\"",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana"
-        },
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/29/un-chief-guterres-says-us-strikes-on-cuba-violated-international-law"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-30",
-      "title": "Latest news bulletin | December 29th, 2026 – Evening",
-      "facts": "Catch up with the most important stories from around Europe and beyond this December 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-evening"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "Russia planning massive attack before New Year truce, Zelenskyy warns",
-      "facts": "The US brokered three festive 48-hour ceasefires between Russia and Ukraine covering Christmas, New Year and Orthodox Christmas in early January.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "Two astronauts successfully replace International Space Station cooling pump",
-      "facts": "A pump on one of the International Space Station's two cooling systems failed on 21 December, prompting urgent repairs.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
-      "facts": "The 75,000-person toll does not include deaths due to \"cold, malnutrition, disease, severe weather or the collapse of buildings,\" health authorities said.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
-      "facts": "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-      "facts": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Sports",
-      "date": "2026-12-30",
-      "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
-      "facts": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack, but offered Cuba little beyond words.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html"
-        },
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "Portland Names a New Villain in Its Drug Crisis: Recycling",
-      "facts": "Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "The Best Longevity Advice of 2026",
-      "facts": "These nine tips are backed by research and surprisingly simple.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/29/well/best-longevity-advice-2026.html"
         }
       ]
     }
