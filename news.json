@@ -1,66 +1,6 @@
 {
-  "updated_at": "2026-12-31 00:28 UTC",
+  "updated_at": "2026-12-31 04:42 UTC",
   "items": [
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-31",
-      "title": "Au moins 4.400 personnes mortes ou disparues sur les routes maritimes migratoires en 2026 (ONU)",
-      "facts": "Au moins 4.400 personnes mortes ou disparues sur les routes maritimes migratoires en 2026 (ONU)",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/30/au-moins-4400-personnes-mortes-ou-disparues-sur-les-routes-maritimes-migratoires-en-2026-onu-PFOEL3SMIZBKVKG24T2PWW7SHE/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-31",
-      "title": "Frappes américaines contre Cuba : choses vues et entendues",
-      "facts": "Frappes américaines contre Cuba : choses vues et entendues",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/29/frappes-americaines-contre-cuba-choses-vues-choses-entendues-a-la-havane-et-ailleurs-dans-le-monde-ESPUUJMBKVB6DGLJFG2BSHAKDU/"
-        },
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/30/les-etats-unis-en-pourparlers-avec-cuba-apres-les-frappes-affirme-trump-TW6L34663FC55O4QNGZIIRVE7I/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-31",
-      "title": "Cuba: à l'ONU, les États-Unis exhortés à s'abstenir de toute nouvelle attaque",
-      "facts": "Cuba: à l'ONU, les États-Unis exhortés à s'abstenir de toute nouvelle attaque",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/29/cuba-sous-la-menace-de-nouvelles-frappes-americaines-LTQZD4WXOVGZ5GT3FD5XXHUREU/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-31",
-      "title": "El Niño : l'essentiel de la semaine",
-      "facts": "El Niño : l'essentiel de la semaine",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/29/el-nino-lessentiel-de-la-semaine-AEI6P2E3AJFO5MDLIXOYEZ2AQU/"
-        }
-      ]
-    },
     {
       "zone": "Belgique",
       "category": "Sports",
@@ -72,6 +12,20 @@
         {
           "name": "Lalibre.be - Dernières dépeches",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/12/30/ukraine-kiev-attaquee-quelques-heures-avant-la-treve-du-nouvel-an-KQ2QZSN4HNHGHGYU2TEVP2WLXE/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-31",
+      "title": "Les États-Unis en pourparlers avec Cuba après les frappes, affirme Trump",
+      "facts": "Les États-Unis en pourparlers avec Cuba après les frappes, affirme Trump",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/30/les-etats-unis-en-pourparlers-avec-cuba-apres-les-frappes-affirme-trump-TW6L34663FC55O4QNGZIIRVE7I/"
         }
       ]
     },
@@ -100,6 +54,62 @@
         {
           "name": "Lalibre.be - Dernières dépeches",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/12/30/cuba-ne-va-pas-sagenouiller-devant-lempire-apres-les-frappes-americaines-martele-son-president-SNP5SDTSLVFIZPSANQY3YPMASA/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Sports",
+      "date": "2026-12-31",
+      "title": "Liban: Israël dit avoir frappé un car transportant des armes du Hezbollah, qui dément",
+      "facts": "Liban: Israël dit avoir frappé un car transportant des armes du Hezbollah, qui dément",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/30/liban-israel-dit-avoir-frappe-une-cargaison-darmes-du-hezbollah-N6FKGPRRLRCA7AMVDWTNH237XU/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-31",
+      "title": "Après Meta, Snapchat paie et bride les adolescents américains, TikTok et YouTube sous pression",
+      "facts": "Après Meta, Snapchat paie et bride les adolescents américains, TikTok et YouTube sous pression",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/30/apres-meta-snapchat-paie-et-bride-les-adolescents-americains-tiktok-et-youtube-sous-pression-Z4ARINNRQVFDFMD3H27DBJCEHA/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-31",
+      "title": "Suisse : un an après l'incendie meurtrier, Crans-Montana se souvient",
+      "facts": "Suisse : un an après l'incendie meurtrier, Crans-Montana se souvient",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/suisse-un-an-apres-lincendie-meurtrier-crans-montana-se-souvient-HUG4LO2K2VE3BHXBD6XLHZIDS4/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2026-12-31",
+      "title": "Le monde tourne la page d'une année 2026 marquée par la guerre, les ravages climatiques et les craintes liées à l'IA",
+      "facts": "Le monde tourne la page d'une année 2026 marquée par la guerre, les ravages climatiques et les craintes liées à l'IA",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/le-monde-tourne-la-page-dune-annee-2026-marquee-par-la-guerre-les-ravages-climatiques-et-les-craintes-liees-a-lia-CVX4OKZ3RJHDTPM4G56AZX665Y/"
         }
       ]
     },
@@ -403,6 +413,48 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-31",
+      "title": "Enquête sur les expulsions de migrants en Afrique par l’administration Trump",
+      "facts": "En renvoyant des ressortissants étrangers vers des « pays tiers », Washington fabrique des clandestins d’Etat, privés de droits et dépouillés de leur identité. Objectif : décourager les candidats à l’immigration vers les Etats-Unis.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/31/c-est-presque-de-l-esclavage-a-rebours-enquete-sur-les-expulsions-de-migrants-en-afrique-par-l-administration-trump_6826780_3212.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-31",
+      "title": "La Californie secouée par de violentes intempéries qui contrarient déjà les célébrations du Nouvel An",
+      "facts": "Le risque de crues soudaines et d’inondations urbaines « susceptibles de mettre des vies en danger » sera particulièrement élevé vendredi, ont précisé les services météorologiques américains.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/31/la-californie-secouee-par-de-violentes-intemperies-qui-contrarient-deja-les-celebrations-du-nouvel-an_6826714_3244.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-31",
+      "title": "Au moins 37 morts en lien avec une vague de chaleur extrême dans le nord-ouest de l’Argentine ; jusqu’à 55 °C relevés",
+      "facts": "Dans la province de Jujuy, frontalière du Chili et de la Bolivie, où le bilan humain est le plus lourd, « on a atteint des températures qu’on n’avait vraiment jamais connues jusqu’ici », a déclaré le responsable de l’autorité sanitaire locale.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/31/au-moins-37-morts-en-lien-avec-une-vague-de-chaleur-extreme-dans-le-nord-ouest-de-l-argentine-jusqu-a-55-c-releves_6826681_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-31",
       "title": "Philomena Lee, militante pour les droits des victimes d’adoptions forcées en Irlande, est morte",
       "facts": "Tombée enceinte à 18 ans, elle avait été envoyée dans un foyer pour mères célibataires, où son fils lui avait été retiré contre sa volonté puis remis à une famille catholique aux Etats-Unis. Son histoire avait été portée à l’écran, en 2013, dans le film «…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -435,8 +487,8 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-31",
-      "title": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An entre en vigueur ; des morts signalés juste avant dans l’oblast occupé de Louhansk",
-      "facts": "Il s’agit du deuxième des trois cessez-le-feu négociés sous l’égide des Etats-Unis pour les fêtes de fin d’année. Selon les autorités prorusses de l’oblast occupé de Louhansk, des tirs ukrainiens ont fait des morts et des blessés juste avant son entrée en…",
+      "title": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An, d’une durée de quarante-huit heures, est entrée en vigueur mercredi soir",
+      "facts": "Il s’agit du deuxième des trois cessez-le-feu négociés sous l’égide des Etats-Unis pour les fêtes de fin d’année, et couvre « l’entièreté du territoire ukrainien et les eaux de la mer Noire », selon l’état-major ukrainien.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -475,47 +527,15 @@
     },
     {
       "zone": "France",
-      "category": "Politique",
+      "category": "Économie",
       "date": "2026-12-31",
-      "title": "Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes",
-      "facts": "Les membres du Conseil ont notamment validé la disposition la plus critiquée par le gouvernement, à savoir le principe d’une présomption incontestable d’exposition aux rayonnements issus des essais nucléaires pour les personnes ayant séjourné dans certaines…",
+      "title": "Fiscalité des indemnités de licenciement: le Conseil constitutionnel valide la mesure controversée",
+      "facts": "Les «Sages» se sont prononcés sur une série de saisines des parlementaires sur des mesures du budget 2027. Ils rejettent la «taxe lapin» pour les patients.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/sante/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_6826641_1651302.html"
-        },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/conjoncture/fiscalite-des-indemnites-de-licenciement-le-conseil-constitutionnel-valide-la-mesure-controversee-20261230"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-31",
-      "title": "Plusieurs enquêtes ouvertes après des menaces de mort visant Nathanaël Combary, visage médiatique de la mobilisation lycéenne",
-      "facts": "L’étudiant de 18 ans, ancien président de Renouveau lycéen, est devenu une figure des manifestations lycéennes. Courriers de menaces lui reprochant de se « gauchiser », cyberharcèlement, injures racistes et homophobes en ligne… Son cas est un exemple de la…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/30/mouvement-lyceen-apres-les-menaces-de-mort-adressees-a-nathanael-combary-visage-mediatique-de-la-mobilisation-plusieurs-enquetes-ouvertes_6826613_3224.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-31",
-      "title": "Affaire des actions Hermès disparues : LVMH et l’héritier Nicolas Puech annoncent la fin des procédures judiciaires",
-      "facts": "Nicolas Puech avait assigné au civil LVMH et Bernard Arnault, auxquels il réclamait 14 milliards d’euros. Il accusait son ex-gestionnaire de fortune, mort en juillet 2025, de l’avoir spolié de ses actions, au profit du milliardaire et de son groupe.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/30/affaire-des-actions-hermes-disparues-lvmh-et-l-heritier-nicolas-puech-annoncent-la-fin-des-procedures-judiciaires_6826638_3224.html"
         }
       ]
     },
@@ -530,6 +550,10 @@
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-reunit-ses-conseillers-a-mar-a-lago-et-envisage-de-nouvelles-frappes-20261231"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/donald-trump-oppose-son-veto-a-une-loi-protegeant-des-sites-amerindiens-20261231"
         }
       ]
     },
@@ -569,27 +593,13 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2026-12-31",
-      "title": "Arabie saoudite : explosion entendue à Ryad, les autorités appellent les habitants à se mettre à l’abri",
-      "facts": "Les rebelles houthistes du Yémen avaient menacé de prendre pour cible un gratte-ciel emblématique de la capitale saoudienne.",
+      "title": "Indonésie : un séisme de magnitude 6,1 ressenti au large de Java, pas d'alerte au tsunami",
+      "facts": "Aucun dégât ni victime n’ont été signalés dans l’immédiat, mais la secousse a été fortement ressentie dans la grande ville de Yogyakarta.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/arabie-saoudite-explosion-entendue-a-ryad-les-autorites-appellent-les-habitants-a-se-mettre-a-l-abri-20261231"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-31",
-      "title": "« Je vais me battre, les jeux ne sont pas faits » : Xavier Bertrand, un futur candidat aux portes de la campagne",
-      "facts": "RÉCIT - Entre la déroute des figures du bloc central et la percée de David Lisnard, le président de « Nous France » vise l’électorat orphelin qui refuse le duel Le Pen-Mélenchon.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/je-vais-me-battre-les-jeux-ne-sont-pas-faits-xavier-bertrand-un-futur-candidat-aux-portes-de-la-campagne-20261230"
+          "url": "https://www.lefigaro.fr/international/indonesie-un-seisme-de-magnitude-6-1-ressenti-au-large-de-java-pas-d-alerte-au-tsunami-20261231"
         }
       ]
     },
@@ -646,20 +656,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/30/rio-de-janeiro-faces-power-cuts-amid-heatwave-ahead-of-new-year"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-31",
-      "title": "Uzbekistan opens Islamic education complex in Afghanistan",
-      "facts": "A new 1,000-seat Imam Bukhari madrasa in northern Afghanistan reflects Uzbekistan's efforts to support its isolated neighbour, promote education and revive shared heritage, after Uzbekistan's president Mirziyoyev said that further isolating the Taliban-ruled…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/30/uzbekistan-opens-islamic-education-complex-in-afghanistan"
         }
       ]
     }
