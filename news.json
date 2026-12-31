@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-31 12:34 UTC",
+  "updated_at": "2026-12-31 12:35 UTC",
   "items": [
+    {
+      "zone": "Belgique",
+      "category": "Politique",
+      "date": "2026-12-31",
+      "title": "Un site militaire du Limbourg envisagé pour accueillir des détenus",
+      "facts": "Un site militaire situé dans la province du Limbourg pourrait être envisagé pour accueillir des détenus. C'est ce qu'a déclaré jeudi le ministre de la Défense sortant, Theo Francken (N-VA), lors d'une conférence de presse à Bruxelles. ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/un-site-militaire-du-limbourg-envisage-pour-accueillir-des-detenus-COMCPLCQ4JHELAL67F5SYE7FJE/"
+        }
+      ]
+    },
     {
       "zone": "Belgique",
       "category": "Politique",
@@ -96,20 +110,6 @@
         {
           "name": "Lalibre.be - Dernières dépeches",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/trump-confronte-des-dimanche-a-un-congres-democrate-hostile-XPCFUACBT5E7PE7GULSVCUBZQM/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-31",
-      "title": "Tempête Eric: 56 départements en vigilance orange vendredi",
-      "facts": "Tempête Eric: 56 départements en vigilance orange vendredi",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/tempete-eric-56-departements-en-vigilance-orange-vendredi-5S3VNV63UVDBRCFMWJNDHTXZY4/"
         }
       ]
     },
