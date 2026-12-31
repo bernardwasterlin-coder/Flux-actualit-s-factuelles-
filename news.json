@@ -3,6 +3,34 @@
   "items": [
     {
       "zone": "Belgique",
+      "category": "Sports",
+      "date": "2026-12-31",
+      "title": "Conflit israélo-palestinien - Gaza: Israël donne au Conseil de paix jusqu'à mi-avril pour désarmer le Hamas",
+      "facts": "Le nouveau ministre israélien de la Défense a donné jeudi jusqu'à mi-avril au Conseil de paix pour désarmer le Hamas dans le cadre du plan de paix défendu par Donald Trump, affirmant qu'Israël serait autrement \"en droit d'agir\" militairement pour le faire. ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/conflit-israelo-palestinien-gaza-israel-donne-au-conseil-de-paix-jusqua-mi-avril-pour-desarmer-le-hamas-2HXSELQKKVFRPBU5EKGRFMVSCY/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Politique",
+      "date": "2026-12-31",
+      "title": "Cyberattaques - Pas de preuve de données compromises à la suite de la cyberattaque contre la FWB",
+      "facts": "L'incident de cybersécurité affectant la Fédération Wallonie-Bruxelles depuis le week-end dernier n'a, selon les derniers éléments, pas mené à une compromission des données, selon un communiqué jeudi de la ministre-présidente, Elisabeth Degryse (Engagés). ...",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/cyberattaques-pas-de-preuve-de-donnees-compromises-a-la-suite-de-la-cyberattaque-contre-la-fwb-2DCXDKIN7RGMVO2T7QPVHICK7M/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
       "category": "Économie",
       "date": "2026-12-31",
       "title": "Cyberattaques - Incident de cybersécurité chez Argen-Co, actionnaire de la banque Argenta",
@@ -82,34 +110,6 @@
         {
           "name": "Lalibre.be - Dernières dépeches",
           "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/apres-lattaque-americaine-quelle-reelle-capacite-militaire-de-cuba-6UK46MLPOJAGHFBGYIW2LCN6AQ/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-31",
-      "title": "Suisse : un an après l'incendie meurtrier, Crans-Montana se souvient",
-      "facts": "Suisse : un an après l'incendie meurtrier, Crans-Montana se souvient",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/suisse-un-an-apres-lincendie-meurtrier-crans-montana-se-souvient-HUG4LO2K2VE3BHXBD6XLHZIDS4/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-31",
-      "title": "Cachemire indien : au moins 28 morts et 60 disparus dans une avalanche (autorités)",
-      "facts": "Cachemire indien : au moins 28 morts et 60 disparus dans une avalanche (autorités)",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/cachemire-indien-au-moins-28-morts-et-60-disparus-dans-une-avalanche-autorites-63CTOROZE5F4HMFU2JXOQNJUW4/"
         }
       ]
     },
