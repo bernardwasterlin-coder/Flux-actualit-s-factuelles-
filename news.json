@@ -1,24 +1,10 @@
 {
-  "updated_at": "2026-12-30 20:30 UTC",
+  "updated_at": "2026-12-31 00:26 UTC",
   "items": [
     {
       "zone": "Belgique",
-      "category": "Économie",
-      "date": "2026-12-30",
-      "title": "Nouvelle augmentation du prix des cigarettes au 1er janvier",
-      "facts": "Nouvelle augmentation du prix des cigarettes au 1er janvier",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/29/nouvelle-augmentation-du-prix-des-cigarettes-au-1er-janvier-TZ6H7DSKUNEFPD7NB3VJNSB6LY/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "Au moins 4.400 personnes mortes ou disparues sur les routes maritimes migratoires en 2026 (ONU)",
       "facts": "Au moins 4.400 personnes mortes ou disparues sur les routes maritimes migratoires en 2026 (ONU)",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -32,7 +18,7 @@
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "Frappes américaines contre Cuba : choses vues et entendues",
       "facts": "Frappes américaines contre Cuba : choses vues et entendues",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -50,7 +36,7 @@
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "Cuba: à l'ONU, les États-Unis exhortés à s'abstenir de toute nouvelle attaque",
       "facts": "Cuba: à l'ONU, les États-Unis exhortés à s'abstenir de toute nouvelle attaque",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -64,7 +50,7 @@
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "El Niño : l'essentiel de la semaine",
       "facts": "El Niño : l'essentiel de la semaine",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -77,10 +63,10 @@
     },
     {
       "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "Frappes meurtrières entre l'Ukraine et la Russie avant la trêve du Nouvel An",
-      "facts": "Frappes meurtrières entre l'Ukraine et la Russie avant la trêve du Nouvel An",
+      "category": "Sports",
+      "date": "2026-12-31",
+      "title": "Début de la trêve entre l'Ukraine et la Russie après des frappes meurtrières",
+      "facts": "Début de la trêve entre l'Ukraine et la Russie après des frappes meurtrières",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -92,7 +78,7 @@
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "Alain Jérôme, figure emblématique des \"Dossiers de l'Écran\", est mort à 90 ans (famille à l'AFP)",
       "facts": "Alain Jérôme, figure emblématique des \"Dossiers de l'Écran\", est mort à 90 ans (famille à l'AFP)",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -104,27 +90,37 @@
       ]
     },
     {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "Díaz-Canel asegura que Cuba no va “plegarse y rendirse o arrodillarse” ante Estados Unidos",
-      "facts": "El presidente cubano dice que rendirse a la presión de Washington tras el ataque al astillero sería una “humillación” para la nación y la Revolución",
+      "zone": "Belgique",
+      "category": "Politique",
+      "date": "2026-12-31",
+      "title": "Cuba ne va pas \"s'agenouiller devant l'empire\", martèle son président",
+      "facts": "Cuba ne va pas \"s'agenouiller devant l'empire\", martèle son président",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/america/2026-12-30/diaz-canel-asegura-que-cuba-no-va-plegarse-y-rendirse-o-arrodillarse-ante-estados-unidos.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/30/6b3552b0fdddff13438b459f.html"
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/30/cuba-ne-va-pas-sagenouiller-devant-lempire-apres-les-frappes-americaines-martele-son-president-SNP5SDTSLVFIZPSANQY3YPMASA/"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
+      "title": "Díaz-Canel asegura que Cuba no va a “plegarse y rendirse o arrodillarse” ante Estados Unidos",
+      "facts": "El presidente cubano dice que rendirse a la presión de Washington tras el ataque al astillero sería una “humillación” para la nación y la Revolución",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/america/2026-12-30/diaz-canel-asegura-que-cuba-no-va-plegarse-y-rendirse-o-arrodillarse-ante-estados-unidos.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-31",
       "title": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
       "facts": "En una deslucida cita a la que faltaron varios dirigentes de la región, el presidente de EE UU asegura que su Gobierno habla con La Habana “cada día” tras el bombardeo",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -142,7 +138,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "El juez Ignacio de Torres Guajardo, un karateka de cinturón negro al frente del juicio contra Begoña Gómez",
       "facts": "El magistrado de la Audiencia de Madrid, de la asociación moderada Francisco de Vitoria, lleva más de 25 años en la carrera judicial y tiene una tesis doctoral sobre las víctimas de los delitos sexuales",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -154,17 +150,13 @@
         {
           "name": "Portada",
           "url": "https://www.lavanguardia.com/vida/20261230/11719268/detenido-barcelona-sospechoso-ciberataque-dgt.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/vida/20261230/11719328/dgt-recupera-matriculacion-vehiculos-detencion-hacker-detras-ciberataque.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "Sánchez retoma su agenda pública para rendir homenaje a Azaña",
       "facts": "El presidente en funciones ya visitó en 2019 y 2021 el cementerio francés donde el presidente de la Segunda República fue enterrado en el exilio",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -172,21 +164,13 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/espana/2026-12-30/sanchez-retoma-su-agenda-publica-para-rendir-homenaje-a-azana.html"
-        },
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/30/6b34df1b21efa0a11c8b45aa.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261230/11719410/sanchez-viaja-francia-ofrenda-floral-tumba-azana.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "Prisión para el joven detenido como presunto autor del ciberataque que afectó a la DGT",
       "facts": "El veinteañero utilizó una herramienta de IA para burlar los sistemas de seguridad de Tráfico, que ya está recuperando algunos servicios como la matriculación de vehículos",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -194,13 +178,17 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/economia/2026/12/30/6b351cfc21efa0fc288b45bb.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "El mundo no empeora, mejora: 42 buenas noticias para empezar 2027 con optimismo",
       "facts": "Una lista con datos positivos para el año nuevo, en la ‘newsletter’ de Kiko Llaneras",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -214,7 +202,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "La mansión en una atalaya de Zarautz que debe demolerse podrá acabar con una multa millonaria a todos los implicados",
       "facts": "Parapentistas de Gipuzkoa advierten de que cargos del PNV en Aia y promotores del chalé con 11 dormitorios se exponen a una causa penal por la construcción ilegal",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -228,7 +216,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "Muere Carlos Robles, actor de ‘Águila Roja’ o ‘El internado’, tras caer desde un tejado en un accidente laboral",
       "facts": "El intérprete y especialista de acción, de 46 años, se encontraba trabajando en una nave industrial de Toledo",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -241,97 +229,97 @@
     },
     {
       "zone": "Espagne",
-      "category": "Sports",
-      "date": "2026-12-30",
-      "title": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
-      "facts": "El líder del PP, que se someterá al debate de investidura el 12 y 13 de enero, aboga por un Gobierno \"estable\" y empuja al partido de Abascal a formar parte del Consejo de Ministros&nbsp; Leer",
+      "category": "Faits divers",
+      "date": "2026-12-31",
+      "title": "La falsa normalidad de Ceuta cinco meses después: miles de inmigrantes escondidos en bosques, acantilados y pisos-patera",
+      "facts": "Las calles de Ceuta muestran una aparente calma navideña: 20.000 inmigrantes han vuelto a sus casas y otros 7.500 están cobijados en centros del Estado. Sin embargo, un grupo de entre \"2.000 y 3.000\" irreductibles elude todos los controles. \"Pase lo que pase…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html"
+          "url": "https://www.elmundo.es/espana/2026/12/30/6b35047bfdddff195d8b4599.html"
         },
         {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261230/11719051/feijoo-sera-investido-dia-13-aun-vox-estara-gobierno.html"
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/2026/12/30/6b34f4abfc6c83935a8b458c.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "\"Una oportunidad histórica\": López Miras despide el año con la ilusión de poder transformar en \"hechos\" sus reivindicaciones",
-      "facts": "Presume de logros económicos y apela al \"diálogo\" para afrontar esta nueva etapa política: \"Desde la división no es posible avanzar\"&nbsp; Leer",
+      "date": "2026-12-31",
+      "title": "Ruina y oportunidades en la Ceuta de la crisis: desplome de tiendas y restaurantes; 'boom' de farmacias, taxistas y loteros",
+      "facts": "Los empresarios ceutíes estiman las pérdidas acumuladas en 76 millones, pero las cifras 'macro' como el paro son positivas. Algunos sectores 'afortunados' han disparado su caja, mientras crece la economía sumergida&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/murcia/2026/12/30/6b34ddbde9cf4aca438b45a0.html"
+          "url": "https://www.elmundo.es/espana/2026/12/30/6b34fc4521efa0d2748b459c.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "'Delenda est Sánchez': comienza el Año 1 de \"la reconstrucción\"",
-      "facts": "España se asoma a una inédita etapa política tras la victoria electoral de PP y Vox. Feijóo y Abascal afrontan el reto de enterrar lo peor del legado sanchista, plantear soluciones a los problemas acumulados y ofrecer a los ciudadanos un nuevo proyecto…",
+      "date": "2026-12-31",
+      "title": "De la frontera de Ceuta a Moncloa: los sectores estratégicos que ya controla la tecnología china",
+      "facts": "Militares e Inteligencia alertan: \"No podemos seguir abriendo sin filtro la puerta cuando entra en juego la seguridad del país\"&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/papel/2026/12/29/6b2d6098e4d4d8b8078b4573.html"
+          "url": "https://www.elmundo.es/espana/2026/12/30/6b35473efc6c8337308b4578.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "La insólita disculpa de Putin: por qué el Kremlin admite por primera vez el fallo de un misil sobre la OTAN",
-      "facts": "El primer derribo de la OTAN abre una brecha en la defensa aérea de Finlandia&nbsp; Leer",
+      "date": "2026-12-31",
+      "title": "Presidentes del PP anticipan sus exigencias al Gobierno de Feijóo",
+      "facts": "Los dirigentes de Baleares, Murcia y Galicia celebran el \"cambio de rumbo\" en España&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/30/6b33b39efdddffcd7b8b457b.html"
+          "url": "https://www.elmundo.es/espana/2026/12/31/6b354eb6e4d4d8b3068b4591.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "Rusia ataca la red energética de Ucrania antes de la tregua de Año Nuevo mientras arranca un canje de 1.400 prisioneros",
-      "facts": "Comienza este miércoles a las 22.01 horas (hora peninsular española) y terminará el viernes 1 de enero a la misma hora: 48 horas exactas en las que los cañones deberán callar, al menos sobre el papel&nbsp; Leer",
+      "date": "2026-12-31",
+      "title": "'Cubazuela', el eje de la Patria Grande del que ya no queda casi nada",
+      "facts": "El silencio del régimen venezolano de Delcy Rodríguez sobre el ataque de EEUU a su otrora gran aliada Cuba es clamoroso&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/30/6b351bc7fdddff79598b45ba.html"
+          "url": "https://www.elmundo.es/internacional/2026/12/30/6b3540d1fc6c83721c8b4594.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "Emma Larreta sobrevivió a 27 puñaladas de su ex pareja: \"Vino a por mí para matarme\"",
-      "facts": "Su expareja intentó asesinarla el mismo año que se cometieron 71 feminicidios.&nbsp; Leer",
+      "date": "2026-12-31",
+      "title": "El año que la IA se hará 'carne': de superar al ser humano a aprender a imitarlo",
+      "facts": "Tras aprender a reproducir nuestras capacidades intelectuales, la inteligencia artificial afronta ahora el reto evolutivo más antiguo: desenvolverse en nuestro mundo&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/29/6b2d1e9cfdddffad1b8b457e.html"
+          "url": "https://www.elmundo.es/ciencia/2026/12/31/6b2ac019e9cf4aeb3a8b458b.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "¿Quién es el hacker de la DGT? Un estudiante de 21 años con nociones básicas de informática",
+      "date": "2026-12-31",
+      "title": "Quién es el hacker de la DGT: un estudiante con nociones de informática",
       "facts": "El joven, de nacionalidad china, fue arrestado por la Guardia Civil en el piso que compartía con su hermano en el barrio de la Verneda de Barcelona",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
@@ -344,21 +332,49 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "Armengol arenga a la militancia del PSOE para ganar en las elecciones de mayo",
-      "facts": "En una carta a las bases socialistas, la presidenta de la gestora pide defender el legado de Sánchez “con la cabeza alta”",
+      "date": "2026-12-31",
+      "title": "El gran desafío ya está aquí",
+      "facts": "Que este 2027 sirva para fortalecer algo que la IA de momento no domina: las relaciones personales",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261230/11719734/armengol-arenga-militancia-psoe-ganar-elecciones-mayo.html"
+          "url": "https://www.lavanguardia.com/opinion/20261231/11719808/gran-desafio-esta.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
+      "title": "La DGT recupera la matriculación de vehículos tras el ciberataque",
+      "facts": "Prioriza los procedimientos que disponían de toda la documentación requerida para ir ampliando el servicio al resto de vehículos “en los días sucesivos”",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/vida/20261230/11719328/dgt-recupera-matriculacion-vehiculos-detencion-hacker-detras-ciberataque.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-31",
+      "title": "Sobrevivir a la IA",
+      "facts": "La IA puede devorar muchos empleos rutinarios y rehabilitar los trabajos manuales y presenciales",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/opinion/20261231/11716705/ia-trabajo-manual-programadores.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-31",
       "title": "Resistir o cambio, la agresión de EE.UU. divide a los cubanos",
       "facts": "El Gobierno llama a cerrar filas pero la población teme una escalada bélica",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -370,9 +386,97 @@
       ]
     },
     {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2026-12-31",
+      "title": "León XIV pide anteponer el bien del pueblo cubano y respetar su soberanía nacional",
+      "facts": "El pontífice llama a superar toda forma de violencia y reclama el respeto de los derechos humanos en la isla",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20261230/11719361/leon-xiv-pide-respetar-soberania-cuba-ataque-ee-uu.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-31",
+      "title": "Philomena Lee, militante pour les droits des victimes d’adoptions forcées en Irlande, est morte",
+      "facts": "Tombée enceinte à 18 ans, elle avait été envoyée dans un foyer pour mères célibataires, où son fils lui avait été retiré contre sa volonté puis remis à une famille catholique aux Etats-Unis. Son histoire avait été portée à l’écran, en 2013, dans le film «…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/31/philomena-lee-militante-pour-les-droits-des-victimes-d-adoptions-forcees-en-irlande-est-morte-a-l-age-de-93-ans_6826647_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Économie",
+      "date": "2026-12-31",
+      "title": "Sabrina Roubache, ministre déléguée chargée de l’apprentissage, a présenté sa démission",
+      "facts": "Elle remercie, dans sa lettre de départ, le chef de l’Etat pour la « confiance » qu’il lui a accordée et annonce retourner « à la vie civile, à [son] métier de chef d’entreprise et à [sa] vie de maman ».",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-20261230"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-31",
+      "title": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An entre en vigueur ; des morts signalés juste avant dans l’oblast occupé de Louhansk",
+      "facts": "Il s’agit du deuxième des trois cessez-le-feu négociés sous l’égide des Etats-Unis pour les fêtes de fin d’année. Selon les autorités prorusses de l’oblast occupé de Louhansk, des tirs ukrainiens ont fait des morts et des blessés juste avant son entrée en…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-entre-en-vigueur-des-morts-signales-juste-avant-dans-l-oblast-occupe-de-louhansk_6825724_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2026-12-31",
+      "title": "Le gardien Diogenes, coéquipier de Neymar à Santos, tué dans un accident de bateau",
+      "facts": "L’accident a eu lieu mardi à Buzios, station balnéaire huppée proche de Rio. D’après son agent, le joueur âgé de 25 ans s’est jeté à l’eau pour tenter de sauver son bébé, alors qu’il ne savait pas nager.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/football/article/2026/12/30/le-gardien-diogenes-coequipier-de-neymar-a-santos-tue-dans-un-accident-de-bateau_6826643_1616938.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2026-12-31",
+      "title": "Didier Lallement, ancien préfet de police de Paris, siégera en tant qu’expert à la commission de qualification des émeutes",
+      "facts": "Très critiqué pour sa gestion jugée brutale des manifestations à Paris, M. Lallement fait notamment l’objet de deux informations judiciaires au sujet du maintien de l’ordre pendant le mouvement des « gilets jaunes ».",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/30/didier-lallement-ancien-prefet-de-police-de-paris-siegera-en-tant-qu-expert-a-la-commission-de-qualification-des-emeutes_6826642_3224.html"
+        }
+      ]
+    },
+    {
       "zone": "France",
       "category": "Politique",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes",
       "facts": "Les membres du Conseil ont notamment validé la disposition la plus critiquée par le gouvernement, à savoir le principe d’une présomption incontestable d’exposition aux rayonnements issus des essais nucléaires pour les personnes ayant séjourné dans certaines…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -380,10 +484,6 @@
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/sante/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_6826641_1651302.html"
-        },
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale-onze-mesures-censurees_6826634_823448.html"
         },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
@@ -394,7 +494,7 @@
     {
       "zone": "France",
       "category": "Politique",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "Plusieurs enquêtes ouvertes après des menaces de mort visant Nathanaël Combary, visage médiatique de la mobilisation lycéenne",
       "facts": "L’étudiant de 18 ans, ancien président de Renouveau lycéen, est devenu une figure des manifestations lycéennes. Courriers de menaces lui reprochant de se « gauchiser », cyberharcèlement, injures racistes et homophobes en ligne… Son cas est un exemple de la…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -408,7 +508,7 @@
     {
       "zone": "France",
       "category": "Économie",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "Affaire des actions Hermès disparues : LVMH et l’héritier Nicolas Puech annoncent la fin des procédures judiciaires",
       "facts": "Nicolas Puech avait assigné au civil LVMH et Bernard Arnault, auxquels il réclamait 14 milliards d’euros. Il accusait son ex-gestionnaire de fortune, mort en juillet 2025, de l’avoir spolié de ses actions, au profit du milliardaire et de son groupe.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -421,120 +521,36 @@
     },
     {
       "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "Dans le Morbihan, la justice ordonne que l’enfant dont le retrait à ses parents avait entraîné des blocages soit pris en charge par sa tante",
-      "facts": "Le placement du garçon de 9 ans avait provoqué à la mi-décembre des blocages de routes du département. Les parents se disent satisfaits de cette décision.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/30/enfant-place-de-la-communaute-des-gens-du-voyage-le-tribunal-ordonne-le-placement-chez-sa-tante_6826637_3224.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
       "category": "Politique",
-      "date": "2026-12-30",
-      "title": "L’Italie suspend ses livraisons d’armes à l’Ukraine",
-      "facts": "Sous la pression de ses partenaires de coalition et d’une opinion de plus en plus sceptique sur le soutien à Kiev, Giorgia Meloni a accepté de suspendre les livraisons d’armes à l’armée ukrainienne jusqu’à des élections législatives prévues pour le printemps…",
+      "date": "2026-12-31",
+      "title": "Guerre en Iran : Donald Trump réunit ses conseillers à Mar-a-Lago et envisage de nouvelles frappes",
+      "facts": "Selon Axios et CBS, le président américain a convoqué de hauts responsables, mercredi, en Floride. Aucune décision n’aurait encore été prise.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/30/l-italie-suspend-ses-livraisons-d-armes-a-l-ukraine_6826636_3210.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-reunit-ses-conseillers-a-mar-a-lago-et-envisage-de-nouvelles-frappes-20261231"
         }
       ]
     },
     {
       "zone": "France",
       "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "Au moins 4 400 hommes, femmes et enfants sont morts ou ont disparu sur les voies migratoires maritimes en 2026, selon le HCR",
-      "facts": "Sur la voie de la Méditerranée orientale, le nombre de morts et de disparus a presque doublé entre janvier et novembre par rapport à 2025 pour la même période, atteignant son niveau le plus élevé depuis plus de dix ans.",
+      "date": "2026-12-31",
+      "title": "IA : Anthropic a résisté à une cyberattaque, affirme son patron Dario Amodei, après le vol de code chez Google",
+      "facts": "Dario Amodei a toutefois reconnu la nécessité de renforcer sa sécurité informatique.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/30/au-moins-4-400-morts-ou-disparus-sur-les-voies-migratoires-maritimes-en-2026-selon-le-hcr_6826633_3210.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/ia-anthropic-a-resiste-a-une-cyberattaque-affirme-son-patron-dario-amodei-apres-le-vol-de-code-chez-google-20261231"
         }
       ]
     },
     {
       "zone": "France",
       "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "Snapchat : les adolescents ne pourront pas passer plus de quatre-vingt-dix minutes par jour sur l’application dans une grande partie des…",
-      "facts": "Les utilisateurs de moins de 18 ans n’auront plus accès aux contenus de minuit à 6 heures, en plus d’une limitation par défaut à une heure et demie chaque jour. La messagerie échappe à ces deux restrictions, que seul un parent pourra assouplir.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/30/snapchat-les-adolescents-ne-pourront-pas-passer-plus-de-quatre-vingt-dix-minutes-par-jour-sur-l-application-dans-une-grande-partie-des-etats-unis_6826629_4408996.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-30",
-      "title": "Cyberattaque : vos coordonnées bancaires sont-elles vraiment à l’abri après une fuite, comme l’affirment les entreprises piratées ?",
-      "facts": "La France fait face à une vague inédite d’attaques informatiques dont beaucoup se traduisent par une fuite des données personnelles. Les informations bancaires sont plus rarement touchées, mais le risque est en constante augmentation.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-vos-coordonnees-bancaires-sont-elles-vraiment-a-l-abri-apres-une-fuite-comme-l-affirment-les-entreprises-piratees-20261230"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "«La tendance ne va pas s’inverser» : après l’explosion des cyberattaques en 2026, l’IA fait craindre le pire pour 2027",
-      "facts": "L’année 2026 s’achève sur une vague inédite de cyberattaques. Si l’IA ne fait pour l’heure que les «massifier», les progrès attendus en matière de chiffrement en 2027 pourraient poser une menace bien plus redoutable.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/la-tendance-ne-va-pas-s-inverser-apres-l-explosion-des-cyberattaques-en-2026-l-ia-fait-craindre-le-pire-pour-2027-20261230"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-30",
-      "title": "Cyberattaques : Sébastien Lecornu va sommer ses ministres d’accélérer la «sécurisation des systèmes informatiques de l’État»",
-      "facts": "Matignon va fixer pour chaque ministère, dès janvier, des priorités pour sécuriser les outils des administrations, qui doivent désormais passer avant le développement de nouvelles fonctionnalités.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-sebastien-lecornu-va-sommer-ses-ministres-d-accelerer-la-securisation-des-systemes-informatiques-de-l-etat-20261230"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2026-12-30",
-      "title": "«Un dépôt de plainte dans les 72 heures est désormais indispensable» : une spécialiste raconte les coulisses d’une cyberattaque en…",
-      "facts": "INTERVIEW - Ces derniers mois, les cyberattaques sur les entreprises ne cessent d’augmenter. Les outils mis à disposition à l’IA pour passer à l’acte n’ont jamais été aussi nombreux et facilement accessibles.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/vie-professionnelle/un-depot-de-plainte-dans-les-72-heures-est-desormais-indispensable-une-specialiste-raconte-les-coulisses-d-une-cyberattaque-en-entreprise-20261230"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "Narcotrafiquant libéré par erreur : le ministère de la Justice juge les faits «incompréhensibles»",
       "facts": "Mouez Kattoursi, l’un des plus gros narcotrafiquants français, avait été remis en liberté mi-décembre à la suite d’une erreur de la justice. Il est introuvable depuis le 25 décembre.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -551,22 +567,78 @@
     },
     {
       "zone": "France",
-      "category": "Politique",
-      "date": "2026-12-30",
-      "title": "EN DIRECT - Frappes à Cuba : Poutine a évoqué les attaques américaines lors de son échange téléphonique avec Trump",
-      "facts": "Le président russe et son homologue américain ont évoqué ce mercredi les frappes américaines qui ont touché des entrepôts militaires situés sur le port de La Havane lundi 28 décembre.",
+      "category": "Faits divers",
+      "date": "2026-12-31",
+      "title": "Arabie saoudite : explosion entendue à Ryad, les autorités appellent les habitants à se mettre à l’abri",
+      "facts": "Les rebelles houthistes du Yémen avaient menacé de prendre pour cible un gratte-ciel emblématique de la capitale saoudienne.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-et-quelle-direction-son-pays-peut-prendre-affirme-marco-rubio-20261230"
+          "url": "https://www.lefigaro.fr/international/arabie-saoudite-explosion-entendue-a-ryad-les-autorites-appellent-les-habitants-a-se-mettre-a-l-abri-20261231"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2026-12-31",
+      "title": "« Je vais me battre, les jeux ne sont pas faits » : Xavier Bertrand, un futur candidat aux portes de la campagne",
+      "facts": "RÉCIT - Entre la déroute des figures du bloc central et la percée de David Lisnard, le président de « Nous France » vise l’électorat orphelin qui refuse le duel Le Pen-Mélenchon.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/je-vais-me-battre-les-jeux-ne-sont-pas-faits-xavier-bertrand-un-futur-candidat-aux-portes-de-la-campagne-20261230"
         }
       ]
     },
     {
       "zone": "Union européenne",
       "category": "Faits divers",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
+      "title": "Leverkusen building collapse: crews clear debris after eight killed",
+      "facts": "Emergency workers remove debris from a collapsed apartment building where eight people were killed in Leverkusen, Germany, on 30 December 2026.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/31/leverkusen-building-collapse-crews-clear-debris-after-eight-killed"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-31",
+      "title": "Powerful winter storm unleashes floods across northern California",
+      "facts": "A powerful winter storm flooded northern California towns, stranding cars, damaging businesses and prompting warnings of more floods and mudslides.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2026/12/30/powerful-winter-storm-unleashes-floods-across-northern-california"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-31",
+      "title": "Somali pirates hijack fishing vessel amid resurgence in piracy off Horn of Africa",
+      "facts": "The hijacking near Puntland comes amid signs of renewed piracy off the Horn of Africa, with maritime authorities warning ships to remain vigilant.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2026/12/30/somali-pirates-hijack-fishing-vessel-amid-resurgence-in-piracy-off-horn-of-africa"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2026-12-31",
       "title": "Rio de Janeiro faces power cuts amid heatwave ahead of New Year",
       "facts": "Several districts of the Brazilian city are facing power cuts lasting for hours - including Leme and Copacabana - as traders report heavy losses just as the city fills up for New Year.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -574,17 +646,13 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/30/rio-de-janeiro-faces-power-cuts-amid-heatwave-ahead-of-new-year"
-        },
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/30/confetti-fills-times-square-ahead-of-new-years-eve"
         }
       ]
     },
     {
       "zone": "Union européenne",
       "category": "Faits divers",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "Uzbekistan opens Islamic education complex in Afghanistan",
       "facts": "A new 1,000-seat Imam Bukhari madrasa in northern Afghanistan reflects Uzbekistan's efforts to support its isolated neighbour, promote education and revive shared heritage, after Uzbekistan's president Mirziyoyev said that further isolating the Taliban-ruled…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -592,94 +660,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2026/12/30/uzbekistan-opens-islamic-education-complex-in-afghanistan"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-30",
-      "title": "Latest news bulletin | December 30th, 2026 – Evening",
-      "facts": "Catch up with the most important stories from around Europe and beyond this December 30th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-evening"
-        },
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-midday"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Sports",
-      "date": "2026-12-30",
-      "title": "Kazakhstan in 2026: New Constitution, billions in investment and a growing economy",
-      "facts": "From a major constitutional overhaul and billions in investment agreements with international partners to new transport links and AI development, Kazakhstan's 2026 was marked by efforts to strengthen its international standing and diversify its economy.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/30/kazakhstan-in-2026-new-constitution-billions-in-investment-and-a-growing-economy"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "China and North Korea criticise US attack on Cuba as US allies hold back condemnation",
-      "facts": "China and North Korea have condemned Washington’s military action against Cuba, while US allies Japan, South Korea and the Philippines have stopped short of directly criticising the strikes.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/30/china-and-north-korea-criticise-us-attack-on-cuba-as-us-allies-hold-back-condemnation"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2026-12-30",
-      "title": "US case for Cuba strike echoes the war on Iraq, Cuba's ambassador tells Euronews",
-      "facts": "Cuba’s ambassador to the UAE Ana Silvia Rodríguez Abascal told Euronews that the US case for striking Havana echoes the claims made before the 2003 Iraq invasion, adding that Cuba’s commitment to dialogue is “genuine and enduring”, despite the break in…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2026/12/30/us-case-for-cuba-strike-echoes-the-war-on-iraq-cubas-ambassador-tells-euronews"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
-      "facts": "The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2026-12-30",
-      "title": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
-      "facts": "The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html"
         }
       ]
     }
