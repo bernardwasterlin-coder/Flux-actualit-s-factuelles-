@@ -1,82 +1,12 @@
 {
-  "updated_at": "2027-01-01 00:30 UTC",
+  "updated_at": "2027-01-01 04:46 UTC",
   "items": [
     {
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2027-01-01",
-      "title": "Anvers: un corps sans vie retrouvé le soir du réveillon, un suspect interpellé",
-      "facts": "Le corps sans vie d'un homme a été retrouvé dans une habitation du district anversois de Deurne par la police jeudi dans la soirée du réveillon de la St-Sylvestre. Tout indique l'usage de la violence pour causer la mort de la victime. Un suspect a été…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/anvers-un-corps-sans-vie-retrouve-le-soir-du-reveillon-un-suspect-interpelle-5U3MOIGCIRFHTJGK243FUBOOB4/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Sports",
-      "date": "2027-01-01",
-      "title": "Nouvel An - Trams et bus perturbés à Bruxelles en raison de l'affluence vers l'Atomium",
-      "facts": "Plusieurs lignes de la Stib sont interrompues ou déviées jeudi soir à Bruxelles en raison de l'affluence vers l'Atomium, où sera tiré le feu d'artifice du Nouvel An, a indiqué la société de transport. Il s'agit d'une mesure de gestion de foule et aucun…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/nouvel-an-trams-et-bus-perturbes-a-bruxelles-en-raison-de-laffluence-vers-latomium-CRYLDSSXGBBQ3FTLJ3VWRLMWGE/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Trump choisit Lee Zeldin comme ambassadeur à l'ONU par intérim",
-      "facts": "Donald Trump a désigné jeudi Lee Zeldin, qui met en oeuvre son agenda climatosceptique à la tête de l'Agence fédérale pour la protection de l'environnement, pour occuper également la fonction d'ambassadeur des États-Unis auprès des Nations unies, par intérim…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/trump-choisit-lee-zeldin-comme-ambassadeur-a-lonu-par-interim-EVMOWD6BSZEBZABAWHFSSZTBSQ/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Nouvel An - Annulation du feu d'artifice à Ostende, celui de La Panne reporté",
-      "facts": "Le feu d'artifice prévu la nuit de la St-Sylvestre à Ostende n'aura pas lieu, a annoncé jeudi soir vers 22h00 la commune côtière. ...",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/nouvel-an-annulation-du-feu-dartifice-a-ostende-celui-de-la-panne-reporte-RFF7X32LEZCWNGZWO7QRV3BANY/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Après l'attaque américaine, quelle réelle capacité militaire de Cuba ?",
-      "facts": "Après l'attaque américaine, quelle réelle capacité militaire de Cuba ?",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/apres-lattaque-americaine-quelle-reelle-capacite-militaire-de-cuba-6UK46MLPOJAGHFBGYIW2LCN6AQ/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Suisse : Crans-Montana commémore le \"terrible anniversaire\" de l'incendie meurtrier du Constellation",
-      "facts": "Suisse : Crans-Montana commémore le \"terrible anniversaire\" de l'incendie meurtrier du Constellation",
+      "title": "Suisse : à Crans-Montana un \"terrible anniversaire\" entre pleurs et recueillement",
+      "facts": "Suisse : à Crans-Montana un \"terrible anniversaire\" entre pleurs et recueillement",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -114,6 +44,76 @@
       ]
     },
     {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2027-01-01",
+      "title": "Turquie : un autocar de tourisme chute dans un ravin, 23 morts",
+      "facts": "Turquie : un autocar de tourisme chute dans un ravin, 23 morts",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/turquie-un-autocar-de-tourisme-chute-dans-un-ravin-23-morts-PBRIQQ4GAVFBBJKPS7JPZ62EUE/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2027-01-01",
+      "title": "Panique à Strasbourg après un cri \"Allah akbar\" dans la cathédrale",
+      "facts": "Panique à Strasbourg après un cri \"Allah akbar\" dans la cathédrale",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/panique-a-strasbourg-apres-un-cri-allah-akbar-dans-la-cathedrale-IOPNO7MYNBGKNGP3TX6MEYZTFY/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2027-01-01",
+      "title": "La tempête Éric va traverser la France le 1er janvier, 63 départements en vigilance orange",
+      "facts": "La tempête Éric va traverser la France le 1er janvier, 63 départements en vigilance orange",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/tempete-eric-56-departements-en-vigilance-orange-vendredi-5S3VNV63UVDBRCFMWJNDHTXZY4/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2027-01-01",
+      "title": "Fragile trêve de Nouvel An entre l'Ukraine et la Russie",
+      "facts": "Fragile trêve de Nouvel An entre l'Ukraine et la Russie",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/la-treve-de-nouvel-an-en-vigueur-entre-lukraine-et-la-russie-VWKEQRONM5GM5CDVJ6YGR67MEY/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2027-01-01",
+      "title": "Le monde accueille 2027 entre espoir et incertitudes",
+      "facts": "Le monde accueille 2027 entre espoir et incertitudes",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/le-monde-tourne-la-page-dune-annee-2026-marquee-par-la-guerre-les-ravages-climatiques-et-les-craintes-liees-a-lia-CVX4OKZ3RJHDTPM4G56AZX665Y/"
+        }
+      ]
+    },
+    {
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2027-01-01",
@@ -124,6 +124,10 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html"
+        },
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/us/migracion/2026-12-30/estados-unidos-enviara-a-terceros-paises-a-los-cubanos-que-ya-no-pueden-ser-deportados-a-su-pais.html"
         }
       ]
     },
@@ -145,21 +149,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2027-01-01",
-      "title": "Año Nuevo 2027: las fiestas y celebraciones alrededor del mundo, en imágenes",
-      "facts": "El nuevo año ha comenzado en Oceanía y Asia entre fuegos artificiales, drones y abrazos.",
+      "title": "“A los que quieren entrar con lanzallamas... Os recordamos que hay timbre” y otros de los mejores carteles del ‘Cachitos’ de Nochevieja",
+      "facts": "El especial de La 2, esta vez presentado por Grison, ha repasado la actualidad del año como si fuera la última, con una sensación inequívoca de fin del mundo",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/internacional/2026-12-31/ano-nuevo-las-celebraciones-y-fiestas-alrededor-del-mundo-en-imagenes.html"
-        },
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/cultura/2026-12-31/guia-para-seguir-por-television-el-concierto-de-ano-nuevo-2027-pregunta-a-pregunta.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261231/11720226/ano-nuevo-2027-mundo-planeta-recorrido-imagenes.html"
+          "url": "https://elpais.com/television/2027-01-01/a-los-que-quieren-entrar-con-lanzallamas-os-recordamos-que-hay-timbre-y-otros-de-los-mejores-carteles-del-cachitos-de-nochevieja.html"
         }
       ]
     },
@@ -185,11 +181,11 @@
         },
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/gente/20270101/11720174/cristina-pedroche-lleva-campanadas-nivel-vestido-luz-propia.html"
+          "url": "https://www.lavanguardia.com/magazine/moda/20261231/11718980/vestido-nochevieja-silvia-abril-50-metros-plumas-piedra-preciosa-azul-diamantes.html"
         },
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/magazine/moda/20261231/11718980/vestido-nochevieja-silvia-abril-50-metros-plumas-piedra-preciosa-azul-diamantes.html"
+          "url": "https://www.lavanguardia.com/gente/20270101/11720174/cristina-pedroche-lleva-campanadas-nivel-vestido-luz-propia.html"
         },
         {
           "name": "Portada",
@@ -215,13 +211,17 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2027-01-01",
-      "title": "Si quiere sacar brillo a sus ahorros, mire lo que hacen los maoríes en Nueva Zelanda: “Hemos pasado de gestionar cada uno su dinero a una…",
-      "facts": "Estas tribus han multiplicado el valor de las indemnizaciones concedidas por el Estado gracias a una estrategia de inversión basada en el largo plazo que ha batido con creces al mercado",
+      "title": "Guía para seguir por televisión el Concierto de Año Nuevo 2027, pregunta a pregunta",
+      "facts": "El bicentenario de Josef Strauss, el regreso de las Niñas Cantoras de Viena y un ballet con natación sincronizada marcan la 87ª edición de la popular cita musical de la Filarmónica de Viena, dirigida por primera vez por el ruso Tugan Sokhiev en medio de la…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/economia/negocios/2026-12-31/si-quiere-sacar-brillo-a-sus-ahorros-mire-lo-que-hacen-los-maories-en-nueva-zelanda-hemos-pasado-de-gestionar-cada-uno-su-dinero-a-una-empresa-multimillonaria.html"
+          "url": "https://elpais.com/cultura/2026-12-31/guia-para-seguir-por-television-el-concierto-de-ano-nuevo-2027-pregunta-a-pregunta.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20261231/11720226/ano-nuevo-2027-mundo-planeta-recorrido-imagenes.html"
         }
       ]
     },
@@ -335,27 +335,55 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2027-01-01",
-      "title": "Junts se suma a ERC y BNG y tampoco acudirá a la cita con Feijóo",
-      "facts": "Las reuniones empezarán a partir del jueves de la próxima semana, cinco días antes de la celebración del pleno de investidura",
+      "title": "La mujer-lámpara y el trío parlanchín",
+      "facts": "Cada cadena refundó su propia tradición en la transmisión de las doce campanadas",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html"
+          "url": "https://www.lavanguardia.com/television/20270101/11720457/mujer-lampara-trio-parlanchin.html"
         }
       ]
     },
     {
-      "zone": "Espagne",
-      "category": "Faits divers",
+      "zone": "France",
+      "category": "Économie",
       "date": "2027-01-01",
-      "title": "Macron defiende sus diez años de mandato: “La historia juzgará”",
-      "facts": "Desplegados 93.000 policías para evitar los habituales actos vandálicos en la noche de san Silvestre",
+      "title": "Pour lutter contre la fraude fiscale, Bercy ouvre sa « cellule de dégrisement » pour les contribuables repentis",
+      "facts": "A partir du 1ᵉʳ janvier, un dispositif exceptionnel va permettre aux contribuables en situation irrégulière de déclarer leurs actifs cachés, notamment en cryptomonnaie. Le gouvernement espère récupérer 1 milliard d’euros en un an.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/internacional/20261231/11720417/macron-defiende-diez-anos-mandato-historia-juzgara.html"
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/politique/article/2027/01/01/pour-lutter-contre-la-fraude-fiscale-bercy-ouvre-sa-cellule-de-degrisement-pour-les-contribuables-repentis_6827178_823448.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2027-01-01",
+      "title": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
+      "facts": "Un autre décret présidentiel met en place un taux réduit à 10 % pour les constructeurs qui entameraient des démarches pour augmenter ou créer des capacités de production aux Etats-Unis, avant la fin de l’année 2027.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2027-01-01",
+      "title": "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi",
+      "facts": "En réaction à ces intrusions répétées, qui peuvent mener à des vols de données personnelles, l’exécutif a décidé d’interrompre certains services numériques, « le temps de corriger les failles et d’empêcher la propagation de l’attaque ».",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html"
         }
       ]
     },
@@ -437,43 +465,15 @@
     },
     {
       "zone": "France",
-      "category": "Politique",
-      "date": "2027-01-01",
-      "title": "De Nathalie Baye à Lionel Jospin, notre rétrospective des disparitions marquantes de l’année",
-      "facts": "Responsables politiques, intellectuels, icônes du cinéma ou de la littérature : retrouvez les personnalités qui se sont éteintes durant l’année 2026.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/disparitions/visuel/2026/12/31/les-morts-de-2026-notre-retrospective-des-disparitions-marquantes-de-l-annee_6826912_3382.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "A Strasbourg, un homme interpellé après avoir crié « Allahou akbar ! » dans la cathédrale ; aucun objet dangereux découvert",
-      "facts": "Selon une source policière au « Monde », cet homme, âgé de 51 ans, a déjà été hospitalisé pour des troubles psychiatriques. Laurent Nuñez a évoqué un fait « heureusement (…) sans conséquence ».",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/31/a-strasbourg-un-homme-interpelle-apres-avoir-crie-allahou-akbar-dans-la-cathedrale-aucun-objet-dangereux-decouvert_6827004_3224.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
       "category": "Économie",
       "date": "2027-01-01",
-      "title": "HappyVore, spécialiste des aliments à base de protéines végétales, passe sous le contrôle du volailler LDC",
-      "facts": "Le leader français de la volaille a annoncé que la présidence d’HappyVore serait conservée par Guillaume Dubois, cofondateur de l’entreprise de produits végétariens, sans préciser le montant de l’opération.",
+      "title": "Nouvel An : 20 blessés dont six graves dans l’explosion d’un feu de joie dans l’Oise",
+      "facts": "D’importants moyens de secours ont été mobilisés à Montataire, près de Creil. L’origine de l’explosion demeure à ce stade inconnue, selon la préfecture de l’Oise.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/31/happyvore-specialiste-des-aliments-a-base-de-proteines-vegetales-passe-sous-le-controle-du-volailler-ldc_6827001_3234.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/flash-actu/nouvel-an-une-vingtaine-de-blesses-dans-l-explosion-d-un-feu-de-joie-dans-l-oise-20270101"
         }
       ]
     },
@@ -493,23 +493,29 @@
     },
     {
       "zone": "France",
-      "category": "Faits divers",
+      "category": "Sports",
       "date": "2027-01-01",
-      "title": "Tempête Eric : 67 départements désormais en vigilance orange pour la journée de vendredi, toute l’Île-de-France concernée",
-      "facts": "Le pays entre dans une séquence de fortes intempéries avec le passage de la tempête Eric vendredi 1er janvier, de 6 heures du matin au Nord-Ouest à la mi-journée en Île-de-France et en cours d’après-midi dans l’Est. Soixante-trois départements sont désormais…",
+      "title": "Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
+      "facts": "Trois jours après l’attaque américaine sur La Havane, le président des États-Unis a estimé que la famille Castro, toujours influente sur l’île communiste, allait quitter le pays. Il n’a pas exclu une nouvelle intervention militaire.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/meteo/tempete-eric-une-grande-partie-du-pays-en-vigilance-orange-vendredi-toute-l-ile-de-france-concernee-20261231"
-        },
+          "url": "https://www.lefigaro.fr/international/donald-trump-dit-s-attendre-a-ce-que-la-famille-castro-quitte-cuba-20270101"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2027-01-01",
+      "title": "Stations d’écoute, drones, bases aériennes… Ces possibles prochaines cibles à Cuba dans le viseur de Washington",
+      "facts": "DÉCRYPTAGE - Les équipements militaires cubains sont vétustes et ne devraient pas gêner d’éventuelles opérations aériennes américaines. Mais les États-Unis soupçonnent l’île d’abriter des armements plus modernes.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/conjoncture/tempete-eric-trains-interrompus-aeroports-surveilles-et-conduite-difficile-les-transports-lourdement-perturbes-ce-1er-janvier-20261231"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/meteo/tempete-eric-pour-les-personnes-qui-seront-sur-la-route-ce-sera-une-journee-a-risque-20261231"
+          "url": "https://www.lefigaro.fr/international/stations-d-ecoute-drones-bases-aeriennes-ces-possibles-prochaines-cibles-a-cuba-dans-le-viseur-de-washington-20261229"
         }
       ]
     },
@@ -627,41 +633,17 @@
       "zone": "États-Unis",
       "category": "Faits divers",
       "date": "2027-01-01",
-      "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
-      "facts": "In relentless storms, researchers see a preview of a hotter planet with more extreme weather.",
+      "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
+      "facts": "The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "California Faces Flooding as Storm Disrupts New Years Plans",
-      "facts": "The worst of the rain will fall in Southern California, forecasters said. Hundreds of residents in Los Angeles County were ordered to evacuate.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html"
+        },
         {
           "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Sports",
-      "date": "2027-01-01",
-      "title": "Rose Parade, Postponed by California Storms, Will Proceed on Saturday",
-      "facts": "The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html"
+          "url": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html"
         }
       ]
     },
@@ -681,15 +663,15 @@
     },
     {
       "zone": "États-Unis",
-      "category": "Faits divers",
+      "category": "Sports",
       "date": "2027-01-01",
-      "title": "What Are You Doing New Year’s Eve?",
-      "facts": "Here’s what to know about different ways to celebrate tonight, from a roller rink in Bushwick to an overnight run in Central Park — not to mention the ball drop in Times Square.",
+      "title": "Who Are the People Celebrating New Year’s Eve in Times Square?",
+      "facts": "Many New Yorkers can’t think of anything worse than being crammed into the crowd watching the ball drop. But those who attend say it’s a thrill.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html"
+          "url": "https://www.nytimes.com/2026/12/31/nyregion/times-square-new-years-crowds.html"
         }
       ]
     },
@@ -697,13 +679,27 @@
       "zone": "États-Unis",
       "category": "Faits divers",
       "date": "2027-01-01",
-      "title": "Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control",
-      "facts": "The board met on New Year’s Eve in a rush to advance four of President Trump’s pet projects before Democrats take control of Congress on Sunday.",
+      "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
+      "facts": "In relentless storms, researchers see a preview of a hotter planet with more extreme weather.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
+          "url": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2027-01-01",
+      "title": "California Faces Flooding as Storm Disrupts New Years Plans",
+      "facts": "The storm has brought heavy rains, mudslides and even a tornado in Southern California, which is expected to bear the brunt of the impact, forecasters said.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html"
         }
       ]
     }
