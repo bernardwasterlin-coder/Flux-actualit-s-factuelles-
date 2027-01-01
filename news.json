@@ -1,64 +1,42 @@
 {
-  "updated_at": "2027-01-01 08:40 UTC",
+  "updated_at": "2027-01-01 12:33 UTC",
   "items": [
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Saint-Sylvestre : dispositif de sécurité conséquent avec 93.000 policiers et gendarmes mobilisés",
-      "facts": "Saint-Sylvestre : dispositif de sécurité conséquent avec 93.000 policiers et gendarmes mobilisés",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/saint-sylvestre-93000-policiers-et-gendarmes-mobilises-annonce-nunez-TZQG2PY3BJBOZP77TRJXGBVDPE/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Turquie : un autocar de tourisme chute dans un ravin, 23 morts",
-      "facts": "Turquie : un autocar de tourisme chute dans un ravin, 23 morts",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/turquie-un-autocar-de-tourisme-chute-dans-un-ravin-23-morts-PBRIQQ4GAVFBBJKPS7JPZ62EUE/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "La tempête Éric va traverser la France le 1er janvier, 63 départements en vigilance orange",
-      "facts": "La tempête Éric va traverser la France le 1er janvier, 63 départements en vigilance orange",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/tempete-eric-56-departements-en-vigilance-orange-vendredi-5S3VNV63UVDBRCFMWJNDHTXZY4/"
-        }
-      ]
-    },
     {
       "zone": "Belgique",
       "category": "Politique",
       "date": "2027-01-01",
-      "title": "Cuba: le dissident Manuel Cuesta, arrêté à la suite des frappes américaines, a été libéré (plate-forme d'opposition)",
-      "facts": "Cuba: le dissident Manuel Cuesta, arrêté à la suite des frappes américaines, a été libéré (plate-forme d'opposition)",
+      "title": "Un an après la chute de Maduro, les Vénézuéliens veulent des élections... et joindre les deux bouts",
+      "facts": "Un an après la chute de Maduro, les Vénézuéliens veulent des élections... et joindre les deux bouts",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/cuba-le-dissident-manuel-cuesta-arrete-a-la-suite-des-frappes-americaines-a-ete-libere-plate-forme-dopposition-NOYW57P3DZAO5LRCMIF2LKEA34/"
-        },
+          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/un-an-apres-la-chute-de-maduro-les-venezueliens-veulent-des-elections-et-joindre-les-deux-bouts-U5CYJWTBRRD2XO45DVH5NEFAR4/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2027-01-01",
+      "title": "Automobile : après la reprise de 2026, cap sur une année 2027 \"incertaine\"",
+      "facts": "Automobile : après la reprise de 2026, cap sur une année 2027 \"incertaine\"",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/les-frappes-americaines-a-cuba-exacerbent-les-divisions-en-amerique-latine-A6RM45AVWREPBAOICFSE2SUF4A/"
-        },
+          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/automobile-apres-la-reprise-de-2026-cap-sur-une-annee-2027-incertaine-EMMVOJ6HRJAH3K4R2BPLRGRHBQ/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2027-01-01",
+      "title": "Cuba peut \"surmonter tous les obstacles\", affirme Raul Castro dans son premier message depuis la frappe américaine",
+      "facts": "Cuba peut \"surmonter tous les obstacles\", affirme Raul Castro dans son premier message depuis la frappe américaine",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
           "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/cuba-tourne-la-page-de-2026-avec-la-crainte-de-nouvelles-frappes-des-etats-unis-6F2CAB4PBFCH3PDXE25QGGIFZQ/"
@@ -69,13 +47,13 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2027-01-01",
-      "title": "Avalanche dans le Cachemire indien : le bilan passe à 31 morts et 26 disparus",
-      "facts": "Avalanche dans le Cachemire indien : le bilan passe à 31 morts et 26 disparus",
+      "title": "Suisse : trouver \"la force de continuer\", un an après l'incendie de Crans-Montana",
+      "facts": "Suisse : trouver \"la force de continuer\", un an après l'incendie de Crans-Montana",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/avalanche-dans-le-cachemire-indien-le-bilan-passe-a-31-morts-et-26-disparus-P2KVVNI3Q5EKRPKRS5RUXMZA6Y/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/un-an-apres-lincendie-de-crans-montana-en-suisse-lheure-des-hommages-officiels-5K5PV6FYVFEM7LTMEXK7ROBOVM/"
         }
       ]
     },
@@ -83,8 +61,22 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2027-01-01",
-      "title": "Fragile trêve de Nouvel An entre l'Ukraine et la Russie",
-      "facts": "Fragile trêve de Nouvel An entre l'Ukraine et la Russie",
+      "title": "Istanbul : des dizaines de milliers de manifestants en soutien à Gaza",
+      "facts": "Istanbul : des dizaines de milliers de manifestants en soutien à Gaza",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/istanbul-des-dizaines-de-milliers-de-manifestants-en-soutien-a-gaza-OEEDE3UNFREYDKWNH7KRYFI7XA/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2027-01-01",
+      "title": "Trêve de Nouvel An fragile entre l'Ukraine et la Russie",
+      "facts": "Trêve de Nouvel An fragile entre l'Ukraine et la Russie",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
@@ -94,20 +86,48 @@
       ]
     },
     {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2027-01-01",
+      "title": "Gaza : 15 morts dont deux enfants dans des frappes israéliennes (secours)",
+      "facts": "Gaza : 15 morts dont deux enfants dans des frappes israéliennes (secours)",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/gaza-15-morts-dont-deux-enfants-dans-des-frappes-israeliennes-secours-JLVYGQFC7JAD7PW2ZPRL624T4E/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2027-01-01",
+      "title": "La tempête Éric balaie la France, vigilance rouge pluie-inondation pour Landes et Gironde",
+      "facts": "La tempête Éric balaie la France, vigilance rouge pluie-inondation pour Landes et Gironde",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/la-tempete-eric-balaye-la-france-appel-a-la-vigilance-ALVINUTBWREKBJ3UBNTRCLC5SI/"
+        }
+      ]
+    },
+    {
       "zone": "Espagne",
       "category": "Sports",
       "date": "2027-01-01",
-      "title": "España culmina tres lustros después la reforma que retrasa la edad legal de jubilación a los 67 años",
-      "facts": "El ministro de Trabajo que acordó la reforma, Valeriano Gómez, subraya que ahora se cumple “el último hito” del pacto alcanzado en 2011. La edad efectiva de retiro ya es en promedio de 65,4 años",
+      "title": "Cuba celebra 68 años de Revolución blindada, bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
+      "facts": "El despliegue militar en La Habana tras el bombardeo de Estados Unidos marca un fin de año aciago en el que el miedo se mezcla con el hartazgo entre los habitantes de la isla",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html"
+          "url": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html"
         },
         {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/economia/20270101/11720139/jubilacion-espana-cambio-1-de-enero-65-67-anos-cotizar-cuanto-pension.html"
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/internacional/2027/01/01/6b374f8ce9cf4a120d8b4595.html"
         }
       ]
     },
@@ -115,13 +135,17 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2027-01-01",
-      "title": "2026 termina con 52 mujeres asesinadas en un año marcado por la llegada del negacionismo al Gobierno",
-      "facts": "Aumentan las víctimas con protección policial y las consultas al 016. Especialistas e instituciones subrayan que la subida puede ser positiva porque refleja una mayor visibilización de la violencia",
+      "title": "Trump asegura que no hay “nada inminente” contra Irán pero que se están ”portando mal\"",
+      "facts": "“No nos amenacen. Estamos preparados para la guerra; más preparados que nunca”, afirma el ministro de Asuntos Exteriores iraní, Abbas Araqchi",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/sociedad/2027-01-01/2026-termina-con-52-mujeres-asesinadas-en-un-ano-marcado-por-la-llegada-del-negacionismo-al-gobierno.html"
+          "url": "https://elpais.com/internacional/2027-01-01/trump-asegura-que-no-hay-nada-inminente-contra-iran-pero-que-se-estan-portando-mal.html"
+        },
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/espana/encuestas/2026/12/31/6b369082e85ece8b2d8b4578.html"
         }
       ]
     },
@@ -129,13 +153,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2027-01-01",
-      "title": "La IA provoca la mayor avalancha financiera de la historia con un futuro incierto de cara a 2027",
-      "facts": "La industria protagoniza en 2026 las principales rondas, salidas a Bolsa, ampliaciones de capital y emisiones de bonos de siempre. El exceso de deuda, la financiación circular y la quema de caja reabren las dudas sobre el futuro",
+      "title": "China responderá con “contramedidas” al cierre del mercado estadounidense a sus coches",
+      "facts": "El Ministerio de Comercio chino califica la ley que prohíbe coches chinos en EE UU hasta 2042 de “unilateral y proteccionista”",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/economia/2027-01-01/la-ia-provoca-la-mayor-avalancha-financiera-de-la-historia-con-un-futuro-incierto-de-cara-a-2027.html"
+          "url": "https://elpais.com/economia/2027-01-01/china-respondera-con-contramedidas-al-cierre-del-mercado-estadounidense-a-sus-coches.html"
         }
       ]
     },
@@ -170,16 +194,26 @@
           "url": "https://elpais.com/gente/2026-12-31/el-vestido-de-cristina-pedroche-en-las-campanadas-2026-un-diseno-luminico-inspirado-en-las-luces-y-las-sombras-de-su-vida.html"
         },
         {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/yodona/moda/2027/01/01/6b361e53fc6c833f638b4585.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/magazine/moda/20261231/11718980/vestido-nochevieja-silvia-abril-50-metros-plumas-piedra-preciosa-azul-diamantes.html"
-        },
-        {
           "name": "Portada",
           "url": "https://www.lavanguardia.com/gente/20270101/11720174/cristina-pedroche-lleva-campanadas-nivel-vestido-luz-propia.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/television/20270101/11720475/pedroche-chicote-desesperan-dar-100-000-euros-campanadas-coged-telefono-favor-epm.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Économie",
+      "date": "2027-01-01",
+      "title": "“Ande o no ande”: los incómodos minutos en los que nadie cogió el teléfono a Cristina Pedroche y Alberto Chicote en las campanadas",
+      "facts": "La estrategia de Atresmedia, ‘Campanadas a lo grande’, un concurso telefónico en el que entregaron 100.000 euros a una persona, desesperó a los presentadores y al público",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/television/2027-01-01/ande-o-no-ande-los-incomodos-minutos-en-los-que-nadie-cogio-el-telefono-a-cristina-pedroche-y-alberto-chicote-en-las-campanadas.html"
         }
       ]
     },
@@ -194,52 +228,6 @@
         {
           "name": "EL PAÍS: el periódico global",
           "url": "https://elpais.com/television/2026-12-31/la-vivienda-y-la-corrupcion-las-dos-obsesiones-del-especial-de-nochevieja-de-jose-mota-en-la-1.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Guía para seguir por televisión el Concierto de Año Nuevo 2027, pregunta a pregunta",
-      "facts": "El bicentenario de Josef Strauss, el regreso de las Niñas Cantoras de Viena y un ballet con natación sincronizada marcan la 87ª edición de la popular cita musical de la Filarmónica de Viena, dirigida por primera vez por el ruso Tugan Sokhiev en medio de la…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/cultura/2026-12-31/guia-para-seguir-por-television-el-concierto-de-ano-nuevo-2027-pregunta-a-pregunta.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/economia/20270101/11720371/sube-baja-2027.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "El 69% cree que el castrismo caerá por la presión de EEUU, pero sólo el 25% defiende apoyar a Trump",
-      "facts": "El 36% opina que España debe ser neutral y el 31% pide defender la integridad de la isla&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/encuestas/2026/12/31/6b369082e85ece8b2d8b4578.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Trump asegura que los Castro se irán de Cuba y Raúl reaparece en el Granma",
-      "facts": "Unos contactos directos que parecen avanzar, según la última información del Miami Herald, aunque los mismos problemas que afectaron la posibilidad de un acuerdo a lo largo del año siguen presentes.&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2027/01/01/6b374f8ce9cf4a120d8b4595.html"
         }
       ]
     },
@@ -275,13 +263,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2027-01-01",
-      "title": "El año del gran regreso a Venezuela: \"Aunque no sea perfecto, este es el pueblo que queremos para nuestros hijos\"",
-      "facts": "Tras años de éxodo, algunos venezolanos han vuelto a casa este 2026. Unos lo hicieron por nostalgia y por el deseo de estar cerca de sus familias; otros, por oportunidades laborales o porque creen que el país atraviesa una nueva etapa política. Sin embargo…",
+      "title": "Un mundo llevado 'al límite' empieza a contar cada dólar invertido en IA",
+      "facts": "Hasta el dinero conoce límites. 2027 será el año de empezar a recuperar lo sembrado. El auge de los populismos y las tensiones de deuda serán parte de este fin de ciclo&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/cronica/2026/12/31/6b2eb80fe9cf4a901c8b459d.html"
+          "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/31/6b2bf4e8e85eced1358b456e.html"
         }
       ]
     },
@@ -289,13 +277,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2027-01-01",
-      "title": "Ucrania eleva a seis los civiles muertos durante la tregua de Año Nuevo y Putin alaba a sus tropas: \"Juntos venceremos\"",
-      "facts": "La tregua termina la próxima noche y el precedente invita al pesimismo. Tras la de Navidad, volvieron a caer misiles sobre Kiev en menos de una hora&nbsp; Leer",
+      "title": "El PP denuncia la reducción de agentes de Policía y Guardia Civil en Ceuta",
+      "facts": "\"Nos abandonaron cuando Ceuta más necesitaba al Estado y se marchan abandonándonos otra vez\", señalan los 'populares'&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2027/01/01/6b3760aefc6c8391418b45a0.html"
+          "url": "https://www.elmundo.es/espana/2027/01/01/6b3798bd21efa0f77b8b45ab.html"
         }
       ]
     },
@@ -303,13 +291,55 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2027-01-01",
-      "title": "Los barones del PP cierran filas con el \"tiempo nuevo\" ante sus comicios de mayo",
-      "facts": "Fernando Clavijo, presidente de Canarias, reclamará \"el cumplimiento de los compromisos pendientes\"&nbsp; Leer",
+      "title": "El PSOE azuza al PNV y Coalición Canaria contra el nuevo Gobierno por el \"desprecio absoluto\" y la \"falta de respeto\" del PP",
+      "facts": "El partido que Sánchez dejó descabezado con su dimisión acudirá a la ronda de contactos para la investidura de Feijóo por \"respeto institucional\"&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2026/12/31/6b369c59e4d4d86c618b4574.html"
+          "url": "https://www.elmundo.es/espana/2026/12/31/6b3697d7e85ece6c1b8b456f.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2027-01-01",
+      "title": "Cuatro menores y un adulto, detenidos en Sineu (Mallorca) por agredir sexualmente a una menor ebria y drogada",
+      "facts": "También se investigan una serie de cargos no autorizados realizados con el teléfono móvil de la víctima&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/baleares/2027/01/01/6b37664721efa0e0738b4571.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Sports",
+      "date": "2027-01-01",
+      "title": "Año nuevo, precios nuevos: lo que sube y lo que baja en 2027",
+      "facts": "Aumentan la vivienda, el gas, la telefonía y los peajes, pero también el SMI, las pensiones y los sueldos públicos. Se modera la inflación aunque seguirá alta, disminuyen los costes regulados de la luz y siguen las bonificaciones al transporte",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/economia/20270101/11720371/sube-baja-2027.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2027-01-01",
+      "title": "La jubilación cambia desde hoy: los años que tendrás que cotizar para retirarte a los 65",
+      "facts": "Este 2027 culmina el calendario de incremento progresivo de la edad de jubilación que arrancó en el 2013 y que sitúa la edad ordinaria de retiro en los 67 años",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/economia/20270101/11720139/jubilacion-espana-cambio-1-de-enero-65-67-anos-cotizar-cuanto-pension.html"
         }
       ]
     },
@@ -331,27 +361,13 @@
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2027-01-01",
-      "title": "La 1 'mata' a Phil Collins en su resumen del año del 'Telediario'",
-      "facts": "Carlos del Amor, director del montaje, ha confirmado la corrección del error para su segundo pase",
+      "title": "El vestido de Sílvia Abril: 50 metros de plumas y una piedra preciosa azul con diamantes",
+      "facts": "La actriz y humorista debuta como presentadora de las Campanadas con un diseño de Pedro del Hierro y una joya de Grau",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/television/20261231/11720398/1-mata-phil-collins-resumen-ano-telediario.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "El vestido de Laura Escanes: un homenaje a Barcelona y su época dorada",
-      "facts": "La presentadora recupera la elegancia de los talleres de mediados del siglo XX con una creación de Ze García",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/gente/20270101/11720283/vestido-laura-escanes-campanadas-homenaje-barcelona-epoca-dorada.html"
+          "url": "https://www.lavanguardia.com/magazine/moda/20261231/11718980/vestido-nochevieja-silvia-abril-50-metros-plumas-piedra-preciosa-azul-diamantes.html"
         }
       ]
     },
@@ -370,10 +386,142 @@
       ]
     },
     {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2027-01-01",
+      "title": "El vestido de Laura Escanes: un homenaje a Barcelona y su época dorada",
+      "facts": "La presentadora recupera la elegancia de los talleres de mediados del siglo XX con una creación de Ze García",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/gente/20270101/11720283/vestido-laura-escanes-campanadas-homenaje-barcelona-epoca-dorada.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2027-01-01",
+      "title": "Au Royaume-Uni, une loi interdisant à vie la vente de cigarettes aux personnes nées à partir de 2009 entre en vigueur",
+      "facts": "Même après avoir fêté leurs 18 ans, ces jeunes adultes n’auront jamais le droit de s’en procurer légalement. Les autorités souhaitent en faire la première génération sans tabac.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/au-royaume-uni-une-loi-interdisant-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-entre-en-vigueur_6827306_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2027-01-01",
+      "title": "Secrétaire général de l’ONU, une mission impossible à la tête d’une institution « paralysée »",
+      "facts": "« ONU, le multilatéralisme en crise » (1/5). Le mandat d’Antonio Guterres s’est achevé le 31 décembre 2026, sans que l’Assemblée générale des Nations unies, et de surcroît le Conseil de sécurité, parviennent à se mettre d’accord sur le nom de son successeur…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/secretaire-general-de-l-onu-une-mission-impossible-a-la-tete-d-une-institution-paralysee_6827302_3210.html"
+        }
+      ]
+    },
+    {
       "zone": "France",
       "category": "Faits divers",
       "date": "2027-01-01",
-      "title": "A Gaza, 13 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens",
+      "title": "Les Landes et la Gironde placés en vigilance rouge pour pluie et inondation par Météo-France. Suivez notre direct",
+      "facts": "La tempête, qui affectera plus des deux tiers de la France hexagonale à partir de vendredi matin, cause déjà de fortes rafales de vent. Les cumuls de pluie pourraient atteindre entre 70 et 100 millimètres par endroits. 66 autres départements sont placés en…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/planete/live/2027/01/01/tempete-eric-68-departements-places-en-vigilance-orange-de-forts-vents-commencent-a-balayer-le-pays_6827295_3244.html"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/meteo/en-direct-tempete-eric-les-appels-a-la-vigilance-se-multiplient-dans-la-plupart-des-regions-de-l-hexagone-20270101"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/societes/tempete-eric-52-000-foyers-prives-d-electricite-en-france-selon-enedis-20270101"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/meteo/tempete-eric-une-grande-partie-du-pays-en-vigilance-orange-vendredi-toute-l-ile-de-france-concernee-20261231"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/conjoncture/tempete-eric-trains-interrompus-aeroports-surveilles-et-conduite-difficile-les-transports-lourdement-perturbes-ce-1er-janvier-20261231"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/meteo/on-a-connu-pire-ca-devrait-aller-dans-le-cotentin-les-habitants-se-preparent-sans-inquietude-particuliere-a-la-tempete-eric-20270101"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2027-01-01",
+      "title": "L’Iran dément toute aide militaire à Cuba, contrairement à ce qu’ont affirmé les Etats-Unis",
+      "facts": "Dans son communiqué justifiant l’attaque, la Maison Blanche avait affirmé que Cuba était devenue une base pour les « adversaires étrangers » des Etats-Unis, tout près des côtes américaines.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/l-iran-dement-toute-aide-militaire-a-cuba-contrairement-a-ce-qu-ont-affirme-les-etats-unis_6827298_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2027-01-01",
+      "title": "EN DIRECT, guerre en Ukraine : des attaques de drones et des bombardements malgré la trêve du Nouvel An instaurée avec la Russie",
+      "facts": "Six civils ont été tués depuis le début de la trêve en raison de violations commises par la Russie, a affirmé l’armée ukrainienne vendredi matin.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-des-attaques-de-drones-et-des-bombardements-malgre-la-treve-du-nouvel-an-instauree-avec-la-russie_6825724_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2027-01-01",
+      "title": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France, où des RER et des Transiliens ne circuleront pas",
+      "facts": "En Normandie et en Bretagne, la circulation des trains est totalement suspendue vendredi matin.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-des-trains-a-l-arret-dans-plusieurs-regions-dont-l-ile-de-france-ou-des-rer-et-des-transiliens-ne-circuleront-pas_6826983_3245.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Sports",
+      "date": "2027-01-01",
+      "title": "Cuba peut « surmonter tous les obstacles », affirme Raul Castro dans sa première déclaration depuis l’attaque américaine",
+      "facts": "Raul Castro, qui a quitté la présidence en 2018, reste influent dans une île que sa famille a dirigée pendant près de six décennies.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_6827288_3210.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2027-01-01",
+      "title": "A Gaza, 15 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens",
       "facts": "L’armée israélienne dit avoir mené « deux frappes contre des terroristes », sans donner plus de détails.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
@@ -387,84 +535,28 @@
       "zone": "France",
       "category": "Politique",
       "date": "2027-01-01",
-      "title": "2027, une année électorale qui pourrait changer radicalement le visage politique du Vieux continent",
-      "facts": "Après les élections en Espagne en novembre 2026, sept autres pays de l’Union européenne doivent convoquer leurs citoyens aux urnes en 2027. Sur fond de montée des populismes, de regain des tensions sociales et de marges budgétaires réduites, ces scrutins…",
+      "title": "Où voyager en 2027 ? Notre sélection de 30 destinations incontournables",
+      "facts": "EXCLUSIF - Réouvertures de musée, grands anniversaires, effervescence culturelle… Le Figaro a fait le tour du monde pour identifier les lieux où il fera bon poser ses valises en France et à l’étranger cette année.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2027/01/01/2027-une-annee-electorale-qui-pourrait-changer-radicalement-le-visage-politique-de-l-europe_6827279_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2027-01-01",
-      "title": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul…",
-      "facts": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Retrouvez « La Météo du Climat » dans votre ville",
-      "facts": "Consultez les prévisions météo dans votre ville ou votre région, associées à des données historiques mettant en lumière les écarts de température avec la moyenne des trente dernières années.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/climat/meteo/"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "A Crans-Montana, un an après le drame, les proches des victimes se sont recueillis durant la nuit, avant une cérémonie officielle vendredi",
-      "facts": "Des proches de victimes et personnes blessées ont souhaité se réunir, un an après l’incendie qui a fait 41 morts et 115 blessés, devant le bar, dont la façade a été transformée en mémorial provisoire.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2027/01/01/a-crans-montana-un-an-apres-le-drame-les-proches-des-victimes-se-sont-recueillis-durant-la-nuit-avant-une-ceremonie-officielle-vendredi_6827281_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2027-01-01",
-      "title": "Cyberattaques : des hackeurs provoquent le ministre de l’intérieur, Laurent Nuñez, en piratant le site de la ville de Bourges",
-      "facts": "« Salut Laurent Nuñez, c’est ici que tu as grandi ? », pouvait-on lire pendant plusieurs heures sur la page d’accueil du site, dans un message s’adressant directement au ministre.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-des-hackeurs-interpellent-le-ministre-de-l-interieur-en-piratant-le-site-de-la-ville-de-bourges_6827280_4408996.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2027-01-01",
-      "title": "A Montataire, dans l’Oise, plus de 20 blessés dont six graves après l’explosion d’un feu de joie pour le réveillon du Nouvel An",
-      "facts": "D’importants moyens de secours ont été déployés : plus d’une centaine de pompiers, une centaine de policiers, dont une compagnie de CRS, ainsi que deux hélicoptères médicalisés du Samu.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/societe/article/2027/01/01/a-montataire-dans-l-oise-plus-de-vingt-blesses-dont-six-graves-apres-l-explosion-d-un-feu-de-joie-pour-le-reveillon-du-nouvel-an_6827278_3224.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/voyages/ou-voyager-en-2027-notre-selection-de-30-destinations-incontournables-20270101"
         },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/voyages/hotels/hotels-notre-tour-du-monde-des-60-ouvertures-les-plus-attendues-en-2027-20261226"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2027-01-01",
+      "title": "Nouvel An : 20 blessés dont six graves dans l’explosion d’un feu de joie dans l’Oise",
+      "facts": "L’origine de l’explosion demeure à ce stade inconnue, selon la préfecture de l’Oise. Une enquête a été ouverte par le parquet de Senlis et «aucune piste n’est écartée».",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
           "url": "https://www.lefigaro.fr/flash-actu/nouvel-an-une-vingtaine-de-blesses-dans-l-explosion-d-un-feu-de-joie-dans-l-oise-20270101"
@@ -472,74 +564,86 @@
       ]
     },
     {
-      "zone": "France",
-      "category": "Économie",
-      "date": "2027-01-01",
-      "title": "EN DIRECT, guerre en Ukraine : l’interdiction d’importer du gaz naturel liquéfié russe est entrée en vigueur dans l’Union européenne",
-      "facts": "Derrière les Etats-Unis, dont l’Union européenne est de plus en plus dépendante, la Russie restait, en 2026, le deuxième fournisseur de gaz naturel liquéfié, jusqu’à jeudi soir.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-l-interdiction-d-importer-du-gaz-naturel-liquefie-russe-est-entree-en-vigueur-dans-l-union-europeenne_6825724_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
+      "zone": "Union européenne",
       "category": "Faits divers",
       "date": "2027-01-01",
-      "title": "EN DIRECT - Tempête Eric : les appels à la vigilance se multiplient dans la plupart des régions de l’Hexagone",
-      "facts": "Cette tempête, qui devrait concerner plus de 60 départements placés en «vigilance orange», verra des rafales de vent jusqu’à 130 km/h s’abattre à partir de vendredi matin, avec des cumuls de pluie entre 70 et 100 mm par endroits.",
+      "title": "Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of 'misbehaving'",
+      "facts": "Trump says “nothing imminent” is planned for new strikes on Iran amid new mystery explosions on New Year’s night, while US media says he is considering new strikes.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/meteo/en-direct-tempete-eric-les-appels-a-la-vigilance-se-multiplient-dans-la-plupart-des-regions-de-l-hexagone-20270101"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/meteo/tempete-eric-une-grande-partie-du-pays-en-vigilance-orange-vendredi-toute-l-ile-de-france-concernee-20261231"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/conjoncture/tempete-eric-trains-interrompus-aeroports-surveilles-et-conduite-difficile-les-transports-lourdement-perturbes-ce-1er-janvier-20261231"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/meteo/tempete-eric-pour-les-personnes-qui-seront-sur-la-route-ce-sera-une-journee-a-risque-20261231"
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving"
         }
       ]
     },
     {
-      "zone": "France",
-      "category": "Politique",
+      "zone": "Union européenne",
+      "category": "Économie",
       "date": "2027-01-01",
-      "title": "Derniers vœux d’Emmanuel Macron : la fin d’une «époque» et un elliptique appel à la «résistance»",
-      "facts": "DÉCRYPTAGE - Le président est revenu dans sa dernière allocution du Nouvel An sur ses dix ans au pouvoir, «une époque» lors de laquelle «nous avons tenu ensemble», a-t-il vanté.",
+      "title": "Latest news bulletin | January 1st, 2027 – Midday",
+      "facts": "Catch up with the most important stories from around Europe and beyond this January 1st, 2027 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/politique/derniers-voeux-d-emmanuel-macron-la-fin-d-une-epoque-et-un-elliptique-appel-a-la-resistance-20261231"
-        },
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/politique/deni-de-realite-trop-comedien-tonalite-digne-les-reactions-politiques-aux-derniers-voeux-d-emmanuel-macron-20261231"
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-midday"
         }
       ]
     },
     {
-      "zone": "France",
-      "category": "Politique",
+      "zone": "Union européenne",
+      "category": "Sports",
       "date": "2027-01-01",
-      "title": "En Guyane, Sébastien Lecornu réveillonne avec les forces armées",
-      "facts": "À l’occasion de cette visite éclair, le premier ministre a détaillé plusieurs engagements du gouvernement en faveur du territoire marqué par la pauvreté, le chômage et la criminalité.",
+      "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
+      "facts": "The avalanche struck the village of GG Sheikh in the Gurez Valley on Sunday, burying homes and severing all communication with the settlement, local residents said.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/politique/en-guyane-sebastien-lecornu-reveillonne-avec-les-forces-armees-20261231"
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2027-01-01",
+      "title": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
+      "facts": "Russia and Ukraine exchange 700 prisoners under a US-brokered deal as a New Year ceasefire begins, with emotional scenes as freed soldiers return home.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Sports",
+      "date": "2027-01-01",
+      "title": "Raúl Castro says Cuba can 'overcome all obstacles' in first remarks since US attack",
+      "facts": "Castro, who stepped down as president in 2018, remains influential on the island his family ruled for nearly six decades after the 1959 revolution, whose anniversary is marked every New Year's Day.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2027-01-01",
+      "title": "Crowds fill Times Square as New York welcomes 2027 with ball drop",
+      "facts": "New York's Times Square welcomed 2027 with the famous ball drop, music from Train and Carly Rae Jepsen, and extra security amid Iran war concerns.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2027/01/01/crowds-fill-times-square-as-new-york-welcomes-2027-with-ball-drop"
         }
       ]
     },
@@ -554,10 +658,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/video/2027/01/01/more-than-2400-swimmers-brave-icy-north-sea-in-denmarks-new-year-swim"
-        },
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2027/01/01/spend-less-eat-healthier-declutter-simple-new-years-resolutions-that-are-also-kind-to-the-"
         }
       ]
     },
@@ -572,126 +672,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2027/01/01/us-planning-commission-approves-trumps-dc-golf-course-project-despite-public-opposition"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2027-01-01",
-      "title": "Latest news bulletin | January 1st, 2027 – Morning",
-      "facts": "Catch up with the most important stories from around Europe and beyond this January 1st, 2027 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-morning"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address",
-      "facts": "Macron, first elected in 2017 and returned in 2022, is due to hand over to a successor in May. France's presidential election, is scheduled for April 11 and April 25, 2027.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Two soldiers killed as Colombia ends 2026 with attacks on army",
-      "facts": "The attacks in Antioquia, Tolima and Norte de Santander come amid escalating armed violence in Colombia. President Abelardo de la Espriella has ordered a stronger offensive against FARC dissidents.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2027-01-01",
-      "title": "Europe welcomes 2027 with fireworks, grapes and hopes for peace",
-      "facts": "New Year celebrations across Europe were marked by dazzling fireworks and light shows in the night skies, as crowds gathered at famous landmarks in Paris, Madrid, Rome, London and Berlin to welcome 2027.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2027/01/01/europe-welcomes-2027-with-fireworks-grapes-and-hopes-for-peace"
-        },
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2026/12/31/hong-kong-welcomes-2027-with-its-largest-ever-fireworks-show"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-      "facts": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html"
-        },
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "New Year’s 2027: Celebrations Around the World",
-      "facts": "See how people across the globe ushered in the new year.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Sports",
-      "date": "2027-01-01",
-      "title": "Who Are the People Celebrating New Year’s Eve in Times Square?",
-      "facts": "Many New Yorkers can’t think of anything worse than being crammed into the crowd watching the ball drop. But those who attend say it’s a thrill.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/31/nyregion/times-square-new-years-crowds.html"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
-      "facts": "The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html"
         }
       ]
     }
