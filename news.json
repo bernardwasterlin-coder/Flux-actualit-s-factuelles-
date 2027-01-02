@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 12:23 UTC",
+  "updated_at": "2027-01-02 12:25 UTC",
   "items": [
     {
       "zone": "Belgique",
@@ -533,20 +533,6 @@
     },
     {
       "zone": "États-Unis",
-      "category": "Sports",
-      "date": "2027-01-02",
-      "title": "What to do if you're having trouble getting your estrogen patch",
-      "facts": "Do call your pharmacist and doctor — but don't just cut the patch in half.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "NPR Topics: News",
-          "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq"
-        }
-      ]
-    },
-    {
-      "zone": "États-Unis",
       "category": "Faits divers",
       "date": "2027-01-02",
       "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
@@ -556,6 +542,20 @@
         {
           "name": "NPR Topics: News",
           "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Sports",
+      "date": "2027-01-02",
+      "title": "What to do if you're having trouble getting your estrogen patch",
+      "facts": "Do call your pharmacist and doctor — but don't just cut the patch in half.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NPR Topics: News",
+          "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq"
         }
       ]
     },
