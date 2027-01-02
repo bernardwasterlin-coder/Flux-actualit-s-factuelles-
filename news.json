@@ -1,172 +1,158 @@
 {
-  "updated_at": "2027-01-01 20:26 UTC",
+  "updated_at": "2027-01-02 00:25 UTC",
   "items": [
     {
       "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "L'Irak affirme détenir trois hauts cadres de l'EI",
-      "facts": "Le service de renseignement irakien a annoncé vendredi détenir trois cadres \"dangereux\" de l'organisation État islamique, dont l'un proche de son ancien chef Abou Bakr al-Baghdadi, à l'issue d'une coordination avec des pays voisins. ...",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/lirak-affirme-detenir-trois-hauts-cadres-de-lei-Y4B2H2TPYVAHRJY643M4AIOBZI/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Guerre au Moyen-Orient - Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
-      "facts": "Le ministère britannique des Affaires étrangères a annoncé vendredi le retrait par \"précaution\" de son personnel en Iran, mettant en avant des craintes pour sa sécurité. ...",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/guerre-au-moyen-orient-le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran-XUEJQL4SN5AFDBZVATUCRZNX4Y/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Politique",
-      "date": "2027-01-01",
-      "title": "Colombie : 29 morts dans un bombardement contre des narcotrafiquants par l'armée",
-      "facts": "Un bombardement de l'armée contre un groupe de narcotrafiquants dans le nord de la Colombie a fait au moins 29 morts vendredi, selon un bilan provisoire du président Abelardo de la Espriella. ...",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/colombie-29-morts-dans-un-bombardement-contre-des-narcotrafiquants-par-larmee-VNGZQJAFUZGKVORMXSFS4BK5WI/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Politique",
-      "date": "2027-01-01",
-      "title": "Intempéries - Tempête Éric: 550.000 foyers sans électricité en France, deux départements en alerte rouge",
-      "facts": "La France compte désormais 550.000 \"foyers privés d'électricité\" en raison du passage de la tempête Éric, a déclaré sur le réseau social X le Premier ministre français Sébastien Lecornu, appelant à \"la plus grande prudence\". ...",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/intemperies-tempete-eric-550000-foyers-sans-electricite-en-france-deux-departements-en-alerte-rouge-ZVFOPEP36REVHGEQXVTJPC5JTU/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
       "category": "Sports",
-      "date": "2027-01-01",
-      "title": "Conflit israélo-palestinien - Gaza: au moins 18 morts dans des frappes israéliennes, le plus lourd bilan sous Eisenkot",
-      "facts": "Au moins 18 personnes, dont deux enfants, ont été tuées vendredi dans des frappes et des tirs israéliens dans la bande de Gaza, ont annoncé les autorités et les secouristes de ce territoire palestinien ravagé par la guerre. ...",
+      "date": "2027-01-02",
+      "title": "Guerre au Moyen-Orient - Les frappes en Iran visent notamment le guide suprême Mojtaba Khamenei, selon Axios",
+      "facts": "Les frappes israélo-américaines qui ont ciblé plusieurs villes iraniennes en début de nuit de vendredi à samedi visent notamment le guide suprême iranien Mojtaba Khamenei, selon le média américain Axios, qui cite trois sources différentes. ...",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/conflit-israelo-palestinien-gaza-au-moins-18-morts-dans-des-frappes-israeliennes-le-plus-lourd-bilan-sous-eisenkot-QNPXIMBWNZGWJN2PXRRCRNQRRI/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Une autopompe des pompiers prise pour cible lors d'un guet-apens à Bruxelles",
-      "facts": "Une autopompe des pompiers de Bruxelles a été la cible de jets de projectiles vendredi vers 18h30, rue Charles Demeer, à hauteur de Pannenhuis, ont indiqué les pompiers vendredi. Aucun blessé n'est à signaler, mais la carrosserie du véhicule a été endommagée…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/02/guerre-au-moyen-orient-les-frappes-en-iran-visent-notamment-le-guide-supreme-mojtaba-khamenei-selon-axios-3JXHHHU7YBABNAM3XFPU3QHV6Y/"
+        },
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/une-autopompe-des-pompiers-prise-pour-cible-lors-dun-guet-apens-a-bruxelles-CBPNILBXUVDXVCKVREHR6KITTM/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/02/guerre-au-moyen-orient-des-missiles-tires-vers-israel-depuis-liran-annonce-larmee-israelienne-FI2JOYZWIFFJXIS6T7LKKGCJOI/"
+        },
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/02/guerre-au-moyen-orient-iran-des-explosions-entendues-dans-plusieurs-villes-du-pays-dont-teheran-LQFSHBP6V5CHVCMBQGF54V2CXE/"
+        },
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/02/guerre-au-moyen-orient-iran-des-explosions-entendues-a-teheran-et-machhad-distantes-de-900km-CFJQWQKX7RELHGLNKPXLDEEH7Y/"
         }
       ]
     },
     {
       "zone": "Belgique",
       "category": "Politique",
-      "date": "2027-01-01",
-      "title": "Manifestations en Iran - Près d'un an après les manifestations, 33 arrestations en Iran pour violences présumées",
-      "facts": "Les autorités iraniennes ont annoncé vendredi avoir arrêté 33 personnes, accusées de violences lors des manifestations antigouvernementales de janvier 2026, a indiqué l'agence de presse officielle Irna, à l'approche du premier anniversaire du pic de cette…",
+      "date": "2027-01-02",
+      "title": "Un an après la chute de Maduro, les Vénézuéliens veulent des élections... et joindre les deux bouts",
+      "facts": "Un an après la chute de Maduro, les Vénézuéliens veulent des élections... et joindre les deux bouts",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/manifestations-en-iran-pres-dun-an-apres-les-manifestations-33-arrestations-en-iran-pour-violences-presumees-7MSVJKTAXNGMJAXITM3OPJNSGM/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/un-an-apres-la-chute-de-maduro-les-venezueliens-veulent-des-elections-et-joindre-les-deux-bouts-U5CYJWTBRRD2XO45DVH5NEFAR4/"
         }
       ]
     },
     {
       "zone": "Belgique",
       "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Cyberattaques - Les systèmes informatiques de Michelin touchés par une cyberattaque",
-      "facts": "Le fabricant français de pneumatiques Michelin fait face depuis cinq jours à \"un incident de cybersécurité\" qui affecte une partie de ses systèmes informatiques, a indiqué vendredi le groupe dans un communiqué. ...",
+      "date": "2027-01-02",
+      "title": "Automobile : après la reprise de 2026, cap sur une année 2027 \"incertaine\"",
+      "facts": "Automobile : après la reprise de 2026, cap sur une année 2027 \"incertaine\"",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/cyberattaques-les-systemes-informatiques-de-michelin-touches-par-une-cyberattaque-OD4D4P6IQFCI7KRUYI3K57DSPI/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/automobile-apres-la-reprise-de-2026-cap-sur-une-annee-2027-incertaine-EMMVOJ6HRJAH3K4R2BPLRGRHBQ/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "Cuba admet la fabrication de drones défensifs sur le site bombardé",
+      "facts": "Cuba admet la fabrication de drones défensifs sur le site bombardé",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/cuba-tourne-la-page-de-2026-avec-la-crainte-de-nouvelles-frappes-des-etats-unis-6F2CAB4PBFCH3PDXE25QGGIFZQ/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "Suisse : trouver \"la force de continuer\", un an après l'incendie de Crans-Montana",
+      "facts": "Suisse : trouver \"la force de continuer\", un an après l'incendie de Crans-Montana",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/un-an-apres-lincendie-de-crans-montana-en-suisse-lheure-des-hommages-officiels-5K5PV6FYVFEM7LTMEXK7ROBOVM/"
         }
       ]
     },
     {
       "zone": "Espagne",
-      "category": "Sports",
-      "date": "2027-01-01",
-      "title": "Cuba celebra 68 años de Revolución bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
-      "facts": "El despliegue militar en La Habana tras el bombardeo de Estados Unidos marca un fin de año aciago en el que el miedo se mezcla con el hartazgo entre los habitantes de la isla",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "Estados Unidos e Israel lanzan una nueva ola de ataques contra Irán",
+      "facts": "Teherán responde con lanzamientos de misiles contra Israel, que cierra su espacio aéreo. Trump describe la operación como “rara vez vista en la era militar moderna”",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html"
+          "url": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html"
         },
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/31/6b360d27e9cf4ab8098b45bc.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "De la Espriella anuncia un bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada que deja “aproximadamente 29 bajas”",
-      "facts": "El presidente colombiano señala que el operativo se ejecutó a la 1.30 del 1 de enero",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "url": "https://www.elmundo.es/internacional/2027/01/02/6b38322ce85ecee05d8b4581.html"
+        },
         {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/america-colombia/2027-01-01/de-la-espriella-anuncia-un-bombardeo-contra-las-autodefensas-conquistadoras-de-la-sierra-nevada-que-deja-aproximadamente-29-bajas.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Concierto de Año Nuevo 2027: Tugan Sokhiev, más ocupado que inspirado en los valses y polcas",
-      "facts": "El maestro ruso debuta con una dirección clara y ordenada, que brilla más en Chaikovski que en los Strauss, en una edición marcada por la protesta de Ucrania. En 2028 volverá el letón Andris Nelsons",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/cultura/2027-01-01/concierto-de-ano-nuevo-2027-tugan-sokhiev-mas-ocupado-que-inspirado-en-los-valses-y-polcas.html"
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/internacional/2027/01/01/6b37e015e4d4d86d178b4570.html"
         },
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/cultura/20270101/11720548/tugan-sojiev-brinda-sensualidad-lirismo-ballet-valses-ano-nuevo-viena.html"
+          "url": "https://www.lavanguardia.com/internacional/20270102/11720820/medios-estatales-iranies-informan-explosiones-teheran-mashhad.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Sports",
+      "date": "2027-01-02",
+      "title": "Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo”",
+      "facts": "Las autoridades informan que 16 bombas destruyeron completamente el complejo militar",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/america/2027-01-01/cuba-admite-que-fabricaba-drones-en-la-base-atacada-por-ee-uu-pero-solo-de-caracter-defensivo.html"
+        },
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/us/2027-01-01/cuba-amplio-su-programa-de-drones-tras-la-captura-de-maduro-dicen-jefes-de-inteligencia-sin-dar-pruebas-de-un-ataque-inminente.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20270101/11720610/cuba-dice-drones-instalacion-militar-bombardeada-estrictamente-defensa.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Économie",
+      "date": "2027-01-02",
+      "title": "Campanadas 2026: en la 1, el consenso; en Antena 3, el desfibrilador",
+      "facts": "Pedroche y compañía entregaron 100.000 euros en un concurso como lo de ‘El hormiguero’, pero con seres humanos en vez de muñecos de felpa. Quizá en la cabeza de los estrategas sonaba fenomenal, pero fue regular cuando llegó el directo",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/television/2027-01-01/campanadas-2026-en-la-1-el-consenso-en-antena-3-el-desfibrilador.html"
+        },
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/gente/2026-12-31/el-vestido-de-cristina-pedroche-en-las-campanadas-2026-un-diseno-luminico-inspirado-en-las-luces-y-las-sombras-de-su-vida.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "title": "“A los que quieren entrar con lanzallamas... Os recordamos que hay timbre” y otros de los mejores carteles del ‘Cachitos’ de Nochevieja",
       "facts": "El especial de La 2, esta vez presentado por Grison, ha repasado la actualidad del año como si fuera la última, con una sensación inequívoca de fin del mundo",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -180,29 +166,7 @@
     {
       "zone": "Espagne",
       "category": "Économie",
-      "date": "2027-01-01",
-      "title": "Campanadas 2026: en la 1, el consenso; en Antena 3, el desfibrilador",
-      "facts": "Pedroche y compañía entregaron 100.000 euros en un concurso como lo de ‘El hormiguero’, pero con seres humanos en vez de muñecos de felpa. Quizá en la cabeza de los estrategas sonaba fenomenal, pero fue regular cuando llegó el directo",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/television/2027-01-01/campanadas-2026-en-la-1-el-consenso-en-antena-3-el-desfibrilador.html"
-        },
-        {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/gente/2026-12-31/el-vestido-de-cristina-pedroche-en-las-campanadas-2026-un-diseno-luminico-inspirado-en-las-luces-y-las-sombras-de-su-vida.html"
-        },
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/gente/20270101/11720174/cristina-pedroche-lleva-campanadas-nivel-vestido-luz-propia.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Économie",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "title": "“Ande o no ande”: los incómodos minutos en los que nadie cogió el teléfono a Cristina Pedroche y Alberto Chicote en las campanadas",
       "facts": "La estrategia de Atresmedia, ‘Campanadas a lo grande’, un concurso telefónico en el que entregaron 100.000 euros a una persona, desesperó a los presentadores y al público",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -216,63 +180,71 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Rubén, el joven obligado a matricularse en un colegio especial cuando era niño que inspira a cientos de familias",
-      "facts": "Los padres del joven, que recibió un premio de manos de la Reina, llegaron a estar imputados por negarse a aceptar su salida de la enseñanza ordinaria",
+      "date": "2027-01-02",
+      "title": "Concierto de Año Nuevo 2027: Tugan Sokhiev, más ocupado que inspirado en los valses y polcas",
+      "facts": "El maestro ruso debuta con una dirección clara y ordenada, que brilla más en Chaikovski que en los Strauss, en una edición marcada por la protesta de Ucrania. En 2028 volverá el letón Andris Nelsons",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/educacion/2027-01-01/ruben-el-joven-obligado-a-matricularse-en-un-colegio-especial-cuando-era-nino-que-inspira-a-cientos-de-familias.html"
+          "url": "https://elpais.com/cultura/2027-01-01/concierto-de-ano-nuevo-2027-tugan-sokhiev-mas-ocupado-que-inspirado-en-los-valses-y-polcas.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/economia/20270101/11720371/sube-baja-2027.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "El régimen cubano cambia su versión y asegura ahora que Estados Unidos atacó una fábrica de drones defensivos",
-      "facts": "La Habana admite que desarrollaba drones anfibios y aéreos en las instalaciones bombardeadas por Washington, mientras el castrismo celebra a duras penas el 68º aniversario de la Revolución cubana&nbsp; Leer",
+      "date": "2027-01-02",
+      "title": "Tres de cada cuatro votantes de Abascal piden que Vox entre en el Gobierno del PP",
+      "facts": "Sólo el 19,6% contempla que se quede al margen. El 90% de los electores de derechas cree que PP y Vox se entenderán durante toda la legislatura&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/internacional/2027/01/01/6b37e015e4d4d86d178b4570.html"
+          "url": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3791b4fc6c83435d8b456e.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "El 69% cree que el castrismo caerá por la presión de EEUU, pero sólo el 25% defiende apoyar a Trump",
-      "facts": "El 36% opina que España debe ser neutral y el 31% pide defender la integridad de la isla&nbsp; Leer",
+      "date": "2027-01-02",
+      "title": "Narges Mohammadi, activista iraní y Premio Nobel de la Paz 2023: \"La represión se ha intensificado en Irán\"",
+      "facts": "Es uno de los rostros más visibles del movimiento que surgió tras la muerte de Mahsa Amini. Con su libro de memorias 'Una mujer nunca deja de luchar' quiere que \"crezca la conciencia sobre nuestra sociedad en otros países\"&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/encuestas/2026/12/31/6b369082e85ece8b2d8b4578.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Sports",
-      "date": "2027-01-01",
-      "title": "Rosalía y el Mundial de fútbol refuerzan el poder blando de España: es la hora de convertir la reputación en influencia real",
-      "facts": "España nunca ha tenido mejor reputación mundial. El nuevo Gobierno tiene la misión de proteger e incentivar ese gran capital y de aprovechar la mayor capacidad de influencia&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/cultura/2027/01/01/6b2faa0ffc6c834b0b8b4573.html"
+          "url": "https://www.elmundo.es/internacional/2027/01/02/6afd90a921efa08b268b4578.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
+      "title": "Trump bombardea lo menos valioso de Cuba",
+      "facts": "El ataque estadounidense destruyó drones baratos pero dejó intactos el verdadero activo de La Habana, su temida Inteligencia, y las antenas de escucha de Rusia y China. Si fracasan las negociaciones, el riesgo de una segunda ofensiva es real&nbsp; Leer",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/31/6b360d27e9cf4ab8098b45bc.html"
+        },
+        {
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20270101/11720468/trump-asegura-cuba-todas-opciones-abiertas-raul-castro-rompe-silencio.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2027-01-02",
       "title": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano",
       "facts": "Desde que De la Espriella asumió el cargo el pasado 7 de agosto, este es el bombardeo ejecutado por las Fuerzas Militares que más muertos ha causado&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -286,7 +258,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "title": "Una oposición muda",
       "facts": "&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -300,7 +272,7 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "title": "El plan de Isidro para acabar con las matanzas del lobo en Castilla y León: \"Lo volvería a escribir con letras más grandes, que lo lean en…",
       "facts": "Comenzó de 'morralero', anotando las leyendas y conjuros de pastores y cazadores. Ahora tiene 26 cámaras de fototrampeo y lleva 40 años analizando al lobo, para el que presenta un polémico plan de extracción&nbsp; Leer",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -314,21 +286,21 @@
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Centenares de vehículos en una 'rave' ilegal en Lérida",
-      "facts": "Los Mossos controlan los accesos al terreno a las afueras de la Granja d'Escarp en el que acampó la fiesta por Año Nuevo&nbsp; Leer",
+      "date": "2027-01-02",
+      "title": "El precio supremo que muchas mujeres todavía pagan por quitarse el velo en Irán",
+      "facts": "Mientras las grandes ciudades de Irán permiten ir a cara descubierta, una cadena de feminicidios recuerda que en muchas casas iraníes la libertad recién estrenada se castiga con la muerte",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/cataluna/2027/01/01/6b3801e9e4d4d82b048b4595.html"
+          "name": "Portada",
+          "url": "https://www.lavanguardia.com/internacional/20270101/11720391/precio-supremo-muchas-mujeres-todavia-pagan-quitarse-velo-iran.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "title": "La jubilación cambia desde hoy en España: los años que tendrás que cotizar para retirarte a los 65",
       "facts": "Este 2027 culmina el calendario de incremento progresivo de la edad de jubilación que arrancó en el 2013 y que sitúa la edad ordinaria de retiro en los 67 años",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -341,141 +313,69 @@
     },
     {
       "zone": "Espagne",
-      "category": "Sports",
-      "date": "2027-01-01",
-      "title": "¿Quién será el ministro catalán de Feijóo?",
-      "facts": "Todos los presidentes, desde la recuperación de la democracia, han tenido catalanes en su Consejo de Ministros; algunos hasta tres en el mismo gobierno",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "España se suma a la línea dura de la UE en inmigración con las llegadas en auge",
+      "facts": "En el 2026 subieron todas las vías de acceso irregular con repunte de la ruta canaria",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20270101/11715247/sera-ministro-catalan-feijoo.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Sports",
-      "date": "2027-01-01",
-      "title": "Lo que sube y lo que baja en 2027",
-      "facts": "Aumentan la vivienda, el gas, la telefonía y los peajes, pero también el SMI, las pensiones y los sueldos públicos. Se modera la inflación aunque seguirá alta, disminuyen los costes regulados de la luz y siguen las bonificaciones al transporte",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/economia/20270101/11720371/sube-baja-2027.html"
+          "url": "https://www.lavanguardia.com/politica/20270101/11720361/espana-suma-linea-dura-ue-inmigracion-llegadas-auge.html"
         }
       ]
     },
     {
       "zone": "Espagne",
       "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Amanerado, superficial y tedioso (★★✩✩✩) Año Nuevo en Viena",
-      "facts": "Un programa insulso, relamido y lleno de lugares comunes, con un director falto de profundidad",
+      "date": "2027-01-02",
+      "title": "Dos vigilantes heridos en Ceuta tras un motín en un centro de acogida de 300 mujeres migrantes",
+      "facts": "Uno de ellos ha padecido contusiones por varios golpes y otro ha sido mordido en una pierna",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Portada",
-          "url": "https://www.lavanguardia.com/cultura/20270101/11720576/amanerado-superficial-tedioso-ano-nuevo-viena.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "La mujer-lámpara y el trío parlanchín",
-      "facts": "Cada cadena refundó su propia tradición en la transmisión de las doce campanadas",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/television/20270101/11720457/mujer-lampara-trio-parlanchin.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "El vestido de Laura Escanes: un homenaje a Barcelona y su época dorada",
-      "facts": "La presentadora recupera la elegancia de los talleres de mediados del siglo XX con una creación de Ze García",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/gente/20270101/11720283/vestido-laura-escanes-campanadas-homenaje-barcelona-epoca-dorada.html"
+          "url": "https://www.lavanguardia.com/politica/20270101/11720733/dos-vigilantes-heridos-ceuta-motin-centro-acogida-300-mujeres-migrantes.html"
         }
       ]
     },
     {
       "zone": "France",
       "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "EN DIRECT, guerre en Ukraine : la deuxième trêve doit prendre fin vendredi soir",
-      "facts": "Entré en vigueur mercredi soir, ce cessez-le-feu temporaire et fragile, dans une guerre qui approche de son cinquième anniversaire, doit s’achever à 22 h 01 (heure de Paris).",
+      "date": "2027-01-02",
+      "title": "​Donald Trump annonce que les Etats-Unis ont bombardé massivement l’Iran pour « éradiquer » les gardiens de la révolution ; Israël confirme…",
+      "facts": "La préparation, par l’administration américaine, d’une nouvelle offensive d’ampleur contre l’Iran était évoquée depuis plusieurs jours dans les médias américains.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-deuxieme-treve-doit-prendre-fin-vendredi-soir_6825724_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Pio Marmaï, un acteur corps et âme : « Il se démarque de beaucoup d’autres comédiens, parce qu’il ne cesse d’emmagasiner de la vie »",
-      "facts": "A 42 ans, l’acteur nommé sept fois aux Césars est devenu l’un des chouchous des réalisateurs français. Policier reclus dans la série « Les Brumes », sur Netflix à partir du 25 février, père dépassé dans « Le mal est fait », de François Ozon, qui sortira le 10…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-iran-des-explosions-entendues-a-teheran-et-a-machhad-deuxieme-ville-du-pays_6827344_3210.html"
+        },
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/m-le-mag/article/2027/01/01/il-se-demarque-de-beaucoup-d-autres-comediens-parce-qu-il-ne-cesse-d-emmagasiner-de-la-vie-pio-marmai-corps-et-ame_6827210_4500055.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Le réalisateur Romolo Guerrieri, artisan majeur du cinéma de genre italien, est mort",
-      "facts": "Entre 1961 et 1984, le cinéaste romain avait signé plus d’une quinzaine de westerns, « giallo » et films policiers. Il s’est éteint le 31 décembre 2026, à l’âge de 95 ans.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html"
+        },
         {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2027/01/01/le-realisateur-romolo-guerrieri-artisan-majeur-du-cinema-de-genre-italien-est-mort_6827339_3382.html"
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101"
+        },
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/international/etats-unis-les-democrates-presenteront-un-texte-pour-mettre-fin-a-la-guerre-en-iran-des-la-semaine-prochaine-20270102"
         }
       ]
     },
     {
       "zone": "France",
       "category": "Politique",
-      "date": "2027-01-01",
-      "title": "L’élection controversée d’Israël au conseil d’administration de l’Unicef",
-      "facts": "Israël siège, à partir du 1ᵉʳ janvier et pour une durée d’un an, au conseil d’administration de l’agence onusienne. Une participation controversée pour un Etat dont les opérations militaires ont coûté la vie à plus de 22 050 enfants à Gaza depuis le massacre…",
+      "date": "2027-01-02",
+      "title": "EN DIRECT, tempête Eric : 550 000 foyers privés d’électricité en France, le gouvernement appelle à « la plus grande prudence » dans les…",
+      "facts": "Dix-sept départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. Les vents forts sur les Alpes vont augmenter le risque d’avalanches.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2027/01/01/l-election-controversee-d-israel-au-conseil-d-administration-de-l-unicef_6827338_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2027-01-01",
-      "title": "550 000 foyers sont privés d’électricité en France ; le gouvernement appelle à « la plus grande prudence » dans les départements touchés",
-      "facts": "Une soixantaine de départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. Les vents forts sur les Alpes vont augmenter le risque avalancheux.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-gironde-et-les-landes-sont-passes-en-vigilance-rouge-pluie-inondation-des-craintes-autour-des-deplacements-des-vacanciers-en-montagne_6827295_3244.html"
+          "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-550-000-foyers-prives-d-electricite-en-france-le-gouvernement-appelle-a-la-plus-grande-prudence-dans-les-departements-touches_6827295_3244.html"
         },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
@@ -490,49 +390,77 @@
     {
       "zone": "France",
       "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Le trafic du RER B reprend samedi au sud de Paris après deux semaines d’interruption à la suite d’un incendie",
-      "facts": "« Après quatorze jours sans train entre Antony et Le Guichet, je vous annonce que la ligne B rouvre samedi matin », avec « un service normal », a déclaré à des journalistes Yann Gérard, directeur du RER B.",
+      "date": "2027-01-02",
+      "title": "Louie Pérez, cofondateur du groupe Los Lobos et auteur du tube « La Bamba », est mort",
+      "facts": "Los Lobos a atteint la célébrité mondiale à la fin des années 1980, notamment grâce à ce morceau, reprise entraînante d’une chanson traditionnelle mexicaine qui a fait danser plusieurs générations.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/economie/article/2027/01/01/le-trafic-du-rer-b-reprend-samedi-au-sud-de-paris-apres-deux-semaines-d-interruption-a-la-suite-d-un-incendie_6827334_3234.html"
+          "url": "https://www.lemonde.fr/culture/article/2027/01/01/louie-perez-cofondateur-du-groupe-los-lobos-et-auteur-du-tube-la-bamba-est-mort_6827342_3246.html"
         }
       ]
     },
     {
       "zone": "France",
       "category": "Faits divers",
-      "date": "2027-01-01",
-      "title": "Les 15 photos de science les plus marquantes de l’année 2026",
-      "facts": "La rédaction Science & Médecine du « Monde » a retenu pour vous les clichés marquants qui ont jalonné une année riche dans de nombreux domaines scientifiques.",
+      "date": "2027-01-02",
+      "title": "EN DIRECT, guerre en Ukraine : la deuxième trêve a pris fin vendredi soir",
+      "facts": "Entré en vigueur mercredi soir, ce cessez-le-feu temporaire et fragile, dans une guerre qui approche de son cinquième anniversaire, s’est achevée à 22 h 01 (heure de Paris).",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/sciences/article/2027/01/01/les-15-photos-de-science-les-plus-marquantes-de-l-annee-2026_6827331_1650684.html"
+          "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-deuxieme-treve-doit-prendre-fin-vendredi-soir_6825724_3210.html"
         }
       ]
     },
     {
       "zone": "France",
-      "category": "Économie",
-      "date": "2027-01-01",
-      "title": "Cuba indique que plusieurs dizaines de drones « défensifs » étaient fabriqués dans les installations bombardées par les Etats-Unis à La…",
-      "facts": "« Il y avait entre 20 et 30 drones aériens, sur lesquels nous étions en train de travailler. Et pour les drones navals, autour de 50 », a affirmé le capitaine Lazaro Hernandez Gomez, directeur de l’entreprise militaire industrielle Granma.",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "Pio Marmaï, un acteur corps et âme : « Il se démarque de beaucoup d’autres comédiens, parce qu’il ne cesse d’emmagasiner de la vie »",
+      "facts": "A 42 ans, l’acteur nommé sept fois aux Césars est devenu l’un des chouchous des réalisateurs français. Policier reclus dans la série « Les Brumes », sur Netflix à partir du 25 février, père dépassé dans « Le mal est fait », de François Ozon, qui sortira le 10…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-indique-que-plusieurs-dizaines-de-drones-defensifs-etaient-fabriques-dans-les-installations-bombardees-par-les-etats-unis-a-la-havane_6827328_3210.html"
+          "url": "https://www.lemonde.fr/m-le-mag/article/2027/01/01/il-se-demarque-de-beaucoup-d-autres-comediens-parce-qu-il-ne-cesse-d-emmagasiner-de-la-vie-pio-marmai-corps-et-ame_6827210_4500055.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "Le réalisateur Romolo Guerrieri, artisan majeur du cinéma de genre italien, est mort",
+      "facts": "Entre 1961 et 1984, le cinéaste romain avait signé plus d’une quinzaine de westerns, « giallo » et films policiers. Il s’est éteint le 31 décembre 2026, à l’âge de 95 ans.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2027/01/01/le-realisateur-romolo-guerrieri-artisan-majeur-du-cinema-de-genre-italien-est-mort_6827339_3382.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2027-01-02",
+      "title": "L’élection controversée d’Israël au conseil d’administration de l’Unicef",
+      "facts": "L’Etat hébreu siège, à partir du 1ᵉʳ janvier et pour une durée d’un an, au conseil d’administration de l’agence onusienne. Une participation qui suscite la polémique pour un pays dont les opérations militaires ont coûté la vie à plus de 22 050 enfants à Gaza…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/l-election-controversee-d-israel-au-conseil-d-administration-de-l-unicef_6827338_3210.html"
         }
       ]
     },
     {
       "zone": "France",
       "category": "Sports",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "title": "Ukraine, Sahel, Iran, Corée du Nord… Ces conflits et crises qui menacent le monde en 2027",
       "facts": "&lt;strong&gt;CARTE&lt;/strong&gt; - L’année à venir s’annonce sous le signe des conflits. En Ukraine, au Sahel ou encore au Soudan, les guerres s’enlisent, tandis que des statu quo en Iran ou&lt;br&gt;en Corée du Nord restent fragiles. L’Europe fait face à…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -546,7 +474,21 @@
     {
       "zone": "France",
       "category": "Politique",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
+      "title": "Les vœux du Figaro, par Alexis Brézet : «Après le naufrage, le sursaut en 2027 ?»",
+      "facts": "Pour le directeur des rédactions du Figaro, ce qui se joue lors de l’élection présidentielle, c’est la continuation de notre pays en tant que nation indépendante et souveraine, l’avenir de notre peuple et la sauvegarde de son unité au sein d’une communauté de…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Le Figaro - Actualité en direct et informations en continu",
+          "url": "https://www.lefigaro.fr/vox/politique/les-voeux-du-figaro-par-alexis-brezet-apres-le-naufrage-le-sursaut-en-2027-20270101"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2027-01-02",
       "title": "Un remaniement du gouvernement Lecornu renvoyé à fin février",
       "facts": "Le chef du gouvernement a envisagé de remanier son gouvernement ce week-end, avant la rentrée de l’exécutif lundi. Il devra finalement patienter.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -560,7 +502,7 @@
     {
       "zone": "France",
       "category": "Politique",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "title": "«Il est possible que le pire quinquennat de la Ve République soit le prochain»: depuis la Guyane, les confidences de Sébastien Lecornu",
       "facts": "REPORTAGE - Le premier ministre a effectué une visite éclair en Guyane, où il a passé le réveillon du Nouvel An auprès des forces armées engagées dans la lutte contre l’orpaillage illégal.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -572,65 +514,31 @@
       ]
     },
     {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2027-01-01",
-      "title": "Présidentielle 2027 : François Hollande «finira par rejoindre» Raphaël Glucksmann, assure le député socialiste Boris Vallaud",
-      "facts": "L’ancien président de la République ne s’est toujours pas déclaré candidat mais multiplie les prises de parole et initiatives politiques, créant l’incertitude dans le camp social-démocrate.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-francois-hollande-finira-par-rejoindre-raphael-glucksmann-assure-le-depute-socialiste-boris-vallaud-20270101"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2027-01-01",
-      "title": "Pourquoi Sabrina Roubache, macroniste de la première heure, a démissionné du gouvernement",
-      "facts": "Fidèle historique du président, la ministre déléguée à l’Enseignement professionnel et à l’Apprentissage a annoncé son départ, officiellement pour retrouver son activité professionnelle.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/marseille/pourquoi-sabrina-roubache-macroniste-de-la-premiere-heure-a-demissionne-du-gouvernement-20261231"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Politique",
-      "date": "2027-01-01",
-      "title": "Les vœux du Figaro, par Alexis Brézet : «Après le naufrage, le sursaut en 2027 ?»",
-      "facts": "Pour le directeur des rédactions du Figaro, ce qui se joue lors de l’élection présidentielle, c’est la continuation de notre pays en tant que nation indépendante et souveraine, l’avenir de notre peuple et la sauvegarde de son unité au sein d’une communauté de…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/vox/politique/les-voeux-du-figaro-par-alexis-brezet-apres-le-naufrage-le-sursaut-en-2027-20270101"
-        }
-      ]
-    },
-    {
       "zone": "Union européenne",
-      "category": "Politique",
-      "date": "2027-01-01",
-      "title": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
-      "facts": "New Year’s Day marked the most deadly day in Gaza since PM Gadi Eisenkot succeeded Benjamin Netanyahu. His coalition, backed by Israel’s Arab-led Joint List party, has vowed to hold officials, who ran on a ticket of ending violence in the enclave, to account.",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "US and Israel launch massive strikes across Iran, Trump warns Tehran against retaliation",
+      "facts": "Iranian state media and eyewitnesses report massive explosions across the country. Israel sounds sirens across country.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
+        },
+        {
+          "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne"
+        },
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving"
         }
       ]
     },
     {
       "zone": "Union européenne",
       "category": "Économie",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "title": "Latest news bulletin | January 1st, 2027 – Evening",
       "facts": "Catch up with the most important stories from around Europe and beyond this January 1st, 2027 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -638,13 +546,17 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-evening"
+        },
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-midday"
         }
       ]
     },
     {
       "zone": "Union européenne",
       "category": "Faits divers",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "title": "Thousands take icy New Year plunge at Scheveningen beach in the Netherlands",
       "facts": "Thousands welcomed 2027 with a traditional icy dip at Scheveningen beach in The Hague, as the country’s largest New Year swim made its comeback.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -652,6 +564,146 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/video/2027/01/01/thousands-take-icy-new-year-plunge-at-scheveningen-beach-in-the-netherlands"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "Winter storms flood Los Angeles and blanket Sierra Nevada in snow",
+      "facts": "Powerful winter storms slam California, flooding Los Angeles, postponing the Rose Parade and burying Sierra Nevada towns under heavy snow.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2027/01/01/winter-storms-flood-los-angeles-and-blanket-sierra-nevada-in-snow"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "Switzerland remembers 41 victims of Crans-Montana bar fire",
+      "facts": "Survivors and families mark one year since the Crans-Montana bar fire that killed 41, with a lakeside tribute, candlelit vigil and ongoing probe.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2027/01/01/switzerland-remembers-41-victims-of-crans-montana-bar-fire"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
+      "facts": "The president noted “increasingly brazen conduct” by Tehran in explaining the U.S. initiative.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+      "facts": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "Tornadoes Are Unusual in Southern California. It’s Had Two This Week.",
+      "facts": "“This isn’t Tornado Alley, you know,” said one meteorologist in Los Angeles.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "California Storm Photos: See How the Rain and Flooding Have Impacted Travel and Businesses",
+      "facts": "People up and down the state are facing days of heavy rain and snow.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
+      "facts": "By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shambles.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+      "facts": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "Texas Attorney General Nathan Johnson Takes Aim at GOP Policies",
+      "facts": "Nathan Johnson, the first Democrat to hold the office in a generation, said he won’t enforce a classroom Ten Commandments mandate and move against restrictions on travel for abortions.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Sports",
+      "date": "2027-01-02",
+      "title": "Mamdani Ran on Big Promises. How Has He Done So Far?",
+      "facts": "Mayor Zohran Mamdani vowed to make “relentless improvement” in New Yorkers’ lives as mayor. He has made good on some campaign promises but has abandoned others.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html"
         }
       ]
     }
