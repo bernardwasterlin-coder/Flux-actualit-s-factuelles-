@@ -1,21 +1,17 @@
 {
-  "updated_at": "2027-01-02 08:30 UTC",
+  "updated_at": "2027-01-02 12:23 UTC",
   "items": [
     {
       "zone": "Belgique",
-      "category": "Faits divers",
+      "category": "Politique",
       "date": "2027-01-02",
-      "title": "Le monde accueille 2027 entre espoir et incertitudes",
-      "facts": "Le monde accueille 2027 entre espoir et incertitudes",
+      "title": "Boualem Sansal revient au roman et se sent \"inutile\" loin de l'Algérie",
+      "facts": "Boualem Sansal revient au roman et se sent \"inutile\" loin de l'Algérie",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/le-monde-tourne-la-page-dune-annee-2026-marquee-par-la-guerre-les-ravages-climatiques-et-les-craintes-liees-a-lia-CVX4OKZ3RJHDTPM4G56AZX665Y/"
-        },
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/derniers-developpements-le-monde-accueille-2027-VP54NUDTVJAY3D7WC4SI3UOTR4/"
+          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/02/boualem-sansal-revient-au-roman-et-se-sent-inutile-loin-de-lalgerie-JB75HK36OVDPXOG5TKN235WOOE/"
         }
       ]
     },
@@ -79,20 +75,6 @@
       "zone": "Belgique",
       "category": "Faits divers",
       "date": "2027-01-02",
-      "title": "Gaza : au moins 18 morts dans des frappes israéliennes, plus lourd bilan sous Eisenkot",
-      "facts": "Gaza : au moins 18 morts dans des frappes israéliennes, plus lourd bilan sous Eisenkot",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Lalibre.be - Dernières dépeches",
-          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/01/gaza-15-morts-dont-deux-enfants-dans-des-frappes-israeliennes-secours-JLVYGQFC7JAD7PW2ZPRL624T4E/"
-        }
-      ]
-    },
-    {
-      "zone": "Belgique",
-      "category": "Faits divers",
-      "date": "2027-01-02",
       "title": "Cuba admet la fabrication de drones défensifs sur le site bombardé",
       "facts": "Cuba admet la fabrication de drones défensifs sur le site bombardé",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
@@ -104,16 +86,44 @@
       ]
     },
     {
+      "zone": "Belgique",
+      "category": "Sports",
+      "date": "2027-01-02",
+      "title": "Tempête Éric : fin de vigilance rouge, transports et électricité encore perturbés",
+      "facts": "Tempête Éric : fin de vigilance rouge, transports et électricité encore perturbés",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2027/01/02/tempete-eric-fin-de-vigilance-rouge-transports-et-electricite-encore-perturbes-2YKTZ3WMGNE7LKV37IUAFPTDOI/"
+        }
+      ]
+    },
+    {
+      "zone": "Belgique",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "Ukraine : reprise des frappes russes après une fragile trêve du Nouvel an",
+      "facts": "Ukraine : reprise des frappes russes après une fragile trêve du Nouvel an",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Lalibre.be - Dernières dépeches",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/la-treve-de-nouvel-an-en-vigueur-entre-lukraine-et-la-russie-VWKEQRONM5GM5CDVJ6YGR67MEY/"
+        }
+      ]
+    },
+    {
       "zone": "Espagne",
       "category": "Faits divers",
       "date": "2027-01-02",
-      "title": "Estados Unidos e Israel lanzan una nueva ola de ataques contra Irán",
-      "facts": "Trump apunta sus bombardeos al líder supremo iraní, Mojtaba Jameiní y a otros altos cargos. Teherán responde disparando misiles contra Israel, que cierra su espacio aéreo",
+      "title": "Última hora del ataque de EE UU e Israel contra Irán, en directo | Irán responde a los ataques de EE UU e Israel con el lanzamiento de…",
+      "facts": "Irán afirma haber destruido infraestructuras de la Quinta Flota de EE UU en Baréin | La UE insta “a todas las partes a actuar con moderación y romper el ciclo de violencia” | Al menos 97 muertos en los ataques de EEUU e Israel contra Irán, según el balance…",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html"
+          "url": "https://elpais.com/internacional/2027-01-02/ultima-hora-del-ataque-de-ee-uu-e-israel-contra-iran-en-directo.html"
         },
         {
           "name": "EL PAÍS: el periódico global",
@@ -121,7 +131,11 @@
         },
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/internacional/2027-01-02/ultima-hora-del-ataque-de-ee-uu-e-israel-contra-iran-en-directo.html"
+          "url": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html"
+        },
+        {
+          "name": "EL PAÍS: el periódico global",
+          "url": "https://elpais.com/us/2027-01-02/estados-unidos-lanza-la-madre-de-todas-las-bombas-sobre-iran.html"
         },
         {
           "name": "EL PAÍS: el periódico global",
@@ -129,109 +143,39 @@
         },
         {
           "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/us/2027-01-02/un-trump-desatado-reaviva-el-conflicto-de-iran-en-visperas-de-perder-poder-politico-en-washington.html"
+          "url": "https://elpais.com/internacional/2027-01-02/el-presidente-de-iran-advierte-de-que-la-respuesta-a-los-ataques-de-ee-uu-e-israel-sera-aplastante.html"
+        }
+      ]
+    },
+    {
+      "zone": "Espagne",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "Muere Raúl Cimas a los 50 años, el genio que cambió la forma de reír de un país",
+      "facts": "De La hora chanante a Poquita fe, el actor, guionista y humorista albaceteño, fallecido repentinamente a los 50 años, convirtió el absurdo en un arte, reivindicó la comedia sin pretensiones y consiguió que varias generaciones de españoles descubrieran otra…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Portada // elmundo",
+          "url": "https://www.elmundo.es/cultura/2027/01/02/6b38d9cbe4d4d8fd698b459a.html"
         },
         {
-          "name": "EL PAÍS: el periódico global",
-          "url": "https://elpais.com/internacional/2027-01-02/los-democratas-planean-abrir-un-juicio-politico-a-trump-tras-el-nuevo-ataque-a-iran.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2027-01-02",
-      "title": "Tres de cada cuatro votantes de Abascal piden que Vox entre en el Gobierno del PP",
-      "facts": "Sólo el 19,6% contempla que se quede al margen. El 90% de los electores de derechas cree que PP y Vox se entenderán durante toda la legislatura&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
           "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3791b4fc6c83435d8b456e.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2027-01-02",
-      "title": "El mapa del ya diezmado poder territorial que el PSOE defenderá el 23-M: \"Nos jugamos la palanca con la que levantar al partido\"",
-      "facts": "Tratará de retener tres comunidades, 11 capitales de provincia, otras 12 ciudades de más de 100.000 habitantes y 12 diputaciones provinciales&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/espana/2027/01/02/6b21674a21efa0c4028b459d.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2027-01-02",
-      "title": "Una media de 240 alumnos solicita cada curso desde 2020 cambiar de género en las aulas andaluzas",
-      "facts": "El número de estudiantes que transicionan hacia el género masculino es el doble que los que lo hacen hacia el género femenino&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/andalucia/2027/01/02/6b368bb3fc6c837e7a8b458c.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Économie",
-      "date": "2027-01-02",
-      "title": "Charlotte Eisner (Bolt): \"La tecnología para los coches sin conductor está preparada y la situación mejoraría si hubiera una única…",
-      "facts": "La responsable lamenta la falta de cohesión de las políticas europeas y subraya que en el mundo de los coches autónomos los conductores profesionales seguirán teniendo un rol \"esencial\"&nbsp; Leer",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada // elmundo",
-          "url": "https://www.elmundo.es/economia/empresas/2027/01/01/6b350059e9cf4ab6338b45aa.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2027-01-02",
-      "title": "Catalunya y Madrid, dos locomotoras con la productividad gripada",
-      "facts": "Las comunidades forales, Galicia y Castilla-La Mancha lideran el ranking en el siglo XXI",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/economia/20270102/11720317/catalunya-madrid-dos-locomotoras-productividad-gripada.html"
-        }
-      ]
-    },
-    {
-      "zone": "Espagne",
-      "category": "Faits divers",
-      "date": "2027-01-02",
-      "title": "Catalunya, Euskadi y Navarra se alían para preservar sus políticas de vivienda",
-      "facts": "El objetivo es mantener la protección que ofrecen las zonas tensionadas si decae la ley estatal",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Portada",
-          "url": "https://www.lavanguardia.com/politica/20270102/11720346/catalunya-euskadi-navarra-alian-preservar-politicas-vivienda.html"
+          "url": "https://www.elmundo.es/cultura/2027/01/02/6b38e5d2e9cf4ace5d8b4579.html"
         }
       ]
     },
     {
       "zone": "France",
-      "category": "Sports",
+      "category": "Faits divers",
       "date": "2027-01-02",
-      "title": "Israël, l’Arabie saoudite, Bahreïn, Oman et Dubaï touchés par la riposte iranienne ; la région redoute une extension du conflit",
-      "facts": "Les États-Unis et Israël ont lancé samedi une nouvelle série de bombardements contre l’Iran qui a aussitôt riposté sur les pays de la région, près d’un an après le début de la guerre au Moyen-Orient aux répercussions économiques mondiales. Suivez les derniers…",
+      "title": "EN DIRECT, tempête Eric : de la Normandie à l’Auvergne en passant par le Grand Est, encore 290 000 foyers privés d’électricité à la…",
+      "facts": "Treize départements étaient encore en vigilance orange samedi matin en raison de la tempête qui balaie la France depuis vingt-quatre heures.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-les-etats-unis-et-israel-bombardent-massivement-l-iran-disant-viser-le-guide-supreme-et-vouloir-annihiler-le-programme-nucleaire-de-teheran_6827344_3210.html"
+          "url": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-de-la-normandie-a-l-auvergne-en-passant-par-le-grand-est-encore-290-000-foyers-prives-d-electricite-a-la-mi-journee_6827295_3244.html"
         }
       ]
     },
@@ -239,24 +183,18 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2027-01-02",
-      "title": "EN DIRECT, tempête Eric : Météo-France annonce la levée de la vigilance rouge en Gironde et dans les Landes ; 13 départements restent en…",
-      "facts": "Cinq blessés, routes et courant coupés, trains annulés ou retardés… La France a commencé l’année 2027 chahutée par la tempête Eric.",
+      "title": "Bombardements en Iran : qu’est-ce que la GBU-43, dite MOAB, « mère de toutes les bombes », que les Etats-Unis disent avoir utilisée contre…",
+      "facts": "Cet engin de près de 10 tonnes, que les Etats-Unis disent avoir largué samedi sur une île iranienne, est la plus puissante bombe non nucléaire de l’arsenal américain. Jusqu’ici, elle n’avait été utilisée qu’une seule fois, en 2017.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-recenses-550-000-foyers-prives-d-electricite-en-france_6827295_3244.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2027-01-02",
-      "title": "Les Etats-Unis et Israël lancent une nouvelle série de bombardements massifs contre l’Iran",
-      "facts": "Donald Trump a revendiqué dans un communiqué, vendredi, « une attaque combinant des missiles, des frappes aériennes et des drones, d’une ampleur rarement vue dans l’histoire militaire moderne ». Téhéran a répliqué avec des tirs visant l’Etat hébreu, ainsi que…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
+          "url": "https://www.lemonde.fr/international/article/2027/01/02/bombardements-en-iran-qu-est-ce-que-la-gbu-43-la-mere-de-toutes-les-bombes-que-les-etats-unis-disent-avoir-utilisee-contre-une-ile-iranienne_6827477_3210.html"
+        },
+        {
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-israel-confirme-avoir-vise-le-guide-supreme-mojtaba-khamenei-et-cherche-a-savoir-s-il-est-mort-le-conflit-s-etend-dans-toute-la-region-apres-les-bombardements-israelo-americains_6827344_3210.html"
+        },
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
           "url": "https://www.lemonde.fr/international/article/2027/01/02/les-etats-unis-et-israel-lancent-une-nouvelle-serie-de-bombardements-contre-l-iran_6827459_3210.html"
@@ -267,19 +205,39 @@
         },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/mere-de-toutes-les-bombes-guide-supreme-cible-pays-du-golfe-touches-le-recit-de-la-nuit-ou-la-guerre-en-iran-a-redemarre-20270102"
+          "url": "https://www.lefigaro.fr/international/en-israel-gadi-eisenkot-un-general-aux-commandes-contre-l-iran-20270102"
         },
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/donald-trump-relance-la-guerre-contre-l-iran-et-defie-le-congres-democrate-20270102"
-        },
+          "url": "https://www.lefigaro.fr/societes/guerre-au-moyen-orient-air-france-suspend-ses-vols-vers-plusieurs-pays-20270102"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2027-01-02",
+      "title": "Un sapeur-pompier meurt dans un incendie à Longwy, en Meurthe-et-Moselle, un autre grièvement blessé ; « la nation tout entière est à leurs…",
+      "facts": "« Ce drame nous rappelle les risques auxquels s’exposent nos sapeurs-pompiers pour protéger nos concitoyens », a insisté le ministre de l’intérieur.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/international/etats-unis-les-democrates-presenteront-un-texte-pour-mettre-fin-a-la-guerre-en-iran-des-la-semaine-prochaine-20270102"
-        },
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/societe/article/2027/01/02/un-sapeur-pompier-meurt-dans-un-incendie-a-longwy-en-meurthe-et-moselle-un-autre-grievement-blesse-la-nation-tout-entiere-est-a-leurs-cotes-reagit-laurent-nunez_6827474_3224.html"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Politique",
+      "date": "2027-01-02",
+      "title": "Face à l’Iran, la première guerre du nouveau chef du gouvernement israélien Gadi Eisenkot",
+      "facts": "Israël est de nouveau plongé dans un « état d’urgence ». Cette fois-ci davantage portée par Washington, cette offensive, premier grand défi du gouvernement Eisenkot, pourrait renforcer son autorité et lui offrir un répit face à la contestation de l’extrême…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
-          "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/hate-de-2027-une-annee-de-renouveau-une-nouvelle-page-a-quatre-mois-des-presidentielles-les-candidats-se-lancent-dans-la-bataille-des-voeux-20270101"
+          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/02/israel-face-a-l-iran-la-premiere-guerre-de-gadi-eisenkot_6827465_3210.html"
         }
       ]
     },
@@ -287,13 +245,13 @@
       "zone": "France",
       "category": "Faits divers",
       "date": "2027-01-02",
-      "title": "EN DIRECT, guerre en Ukraine : la deuxième trêve a pris fin vendredi soir",
-      "facts": "Entré en vigueur mercredi soir, ce cessez-le-feu temporaire et fragile, dans une guerre qui approche de son cinquième anniversaire, s’est achevé à 22 h 01 (heure de Paris).",
+      "title": "EN DIRECT, guerre en Ukraine : la Russie a enfreint le deuxième cessez-le-feu près de 10 000 fois, selon Kiev",
+      "facts": "Deuxième pause de quarante-huit heures pour les fêtes de fin d’année, ce cessez-le-feu, entré en vigueur mercredi soir, se terminait à 22 h 01 vendredi (heure de Paris). Il doit être suivi d’une troisième trêve, du 6 au 8 janvier, pour le Noël orthodoxe.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-deuxieme-treve-a-pris-fin-vendredi-soir_6825724_3210.html"
+          "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-russie-a-enfreint-le-deuxieme-cessez-le-feu-pres-de-10-000-fois-selon-l-kiev_6825724_3210.html"
         }
       ]
     },
@@ -313,75 +271,121 @@
     },
     {
       "zone": "France",
-      "category": "Politique",
-      "date": "2027-01-02",
-      "title": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
-      "facts": "Plusieurs médias américains ont rapporté mercredi que le président américain, Donald Trump, envisagerait de lancer une nouvelle série de frappes sur l’Iran.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2027-01-02",
-      "title": "Pio Marmaï, un acteur corps et âme : « Il se démarque de beaucoup d’autres comédiens, parce qu’il ne cesse d’emmagasiner de la vie »",
-      "facts": "A 42 ans, l’acteur nommé sept fois aux Césars est devenu l’un des chouchous des réalisateurs français. Policier reclus dans la série « Les Brumes », sur Netflix à partir du 25 février, père dépassé dans « Le mal est fait », de François Ozon, qui sortira le 10…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/m-le-mag/article/2027/01/01/il-se-demarque-de-beaucoup-d-autres-comediens-parce-qu-il-ne-cesse-d-emmagasiner-de-la-vie-pio-marmai-corps-et-ame_6827210_4500055.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
-      "category": "Faits divers",
-      "date": "2027-01-02",
-      "title": "Le réalisateur Romolo Guerrieri, artisan majeur du cinéma de genre italien, est mort",
-      "facts": "Entre 1961 et 1984, le cinéaste romain avait signé plus d’une quinzaine de westerns, « giallo » et films policiers. Il s’est éteint le 31 décembre 2026, à l’âge de 95 ans.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2027/01/01/le-realisateur-romolo-guerrieri-artisan-majeur-du-cinema-de-genre-italien-est-mort_6827339_3382.html"
-        }
-      ]
-    },
-    {
-      "zone": "France",
       "category": "Économie",
       "date": "2027-01-02",
-      "title": "« Plus de temps à perdre, faisons bloc derrière David Lisnard… » : Daniel Fasquelle annonce son ralliement en appelant les LR à le suivre",
-      "facts": "INFO LE FIGARO - Trésorier de la campagne de Bruno Retailleau, le maire du Touquet demande au patron des Républicains de s’engager sans attendre derrière le candidat de Nouvelle Énergie.",
+      "title": "Tentatives d’assassinat de Trump, attentats en Europe… Ce que révèle le renseignement américain pour justifier l’offensive contre l’Iran",
+      "facts": "DÉCRYPTAGE - Pour le président américain, ces rapports déclassifiés sur l’«appareil terroriste» et les «complots meurtriers» de Téhéran doivent prouver que les nouveaux bombardements massifs de vendredi soir étaient un «devoir absolu».",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/plus-de-temps-a-perdre-faisons-bloc-derriere-david-lisnard-daniel-fasquelle-annonce-son-ralliement-en-appelant-les-lr-a-le-suivre-20270102"
+          "url": "https://www.lefigaro.fr/international/tentatives-d-assassinat-de-trump-attentats-en-europe-ce-que-revelent-les-rapports-americains-pour-justifier-l-offensive-contre-l-iran-20270102"
         }
       ]
     },
     {
       "zone": "France",
-      "category": "Politique",
+      "category": "Sports",
       "date": "2027-01-02",
-      "title": "«Déni de réalité», «trop comédien», «tonalité digne» : les réactions politiques aux derniers vœux d’Emmanuel Macron",
-      "facts": "Pour sa dernière allocution du Nouvel An, le chef de l’État a dressé un bilan de ses dix années passées au pouvoir. Pas de quoi attendrir ses opposants qui ont fait feu de tout bois.",
+      "title": "David Khalfa : «Après les nouvelles frappes en Iran, il y a un risque réel d’escalade horizontale et d’extension géographique du conflit»",
+      "facts": "ENTRETIEN - Le chercheur analyse les conséquences de cette nouvelle campagne militaire «intensive, massive et multidimensionnelle» lancée par les États-Unis et Israël.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/politique/deni-de-realite-trop-comedien-tonalite-digne-les-reactions-politiques-aux-derniers-voeux-d-emmanuel-macron-20261231"
-        },
+          "url": "https://www.lefigaro.fr/international/david-khalfa-apres-les-nouvelles-frappes-en-iran-il-y-a-un-risque-reel-d-escalade-horizontale-et-d-extension-geographique-du-conflit-20270102"
+        }
+      ]
+    },
+    {
+      "zone": "France",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "Qui était Saïd Jalili, ancien négociateur du nucléaire iranien, tué dans les frappes américano-israéliennes ?",
+      "facts": "Figure de l’aile ultraconservatrice du régime iranien, cet homme de 61 ans représentait le guide suprême Mojtaba Khamenei au sein de la plus haute instance sécuritaire du pays.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
           "name": "Le Figaro - Actualité en direct et informations en continu",
-          "url": "https://www.lefigaro.fr/politique/derniers-voeux-d-emmanuel-macron-la-fin-d-une-epoque-et-un-elliptique-appel-a-la-resistance-20261231"
+          "url": "https://www.lefigaro.fr/international/qui-etait-said-jalili-ancien-negociateur-du-nucleaire-iranien-tue-dans-les-frappes-americano-israeliennes-20270102"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "Iraq counts dead and wounded as US-Israeli strikes hit Karbala religious sites",
+      "facts": "On Saturday 2 January 2027, rescue workers cleared rubble from damaged buildings and a destroyed Shia religious centre in Karbala following strikes amid renewed US-Israeli attacks on Iran. Across Iraq, strikes killed at least 28 people and wounded around 120…",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2027/01/02/iraq-counts-dead-and-wounded-as-us-israeli-strikes-hit-karbala-religious-sites"
+        },
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2027/01/02/iran-reels-from-deadly-us-israeli-strikes-as-death-toll-rises-to-at-least-58"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "Middle East airspace closures and flight cancellations: What travellers need to know",
+      "facts": "Emirates, Qatar Airways, Etihad Airways, British Airways and Lufthansa are among the airlines cancelling flights following the US-Israeli strikes on Iran. Here's what affected passengers need to know.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2027/01/02/middle-east-airspace-closures-and-flight-cancellations-what-travellers-need-to-know"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Sports",
+      "date": "2027-01-02",
+      "title": "US releases footage of 'mother of all bombs' strike on Iranian island",
+      "facts": "US Central Command released footage of a GBU-43 bomb, known as the \"mother of all bombs\", being dropped on an Iranian island it said was used by the Revolutionary Guards.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2027/01/02/us-releases-footage-of-mother-of-all-bombs-strike-on-iranian-island"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Économie",
+      "date": "2027-01-02",
+      "title": "Latest news bulletin | January 2nd, 2027 – Midday",
+      "facts": "Catch up with the most important stories from around Europe and beyond this January 2nd, 2027 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2027/01/02/latest-news-bulletin-january-2nd-2027-midday"
+        },
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/video/2027/01/02/latest-news-bulletin-january-2nd-2027-morning"
+        }
+      ]
+    },
+    {
+      "zone": "Union européenne",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "Cuba calls drones targeted in US strikes 'purely defensive'",
+      "facts": "Trump has warned that the US \"may go all the way\" in Cuba, suggesting a potential push to topple the island's government.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "News | Euronews RSS",
+          "url": "https://www.euronews.com/2027/01/02/cuba-calls-drones-targeted-in-us-strikes-purely-defensive"
         }
       ]
     },
@@ -396,94 +400,6 @@
         {
           "name": "News | Euronews RSS",
           "url": "https://www.euronews.com/2027/01/02/31-killed-in-colombian-military-strike-on-drug-trafficking-group"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Économie",
-      "date": "2027-01-02",
-      "title": "Latest news bulletin | January 2nd, 2027 – Morning",
-      "facts": "Catch up with the most important stories from around Europe and beyond this January 2nd, 2027 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2027/01/02/latest-news-bulletin-january-2nd-2027-morning"
-        },
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-evening"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2027-01-02",
-      "title": "US, Israel launch new major combat operations against Iran as war spreads across region",
-      "facts": "Iran reports explosions across the country as US and Israel launch Operation True Alliance, also targeting senior Iranian leadership. Iran fires missiles at Israel, while Saudi Arabia, Kuwait, Jordan and Iraq report Iranian attacks. Air raid alerts issued in…",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Politique",
-      "date": "2027-01-02",
-      "title": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
-      "facts": "New Year’s Day marked the most deadly day in Gaza since PM Gadi Eisenkot succeeded Benjamin Netanyahu. His coalition, backed by Israel’s Arab-led Joint List party, has vowed to hold officials, who ran on a ticket of ending violence in the enclave, to account.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2027-01-02",
-      "title": "Thousands take icy New Year plunge at Scheveningen beach in the Netherlands",
-      "facts": "Thousands welcomed 2027 with a traditional icy dip at Scheveningen beach in The Hague, as the country’s largest New Year swim made its comeback.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2027/01/01/thousands-take-icy-new-year-plunge-at-scheveningen-beach-in-the-netherlands"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2027-01-02",
-      "title": "Winter storms flood Los Angeles and blanket Sierra Nevada in snow",
-      "facts": "Powerful winter storms slam California, flooding Los Angeles, postponing the Rose Parade and burying Sierra Nevada towns under heavy snow.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2027/01/01/winter-storms-flood-los-angeles-and-blanket-sierra-nevada-in-snow"
-        }
-      ]
-    },
-    {
-      "zone": "Union européenne",
-      "category": "Faits divers",
-      "date": "2027-01-02",
-      "title": "Switzerland remembers 41 victims of Crans-Montana bar fire",
-      "facts": "Survivors and families mark one year since the Crans-Montana bar fire that killed 41, with a lakeside tribute, candlelit vigil and ongoing probe.",
-      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
-      "sources": [
-        {
-          "name": "News | Euronews RSS",
-          "url": "https://www.euronews.com/video/2027/01/01/switzerland-remembers-41-victims-of-crans-montana-bar-fire"
         }
       ]
     },
@@ -522,10 +438,6 @@
           "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
         },
         {
-          "name": "NPR Topics: News",
-          "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans"
-        },
-        {
           "name": "Home - CBSNews.com",
           "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
         },
@@ -539,13 +451,27 @@
       "zone": "États-Unis",
       "category": "Faits divers",
       "date": "2027-01-02",
-      "title": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
-      "facts": "“The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,” Senator Chuck Schumer said in a statement.",
+      "title": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
+      "facts": "Iranians described confusion and alarm as dozens of sites across the country were attacked by the United States and Israel.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html"
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "Among ICE’s New Hires, Dozens With Red Flags, Including Agent in N.Y. Shooting",
+      "facts": "A New York Times analysis identified 44 officers with troubling backgrounds. One was Jason Delgado, the agent who shot an immigrant in New York in October.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "NYT > Top Stories",
+          "url": "https://www.nytimes.com/2027/01/02/us/ice-agent-hiring-problems.html"
         }
       ]
     },
@@ -567,13 +493,13 @@
       "zone": "États-Unis",
       "category": "Faits divers",
       "date": "2027-01-02",
-      "title": "Storm Brings Fresh Devastation to Altadena, Hit Hard by Wildfires",
-      "facts": "After half of the area’s homes were razed by fire, torrential rains and a tornado tore through the area and turned construction sites into mud.",
+      "title": "Key Democrats of the New Congress: Chuck Schumer, Elizabeth Warren and More",
+      "facts": "Long-serving lawmakers and a few newer faces will lead Democrats’ efforts to push through major policy changes and drive investigations of the Trump administration.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2027/01/01/weather/california-floods-fire-altadena.html"
+          "url": "https://www.nytimes.com/2027/01/02/us/politics/congress-key-democrats.html"
         }
       ]
     },
@@ -581,35 +507,41 @@
       "zone": "États-Unis",
       "category": "Faits divers",
       "date": "2027-01-02",
-      "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
-      "facts": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
+      "title": "Trump Accounts Have Parents Balancing Their Wallets and Their Politics",
+      "facts": "Millions of Trump accounts remain unclaimed, even though they already contain funds.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html"
-        },
-        {
-          "name": "Home - CBSNews.com",
-          "url": "https://www.cbsnews.com/news/fort-lauderdale-airport-jetblue-flight-emergency-landing-jan-1-2027/"
+          "url": "https://www.nytimes.com/2027/01/02/us/trump-accounts-parent-politics.html"
         }
       ]
     },
     {
       "zone": "États-Unis",
-      "category": "Faits divers",
+      "category": "Politique",
       "date": "2027-01-02",
-      "title": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
-      "facts": "By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shambles.",
+      "title": "Trump Tried to Limit Voting by Mail. Voters Did Not Seem to Care.",
+      "facts": "About 35 million voters returned an absentee ballot in the 2026 midterm elections. That was on pace with the totals from 2022.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html"
-        },
+          "url": "https://www.nytimes.com/2027/01/02/us/politics/mail-ballots-trump-2026-midterms.html"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Sports",
+      "date": "2027-01-02",
+      "title": "What to do if you're having trouble getting your estrogen patch",
+      "facts": "Do call your pharmacist and doctor — but don't just cut the patch in half.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
         {
           "name": "NPR Topics: News",
-          "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center"
+          "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq"
         }
       ]
     },
@@ -617,13 +549,13 @@
       "zone": "États-Unis",
       "category": "Faits divers",
       "date": "2027-01-02",
-      "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
-      "facts": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
+      "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+      "facts": "For months now, women have been having trouble trying to fill prescriptions for estrogen patches to treat menopause symptoms. Increased demand and a limited number of drugmakers fuel the problem.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
-          "name": "NYT > Top Stories",
-          "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
+          "name": "NPR Topics: News",
+          "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage"
         }
       ]
     },
@@ -674,6 +606,10 @@
         {
           "name": "NPR Topics: News",
           "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california"
+        },
+        {
+          "name": "Home - CBSNews.com",
+          "url": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/"
         }
       ]
     },
@@ -681,13 +617,27 @@
       "zone": "États-Unis",
       "category": "Faits divers",
       "date": "2027-01-02",
-      "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
-      "facts": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+      "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+      "facts": "A year ago, the Kennedy Center was still hosting some performances. As the year closes out, the main building sits dark with no renovation date on the horizon.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "NPR Topics: News",
-          "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message"
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center"
+        }
+      ]
+    },
+    {
+      "zone": "États-Unis",
+      "category": "Faits divers",
+      "date": "2027-01-02",
+      "title": "Extended interview: Outgoing Speaker Mike Johnson",
+      "facts": "Outgoing House Speaker Mike Johnson reflects on his \"wild ride\" leading the House, shares why he believes history will be kind to President Trump, and previews the priorities of the new Congress and the future of the GOP.",
+      "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
+      "sources": [
+        {
+          "name": "Home - CBSNews.com",
+          "url": "https://www.cbsnews.com/video/extended-interview-outgoing-speaker-mike-johnson/"
         }
       ]
     },
@@ -709,13 +659,13 @@
       "zone": "États-Unis",
       "category": "Faits divers",
       "date": "2027-01-02",
-      "title": "Man charged in NYC truck explosion that injured 8, sources say",
-      "facts": "The explosion destroyed the box truck and damaged several nearby buildings, photos from the scene show.",
+      "title": "JetBlue plane makes emergency landing at FLL after hydraulic issue",
+      "facts": "Fort Lauderdale-Hollywood International Airport is closed until further notice, officials say.",
       "impact": "Information relayée via flux RSS (couverture collective / sectorielle à vérifier sur la source).",
       "sources": [
         {
           "name": "Home - CBSNews.com",
-          "url": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/"
+          "url": "https://www.cbsnews.com/news/fort-lauderdale-airport-jetblue-flight-emergency-landing-jan-1-2027/"
         }
       ]
     }
